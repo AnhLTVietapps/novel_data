@@ -1,0 +1,39 @@
+{
+  "story_id": "hai-gong-an",
+  "chapters": [
+    {
+      "chapter": 1,
+      "volume": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第一回 海夫人和丸画荻",
+        "en": "Chapter 1 — Lady Hai Rolls Pills and Traces Characters with a Reed",
+        "vi": "Hồi 1 – Hải phu nhân vê thuốc, vạch chữ dạy con"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-15T17:56:33Z",
+      "file": "chapters/1.json"
+    },
+    {
+      "chapter": 2,
+      "volume": 1,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第二回 张寡妇招婿酬恩",
+        "en": "Chapter 2 — Widow Zhang Seeks a Son-in-Law to Repay a Kindness",
+        "vi": "Hồi 2 – Góa phụ họ Trương kén rể đền ơn"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-15T17:59:12Z",
+      "file": "chapters/2.json"
+    }
+  ]
+}

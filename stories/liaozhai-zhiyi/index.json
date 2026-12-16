@@ -1,0 +1,39 @@
+{
+  "story_id": "liaozhai-zhiyi",
+  "chapters": [
+    {
+      "chapter": 1,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "考城隍",
+        "en": "The Examination for City God",
+        "vi": "Khảo Thành Hoàng"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-15T17:31:13Z",
+      "file": "chapters/1.json"
+    },
+    {
+      "chapter": 3,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "屍變",
+        "en": "The Corpse Rises",
+        "vi": "Thi Biến"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-15T17:31:17Z",
+      "file": "chapters/3.json"
+    }
+  ]
+}

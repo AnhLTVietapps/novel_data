@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-16T02:54:16Z",
+  "genres": [
+    {
+      "id": "classic",
+      "name": {
+        "vi": "Kinh điển",
+        "en": "Classics",
+        "zh-Hans": "经典"
+      }
+    },
+    {
+      "id": "supernatural",
+      "name": {
+        "vi": "Siêu nhiên",
+        "en": "Supernatural",
+        "zh-Hans": "志怪"
+      }
+    },
+    {
+      "id": "gongan",
+      "name": {
+        "vi": "Công án",
+        "en": "Courtroom mysteries",
+        "zh-Hans": "公案"
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "liaozhai-zhiyi",
+      "title": {
+        "vi": "Liêu Trai Chí Dị",
+        "en": "Strange Tales from a Chinese Studio",
+        "zh-Hant": "聊齋志異"
+      },
+      "author": {
+        "vi": "Bồ Tùng Linh",
+        "en": "Pu Songling",
+        "zh-Hant": "蒲松齡"
+      },
+      "description": {
+        "vi": "Những chuyện kỳ lạ giữa người, ma quỷ và thần linh.",
+        "en": "Tales of encounters between mortals, ghosts and gods.",
+        "zh-Hant": "記述人與鬼神相遇的奇聞異事。"
+      },
+      "cover_image": null,
+      "genres": [
+        "classic",
+        "supernatural"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "index": "stories/liaozhai-zhiyi/index.json",
+      "updated_at": "2026-12-15T17:31:17Z"
+    },
+    {
+      "id": "hai-gong-an",
+      "title": {
+        "vi": "Hải Công Án",
+        "en": "The Cases of Judge Hai",
+        "zh-Hans": "海公案"
+      },
+      "author": {
+        "vi": "Khuyết danh",
+        "en": "Anonymous",
+        "zh-Hans": "佚名"
+      },
+      "description": {
+        "vi": "Tiểu thuyết công án về cuộc đời và những vụ án của vị quan thanh liêm Hải Thụy.",
+        "en": "A novel about the life and cases of Hai Rui, an incorruptible official.",
+        "zh-Hans": "讲述清官海瑞生平与断案故事的公案小说。"
+      },
+      "cover_image": null,
+      "genres": [
+        "classic",
+        "gongan"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/hai-gong-an/index.json",
+      "updated_at": "2026-12-15T17:59:12Z"
+    }
+  ]
+}
