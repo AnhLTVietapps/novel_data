@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:57:47Z",
+  "updated_at": "2026-12-30T10:22:59Z",
   "genres": [
     {
       "id": "classic",
@@ -160,14 +160,6 @@
         "en": "Folk tales",
         "vi": "Truyện dân gian",
         "zh-Hans": "民间故事"
-      }
-    },
-    {
-      "id": "crime",
-      "name": {
-        "en": "Crime",
-        "vi": "Tội phạm",
-        "zh-Hans": "犯罪"
       }
     }
   ],
@@ -764,40 +756,6 @@
       ],
       "updated_at": "2026-12-17T16:49:18Z",
       "chapter_count": 24
-    },
-    {
-      "id": "the-maltese-falcon",
-      "title": {
-        "en": "The Maltese Falcon",
-        "vi": "Chim ưng Malta",
-        "zh-Hans": "马耳他之鹰"
-      },
-      "author": {
-        "en": "Dashiell Hammett",
-        "vi": "Dashiell Hammett",
-        "zh-Hans": "达希尔·哈米特"
-      },
-      "description": {
-        "en": "A woman walks into a San Francisco detective agency looking for her sister. By morning Sam Spade’s partner is dead, and the search leads to a black bird.",
-        "vi": "Một phụ nữ đến văn phòng thám tử ở San Francisco nhờ tìm em gái. Sáng hôm sau, cộng sự của Sam Spade đã chết. Những manh mối lần lượt dẫn anh đến một con chim đen.",
-        "zh-Hans": "一名女子走进旧金山的一家侦探事务所，请人寻找妹妹。到了第二天早晨，萨姆·斯佩德的合伙人已死，寻人的线索却指向一只黑鸟。"
-      },
-      "cover_image": "stories/the-maltese-falcon/cover.jpg",
-      "genres": [
-        "detective",
-        "crime",
-        "classic"
-      ],
-      "story_status": "completed",
-      "featured_rank": null,
-      "languages": [
-        "en",
-        "vi",
-        "zh-Hans"
-      ],
-      "index": "stories/the-maltese-falcon/index.json",
-      "updated_at": "2026-12-17T07:36:05Z",
-      "chapter_count": 20
     },
     {
       "id": "shi-gong-an",
