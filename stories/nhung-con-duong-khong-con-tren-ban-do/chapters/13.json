@@ -1,0 +1,284 @@
+{
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "chapter": 13,
+  "chapter_title": {
+    "zh-Hans": "第13章 — 一条出路的代价",
+    "en": "Chapter 13 — The Price of a Way Out",
+    "vi": "Chương 13 — Giá của một lối thoát"
+  },
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Đặng Thu Lý cho người mang tới trường nghề một cái bàn đủ rộng để nhóm đặt bản đồ. Bà cũng cho Hội biết ước lượng số buổi làm việc mà người của thành phố có thể tham gia cùng đội. Những người trực điện hoặc bảo trì không thể bỏ công việc hàng ngày để đi khảo sát liên tục. Nếu cần thêm một người, phải có người khác hỗ trợ vị trí của họ trước.",
+      "zh-Hans": "邓秋丽让人给职业学校送来一张足够宽大的桌子，好让勘察队摊开地图。她还告诉黎文会，城里大致能安排多少个工作时段让人员参与勘察。电力值班和设备维护人员不能放下日常工作，连续跟队外出。若需要增加一人，就得先安排其他人协助顶替其岗位。",
+      "en": "Marta Lane had someone bring a table to the vocational school, large enough for the team to lay out their maps. She also told Walter Hill roughly how many working sessions the city's people could spend with the expedition. Those on electrical duty or maintenance could not abandon their daily work to survey continuously. If they needed one more person, someone else first had to cover that person's duties."
+    },
+    {
+      "vi": "Lục Viễn ghi việc đó vào sổ theo dõi. Cậu tưởng công việc trước mắt sẽ là chuẩn bị thiết bị đo. Phần đầu tiên mọi người bàn lại là nguồn nước, chỗ ở và lịch sử dụng người.",
+      "zh-Hans": "陆远把这件事记在跟踪记录簿上。他原以为当前的任务是准备测量设备。大家首先讨论的却是水源、住宿和人员的调配时间。",
+      "en": "Elias West noted this in the tracking log. He had thought their immediate task would be preparing measuring equipment. The first things everyone discussed turned out to be water, accommodation, and staff schedules."
+    },
+    {
+      "vi": "Tống Ninh tới xem bể nước theo hẹn lúc buổi sáng. Cậu đi cùng, giúp cô lưu thông tin về những gì được phép quan sát. Người phụ trách khu vực ấy dẫn hai người vòng qua đường bằng, bảo không đi theo ngõ tắt vì chỗ đó nằm gần một phần phố thường thay đổi. Ở bể có một cuốn sổ phân phối được treo gần điểm làm việc. Người nhận tới theo lịch, mỗi người có vật chứa riêng, số lượng cấp căn cứ vào nhu cầu ghi trong sổ của họ.",
+      "zh-Hans": "宋宁按照上午约好的时间去看蓄水池。陆远跟着她，帮她记录获准观察的内容。该区域的负责人领两人绕行平坦道路，叫他们别走捷径，因为巷子靠近经常发生变化的一片街区。池边的工作点附近挂着一本分配记录簿。领水者按排定时间前来，每个人自带容器，发放数量以他们记录簿中的需求为依据。",
+      "en": "Nora Vale went to examine the water tank at the time agreed that morning. Elias West went with her, helping to record the details they were permitted to observe. The person responsible for the area took them around by the level road and told them not to take the shortcut because the alley was near a part of the city that changed frequently. A distribution register hung near the working area at the tank. Recipients came according to the schedule, each bringing their own container, and the amount dispensed was based on the requirements entered in their registers."
+    },
+    {
+      "vi": "Lục Viễn thấy một hàng can xếp sát tường. Có người dùng can đã mất nhãn, thay vì viết tên lên thành thì buộc một dải vải có chữ ở tay cầm. Một cái nắp không khớp được giữ sang bên chờ thay. Người phụ trách nói các thứ ấy phải dùng lâu nhất có thể.",
+      "zh-Hans": "陆远看见一排水壶靠墙摆放。有人用的是标签已经脱落的壶，没有在壶身上写姓名，而是在提手处系了一条写有字的布带。有个不合适的盖子被留在旁边，等待更换。负责人说，这些东西都要尽可能长久地用下去。",
+      "en": "Elias West saw a row of jerry cans lined up against the wall. Some of the people used cans whose labels had fallen off, tying strips of inscribed cloth to the handles rather than writing names on the sides. A lid that did not fit had been set aside for replacement. The person in charge said they had to keep these things in use for as long as possible."
+    },
+    {
+      "vi": "— Cả thành phố dùng nguồn này à? — Lục Viễn hỏi.",
+      "zh-Hans": "——全城都用这个水源吗？——陆远问。",
+      "en": "“Does the entire city use this source?” Elias West asked."
+    },
+    {
+      "vi": "Người kia nói có những điểm xử lý và lưu nước khác trong vùng lõi. Nước dành cho nhà kính được sắp xếp riêng với phần dùng cho ăn uống. Sản lượng không phải ngày nào cũng giống nhau; gặp việc sửa chữa thì lịch phân phối thay đổi.",
+      "zh-Hans": "对方说，核心区内还有其他净水和储水点。温室的用水与饮食用水分开安排。每天的产水量并不一样；碰上维修，分配时间也会改变。",
+      "en": "The man said there were other treatment and storage points in the central area. Water for the greenhouses was allocated separately from water for eating and drinking. Production varied from day to day; when repairs were necessary, the distribution schedule changed."
+    },
+    {
+      "vi": "Tống Ninh chỉ ghi thông tin được mô tả, không xin phép mở các bộ phận đang vận hành. Cô hỏi tiêu chuẩn nào họ dùng để xác định một nguồn mới có thể lấy, và việc ghi những thay đổi bất thường làm như thế nào. Người phụ trách lấy một tập giấy chép các lần kiểm tra, nói từ nhiều năm nay họ chủ yếu sử dụng những nguồn đã biết, không muốn đánh cược với thứ nước chưa xác minh chỉ vì nó trông trong.",
+      "zh-Hans": "宋宁只记下对方描述的信息，没有请求打开正在运转的部件。她问他们用什么标准确定新水源可以取用，又怎样记录异常变化。负责人拿出一沓历次检查的记录，说多年来他们主要使用已知水源，不愿只因为水看起来清澈就拿未验证的水去冒险。",
+      "en": "Nora Vale recorded only the information described to her and did not ask to open the components currently in operation. She asked what standards they used to determine whether they could draw from a new source, and how they recorded unusual changes. The man produced a sheaf of papers recording previous tests, saying that for years they had relied chiefly on known sources and would not gamble on unverified water simply because it looked clear."
+    },
+    {
+      "vi": "Cả hai trao đổi thêm về việc trồng rau và dự trữ hạt giống. Tống Ninh cho biết Trạm Đông có nhà kính và hệ thống lọc nước, song lúc này cô không thể hứa cấp những thiết bị hiện không nằm trên xe. Nếu đường liên lạc được xác nhận, cô có thể đưa về danh sách những vật tư giúp ích, cả phần Minh Tân muốn nhận và phần họ có kinh nghiệm muốn chia sẻ. Người kia nghe xong lấy giấy ghi vài tên dụng cụ nhỏ. Có một số vật trong danh sách, chỉ cần thay bộ phận đã hỏng thì còn sử dụng được.",
+      "zh-Hans": "两人又就蔬菜种植和种子储备作了交流。宋宁说东站拥有温室和净水系统，不过她眼下不能承诺提供车上没有的设备。如果确认了联络路线，她可以带回一份有用的物资清单，包括明新想获得的东西，以及他们愿意交流的经验。对方听完拿纸写下几种小工具的名称。清单里有些物品，只要更换坏掉的部件就能继续使用。",
+      "en": "They exchanged further information on growing vegetables and maintaining seed reserves. Nora Vale said East Station had greenhouses and a water filtration system, but she could not presently promise equipment that was not on the truck. If a communication route was verified, she could take back a list of useful supplies, including both what Mingxin wanted to receive and the experience it wished to share. The man took a sheet of paper and wrote down the names of a few small tools. Several items on the list would still be usable if their damaged parts were replaced."
+    },
+    {
+      "vi": "Khi trở về trường nghề, Lục Viễn thấy Đại Dũng ngồi trong phòng có một cái bàn sửa máy, dưới bàn xếp rất nhiều hộp nhỏ. Hội đang đưa cho anh xem một món phụ tùng đã cũ. Hai người cúi đầu, nói chuyện không để ý cậu bước vào.",
+      "zh-Hans": "回到职业学校后，陆远看到大勇坐在一间设有维修工作台的屋子里，桌子底下摆着许多小盒子。黎文会正在给大勇看一件旧零件。两人低着头交谈，都没有注意到陆远走进来。",
+      "en": "Back at the vocational school, Elias West found Victor sitting in a room with a repair bench and many little boxes stacked beneath it. Walter Hill was showing Victor an old spare part. They were talking with their heads bent together, neither noticing Elias West come in."
+    },
+    {
+      "vi": "Hội dùng ngón tay chỉ một chỗ trên vật liệu.",
+      "zh-Hans": "黎文会用手指点着材料上的一处地方。",
+      "en": "Walter pointed at a spot on the material with his finger."
+    },
+    {
+      "vi": "— Cái này ngày trước muốn tìm thì không khó. Mấy năm rồi tôi gom được vài món cùng loại, không phải món nào cũng thay vừa.",
+      "zh-Hans": "——这个东西从前不难找。这几年我搜罗了几个同类的，但并非每个都能装上去替换。",
+      "en": "“This wasn't hard to find in the old days. Over the past few years I've collected a few of the same kind, but not all of them fit as replacements.”"
+    },
+    {
+      "vi": "Đại Dũng hỏi ông đang định dùng ở thiết bị nào. Hội giải thích có một phần máy làm việc đôi khi phải dừng vì chỗ đó không còn ổn định. Cả thành phố không có kiểu phụ tùng thay thế phù hợp luôn để sẵn, nên ông muốn biết đoàn có thể giúp gì.",
+      "zh-Hans": "大勇问他想把零件用在哪台设备上。黎文会解释，有一处机器有时不得不停工，因为那个部位已经不够稳定。城里没有随时备着合适的替换部件，所以他想知道勘察队能帮上什么忙。",
+      "en": "Victor asked which piece of equipment he intended to use it on. Walter explained that part of a machine sometimes had to stop working because that section was no longer reliable. The city did not have a suitable replacement part always on hand, so he wanted to find out how the expedition might help."
+    },
+    {
+      "vi": "Đại Dũng bảo anh cần xem lại danh sách phụ tùng của Viễn Hành. Xe mang đồ để bảo trì và một ít thiết bị dự phòng khác của đoàn. Không thể cứ thấy có món thích hợp liền đưa hết. Trước hết phải giữ được phần cần thiết để khảo sát và về Trạm Đông.",
+      "zh-Hans": "大勇说他得重新查看远行号的零件清单。车上带的东西是用于维护的物资，以及勘察队其他的一些备用设备。不能看到合适的就全部给出去。首先必须保留勘察和返回东站所必需的部分。",
+      "en": "Victor said he needed to review Farwalker's list of spare parts. The vehicle carried items for maintenance and some other backup equipment for the team. They could not simply hand everything over whenever something suitable turned up. First they had to retain what was essential for the survey and the return to East Station."
+    },
+    {
+      "vi": "Hội nói ông hiểu. Ông cũng không có ý nhờ tháo một bộ phận đang dùng trên chiếc xe. Nếu món nào đoàn có thể tự làm hoặc mua ở ngoài sau này, họ sẽ ghi vào danh sách đặt trước.",
+      "zh-Hans": "黎文会说他明白。他也无意让他们拆下车上正在使用的某个部件。如果有什么零件是勘察队日后能够自己制作或从外面买来的，他们会将其列入预订清单。",
+      "en": "Walter said he understood. He had no intention of asking them to remove a part currently in use on the vehicle. If the team could manufacture or purchase any of the items outside later, they would put them on a list of advance requests."
+    },
+    {
+      "vi": "Lục Viễn ngồi cạnh bàn. Cậu nhìn những cái hộp phía dưới. Trong đó có các đoạn kim loại nhỏ, những vòng người ta dùng để thay vào thiết bị, mấy chiếc công tắc còn nguyên vỏ. Mỗi hộp có ghi tên hoặc đánh dấu bằng màu để Hội phân biệt. Có món của cả mấy thiết bị cùng loại mới tìm được một cái chưa hỏng. Ở Trạm Đông, cậu cũng từng ngồi phân loại đồ trong xưởng. Chỉ có điều ở đây, nếu không kiếm được một thứ còn dùng tốt từ bên ngoài, người sửa máy phải tính bằng những gì đã sẵn có trong phạm vi thành phố.",
+      "zh-Hans": "陆远在桌边坐下，看着下面那些盒子。里面放着小段金属、用于替换设备部件的圆环，还有几只外壳完好的开关。每个盒子都写着名称，或者标有颜色，供黎文会辨认。有的零件必须从好几台同类设备里寻找，才能找到一个没坏的。陆远以前在东站的作坊里也坐着分拣过物品。不同的是，这里如果不能从外面找到一件仍然好用的东西，维修人员就必须利用城内现有的物资来想办法。",
+      "en": "Elias West sat beside the bench, looking at the boxes beneath it. They contained short lengths of metal, rings used to replace parts in equipment, and several switches with intact casings. Every box was labeled or color-coded so Walter could distinguish them. Some items had to be searched for in several machines of the same type before one undamaged part could be found. Elias West had sat and sorted things in a workshop at East Station too. The difference was that here, if the repairmen could not find something outside that still worked, they had to make do with whatever was already available within the city."
+    },
+    {
+      "vi": "Đại Dũng nhìn Hội.",
+      "zh-Hans": "大勇看向黎文会。",
+      "en": "Victor looked at Walter."
+    },
+    {
+      "vi": "— Đưa tôi xem bản ghi kích cỡ của mấy món này. Tôi đối chiếu với danh sách chứ không lấy thử đồ của xe.",
+      "zh-Hans": "——把这些零件的尺寸记录拿给我看看。我跟清单核对，不会随便拿车上的东西来试。",
+      "en": "“Show me the records of these parts' dimensions. I'll compare them with the list rather than take pieces off the truck just to try them.”"
+    },
+    {
+      "vi": "Buổi chiều, Đại Dũng báo lại Trần Bắc Sơn. Sau khi kiểm tra thiết bị, ông cho phép xem xét trao đổi một số món nhỏ thuộc phần linh kiện chung, không nằm trong số phải giữ cho vận hành và đường về. Những phần chưa biết có thể cần dùng trong khảo sát vẫn để nguyên. Viễn Hành không được biến thành một cái kho mở cửa cho tất cả mọi người tới lấy.",
+      "zh-Hans": "下午，大勇向陈北山汇报了情况。陈北山检查设备之后，允许考虑用一些通用的小零件进行交换，这些零件不属于必须为车辆运行和返程保留的物品。至于尚不清楚在勘察中会不会用到的部分，仍然原样保留。远行号不能变成一座对所有人敞开大门、任人取货的仓库。",
+      "en": "In the afternoon, Victor reported back to Conrad Ridge. After checking the equipment, Conrad permitted them to consider trading some small general-purpose components that were not among those required for operation and the return trip. Anything that might still be needed on the survey was to remain untouched. Farwalker could not become a warehouse with open doors for everyone to come and take things."
+    },
+    {
+      "vi": "Tống Ninh cũng báo nhà kính, nguồn nước và kinh nghiệm tái dụng linh kiện của Minh Tân là tài liệu rất có ích. Nếu phải trao đổi theo thỏa thuận, đoàn nên ghi rõ nhận cái gì. Trong vài ngày tiếp theo, các thành viên cần chỗ nghỉ, nơi dùng khi làm việc ngoài xe, một lượng nước đã được kiểm tra theo yêu cầu hai phía, cùng nhân lực biết vùng ngoại vi. Đoàn vẫn có thể sử dụng phần mang theo, nhưng nếu có nguồn tiếp thêm hợp lý, họ sẽ không phải động tới dự trữ dành cho thời điểm quay về.",
+      "zh-Hans": "宋宁也汇报说，明新的温室、水源和零件再利用经验都是很有价值的资料。如果按协议进行交换，勘察队应当明确记录自己收到什么。接下来的几天，队员们需要休息的地方、在车外工作时可以使用的场所、一定数量符合双方检验要求的水，以及熟悉外围城区的人手。勘察队仍然可以使用自己带来的物资，但如果能获得合理的补给，就不必动用为返程保留的储备。",
+      "en": "Nora Vale also reported that Mingxin's greenhouses, water sources, and experience with reusing components offered valuable information. If they were to trade under an agreement, the team ought to record clearly what they received. Over the next few days, the members would need accommodation, a place to work outside the vehicle, an amount of water tested to the satisfaction of both parties, and people familiar with the city's outer areas. They could still use the supplies they had brought, but with reasonable replenishment, they would not need to dip into the reserves set aside for the return trip."
+    },
+    {
+      "vi": "Phương Cảnh bảo còn một việc phải làm trước khi khảo sát: xác định xem đội cần đo những vị trí nào và trong khoảng thời gian nào. Những người biết đường ở Minh Tân có thể giúp chọn vùng quan sát, nhưng riêng Hứa Đại Dũng và bất kỳ ai giữ cương vị quan trọng với chiếc xe không nên bị kéo đi làm việc cùng lúc ở nơi quá xa. Đoàn chỉ có một xe, tám người, phải giữ khả năng trở lại bãi và làm việc cùng nhau.",
+      "zh-Hans": "方景说勘察之前还有一件事要做：确定勘察队需要在哪些位置、哪些时段进行测量。明新熟悉道路的人可以帮助选择观测区域，但许大勇本人以及其他对车辆负有重要职责的人，不应该同时被拉到过于遥远的地方工作。队里只有一辆车、八个人，必须保持回到停车场、共同开展工作的能力。",
+      "en": "Felix Ford said there was another thing to do before the survey: establish which positions the team needed to measure and at what times. People in Mingxin who knew the roads could help select observation areas, but Victor Hale, and anyone else holding a critical role in relation to the vehicle, should not be drawn away to work too far away at the same time. The team had only one vehicle and eight people; they had to remain capable of returning to the yard and working together."
+    },
+    {
+      "vi": "Họ mang phần đề xuất đó tới Đặng Thu Lý. Bà Lý nghe, hỏi lượng vật tư hai bên nhận có thuộc phần thiết yếu đã được lên lịch sử dụng trong thời gian gần hay không. Đại Dũng trả lời những món đoàn đề xuất chia sẻ được coi là không ảnh hưởng mức dự trữ phải giữ, nhưng món nào Hội nhận còn cần kiểm tra có dùng đúng việc không. Bà nói phía Minh Tân cũng phải hỏi những nơi đang nắm các vật tư tương ứng, việc cấp nước chẳng hạn không được lấy của các hộ đã có lịch.",
+      "zh-Hans": "他们把提议拿给邓秋丽。邓秋丽听完，问双方各自要接收的物资是否属于近期有计划使用的必需品。大勇回答说，勘察队提出分享的部件被认为不会影响必须保留的储备水平，但黎文会收到的每件物品仍需确认是否适合预定用途。她说，明新一方也必须征询掌管相应物资的部门；例如，供水不能挪用已排好发放时间的住户的份额。",
+      "en": "They took their proposal to Marta Lane. Having heard it, she asked whether the supplies each side was to receive were part of the essentials scheduled for use in the near future. Victor replied that the parts the team proposed sharing were considered not to affect the reserve levels they had to maintain, but each item Walter received still required a check to establish whether it was fit for the intended purpose. She said Mingxin would likewise have to ask the groups in possession of the relevant supplies; in allocating water, for instance, they must not take from households already on the schedule."
+    },
+    {
+      "vi": "Một người bảo quản kho ở bên thành phố cho rằng nếu phải dành một số suất hỗ trợ cho đoàn, nên yêu cầu họ đổi thêm những thứ thiếu nhất. Ông nhắc tới thuốc và muối. Tô Thanh Hà giải thích đồ y tế của đoàn đã chuẩn bị theo nhiệm vụ cụ thể, không thể chia đi khi chưa đánh giá khả năng bảo đảm cho tám thành viên. Có thể hỗ trợ nhận những thông tin cần thiết, đưa về danh sách, nhưng chưa phải chuyến mang hàng cứu trợ.",
+      "zh-Hans": "城里一名仓库管理员认为，如果需要抽调一些人协助勘察队，就应当要求他们再交换一些最短缺的物品。他提到了药品和盐。苏清河解释，勘察队的医疗用品是按具体任务配备的，在尚未评估能否保障八名队员之前，不能分给别人。她们可以帮忙收集必要信息，把清单带回去，但这次还不是运送救援物资的行程。",
+      "en": "A warehouse keeper in the city thought that if some support shifts had to be set aside for the expedition, they ought to ask them to exchange more of the things in shortest supply. He mentioned medicine and salt. Clara Brook explained that the team's medical supplies had been prepared for a particular mission and could not be given away until they had assessed their ability to safeguard all eight members. They could help gather the necessary information and take back a list, but this was not yet a relief shipment."
+    },
+    {
+      "vi": "Đại Dũng cũng nói rõ họ không mang một kho máy móc trên xe chỉ để trao đổi. Những món đã thống nhất có thể bàn giao trong phạm vi đó thôi.",
+      "zh-Hans": "大勇也明确表示，他们不是在车上带了一整库机器专门用来交换的。只能在约定的范围内交付已经商定的物品。",
+      "en": "Victor also made clear that they had not brought an entire warehouse of machinery aboard the vehicle solely to trade. They could only hand over the agreed items within that scope."
+    },
+    {
+      "vi": "Người bảo quản kho không hài lòng lắm.",
+      "zh-Hans": "仓库管理员很不满意。",
+      "en": "The warehouse keeper was not particularly pleased."
+    },
+    {
+      "vi": "— Bên tôi bỏ người đi cùng các anh, chỗ khác phải đứng người thay. Nếu đổi có mấy cái linh kiện, công việc ấy tính thế nào?",
+      "zh-Hans": "——我们抽人跟你们走，别的地方就得有人顶岗。只换几个零件的话，这些工作怎么算？",
+      "en": "“We take people off their jobs to go with you, and then somebody else has to cover for them. If all we're getting is a few parts, how is that work accounted for?”"
+    },
+    {
+      "vi": "Bà Lý xem lại phần phân công. Bà nói việc khảo sát có lợi cho cả hai bên nếu thực sự tìm được cách liên lạc và qua lại. Minh Tân không thuê đoàn làm thay nhiệm vụ chung, đoàn cũng không thuê riêng người của thành phố đi mở lối cho mình. Vì vậy không nên gộp giá trị toàn bộ việc hợp tác vào mấy món vật tư trao nhận. Phải phân biệt phần đóng góp cho khảo sát chung với những khoản ăn ở, dùng nước, dùng dụng cụ có thể ghi cụ thể.",
+      "zh-Hans": "邓秋丽重新查看了分工安排。她说，假如真能找到联络和往来的办法，勘察就对双方都有利。明新并没有雇勘察队代为完成公共任务，勘察队也没有单独雇城里的人为自己打通一条路。因此，不能把整个合作的价值都算进交换的那几件物资里。必须把对共同勘察工作的贡献，与可以具体登记的食宿、用水和工具使用等支出区分开来。",
+      "en": "Marta Lane reviewed the allocation of duties. She said that the survey would benefit both sides if they actually found a means to communicate and travel back and forth. Mingxin was not employing the expedition to carry out its public duties, nor was the expedition separately employing people from the city to open a route for itself. The entire value of the cooperation should therefore not be rolled into the price of the few supplies changing hands. Contributions to the joint survey had to be distinguished from board and lodging, water, and tool use, all of which could be specifically recorded."
+    },
+    {
+      "vi": "Một người khác quay sang Hội, hỏi có phải ông được nhận món đồ chỉ vì quen người của đoàn trước hay không. Hội giải thích đây là bộ phận dành cho công việc chung, không phải giao cho ông mang về nhà. Nếu nhận được món phù hợp, ông sẽ dùng vào đúng thiết bị đã ghi, sau đó báo kết quả. Không có ai chọn vì ông quen đoàn. Những nhóm khác cũng có quyền đưa danh mục, nhưng phải tính thứ nào cần nhất và đoàn thực tế có thứ gì.",
+      "zh-Hans": "另一个人转向黎文会，问他是不是因为早先就认识勘察队的人才得以收到那件东西。黎文会解释，这是用于公共工作的部件，不是交给他带回家的。如果收到合适的物品，他会装到所登记的那台设备上，之后汇报结果。没有人因为他与勘察队相熟而选择他。其他小组同样有权提交清单，不过必须考虑哪件东西最迫切需要，以及勘察队实际有什么。",
+      "en": "Someone else turned to Walter and asked whether he was receiving the part only because he already knew the expedition members. Walter explained that the component was for shared work and was not being given to him to take home. If he received a suitable part, he would use it on the recorded piece of equipment and report the result afterward. Nobody had chosen him because he was acquainted with the team. Other groups were entitled to submit lists too, but they had to consider which items were most needed and what the expedition actually carried."
+    },
+    {
+      "vi": "Cuộc tranh luận kéo thêm một lúc. Lục Viễn nhận ra họ đã mất gần nửa giờ chỉ để làm rõ liệu một món phụ tùng được trao là đồ tặng, vật trao đổi hay đóng góp cho công việc chung. Ở ngoài đường, nếu một con ốc lỏng thì Đại Dũng sẽ tìm đúng con ốc để thay, không cần nghĩ ai trong thành phố được hưởng lợi trước. Còn ở đây, nơi một thứ nhỏ đã được chờ nhiều năm, chuyện ấy không chỉ diễn ra trên bàn sửa máy.",
+      "zh-Hans": "争论又持续了一阵。陆远意识到，他们已经花了将近半个小时，只为弄清交付的某个零件究竟算赠品、交换物资，还是对共同工作的贡献。在路上，如果一颗螺丝松了，大勇就会找来大小合适的螺丝替换，不必思考城里哪个人先从中得到好处。然而在这里，一件小东西都可能被人等候多年，事情就不仅发生在维修台上了。",
+      "en": "The dispute continued for a while. Elias West realized they had spent nearly half an hour simply establishing whether a spare part being handed over counted as a gift, a trade good, or a contribution to the joint work. Out on the road, if a screw came loose, Victor would find the right screw to replace it without needing to consider who in the city would benefit first. But here, in a place where people had waited years for one little thing, the matter did not begin and end at the repair bench."
+    },
+    {
+      "vi": "Cuối cùng, các bên ghi ra phần trao nhận trước mắt. Đoàn cung cấp vài linh kiện thay thế nhỏ đã được kiểm tra và có thể cho đi trong phần dự trữ không thiết yếu. Thành phố bố trí chỗ nghỉ ở trường nghề, hỗ trợ lượng nước cần thiết qua điểm phân phối và sắp xếp người hỗ trợ khảo sát; các vật tư phát sinh khác phải báo. Việc kiểm tra tương thích do người phụ trách kỹ thuật của hai phía thực hiện. Các món không phù hợp được trả lại, không cố lắp để chứng minh thỏa thuận đã thành công.",
+      "zh-Hans": "最终，双方将眼前的交换内容写了下来。勘察队提供几件经过检查、可以从非必需储备中拨出的备用小零件。城里在职业学校安排住宿，通过分配点供应必要的水，并安排人员协助勘察；发生其他物资需求时必须报告。兼容性检查由双方的技术负责人进行。不合适的物品要退还，不要为了证明协议成功而勉强装上。",
+      "en": "Finally, the parties wrote down what they would exchange for the present. The expedition would supply a few small replacement components that had been checked and could be released from the nonessential reserves. The city would arrange accommodation at the vocational school, provide the required amount of water through its distribution points, and assign people to help with the survey; any additional supplies had to be reported. Technical personnel from both sides would check compatibility. Unsuitable parts would be returned rather than forced into place to prove that the agreement had succeeded."
+    },
+    {
+      "vi": "Tờ biên bản ghi rõ những gì chưa trao nhận: thuốc, muối, nhiên liệu và hàng dự trữ lớn. Không có lời hứa đưa chúng tới trong ngày gần nhất. Đặng Thu Lý yêu cầu mọi người chuyển danh sách nhận ưu tiên cho đầu mối liên lạc, để khi có thể trao đổi với Trạm Đông thì hai bên tính tiếp.",
+      "zh-Hans": "记录明确写出尚未交换的物品：药品、盐、燃料和大宗储备物资。没有人承诺近期就能把这些东西送来。邓秋丽要求大家把优先接收的物品清单交给联络负责人，以便能够与东站开展交换时，双方再继续商议。",
+      "en": "The record listed explicitly what had not been exchanged: medicine, salt, fuel, and large quantities of reserves. There was no promise to bring any of those in the near future. Marta Lane asked everyone to submit their lists of priority requests to the liaison, so the parties could work things out further when exchanges with East Station became possible."
+    },
+    {
+      "vi": "Đặng Thu Lý còn dặn người quản lý chỗ nghỉ ở trường nghề không chuyển một hộ dân đang trú ở đó chỉ vì đoàn mới tới. Nếu phòng trống không đủ thì chính đoàn phải tính phần chỗ ngủ trên xe. Trần Bắc Sơn nói tỉnh táo trong ca làm việc quan trọng hơn việc ai có một căn phòng đẹp. Giường gấp trên xe vẫn sử dụng được. Lục Viễn đã quen với việc ngủ trên đó, chỉ cần thuận lợi cho người đổi ca và có chỗ giữ đồ khô.",
+      "zh-Hans": "邓秋丽还叮嘱职业学校住宿区的管理人员，不得只因为勘察队新到就迁走已经住在那里的某户居民。如果空房不够，勘察队自己要考虑车上的睡觉位置。陈北山说，工作轮班时头脑清醒，比谁拥有漂亮房间更重要。车上的折叠床仍能使用。陆远已经习惯睡在上面，只要方便别人换班，并有地方存放干燥的物品就行。",
+      "en": "Marta Lane also instructed the person managing accommodation at the vocational school not to displace a household already living there simply because the team had arrived. If there were not enough vacant rooms, the team had to work out its own sleeping arrangements aboard the truck. Conrad Ridge said that being alert on duty mattered more than who had a nice room. The folding beds aboard the truck were still usable. Elias West was accustomed to sleeping on them; all he needed was not to hinder those changing shifts and somewhere to keep his belongings dry."
+    },
+    {
+      "vi": "Bà Lý nói lúc nào chuẩn bị được nước cấp thì phía nhà bể sẽ báo. Tống Ninh hỏi có cần người của đoàn đến nhận theo thời điểm phân phối riêng không, tránh đứng vào hàng của các hộ rồi khiến họ phải chờ lâu hơn. Hai bên thống nhất một đầu mối giao nhận ở sân trường. Người ghi sổ bổ sung cả việc này, để khi thay người trực không có ai tưởng đoàn được phép tự lấy.",
+      "zh-Hans": "邓秋丽说，蓄水站方面准备好供水时会通知他们。宋宁问，是否需要勘察队员在单独规定的时间领取，以免排到住户的队列中，让他们等候更久。双方商定将学校院内的一处地点作为交接点。记录员也把这件事补充进去，免得值班人员更换后有人以为勘察队获准自行取水。",
+      "en": "Marta Lane said the tank operators would inform them once the water for the team was ready. Nora Vale asked whether a team member should collect it at a separately designated time so they would not join the households' queue and make people wait longer. Both sides agreed on a single transfer point in the schoolyard. The record keeper added that detail as well, so a change of personnel would not leave someone thinking the expedition was permitted to help itself."
+    },
+    {
+      "vi": "Ra khỏi phòng, Lục Viễn đưa một bản sao cho Đại Dũng. Anh nhìn rồi nói:",
+      "zh-Hans": "走出房间，陆远把一份副本交给大勇。大勇看了看，说：",
+      "en": "After leaving the room, Elias West handed Victor a copy. Victor looked at it and said:"
+    },
+    {
+      "vi": "— Hôm nay cái xe được thêm một việc, không phải tìm thứ người ta thấy đáng giá nhất trên xe.",
+      "zh-Hans": "——今天这辆车又多了一项任务，不是找出别人觉得车上最值钱的东西。",
+      "en": "“The truck gained another job today, and it's not finding the things aboard that other people think are most valuable.”"
+    },
+    {
+      "vi": "Cậu hỏi đó là việc gì.",
+      "zh-Hans": "陆远问那是什么任务。",
+      "en": "Elias West asked what it was."
+    },
+    {
+      "vi": "— Giữ cho nó đi về được.",
+      "zh-Hans": "——保证它还能开回去。",
+      "en": "“Making sure it can get home.”"
+    },
+    {
+      "vi": "Anh gấp giấy, nhét vào túi rồi rủ cậu đi kiểm tra phần đồ định giao. Hội đã chuẩn bị một hộp trống. Hai người đối chiếu danh sách, giao từng món được duyệt, không bỏ thêm vì thấy người kia còn thiếu. Hội kiểm tra lại kích thước mong đợi, cho những món nhận vào hộp riêng có ghi chỗ dùng. Một bộ phận không hợp, ông trả lại ngay.",
+      "zh-Hans": "大勇把纸折起，塞进衣袋，叫陆远一起去检查准备交付的物品。黎文会已准备好一只空盒子。两人核对清单，逐件交付批准的零件，没有因为发现对方还缺东西就多给。黎文会重新核查所需尺寸，把收到的部件放进一个单独的盒子，并标注用途。有个部件不合适，他立即还了回去。",
+      "en": "Victor folded the paper, tucked it into his pocket, and invited him along to inspect the things they were about to hand over. Walter had prepared an empty box. The two checked the list and handed over each approved item, adding nothing extra just because they saw that the other man still needed things. Walter checked the required dimensions again and put the items he received into a separate box marked with their intended uses. One part did not fit, and he returned it immediately."
+    },
+    {
+      "vi": "— Giữ làm gì cho mất chỗ của các anh — ông bảo.",
+      "zh-Hans": "——留下也没用，白占你们的地方。——他说。",
+      "en": "“Why keep it and waste your space?” he said."
+    },
+    {
+      "vi": "Lục Viễn mang món ấy về xe, ghi trả lại vào danh sách.",
+      "zh-Hans": "陆远把那个部件拿回车上，在清单中登记退还。",
+      "en": "Elias West took the part back to the truck and recorded its return on the list."
+    },
+    {
+      "vi": "Đến gần tối, đội tập hợp để bàn khảo sát vùng ngoại vi. Trên bản đồ, Tiểu Vũ đánh dấu phần lõi mà người bản địa xác nhận đường sá ổn định hơn. Vùng rìa chưa vẽ được bằng những đường liền. Những lần di chuyển sẽ nhằm quan sát các điểm có thể đứng an toàn, xác nhận sự thay đổi theo mốc vật lý và giờ ghi tại chỗ.",
+      "zh-Hans": "临近傍晚，勘察队集合起来讨论外围城区的勘察。小雨在地图上标出当地人确认道路较为稳定的核心区。外围区域还不能用连续实线画出来。他们接下来的移动旨在观察可以安全站立的位置，并依据实物标志和现场时间记录核实变化。",
+      "en": "Toward evening the team assembled to discuss surveying the peripheral area. Iris marked on the map the central area in which locals confirmed the roads were relatively stable. The fringes could not yet be drawn in solid lines. Their movements would be undertaken to inspect places where they could stand safely and verify changes against physical markers and time readings made on site."
+    },
+    {
+      "vi": "Hội cho rằng có một góc phố dẫn tới nhà kho cũ, từ trong vùng ổn định có thể nhìn được phần ngoại vi. Người làm việc ở đó đã từng đánh dấu vị trí một bức tường khi đường thay đổi. Ông không dám bảo đảm hôm sau có thể dùng đúng lối ấy, nhưng có thể đưa đoàn tới điểm gần nhất để xem.",
+      "zh-Hans": "黎文会认为有个街角通向一座旧仓库，从稳定区内能够看到外围地区的一部分。在那里工作的人曾在道路发生变化时标出一堵墙的位置。他不敢保证第二天还能使用同一条路，不过可以带勘察队到最近的地点去看看。",
+      "en": "Walter thought there was a street corner leading to an old warehouse from which part of the outskirts could be seen from within the stable zone. People who worked there had once marked the position of a wall when the road changed. He could not guarantee that they would be able to use exactly the same route the next day, but he could take the team to the nearest point to have a look."
+    },
+    {
+      "vi": "Một thanh niên của thành phố nghe tin đoàn cần người dẫn đường, chủ động xin tham gia. Anh nói mình còn khỏe, chạy cũng nhanh, nếu có chỗ nào nghi ngờ thông được thì để anh đi trước thử. Anh không thấy có gì phải đợi thêm, bởi ngày nào thành phố cũng có những người ở lại chỉ để trông điện nước.",
+      "zh-Hans": "城里的一个青年听说勘察队需要向导，主动要求参加。他说自己还健壮，跑得也快，如果哪里怀疑能够通行，不妨让他走在前头试一试。他不觉得有什么必要再等待，因为每天城里还有一些人仅仅为了照看电和水而留下来。",
+      "en": "A young man from the city heard that the expedition needed guides and volunteered to join. He said he was still strong and could run fast, and if they suspected some passage might be open, they could let him try going through it first. He saw no reason to wait any longer when there were people staying behind every day just to look after the electricity and water."
+    },
+    {
+      "vi": "Trần Bắc Sơn nghe rồi từ chối.",
+      "zh-Hans": "陈北山听完后拒绝了。",
+      "en": "Conrad Ridge heard him out and refused."
+    },
+    {
+      "vi": "— Chúng tôi cần người biết đường, không cần người thử biến mất hay không.",
+      "zh-Hans": "——我们需要的是熟悉道路的人，不是去试试看会不会消失的人。",
+      "en": "“We need someone who knows the roads, not someone to test whether he disappears.”"
+    },
+    {
+      "vi": "Thanh niên đáp anh có thể mang dây và người phía sau sẽ biết khi anh gặp chuyện.",
+      "zh-Hans": "青年回答说，他可以带一根绳子，这样后面的人就能知道他遇到了什么事。",
+      "en": "The young man replied that he could take a rope and then the people behind him would know if something happened to him."
+    },
+    {
+      "vi": "Phương Cảnh nói dây và vật đánh dấu giúp đối chiếu hình học của những đường họ quan sát được. Điều đó không bảo đảm an toàn của một người khi đi vào chỗ chưa xác nhận. Đã có thiết bị và vật thử; mục tiêu của khảo sát là tìm điều kiện để đánh giá một lối, chứ không phải để một người qua đó rồi lấy việc anh quay lại làm kết quả.",
+      "zh-Hans": "方景说，绳子和标志物有助于核对他们观察到的道路的几何形态。这并不能保证进入未确认区域的人员安全。他们已有设备和测试物；勘察的目标是找到评估一条通路所需的条件，而不是让某个人走过去，再把他能回来这件事当作结果。",
+      "en": "Felix Ford said ropes and markers helped them compare the geometry of the roads they observed. They did not guarantee someone's safety when entering an unverified area. They already had equipment and test objects; the purpose of the survey was to find the conditions for assessing a route, rather than send someone across it and take his return as the result."
+    },
+    {
+      "vi": "Người thanh niên không nói nữa. Hội kéo anh sang bên, trao đổi về các mốc phố mà anh từng đi làm qua. Sau đó anh chỉ trên một tờ bản đồ hai vị trí dễ quan sát từ phần đường ổn định. Anh vẫn muốn giúp, nhưng giờ chỉ đề nghị báo các thời điểm mình đã thấy đường thay đổi trước đây.",
+      "zh-Hans": "青年不再说话。黎文会把他拉到一旁，和他交流以往上工时经过的街道标志。随后青年在一张地图上指出了两处可以从稳定路段方便观察的位置。他还是想帮忙，不过现在只是提出提供以前见到道路发生变化的时间。",
+      "en": "The young man said no more. Walter drew him aside and talked to him about the street landmarks he had passed while going to work. The young man then indicated on a map two locations easily observable from the stable part of the road. He still wanted to help, but now he only offered to report the times he had previously seen the roads change."
+    },
+    {
+      "vi": "Lâm Tiểu Vũ ghi các lời kể bằng một kiểu dấu riêng. Những chỗ chưa quan sát trực tiếp sẽ không được dùng để chỉ dẫn đoàn đi sâu. Sáng mai nhóm sẽ gặp Hội và người hiểu rõ vùng đó, bắt đầu từ rìa gần nhất, mang theo dây đo, mốc và các đồng hồ đã đối chiếu trong đoàn.",
+      "zh-Hans": "林小雨用一种单独的符号记录这些口述内容。未经直接观测的地方，不能用于指引勘察队深入。第二天上午，小组将与黎文会及了解该区域的人会合，从最近的外围地点开始，带上测量绳、标记物和已经在队内比对过的钟表。",
+      "en": "Iris Reed marked the accounts with a separate kind of symbol. Locations not observed directly would not be used to guide the team deeper in. The next morning the group would meet Walter and people familiar with the area, starting from the nearest edge and taking measuring cords, markers, and the timepieces already compared within the team."
+    },
+    {
+      "vi": "Lục Viễn chuẩn bị sổ và kiểm lại hộp đồ. Bé An tới đưa một bó lá mới hái cho Tống Ninh. Nó nói những người vào nhà kính sáng mai sẽ đi sớm hơn một chút, vì phần đường gần kho chưa biết hôm ấy ra sao. Nó không được phép tới khu phố nhóm đang bàn, nó sẽ đi theo lối đã có người xác nhận.",
+      "zh-Hans": "陆远准备好记录簿，重新检查工具盒。小安拿着一把新摘的菜叶过来，送给宋宁。他说第二天早晨进温室的人会稍微早一点出发，因为还不知道那天仓库附近的路会是什么样子。他没有获准前往勘察组正在讨论的街区，只会走已经有人确认过的道路。",
+      "en": "Elias West prepared the log and checked the equipment box again. Ben came over with a bunch of freshly picked leaves for Nora Vale. He said those going into the greenhouses the next morning would leave a little earlier, because they did not know what the road near the warehouse would be like that day. He was not allowed to go into the streets the group was discussing and would follow a route that someone had already verified."
+    },
+    {
+      "vi": "Cậu xếp các mốc vật lý vào hộp riêng, giữ bản đồ khỏi dính đất. Trong cuốn sổ về danh sách cư dân, có hơn một trang thông tin cần hỏi từ phía Trạm Đông. Trong cuốn sổ công việc, họ đã có nhiệm vụ cụ thể cho sáng mai. Còn danh mục nhu yếu và người muốn rời thành phố vẫn chưa thể đưa tới đâu.",
+      "zh-Hans": "陆远把实物标志放进专用盒子，免得泥土沾到地图上。居民名册中，待向东站方面查询的信息超过一页。工作簿里，第二天上午已有具体任务。而生活必需品的清单和想离开城市的人们，眼下仍然无处可去。",
+      "en": "He packed the physical markers into a separate box to keep dirt off the maps. In the notebook dealing with residents, there was more than a page of information to ask East Station about. In the work log, they had a specific assignment for the next morning. The list of necessities, and the people who wanted to leave the city, still had nowhere to go."
+    },
+    {
+      "vi": "Trên bàn ở ngoài, mấy chiếc hộp phụ tùng đã đổi chủ, có chữ ký của người giao và người nhận. Đó là phần công việc duy nhất hôm nay thực sự khép lại.",
+      "zh-Hans": "外面的桌上，几盒零件已经易主，交付者和接收者都签了字。那是今天唯一真正完成的工作。",
+      "en": "On the table outside, a few boxes of spare parts had changed hands, with the signatures of both the people giving and those receiving them. That was the only part of the day's work that had truly been concluded."
+    },
+    {
+      "vi": "Cậu nhìn về phía chiếc xe đang đỗ giữa sân. Buổi sáng đoàn đến Minh Tân, cậu đã tưởng chỉ cần tìm được một quy luật của cây cầu. Bây giờ cậu biết ngay cả lúc tìm được nó, vẫn phải làm việc với những người đang sống từ đầu này tới đầu kia. Một lần qua đường không thể đem lại mọi thứ. Ngày mai họ còn phải đi đo một góc phố.",
+      "zh-Hans": "他望着停在院子中央的车。勘察队到达明新的那天早晨，他曾以为只要找出白水桥的规律就行了。如今他知道，即使找到了规律，也得与生活在此地至彼处的人共同工作。一次通行不能带来一切。明天他们还要去测量一个街角。",
+      "en": "He looked toward the truck parked in the middle of the yard. On the morning the expedition reached Mingxin, he had thought they only needed to discover a rule governing the bridge. Now he knew that even if they found one, they would still have to work with the people living all the way from one side to the other. One crossing could not bring them everything. Tomorrow they still had a street corner to measure."
+    }
+  ]
+}

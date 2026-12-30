@@ -1,0 +1,125 @@
+{
+  "story_id": "quan-tro-cuoi-duong",
+  "story_title": {
+    "vi": "Quán Trọ Cuối Đường",
+    "zh-Hans": "路尽头的客栈",
+    "en": "The Inn at the End of the Road"
+  },
+  "cover_image": null,
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "planned_chapters": null,
+  "opening_batch_target": 5,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第一章　一个干燥的座位",
+        "en": "Chapter 1 – A Dry Place to Sit",
+        "vi": "Chương 1 – Một chỗ ngồi khô"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2988,
+      "en_words": 3274,
+      "zh_hans_characters": 3717,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:41:16Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第二章　一顿饭的价钱",
+        "en": "Chapter 2 – The Price of a Meal",
+        "vi": "Chương 2 – Giá một bữa cơm"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2876,
+      "en_words": 3193,
+      "zh_hans_characters": 3663,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:41:16Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第三章　没有渡船的码头",
+        "en": "Chapter 3 – The Landing Without a Ferry",
+        "vi": "Chương 3 – Bến không có đò"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2854,
+      "en_words": 3304,
+      "zh_hans_characters": 3717,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:41:16Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第四章　作证二字",
+        "en": "Chapter 4 – The Words “Bear Witness”",
+        "vi": "Chương 4 – Hai chữ làm chứng"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2858,
+      "en_words": 3297,
+      "zh_hans_characters": 3788,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:41:16Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第五章　送人出门",
+        "en": "Chapter 5 – Seeing Travelers Through the Gate",
+        "vi": "Chương 5 – Tiễn người qua cổng"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2834,
+      "en_words": 3575,
+      "zh_hans_characters": 3873,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:41:16Z"
+    }
+  ],
+  "completed_draft_chapters": 5,
+  "opening_batch_status": "completed",
+  "vi_words": 14410,
+  "source_draft_chapters": 5,
+  "translated_chapters": 5
+}

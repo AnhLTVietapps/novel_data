@@ -1,0 +1,340 @@
+{
+  "story_id": "nguoi-gac-cong-than-linh",
+  "story_title": {
+    "zh-Hans": "神灵守门人",
+    "en": "The Gatekeeper of the Spirits",
+    "vi": "Người Gác Cổng Thần Linh"
+  },
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "volume": 1,
+  "chapter": 2,
+  "hui": 2,
+  "chapter_title": {
+    "zh-Hans": "第二章——寄存物",
+    "en": "Chapter 2 – The Deposited Object",
+    "vi": "Chương 2 – Vật gửi"
+  },
+  "segments": [
+    {
+      "vi": "Lúc chị Hạ đến, trong miếu không còn người. Chị nhìn thấy cái bảng chữ Đợi, gọi từ ngoài sân chứ không bước qua cửa. Nếp chạy phía sau, thở hổn hển, chỉ xuống đoạn bờ có cây lau.",
+      "zh-Hans": "夏荷姐来到时，庙里已经没有人了。她看见写着“等”的牌子，便从院里喊话，没有跨进门。小糯跟在后面跑来，气喘吁吁，指向长着芦苇的那段河岸。",
+      "en": "When Runa arrived, there was nobody left in the shrine. Seeing the sign that read Wait, she called out from the yard rather than going through the door. Finn came running behind her, out of breath, and pointed down at the stretch of riverbank with the reeds."
+    },
+    {
+      "vi": "Sậy từ sau cây đi ra. Bà Vá Lưới theo hắn, hai vạt áo vỏ ốc cọ vào nhau. Chị Hạ dừng lại. Chị từng chở người từ miếu sang bờ ngoài vào những dịp ông Nhạn cần tìm đồ gửi, nhưng chưa bao giờ thấy một vị tới gần như vậy. Chị có cái khăn che đầu, định cởi ra rồi lại kéo chặt.",
+      "zh-Hans": "青苇从树后走出来。补网婆跟在他身边，两片螺壳衣襟相互摩擦。夏荷姐停住脚。以往鸿雁伯要去寻找寄存物时，她曾几次载人从庙这边渡到外岸，却从没见过一位神灵走得这么近。她用头巾包着头，原想取下来，又把它拉紧了。",
+      "en": "Reed emerged from behind a tree. The Net-Mender followed him, the two panels of her shell garment rubbing against each other. Runa stopped. She had taken people from the shrine across to the outer bank on occasions when Old Bran had to find deposited objects, but had never seen one of the beings this close. She started to remove her headscarf, then pulled it tight again."
+    },
+    {
+      "vi": "— Có người mắc lưới à?",
+      "zh-Hans": "“有人被网缠住了吗？”",
+      "en": "“Someone's caught in a net?”"
+    },
+    {
+      "vi": "Sậy nói chưa chắc, xin chị nhớ xem hôm nay những ai từ rặng lau đi về muộn. Chị Hạ đã hỏi mấy ghe trên đường, có hai người còn đang hạ vó ở cuối bãi, một người tên Năm Rú đi từ đầu giờ trưa bằng chiếc thuyền nhỏ. Năm đánh cá ở một khúc cạn có gốc si đổ, không phải gần rặng lau. Chưa ai gặp ông quay về.",
+      "zh-Hans": "青苇说现在还不能肯定，请她想一想今天有哪些人迟迟没有从芦苇丛那边回来。夏荷姐在路上已经问过几条渔船，知道两个人还在滩尾放扳罾，另有一个叫鲁五的人从中午刚过就划小船出去了。鲁五常在一段有倒下的榕树根的浅水处捕鱼，并不靠近芦苇丛。没人见他回来。",
+      "en": "Reed said he was not sure yet and asked her to think of anyone who was late coming back from the reeds that day. On the way, Runa had asked several boats. Two men were still lowering lift nets at the end of the bank, while a man called Old Pike had gone out just after noon in a little boat. Pike fished a shallow stretch where a banyan tree had fallen, not near the reeds. No one had seen him come back."
+    },
+    {
+      "vi": "Sậy hỏi bà Vá Lưới liệu đi tới khúc ấy có được không. Bà nâng đầu dây. Nó kéo về phía rặng lau, nhưng không chỉ ra một đường thẳng. Bà nói có nước xoáy giữa dây và nơi nó mắc. Bà cần tới một chỗ nước yên nhìn thử.",
+      "zh-Hans": "青苇问补网婆可不可以去那段河水看看。她举起绳头。绳子向芦苇那边拉扯，但并不指向一条笔直的路线。她说绳身与缠住的地方之间有一处漩涡，需要先去水流平静的地方看看。",
+      "en": "Reed asked the Net-Mender whether they could go to that stretch of the river. She lifted the cord end. It pulled towards the reeds but did not indicate a straight path. She said there was swirling water between the cord and the place where it had caught. She needed to go somewhere the water was calm and have a look."
+    },
+    {
+      "vi": "Nếp hỏi sao bà không giật dây để biết người nằm đâu. Bà Vá quay sang cậu.",
+      "zh-Hans": "小糯问她为什么不扯一下绳子，就能知道人在哪里。补网婆转向他。",
+      "en": "Finn asked why she didn't tug the cord to find out where the person lay. The Net-Mender turned towards him."
+    },
+    {
+      "vi": "— Dây quấn chân người sống. Cậu giật, chân họ làm thế nào?",
+      "zh-Hans": "“绳子绕在活人的脚上。你一扯，那人的脚怎么办？”",
+      "en": "“The cord is wound around a living person's foot. If you pull it, what happens to their foot?”"
+    },
+    {
+      "vi": "Nếp nhìn chân mình, miệng ngậm lại. Sậy nhờ cậu lên miếu giữ đèn dấu, cứ nhìn bấc cháy, không đụng vào, không đem dầu tới châm thêm. Cậu có thể lấy bóng một cái que ước chừng thời gian rồi tới gọi hắn khi bấc còn khoảng một đốt ngón tay út. Hắn dặn rõ không xuống nước, nếu không tìm thấy hắn thì đứng ở hiên gọi chuông thường cho người trong làng.",
+      "zh-Hans": "小糯低头看看自己的脚，闭上嘴。青苇请他回庙里守着记时灯，只看灯芯燃烧，不要伸手碰，也不要拿油来添。他可以用一根小棍的影子估算时间，在灯芯只剩下约一截小拇指指节长的时候来喊他。青苇特意嘱咐不许下水；如果找不到他，就站在檐下敲普通的钟，叫村里人。",
+      "en": "Finn looked down at his own feet and shut his mouth. Reed asked him to go up to the shrine to watch the marker lamp, following the burning wick without touching it or bringing oil to top it up. The boy could use the shadow of a little stick to estimate the time, and come call him when the wick had about one joint of a little finger left. Reed told him explicitly not to enter the water. If he couldn't find Reed, he was to stand under the eaves and ring the ordinary bell to summon villagers."
+    },
+    {
+      "vi": "Chị Hạ nhìn ngọn đèn qua cửa sổ, hỏi họ còn bao lâu. Sậy nói chưa cháy hết một phần tư, nhưng đường đi và về đều phải tính. Chị gọi một cậu trai gần bờ mang sào, còn mình kéo thuyền nhỏ ra. Hắn hỏi bà Vá có lên thuyền được không.",
+      "zh-Hans": "夏荷姐透过窗户看灯，问他们还剩多久。青苇说灯芯还没烧去四分之一，但去和回的路程都得算进去。她叫附近岸上的一个小伙子拿根长篙，自己拖出小船。青苇问补网婆能否上船。",
+      "en": "Runa looked through the window at the lamp and asked how long they had. Reed said that not even a quarter of the wick had burned down, but they had to allow time for both the journey there and back. She called a young man near the bank to bring a pole and pulled out a small boat. Reed asked the Net-Mender if she could go on board."
+    },
+    {
+      "vi": "Bà nhìn mép gỗ, đặt một mảnh vỏ ốc lên thuyền rồi lấy lại. Bà nói được, nhưng cần ngồi gần nước để thấy đầu dây. Hạ nhường chỗ mũi, đặt chiếc sào phụ ngang sàn. Thuyền chỉ được chở vừa sức mình, chị dặn mọi người ngồi thấp, không cùng nghiêng sang một phía.",
+      "zh-Hans": "她看了看木边，把一枚螺壳片放到船上，然后取回来。她说可以，但需要坐在靠近水面的地方，以便看清绳头。夏荷姐把船头的位置让出来，将备用长篙横放在船底。小船只能载自己负担得了的重量，她叮嘱大家坐低些，不要同时向一边倾斜。",
+      "en": "She regarded the wooden gunwale, placed a piece of shell on it, then took it back. She said she could, but needed to sit near the water to see the end of the cord. Runa gave her the bow seat and laid the spare pole across the floorboards. The boat could only carry what it could bear; she instructed everybody to sit low down and not all lean to one side."
+    },
+    {
+      "vi": "Sậy đặt cuốn sổ trong túi vải trên vai. Nếp trở lên hiên. Tiếng mái chèo rời bờ và tiếng áo vỏ ốc cùng vang lên, có lúc không phân biệt được.",
+      "zh-Hans": "青苇把簿子放进肩上的布袋。小糯回到檐下。船桨离岸的声音与螺壳衣裳的响声一同传来，有时难以分辨。",
+      "en": "Reed put the ledger in the cloth bag over his shoulder. Finn went back up beneath the eaves. The sound of oars pulling away from the bank and the rattle of the shell garment rang out together, sometimes indistinguishable."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Chỗ rặng lau có ba người đang tháo một chiếc vó bị rách. Hạ gọi hỏi Năm Rú. Một người chỉ lên khúc si, nói đã thấy thuyền ông đó tấp vào phía trong từ trưa, không biết ông ngủ hay đánh cá. Người thứ hai bảo có người đứng trên bãi gọi nhưng thuyền không đáp. Hạ quay mũi. Bà Vá nhìn nước, thò một đầu ngón tay xuống rồi rụt về.",
+      "zh-Hans": "芦苇丛旁有三个人正在拆一张破扳罾。夏荷姐喊着问鲁五的事。一个人指向上游的榕树湾，说从中午就见鲁五的船靠到了内侧，不知他在睡觉还是捕鱼。第二个人说曾有人站在滩上喊过，那船上没人答话。夏荷姐调转船头。补网婆望着水面，把一根指尖探进水里，又缩回来。",
+      "en": "Three people by the reeds were taking apart a torn lift net. Runa called to ask about Old Pike. One pointed up towards the banyan stretch, saying he had seen Pike's boat pulled in towards the shore since noon but didn't know if he was asleep or fishing. The second said someone had called from the bank without getting an answer from the boat. Runa turned the bow round. The Net-Mender looked at the water, dipped a fingertip into it, and withdrew it."
+    },
+    {
+      "vi": "— Đúng nó ở gần.",
+      "zh-Hans": "“对，就在附近。”",
+      "en": "“Yes, it is close.”"
+    },
+    {
+      "vi": "Chỗ gốc si đổ một nửa nằm dưới nước, một nửa vươn lên bờ như bàn tay cong. Chiếc thuyền của Năm không nằm gần gốc. Hạ phải chèo qua một khúc quanh mới thấy nó dạt sát bụi cỏ, một mái chèo mắc lại ở ổ buộc. Bên trong có cái giỏ cá đổ nghiêng, một tấm vải và cái nón không có người.",
+      "zh-Hans": "倒下的榕树根一半没在水里，一半像弯曲的手伸出河岸。鲁五的船并不在树根附近。夏荷姐划过一道河湾，才看见它漂靠在草丛边，一支桨还卡在系桨的座里。船中有一个倒斜的鱼篮、一块布和一顶不见主人的斗笠。",
+      "en": "Half the fallen banyan's roots were submerged and half reached out onto land like a bent hand. Pike's boat was not near the roots. Runa had to row around a bend before spotting it drifted against a patch of grass, with one oar still caught in its fastening. Inside lay a tilted fish basket, a piece of cloth, and a hat without its wearer."
+    },
+    {
+      "vi": "Nếp không theo, Sậy mừng vì thế. Hắn chỉ lên nhánh cây khô bảo có sợi dây neo vướng. Chị Hạ cắm sào thử độ sâu, nước tới quá nửa thân sào. Bà Vá đưa tay giữ một đầu dây trên cánh tay mình, không giật. Bà nhìn chằm chằm vào đám cỏ sát bờ.",
+      "zh-Hans": "小糯没有跟来，青苇为此松了口气。他指着上方一根枯枝，说有根锚绳挂在那里。夏荷姐插篙试水深，水淹到超过篙身的一半。补网婆伸手抓住缠在自己臂上的一端绳，没有拉扯。她紧紧盯着岸边的草。",
+      "en": "Finn had not followed them, to Reed's relief. He pointed at a dry branch and said there was an anchor line snagged on it. Runa put a pole into the water to test its depth; the water reached more than halfway up. The Net-Mender took hold of an end of the cord wound about her arm without tugging. She stared at the grass close to the bank."
+    },
+    {
+      "vi": "— Chân người còn ở phía kia.",
+      "zh-Hans": "“人的脚还在那一边。”",
+      "en": "“The person's foot is still over there.”"
+    },
+    {
+      "vi": "Hạ gọi tên Năm. Lần đầu chỉ nghe tiếng nước. Lần thứ hai, có tiếng ho ngắn. Họ chống sào vào chỗ cạn, nghiêng thuyền đủ nhìn qua cành lá. Một người đàn ông đang nằm sấp trên một doi đất nhỏ, tay ôm cành si, nửa người dưới nước. Ông khó nhấc đầu, mở miệng gọi một tiếng khàn. Chân trái nằm gần đám rễ, có cái dây đen quấn quanh cổ chân.",
+      "zh-Hans": "夏荷姐喊鲁五的名字。第一次只听见水声，第二次听见一声短促的咳嗽。他们用篙撑到浅处，将船斜靠过去，好透过枝叶看清。一个男子正趴在一小块沙土凸地上，两手抱着榕树枝，半个身子在水里。他很难把头抬起来，只张嘴叫了一声，声音嘶哑。左脚在树根附近，脚踝绕着一根黑绳。",
+      "en": "Runa called Pike's name. The first time they heard only the water. The second, a brief cough. They poled into the shallows and angled the boat to see through the branches. A man was lying face down on a little spit of earth, embracing a banyan branch with half his body in the water. He struggled to lift his head and gave a hoarse cry. Near the roots was his left foot, a black cord wound around the ankle."
+    },
+    {
+      "vi": "Hạ bảo ông đừng giật, họ đang tới. Cậu trai trên thuyền xuống bờ trước, dùng sào dò lối. Hạ nối một sợi dây từ mạn thuyền để người xuống có chỗ vịn, Sậy theo tới chỗ đất còn chắc. Hắn biết bơi dưới sông, không có nghĩa biết bơi với dây lưới quấn chân; hắn phải chờ chị Hạ chỉ. Cô bẻ một nhánh si nhỏ gạt cỏ sang bên.",
+      "zh-Hans": "夏荷姐叫他不要乱拉，他们这就过去。船上的小伙子先下到岸边，用长篙探路。夏荷姐从船舷牵了一条绳下来，让下船的人有东西可抓，青苇跟过去，到达还算结实的土地。他会在河里游泳，却不等于会带着缠脚的网绳游泳；他也得等夏荷姐指挥。她折下一根榕树细枝，把草拨到一边。",
+      "en": "Runa told him not to jerk at the cord; they were coming. The young man on the boat clambered ashore first, probing for a path with his pole. Runa secured a line to the gunwale for those climbing down to hold, and Reed followed as far as the firm earth. Knowing how to swim in a river did not mean he knew how to swim with a net cord wound around his foot; he had to wait for Runa's instructions. She broke off a small banyan branch to push the grass aside."
+    },
+    {
+      "vi": "Năm Rú nhìn thấy bà Vá đứng ở mũi thuyền, giật mình định thu chân lại. Bà gọi ông bằng người ấm, bảo đừng thu.",
+      "zh-Hans": "鲁五见到船头的补网婆，吓了一跳，本能地想把脚缩回去。她称他为有暖意的人，告诉他不要缩脚。",
+      "en": "Old Pike saw the Net-Mender standing in the bow, started, and tried to draw his foot back. She called him the warm one and told him not to withdraw it."
+    },
+    {
+      "vi": "— Ông vướng dây của ta.",
+      "zh-Hans": "“你被我的绳缠住了。”",
+      "en": "“You're caught in my cord.”"
+    },
+    {
+      "vi": "Ông Năm ho thêm, hỏi bà lấy đi được không. Bà đáp lấy được khi nó không buộc chân ông nữa. Bà không xuống dưới nước để cởi, vì nơi sợi dây đã quấn vào một vật trong nhân giới thì bà chỉ nhận lại lúc người ở đây thả nó.",
+      "zh-Hans": "鲁五又咳了几声，问她能不能把绳带走。她答道，绳子不再束住他的脚时就能取走。她没有下水去解，因为绳子一旦绕住人界的物件，必须由这里的人将其释放后，她才能收取。",
+      "en": "Pike coughed again and asked if she could take the cord away. She replied that she could take it once it no longer bound his foot. She did not go down into the water to undo it, because once the cord was bound to something in the human world, she could receive it only when people here released it."
+    },
+    {
+      "vi": "Sậy ngồi xuống, soi giữa hai rễ cây. Sợi dây vướng quấn hai vòng, còn luồn qua một mấu gỗ dẻo. Năm Rú đã cố gỡ, dây siết thêm. Hạ nhờ cậu trai giữ vai ông trên doi đất, còn mình dùng con dao nhỏ cắt khúc dây mắc vào rễ. Bà Vá kêu đừng vứt đầu bị cắt đi. Sậy giữ nó trong tay, Hạ luồn phần dây lỏng ra khỏi cổ chân người bị nạn. Hắn thấy vết trầy, da đỏ đến cả mắt cá, nhưng Năm còn cử động được. Hạ bảo ông không cần thử đứng, cứ để họ kéo lên thuyền.",
+      "zh-Hans": "青苇蹲下，查看两根树根之间。绳子绕了两圈，还穿过一处柔韧的木结。鲁五试着解过，结果越收越紧。夏荷姐请小伙子在土凸上托住鲁五的肩，自己用小刀割断挂在树根上的一段。补网婆说割下来的那头别扔。青苇用手握住它，夏荷姐将松开的绳套从伤者脚踝上褪下来。青苇看见擦伤，脚踝周围的皮肤全红了，可鲁五还能够活动。夏荷姐告诉他不用试着站起来，他们会把他拉上船。",
+      "en": "Reed crouched and peered between two roots. The tangled cord had made two turns and looped around a supple knot of wood. Old Pike had tried to free it, tightening it further. Runa asked the young man to hold his shoulders on the spit while she used a small knife to cut the section caught on the roots. The Net-Mender cautioned her not to discard the cut end. Reed held it in his hand while Runa slipped the loosened cord off the man's ankle. He saw abrasions and redness around the ankle, but Pike could still move it. Runa told him not to try standing; they would pull him onto the boat."
+    },
+    {
+      "vi": "Họ làm từng đoạn, vừa giữ sào vừa chống đẩy thuyền tới gần. Năm Rú được đặt nằm ở lòng thuyền, đắp tấm vải khô. Cậu trai dùng chèo đẩy thuyền khỏi gốc. Sậy đưa sợi dây đã cắt lên, chờ bà Vá nói.",
+      "zh-Hans": "他们一点点来，一边握住篙，一边把船撑得更近。鲁五被放到船舱里躺下，盖上干布。小伙子用桨推船离开树根。青苇举起割断的绳，等补网婆发话。",
+      "en": "They worked in stages, holding the pole while nudging the boat closer. Old Pike was laid in the bottom of the boat and covered with a dry cloth. The young man used an oar to push them away from the roots. Reed held up the severed cord and waited to hear what the Net-Mender said."
+    },
+    {
+      "vi": "Bà nhìn Năm Rú.",
+      "zh-Hans": "她看向鲁五。",
+      "en": "She looked at Old Pike."
+    },
+    {
+      "vi": "— Đầu dây này không phải của lưới ông chứ?",
+      "zh-Hans": "“这段绳不是你网里的吗？”",
+      "en": "“This end of the cord doesn't belong to your own net, does it?”"
+    },
+    {
+      "vi": "Ông thở dốc, nói ông thấy một chiếc lưới rách vướng vào rễ, định dùng nó để buộc lại giỏ, không ngờ chỗ đất dưới chân lở đi. Ông lấy tay chỉ cái giỏ cá đổ trong thuyền. Bà nói vậy cho bà nhận dây.",
+      "zh-Hans": "鲁五气喘吁吁，说看见一张破网挂在树根上，本想拿来重新系鱼篮，没料到脚下的土会塌下去。他举手指向船里倒下的鱼篮。补网婆说，那就请他准许她收绳。",
+      "en": "He panted and said he had seen a torn net caught on the roots and planned to use it to retie his basket, never expecting the earth beneath his feet to give way. He pointed to the fallen fish basket in the boat. She said, in that case, would he let her take the cord?"
+    },
+    {
+      "vi": "Ông gật đầu. Sậy đưa. Lúc nhận, bà Vá cầm nó bằng hai tay như cầm một con cá còn sống. Phần dây đen quấn tay bà bỗng dãn ra; hai đoạn bị cắt tự xích gần, không liền thành một mối, chỉ nằm cạnh nhau như đang chờ người thắt. Bà nhìn cổ chân Năm Rú, không nói lời ban phúc. Ông hỏi bà có chữa được chân mình không. Bà lắc đầu.",
+      "zh-Hans": "他点头。青苇递过去。补网婆接的时候双手捧着，像捧一条活鱼。绕在她手臂上的黑绳忽然放松，两段被割开的绳自动凑近，却没有合成一结，只是并排躺着，仿佛等人系上。她看向鲁五的脚踝，没有说祝福的话。鲁五问她能不能治他的脚。她摇头。",
+      "en": "He nodded. Reed handed it over. Taking it, the Net-Mender held it in both hands as she would a living fish. The black cord wound around her arm suddenly relaxed. The severed lengths moved closer of their own accord, not joining in a knot but simply resting side by side as if waiting to be tied. She looked at Pike's ankle without uttering a blessing. He asked whether she could heal his foot. She shook her head."
+    },
+    {
+      "vi": "— Ta biết mối buộc, không biết liền xương thịt.",
+      "zh-Hans": "“我懂绳结，不懂骨肉如何愈合。”",
+      "en": "“I know knots. I don't know how to make flesh and bone mend.”"
+    },
+    {
+      "vi": "Hạ bảo còn nói chuyện được thì tốt, cứ để bà Sim xem. Chị đổi hướng thuyền về miếu vì đường lên làng gần đó hơn.",
+      "zh-Hans": "夏荷姐说他还能说话就好，请七婆婆看一看吧。她调转船头回庙里，从那里上村的路较近。",
+      "en": "Runa said it was a good thing he could still talk and that Granny Myrtle should see him. She turned the boat towards the shrine, from which the path up to the village was closer."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Khi họ về, Nếp đứng ở hiên vẫy cả hai tay. Cậu báo bấc còn một đốt rưỡi, thấp hơn lần trước nhiều. Sậy nhìn mặt trời, không biết mình đã mất bao lâu lúc ở khúc si, nhưng tiếng Nếp gọi làm hắn nhớ ngay điều cần làm trước. Bà Sim đang từ đường làng xuống cùng người mang cáng. Bà gặp Năm Rú, hỏi ông tỉnh táo không, bảo người đỡ ông đi lên nhà, không vội tự chống chân đi.",
+      "zh-Hans": "他们回来时，小糯站在檐下挥舞双手。他报说灯芯剩一个半指节，比上次看时低了许多。青苇望了望太阳，不知自己在榕树湾花了多长时间，可小糯的呼喊让他立刻想起首先要做的事。七婆婆正沿村路下来，身边有人抬着担架。见到鲁五，她问他神志是否清醒，叫人扶送他上屋，不要急着让他自己撑着脚走路。",
+      "en": "When they got back, Finn stood beneath the eaves waving both hands. He called that the wick had a joint and a half left, much lower than when he'd checked before. Reed looked at the sun, uncertain how long he'd spent at the banyan stretch, but Finn's call reminded him immediately what had to be done first. Granny Myrtle was coming down the village road with someone carrying a stretcher. On reaching Old Pike, she asked whether he was fully alert and told the people supporting him to take him home rather than making him hurry to walk on the foot."
+    },
+    {
+      "vi": "Năm Rú nhìn bà Vá. Ông muốn cúi đầu mà đang nằm. Bà chỉ cử động tay giữ sợi dây. Hắn đưa bà đi nhanh tới phiến trong.",
+      "zh-Hans": "鲁五看向补网婆。他想俯身行礼，却是躺着的。她只是动了动握住绳的手。青苇赶紧领她去内侧石板。",
+      "en": "Old Pike looked at the Net-Mender. He wanted to bow, but he was lying down. She merely moved the hand holding the cord. Reed hurried her towards the inner stone."
+    },
+    {
+      "vi": "Cuốn sổ mở sẵn bên đèn. Hắn nhìn bấc, kiểm đồ gửi. Những mảnh vỏ ốc vẫn ở trên đĩa. Hắn đọc tên bà, việc đã hoàn thành và yêu cầu quay về. Bà bước tới nhưng liếc về sân.",
+      "zh-Hans": "簿子已经翻开，放在灯边。他看了看灯芯，检查寄存物。螺壳碎片仍在碟中。他念出她的名号，声明事情已经完成，要求她返回。她迈步向前，却向院子瞥了一眼。",
+      "en": "The ledger was already open beside the lamp. Reed looked at the wick and checked the deposit. The pieces of shell were still in the dish. He read her title, the work that had been completed, and the requirement to return. She stepped forward but glanced towards the yard."
+    },
+    {
+      "vi": "— Cái thuyền của người ấm còn mắc lại kia.",
+      "zh-Hans": "“那个有暖意的人的船还挂在那里。”",
+      "en": "“The warm one's boat is still caught over there.”"
+    },
+    {
+      "vi": "Sậy cho rằng Hạ sẽ nhờ người lấy thuyền sau, việc ấy không phải mục đích khách qua lượt này. Bà không nấn ná, đặt sợi dây cắt bên chân. Hắn trả các mảnh vỏ ốc. Từng mảnh dính vào lòng bàn tay bà, không để lại vụn. Hắn ghi đã nhận trả và mở ngưỡng về. Bà Vá bước qua phiến đá, tiếng lách cách lại phát ra rất xa dưới bãi. Bóng cột đã lệch khỏi phiến đá, nhưng vệt bóng nhỏ sinh ra lúc mở lượt vẫn còn bám theo đường khía. Dấu ấy giữ lối trả khách đến hết thời hạn, không thể dùng nó để gọi khách mới. Khi áo bà khuất, vệt bóng ấy tắt đi.",
+      "zh-Hans": "青苇认为夏荷姐稍后会请人取船，这并不是来客这一程过门的目的。补网婆没有多耽搁，把割断的绳放在脚边。青苇归还螺壳碎片。碎片一片片贴到她手心，没留下一点残屑。他记载已领回寄存物，打开返回的门槛。补网婆跨过石板，叮叮当当的声音又从遥远的河滩传来。柱影已经偏离石板，但开启这一程时生出的一道细微影迹仍贴在刻痕上。这道记号会为来客保留返程的路径直至时限结束，不能用来召来新客。在她的衣裳没入视线时，那道影迹便灭了。",
+      "en": "Reed supposed that Runa would have someone fetch the boat later; it had not been the purpose of this guest's passage. The Net-Mender did not linger. She put the cut cord beside her feet. He returned the shell pieces. Each fragment adhered to her palm without leaving a crumb. He recorded the return of the deposit and opened the return threshold. The Net-Mender stepped across the stone, and the clattering sounded once more from far down on the bank. The pole's shadow had shifted away from the stone, but the little shadow trace made when the passage opened still clung to the notch. That mark kept the return path open for the guest until the time limit, and could not be used to call a new guest. When her garment vanished from sight, the shadow trace went out."
+    },
+    {
+      "vi": "Hắn dập bấc đèn dấu theo cách ông Nhạn đã dạy, đặt nắp đất lên để ngọn lửa tự hết, không chạm. Đợi tới lúc tàn khói tan, hắn viết thời gian hoàn tất trong sổ. Lượt đóng. Khách ở nhân giới bằng không.",
+      "zh-Hans": "青苇照鸿雁伯教的方法熄灭记时灯，将陶盖扣上，使火苗自行灭掉，不用手碰。待最后一缕烟散去，他才在簿子上写下结束的时间。这一程已关闭。留在人界的来客数为零。",
+      "en": "Reed extinguished the marker lamp as Old Bran had taught him, covering it with its clay lid to let the flame die out without touching it. After the last smoke dispersed, he recorded the completion time in the ledger. Passage closed. Guests in the human world: zero."
+    },
+    {
+      "vi": "Người trưởng làng từ chỗ nhà Năm Rú xuống miếu. Ông hỏi có phải Sậy đã nhận một lượt khi ông Nhạn còn mất tích không. Sậy mời ông xem giấy, nói chính mình đã kiểm đường trong và vị trí bóng cột, chưa kiểm lối ngoài, bởi nếu đợi thì người mắc dây có thể không giữ nổi cành cây. Ông Sách không nói hắn làm đúng hay sai ngay. Ông yêu cầu nếu ngày mai ông Nhạn vẫn chưa về, hãy chưa cho khách qua nữa trước khi tìm được căn cứ an toàn. Việc giữ cửa không giống việc cho người đi đò, ông không muốn cả làng đặt sức mạng vào một người mới học việc.",
+      "zh-Hans": "村长从鲁五家走下小庙来。他问青苇是不是在鸿雁伯失踪期间已经接了一程来客。青苇请他看纸上的记录，说自己确实检查了内路和竹影位置，没检查外路，因为如果等待，那个被绳缠住的人也许撑不住树枝。丁伯没有立刻说他对还是错。他要求如果明天鸿雁伯仍没回来，要先找到安全依据，再放来客过门。守门不同于让人搭渡船，他不想让一整个村子的性命都寄托在刚学完徒的人身上。",
+      "en": "The headman came down to the shrine from Old Pike's house. He asked whether Reed had opened a passage while Old Bran was still missing. Reed invited him to read the paper, explaining that he had personally checked the inner path and the position of the pole's shadow, but not the outer path, because if they waited the person trapped in the cord might be unable to hold onto the branch. Rowan did not immediately declare him right or wrong. He required that, should Old Bran still be missing tomorrow, no more guests be let through until there were grounds for finding it safe. Gatekeeping was not the same as letting people board a ferry; he did not want the entire village to put its lives in the hands of a recent apprentice."
+    },
+    {
+      "vi": "— Nhưng hôm nay Năm Rú còn sống. — Nếp chen vào.",
+      "zh-Hans": "“可是今天鲁五还活着啊。”小糯插话。",
+      "en": "“But Old Pike's alive today,” Finn interrupted."
+    },
+    {
+      "vi": "Ông Sách nhìn cậu, bảo chính vì thế mới cần ghi cho rõ hoàn cảnh hôm nay, không khiến người mai kia gặp chuyện khác miễn kiểm luôn. Sậy gật đầu. Hắn lấy tờ báo vị khách đã về, ghi phần lối ngoài chưa xác minh và việc đã cứu được người sống. Ông trưởng làng xem giờ rồi ký làm chứng đã nhận báo, không ký rằng biết hết những gì xảy ra bên bãi.",
+      "zh-Hans": "丁伯看着他，说正因为这样才必须写清今天的具体情况，不能因这个例子而免除以后遇到其他事时的检查。青苇点头。他拿出报告来客已经返回的纸，记下外路尚未核实以及救下活人的事。村长看过时刻后签字，证明自己收到了报告，并没有签字承认自己知道河滩上所有发生的情况。",
+      "en": "Rowan looked at the boy and said that was precisely why today's circumstances needed to be clearly recorded rather than letting people in future situations dispense with inspections altogether. Reed nodded. He took the report of the guest's return and added the unverified status of the outer path and the rescue of a living person. The headman checked the time and signed as witness that he had received the report, not to say he knew everything that had occurred on the bank."
+    },
+    {
+      "vi": "Ông hỏi có thể tới thăm ông Nhạn được không nếu ông trở về đêm nay. Sậy đáp hắn sẽ cho người đi báo. Ông Sách nhìn cái tủ khóa, hỏi trong ấy có gì. Hắn nói giấy cũ, chưa có chìa. Ông định hỏi thêm, rồi trông ra ngoài thấy một người nhà Năm vừa tới nhờ đổi người đi lấy thuyền. Ông đứng dậy, bảo ngày mai phải tính chuyện kiểm cửa cùng người từng chứng kiến nghề gác, không để Sậy tự làm tất cả.",
+      "zh-Hans": "他问如果鸿雁伯今晚回来，能不能过去看他。青苇答，会让人通知。他看了看上锁的柜子，问里面有什么。青苇说是旧文书，还没钥匙。村长原想继续问，转头看见鲁五家来了一个人，请求换个人去取船。他起身，说明天还得想办法跟见识过守门事务的人一起检查门，不能让青苇一个人全做了。",
+      "en": "He asked whether he might visit Old Bran if he returned that night. Reed replied that he'd send word. Rowan looked at the locked cabinet and asked what was inside. Reed said old papers, for which he did not yet have a key. The headman was about to ask another question when he looked outside and saw a member of Pike's family arriving to request a replacement for one of those retrieving the boat. He stood, saying that tomorrow they needed to arrange for the gate to be inspected with people who had witnessed gatekeeping, instead of leaving Reed to do everything himself."
+    },
+    {
+      "vi": "Nếp đưa cho hắn một bát nước. Cậu hỏi bà Vá liệu có về lần nữa không. Hắn đáp không biết. Cái mối dây bà buộc tay còn chưa lành, có lẽ phải đem về chỗ bà mới vá được. Cậu lấy một mẩu nan rơi trên sân, định làm hình mảnh vỏ ốc. Hắn bảo lát nữa đan, giúp mang bát gạo và đồ của bà ngoại lên trước.",
+      "zh-Hans": "小糯递给哥哥一碗水，问补网婆会不会再来。青苇说不知道。她臂上系的绳结还没补好，也许要带回她自己的地方才能修补。小糯捡起落在院子里的一小片竹篾，想做成螺壳片的形状。青苇说待会儿再编，先把米和外婆的东西帮忙拿上去。",
+      "en": "Finn gave him a bowl of water and asked whether the Net-Mender would ever come back. Reed said he didn't know. The knot on the cord bound to her arm had still not been mended; perhaps it had to be taken to her place to be repaired there. Finn picked up a stray piece of bamboo in the yard, intending to make it into the shape of a shell fragment. Reed told him to weave later and help take the rice and Granny's things up to the house first."
+    },
+    {
+      "vi": "Hắn đóng sổ nhưng không đưa tủ vào vị trí cũ. Mặt giấy trước có một nét chữ ông Nhạn viết mà hắn không nhận ra nghĩa, giống một cái móc thòng lọng. Hắn soi gần đèn thường. Đó không phải tên khách, chỉ là vết đầu bút khi ông kéo ngang nửa câu. Hắn đặt ngón tay bên cạnh rồi thôi.",
+      "zh-Hans": "青苇合上簿子，却没有把柜子放回原来的位置。前一页上有一处鸿雁伯的笔迹，他不认得是什么意思，像一个垂下的绳圈。他凑到普通灯旁细看。并非来客名号，不过是鸿雁伯横着划过半句话时留下的笔尖痕迹。他把指头放在旁边，又缩回去。",
+      "en": "He closed the ledger without moving the cabinet back to its original position. On the preceding page was a stroke of Old Bran's handwriting whose meaning he could not recognize, like a drooping loop. He examined it by the ordinary lamp. It wasn't a guest's name, merely a mark of the pen as Old Bran had drawn it across half a sentence. He put his finger beside it, then took it away."
+    },
+    {
+      "vi": "Nếp hỏi hôm nào lại dạy cậu cái nút buộc bó nan. Sậy nghe cậu gọi, vô thức nhìn vào dây buộc bó nan của mình. Dây thành vòng kép, mối giấu dưới một lượt nan, dễ tháo bằng một đầu. Hắn biết cách buộc, có thể làm ngay. Nhưng một lúc trước khi mở cửa, hắn đã nghĩ đến người dạy. Hắn thử nhớ bà Sim từng bảo hắn làm thế nào, chẳng thấy hình ảnh gì.",
+      "zh-Hans": "小糯问他哪天再教自己打捆竹篾的结。青苇听到叫声，无意识地低头看了看自己竹捆上的绳。绳做成双环，绳结藏在一层竹篾下面，扯一个绳头就好解开。他知道怎么绑，可以立刻做出来。可是刚才开启门槛前，他曾想起教自己的人。他试着回忆七婆婆如何指点他，却找不到任何画面。",
+      "en": "Finn asked when he would teach him the knot for bundling bamboo strips again. Hearing the boy, Reed instinctively looked at the cord around his own bundle. It formed a double loop, the knot tucked beneath a course of bamboo, easy to undo with one end. He knew how to tie it and could do it immediately. Yet he had thought of the person who taught him shortly before opening the gate. He tried to remember how Granny Myrtle had instructed him, but no image came to mind."
+    },
+    {
+      "vi": "Nếp nói hôm trước anh còn kể lần bà dạy anh buộc ngoài sân, đang mưa, có con gà làm rối hết dây. Hắn hỏi có thật không.",
+      "zh-Hans": "小糯说前几天哥还跟自己说过，外婆那次在院里教他绑绳，当时下着雨，一只鸡把绳全弄乱了。他问这是真的吗。",
+      "en": "Finn said that the other day his brother had told him about the time Granny taught him the knot in the yard when it was raining and a hen tangled the rope completely. Reed asked if that had really happened."
+    },
+    {
+      "vi": "— Anh kể hai lần ấy. Con gà bị dây quàng, nó chạy qua chỗ bà phơi thuốc.",
+      "zh-Hans": "“你说过两回啊。鸡被绳套住，跑到外婆晾草药的地方去了。”",
+      "en": "“You told it twice. The cord looped around the hen and it ran through the place where Granny dried her herbs.”"
+    },
+    {
+      "vi": "Sậy thử nhớ cái sân, vạt mưa, con gà. Hắn biết nhà có sân và nhiều năm trước bà nuôi gà. Hắn biết mình phải buộc dây như thế nào. Nhưng lời thằng em nói giống chuyện nó nghe kể về một nhà khác.",
+      "zh-Hans": "青苇试着回想那个院子、雨幕和鸡。他知道家里有院子，也知道许多年前外婆养过鸡。他知道必须怎样打绳结。但弟弟说的那些话，仿佛是一则他听别人讲起的旁人家的故事。",
+      "en": "Reed tried to recall the yard, the rain, the hen. He knew his home had a yard, and that his grandmother had kept hens many years ago. He knew how the cord had to be tied. But his brother's words sounded like a story the boy had heard about another household."
+    },
+    {
+      "vi": "Hắn ngồi xuống bậc. Nếp hỏi anh có đau đầu không. Sậy nói không. Hắn biết rõ quy tắc đổi ký ức đã được ông Nhạn dạy; lúc học, hai thầy trò từng viết một dòng nhắc để người gác mới không hoảng. Vậy mà khi cái giá cụ thể tới, nó chỉ giống như một cái chỗ lõm vừa xuất hiện trong một miếng vải.",
+      "zh-Hans": "他在台阶坐下来。小糯问哥哥是不是头疼。青苇说没有。他非常清楚鸿雁伯教过的交换记忆的规矩；学艺时，他们师徒还共同写过一行提醒，免得新守门人惊慌。但是具体的代价真正落到自己身上时，却只像一片布上刚刚塌下去的一小块。",
+      "en": "He sat down on the step. Finn asked whether his head hurt. Reed said no. He knew well the rules of exchanging memories that Old Bran had taught him; during his apprenticeship the two of them had once written a reminder so a new gatekeeper would not panic. Yet when the specific cost arrived, it felt only like a dent that had just appeared in a piece of cloth."
+    },
+    {
+      "vi": "Hắn lấy giấy ghi tên ký ức mà Nếp đã kể. Nét chữ đầu bị dây bút làm nghiêng. Hắn phải viết lại: buổi học nút vòng kép với bà, trời mưa, con gà vướng dây. Không xác định bên nào của sân. Người nhắc: Nếp.",
+      "zh-Hans": "他拿纸写下小糯所叙述的记忆名称。笔绳扯歪了第一个笔画。他只好重写：外婆教双环结的那一次，下雨，鸡被绳套住。无法确定在院中哪一侧。提醒人：小糯。",
+      "en": "He took a sheet and wrote down the name of the memory Finn had described. The pen cord pulled the first stroke crooked, and he had to rewrite it: Learning the double loop from Granny, rain, hen caught in cord. Cannot establish which side of the yard. Reminder from Finn."
+    },
+    {
+      "vi": "Nếp đọc, hỏi viết thì nhớ lại được không. Sậy lắc đầu. Tờ giấy là lời người khác xác nhận, không phải cái buổi chiều ấy. Hắn đưa em một đoạn dây, làm vòng kép cho cậu xem. Nếp học ngay, vấp một lượt rồi kéo sai đầu. Sậy sửa, tay hắn vẫn làm được rất nhanh.",
+      "zh-Hans": "小糯读过，问写出来就能记起来吗。青苇摇摇头。这张纸是别人的证实，并不是那一个下午。他递给弟弟一段绳，打出双环给他看。小糯马上学，卡了一轮，又拉错了绳头。青苇替他纠正，双手依然做得很快。",
+      "en": "Finn read it and asked whether writing it down would bring it back. Reed shook his head. The sheet held another person's confirmation; it was not that afternoon. He gave his brother a piece of cord and made a double loop for him to see. Finn began to learn immediately, stumbled on one turn, then pulled the wrong end. Reed corrected him; his own hands still worked very quickly."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Họ lên nhà lúc đã tối. Bà Sim vừa từ chỗ Năm Rú về, rửa chân bên vại nước. Bà nói ông Năm còn sưng, không nên xuống thuyền mấy ngày. Gia đình ông đã nhờ hai người đi tìm thuyền, nó nằm ở chỗ đã biết, họ đi lúc nước an hơn. Bà không nhận mình biết trước ông ấy có bị tổn thương gì sâu hơn hay không, dặn ông đau tăng hoặc có điều lạ thì gọi lại.",
+      "zh-Hans": "兄弟俩回到家时天已经黑了。七婆婆刚从鲁五那儿回来，正在水缸边洗脚。她说鲁五仍旧肿着脚，这几天不能下船。他家已经托两个人去寻船，知道它在哪儿，会等水情比较安全再去。七婆婆不敢断言鲁五有没有更深的损伤，叮嘱要是更疼或出了异常就再叫她。",
+      "en": "It was dark when they got home. Granny Myrtle had just come back from Old Pike's house and was washing her feet by the water jar. She said Pike still had swelling and shouldn't go out on a boat for a few days. His family had enlisted two people to retrieve the boat; they knew where it was and would go when the water was safer. She did not claim to know whether he had any deeper injuries, and told him to call her again if the pain grew or he noticed something unusual."
+    },
+    {
+      "vi": "Sậy đặt cái đĩa cơm gần bà. Hắn nhớ gói đậu và tiền thóc ứng còn lại ở miếu, nhờ Nếp hôm sau mang một cái thúng xuống, trước khi trời mưa đừng bỏ chúng ở sát mép cửa. Đến lúc bà hỏi cuộc mở cửa ra sao, hắn kể từ lúc tiếp khách đến lúc trả đồ gửi. Hắn không giấu việc đã mất ký ức. Bà Sim đặt đũa, nhìn đoạn dây vòng kép hắn mang lên.",
+      "zh-Hans": "青苇把饭碟放到外婆身边。他想起豆子和剩下的预付稻米还在庙里，叫小糯明天带个筐下去，下雨前不要把这些东西留在门边。外婆问起开门的过程，他就从接待来客一直讲到归还寄存物。他没有隐瞒遗失记忆的事。七婆婆放下筷子，看着他带上来的双环结绳。",
+      "en": "Reed put a plate of rice beside her. Remembering the bag of beans and the remaining advance grain at the shrine, he asked Finn to take a basket down the next day and not leave them by the door before it rained. When his grandmother asked how the opening had gone, he told her everything from receiving the guest to returning the deposit. He did not conceal the fact that he had lost a memory. Granny Myrtle put down her chopsticks and looked at the piece of cord with its double loop."
+    },
+    {
+      "vi": "— Mày còn làm được không?",
+      "zh-Hans": "“你还能打吗？”",
+      "en": "“Can you still do it?”"
+    },
+    {
+      "vi": "Hắn gật, buộc lại dây một lần nữa.",
+      "zh-Hans": "他点点头，又打了一次结。",
+      "en": "He nodded and tied it again."
+    },
+    {
+      "vi": "— Có điều con không nhớ lúc bà dạy.",
+      "zh-Hans": "“只是想不起外婆教我的时候了。”",
+      "en": "“Only I don't remember when you taught me.”"
+    },
+    {
+      "vi": "Bà nhìn hắn, mất một lúc mới nói trời hôm ấy mưa dột sát hàng giậu. Con gà quàng dây, bà mắng hắn để đầu thắt quá dài. Hắn giật mình nhấc dây, con gà chạy thật. Nếp ngồi nghe, cười nhỏ vì từ trước chỉ nghe anh mình kể đến nửa câu.",
+      "zh-Hans": "她看着他，过了一会儿才说，那一天下雨，靠篱笆一带往下漏水。鸡套到了绳上，她曾骂他让打结的绳头留得太长。他一惊把绳举起来，鸡果然跑了。小糯坐着听，轻轻笑出来，因为从前哥哥讲这故事时，自己只听到一半。",
+      "en": "She looked at him and took some time before saying that the rain that day had leaked in along the hedge. The hen looped itself in the cord, and she had scolded him for leaving too long an end when making the knot. Startled, he lifted the cord and the chicken really did dash away. Finn sat listening and chuckled softly, having heard only half the story from his brother before."
+    },
+    {
+      "vi": "Sậy hỏi bà có thể kể chậm để hắn ghi được không. Bà lấy ngón tay gõ bát.",
+      "zh-Hans": "青苇问外婆能不能慢点讲，好让自己记下来。她用手指敲了敲碗。",
+      "en": "Reed asked whether she could tell it more slowly so he could write it down. She tapped a finger against the bowl."
+    },
+    {
+      "vi": "— Ăn đi. Mai còn nhớ lời thì bà kể lại.",
+      "zh-Hans": "“吃饭吧。明天外婆要是还记得这些话，再讲给你听。”",
+      "en": "“Eat. If I still remember the words tomorrow, I'll tell you again.”"
+    },
+    {
+      "vi": "Hắn ăn. Bát cơm nóng, bên cạnh là một đĩa đậu ông Rạ trả, bà đã nấu. Nếp hỏi ngày mai có lại xuống miếu không. Hắn đáp còn phải tìm ông Nhạn, và chờ xem nước sông đổi thế nào. Bà Sim hỏi nếu ngày mai có người muốn qua giúp làng, hắn còn mở không.",
+      "zh-Hans": "他开始吃饭。碗里的饭是热的，旁边一碟稻香伯付给他的豆子，外婆已经煮好了。小糯问他明天还下不下庙。青苇说还得去找鸿雁伯，并且等着看河水会怎么变。七婆婆问如果明天有人想过门来帮村子，他还会不会开门。",
+      "en": "He ate. The rice in his bowl was warm, alongside a plate of beans from Mr. Giles's payment that his grandmother had cooked. Finn asked if he would go back down to the shrine the next day. Reed said he still had to search for Old Bran and see how the river changed. Granny Myrtle asked, if someone wished to come through tomorrow to help the village, would he open the gate again?"
+    },
+    {
+      "vi": "Sậy nhìn ngón tay mình. Hắn chưa hết sợ cái giá vừa trả; song nếu hôm nay không nghe khách, có thể người dưới gốc si sẽ còn nằm ở đó tới tối. Hắn đáp phải hỏi việc cụ thể, chưa thể hứa trước.",
+      "zh-Hans": "青苇望着自己的手指。他对刚付出的代价仍有些恐惧；然而如果今天没有听来客的请求，榕树根下的人可能一直躺到晚上。他答道，得问清具体的事情，不能预先作承诺。",
+      "en": "Reed looked at his fingers. He was not over his fear of the price he had just paid; but if he had not heard the guest today, the man beneath the banyan might have lain there until evening. He replied that he had to ask about the specific matter and could make no promise beforehand."
+    },
+    {
+      "vi": "Bà Sim gắp thêm đậu vào bát hắn. Ngoài sân, Nếp chạy lấy cái thúng còn để dưới mái hiên. Tiếng nó vấp phải cái gáo rồi nhặt lên làm Sậy quay sang nhìn. Hắn nghĩ ngày hôm nay vẫn còn trong đầu mình, kể cả lúc bà kể chuyện cũ. Hắn cúi xuống nhìn bát cơm, tự nhắc đừng gọi cái buổi chiều không nhớ ấy là buổi chiều đã được trả lại.",
+      "zh-Hans": "七婆婆又夹了些豆子放进他碗里。院中，小糯跑去拿还在屋檐下的筐。他绊到水瓢又将其捡起的响声让青苇扭头看了一眼。青苇想，今天依然留在他的脑子里，包括外婆讲那件旧事的情景。他低头望着饭碗，提醒自己不要把不记得的那个下午称为已经还给自己的下午。",
+      "en": "Granny Myrtle put more beans into his bowl. Out in the yard, Finn ran to fetch the basket still beneath the eaves. Reed looked around at the sound of him stumbling over a dipper and picking it up again. He thought that this day was still in his head, including the moment his grandmother had told the old story. He looked down at his bowl and reminded himself not to call the afternoon he couldn't remember the afternoon that had been returned to him."
+    },
+    {
+      "vi": "Trước khi đi ngủ, hắn buộc đoạn dây vòng kép lên đầu giường. Hắn biết ngày mai sẽ nhìn thấy nó, sẽ nhớ hôm qua đã cứu được người tên Năm Rú và vì sao nó nằm ở đó. Sau đó Sậy tắt đèn nhà.",
+      "zh-Hans": "睡前，他把双环结的绳系在床头。他知道明天会看见它，会记得昨天救了一个叫鲁五的人，还有这根绳为什么会在那儿。然后青苇熄了家里的灯。",
+      "en": "Before going to sleep, he tied the piece of cord with the double loop to the head of his bed. He knew he would see it tomorrow and remember that he had saved someone called Old Pike the previous day, and why the cord was there. Then Reed put out the light in the house."
+    }
+  ]
+}

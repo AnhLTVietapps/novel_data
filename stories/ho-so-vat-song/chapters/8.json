@@ -1,0 +1,269 @@
+{
+  "story_title": "Hồ Sơ Vật Sống",
+  "story_title_zh-Hans": "异生档案",
+  "story_title_en": "The Anomalous Life Archives",
+  "volume": 1,
+  "volume_title": "Căn Hộ Không Người",
+  "volume_title_zh-Hans": "无人公寓",
+  "volume_title_en": "The Unoccupied Apartment",
+  "chapter": 8,
+  "chapter_title": {
+    "vi": "Chương 8 — Bản ghi âm",
+    "zh-Hans": "第八章——录音",
+    "en": "Chapter 8 – The Recording"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Nhược Lan tới phòng xét nghiệm trước giờ mở cửa. Cô mang theo hai cốc sữa đậu nành, một cho kỹ thuật viên trực đêm, một để quên trên bậu cửa. Kết quả lần kiểm tra thứ hai đã có. Mẫu lấy ở rìa hốc kỹ thuật chứa những cấu trúc mềm, trong đó có các cụm mô đàn hồi và những khoảng chứa khí rất nhỏ. DNA phân tích được phần nào nhưng không khớp rõ với các mẫu tham chiếu. Cô không cho phép ai ghi trong hồ sơ rằng đã phát hiện một loài mới.",
+      "zh-Hans": "若兰在开门之前就到了实验室。她带来两杯豆浆，一杯给值夜班的技术员，另一杯自己忘在了窗台上。第二次检查的结果已经出来。从设备凹槽边缘采集的样本中有柔软的结构，包括几团有弹性的组织和极小的含气空间。DNA能够部分分析，但与参照样本没有明显匹配。她不允许任何人在档案中写下发现了一个新物种。",
+      "en": "Nora reached the laboratory before opening time. She brought two cups of soy milk, one for the technician on the night shift and one that she forgot on the windowsill. The results of the second test were in. The sample taken at the edge of the service recess contained soft structures, including clusters of elastic tissue and extremely small gas-filled spaces. Some DNA could be analyzed, but it showed no clear match with the reference samples. She would not allow anyone to record the discovery of a new species in the file."
+    },
+    {
+      "vi": "Phòng xét nghiệm của Cục không lớn như những nơi cô từng làm trước đây. Có một khu tiếp nhận mẫu, một hành lang nối với các phòng kỹ thuật, và một kho thiết bị dùng chung với những đội khác. Mỗi lần nhận mẫu từ hiện trường, người tiếp nhận phải kiểm tra biên bản và tình trạng hộp trước khi đưa sang khu xử lý. Mẫu lần này nhỏ đến mức người kỹ thuật viên chụp ảnh ba lần dưới ánh sáng khác nhau để có hình ảnh đủ rõ. Tần Nhược Lan xem lại những hình được lưu từ khi mẫu mới chuyển tới. Đám sợi ở mép vách nhìn như xơ vải bẩn, nhưng dưới hình phóng đại có sự phân bố không giống những sợi vải cô thường thấy.",
+      "zh-Hans": "调查局的实验室不像她之前工作过的地方那么大。这里有一处接收样本的区域，一条连接技术室的走廊，以及一个与其他队伍共用的器材库。每次从现场接收样本，接收人员必须核对记录并检查样本盒的状况，再将样本送到处理区。这回的样本非常小，技术员在不同光线下拍了三次，才获得足够清楚的图像。秦若兰重新看了一遍样本刚送来时保存的图片。附在岩壁边缘的那团丝状物像肮脏的纤维屑，但在放大的图像上，分布状况与她常见的织物纤维不同。",
+      "en": "The Bureau's laboratory was not as large as the places where she'd worked before. There was a sample receiving area, a corridor connecting the technical rooms, and an equipment store shared with other teams. Whenever a specimen arrived from a scene, the receiving officer had to check the paperwork and the condition of the container before taking it to the processing area. This sample was so small that the technician had photographed it three times under different lighting conditions to obtain sufficiently clear images. Nora Keane reviewed the pictures saved when the sample first arrived. The mass of strands on the wall's edge looked like dirty lint, but on magnified images its distribution differed from that of the textile fibers she usually saw."
+    },
+    {
+      "vi": "Cậu kỹ thuật viên họ Hoàng đưa cô xem bảng dữ liệu và nói mẫu thứ hai có những vùng cấu trúc tương tự mẫu đầu, nhưng cả hai lấy ở khu vực có bụi xi măng. Một phần mẫu bị khô trước khi được tiếp nhận. Cậu lo rằng khác biệt với dữ liệu tham chiếu có thể xuất phát từ cách bảo quản, tạp chất, hoặc giới hạn phân tích.",
+      "zh-Hans": "姓黄的年轻技术员给她看数据表，说第二份样本有些区域的结构跟第一份相似，不过两份都是在有水泥灰的地方取的。一部分样本在接收之前就干了。他担心参照数据的差异可能来自保存方式、杂质或者分析方法的局限。",
+      "en": "The young technician named King showed her the data table and said the second sample contained regions of structure similar to the first, but both had been collected from areas with cement dust. Part of the sample had dried before being received. He worried that differences from the reference data might stem from preservation methods, contaminants, or analytical limitations."
+    },
+    {
+      "vi": "— Có đề xuất kiểm tra thêm không? — cô hỏi.",
+      "zh-Hans": "——有进一步检查的建议吗？——她问。",
+      "en": "“Any recommendations for further testing?” she asked."
+    },
+    {
+      "vi": "— Có. Em đã ghi ở cuối. Chị xem mẫu đối chứng để cạnh nó đây, lấy từ khu kỹ thuật bên đối diện. Không thấy cùng cấu trúc ở bề mặt đã lấy. Nhưng như thế chưa đủ để kết luận chỗ đó không có.",
+      "zh-Hans": "——有，我写在最后了。您看旁边的对照样本，取自对面设备区。取样的表面没有发现同样的结构。但这还不足以得出那里不存在的结论。",
+      "en": "“Yes. I wrote them at the end. Look at the control sample beside it from the opposite service area. We didn't find the same structure on the surface we sampled, but that isn't enough to conclude there is none there.”"
+    },
+    {
+      "vi": "Nhược Lan đọc tới cuối. Cậu kỹ thuật viên trước kia từng bị trưởng nhóm nhắc vì ghi kết luận quá rộng trong bản báo cáo mẫu nước. Từ đó cậu rất cẩn thận, đôi khi đến mức mọi câu đều có chữ \"có thể\". Cô nói cân nhắc phần giới hạn tốt rồi, chỉ cần mô tả rõ những gì nhìn thấy bằng phương pháp hiện có. Nếu chưa thể định danh thì ghi chưa thể định danh.",
+      "zh-Hans": "若兰读到了最后。这个年轻技术员从前写水样报告时，曾因结论范围过宽被组长提醒过。从那以后，他非常谨慎，有时候谨慎得每句话都带着“可能”。她说限制条件考虑得不错，只须用现有方法如实描述观察到的东西。如果还不能鉴定，就写尚无法鉴定。",
+      "en": "Nora read through to the end. In the past the young technician had been reprimanded by his supervisor for writing overly broad conclusions in a report on a water sample. Since then he'd been very cautious, sometimes to the point that every sentence contained the word “possibly.” She said he had considered the limitations well and simply needed to describe clearly what could be seen with the available methods. If it couldn't yet be identified, write that it couldn't yet be identified."
+    },
+    {
+      "vi": "Cô xin một ảnh phóng đại có thước tỷ lệ, để báo cáo Hàn và nhờ đội hiện trường đối chiếu hình dáng. Việc cấu trúc có các khoảng chứa khí rất nhỏ gợi ý một số khả năng, nhưng không thể chỉ nhìn ảnh mà suy ra chúng là cơ quan phát âm. Cô chưa muốn dùng những từ như \"dây thanh\", vì đó là cách gọi dựa trên cấu trúc khác hoàn toàn. Cô đặt chú thích đơn giản: cụm mô đàn hồi và khoang nhìn thấy trên ảnh.",
+      "zh-Hans": "她请他给一张带比例尺的放大图片，准备向韩正汇报，并请现场组对照外形。结构里出现极小的含气空间提示了一些可能性，但不能单凭看照片就推断那是发声器官。她还不想用“声带”这样的词，因为这些称呼是建立在完全不同的结构之上的。她简单标注：图片中可见的弹性组织团和空腔。",
+      "en": "She asked for a magnified photograph with a scale bar to report to Burke and have the field team compare the shape. The presence of tiny gas-filled spaces in the structure suggested certain possibilities, but merely looking at a picture couldn't establish that they were organs of vocalization. She didn't yet want to use terms like “vocal cords,” which were based on an entirely different structure. She captioned the picture simply: clusters of elastic tissue and cavities visible in the image."
+    },
+    {
+      "vi": "Sau đó Hoàng nhắc cô sữa đậu nành đang nguội. Cô quay lại bậu cửa lấy cốc. Trong lúc uống, cô nhìn qua cửa kính xuống hành lang, thấy một nhân viên vận chuyển mẫu tới, cầm hộp có tên một đội khác. Người đó đi thẳng qua quầy, nhân viên tiếp nhận đứng lên gọi lại vì chưa đối chiếu giấy tờ. Phòng xét nghiệm ở cơ quan mới vẫn giống mọi nơi: người ta trễ giờ, quên ký tên, ăn sáng ngay trước cửa, phải sửa một chữ trong biểu mẫu ba lần. Sự khác biệt là không phải mẫu nào cũng có một loại rõ ràng để điền vào ô danh mục.",
+      "zh-Hans": "黄随后提醒她豆浆要凉了。她回到窗台拿那只杯子。喝着豆浆时，她隔着玻璃往走廊看，见一个运送样本的人员走来，拿着标有另一支队伍名称的盒子。那人直接走过柜台，接收人员站起来叫他回来，因为还没核对文件。现在这个单位的实验室也跟别处一样：人们会迟到、忘记签字、直接在门口吃早饭，表格里一个字要改三遍。区别是并不是每份样本都有明确的类型能够填进分类一栏。",
+      "en": "King then reminded her that her soy milk was getting cold. She went back to the windowsill for the cup. As she drank, she looked through the glass down the corridor and saw a specimen courier arrive holding a box labeled with another team's name. He walked straight past the desk, and the receiving officer stood up and called him back because the paperwork hadn't been checked. The laboratory at her new agency was still like any other: people arrived late, forgot to sign things, ate breakfast by the entrance, and had to correct a single word on a form three times. The difference was that not every sample had a definite type to fill in the classification box."
+    },
+    {
+      "vi": "Dữ liệu vẫn còn nhiều khả năng sai do mẫu lẫn tạp chất.",
+      "zh-Hans": "由于样本混有杂质，数据仍存在多种出错的可能。",
+      "en": "The data still allowed many possibilities of error due to sample contamination."
+    },
+    {
+      "vi": "Cô lập bảng các đoạn thu: tên người nói, ngày ghi ban đầu nếu biết, vị trí nghe lại, khoảng cách thời gian. Có những âm lặp rất nhanh, có những âm có vẻ đã tồn tại mười một năm. Những âm phức tạp thường bị giản lược; âm cuối có thể méo, tiếng nền bỏ mất hoặc thay đổi.",
+      "zh-Hans": "她建立了一张录音表：说话的人、能够确定的最初录制日期、再次听到的位置，以及相隔的时间。有些声音很快就被重复出来，有些似乎已经保存了十一年。复杂的声音往往被简化；末尾可能变形，背景声则被省去或改变。",
+      "en": "She made a table of the recordings: who's speaking, the original recording date if known, the location where it was heard again, and the elapsed time. Some sounds were repeated very quickly, others appeared to have persisted for eleven years. Complex sounds were often simplified; the final sounds might be distorted and background noises omitted or altered."
+    },
+    {
+      "vi": "Cô làm việc với bộ phận phân tích âm qua máy tính. Người phụ trách gửi nhận xét rằng một số cặp đoạn có sự tương tự về nhịp và đặc trưng phổ, nhưng chất lượng thu, vị trí đầu vào và điều kiện tiếng nền không đồng nhất. Không thể kết luận hai đoạn là bản sao của cùng tệp âm chỉ dựa trên những gì đang có. Anh ta cung cấp thêm biểu diễn tín hiệu của hai đoạn về bữa cơm, với mốc thời gian của từng tiếng.",
+      "zh-Hans": "她通过电脑与音频分析部门沟通。负责人发来意见，说有些成对片段的节奏和频谱特征相似，但录制质量、输入位置、背景噪声条件都不一致。单凭现有材料，还不能结论两段是同一音频文件的复制。他又提供了那两段吃饭录音的信号图示，标注每种声音的时间点。",
+      "en": "She worked with the audio analysis department via her computer. The officer in charge sent an assessment saying some pairs of clips showed similarities in rhythm and spectral characteristics, but recording quality, input positions, and background noise conditions were inconsistent. The available material couldn't support a conclusion that the two clips were copies of the same audio file. He supplied further representations of the signal for both dinnertime recordings, with timestamps for each sound."
+    },
+    {
+      "vi": "Nhược Lan làm mới bản đồ manh mối. Vì những người ở khu nhà đã nghe đoạn của nhau trên nhóm cư dân, cô tách các lời khai có trước lúc clip được đăng khỏi những lời kể muộn. Giọng bà Bành do chính nhóm nghe trực tiếp và lưu được thời điểm nên là một dữ liệu mạnh hơn. Âm cốc của Văn Thâm cũng vậy. Phần bữa cơm cũ có video gia đình đối chiếu nhưng chưa xác định được đường tiếp nhận ban đầu. Một ít vật chứng ở 704 chưa biết nguồn, dù chúng xuất hiện trong khu vực có mô sinh học. Cô không gán chúng cho một cơ thể chỉ vì cùng vị trí.",
+      "zh-Hans": "若兰更新了线索图。由于楼里的住户在居民群里听过彼此的录音，她把在录音上传之间已经存在的证词与后来讲述的内容分开。调查组直接听到并记下时间的彭女士的声音，是更有力的数据。文深的杯子声也是如此。从前那顿晚饭有家庭视频可对照，但最初的接收途径尚未确定。704室里有些物证还不知道来源，即便它们出现在存在生物组织的区域，她也没有仅凭位置相同就断定它们属于一个身体。",
+      "en": "Nora updated her map of the leads. As the building's residents had listened to one another's clips in their group chat, she separated the statements that existed before the clips were posted from later accounts. Mrs. Dunn's voice, which the team had heard directly and timestamped, constituted stronger evidence; likewise Simon's cup sound. The old dinner had family videos for comparison but no established original pathway of reception. The origins of some pieces of physical evidence in 704 remained unknown, although they appeared in an area containing biological tissue. She did not assign them to a single body merely because they occupied the same place."
+    },
+    {
+      "vi": "Cô mang bản in tới bàn họp của đội, dùng một kẹp đỏ giữ các kết quả sơ bộ còn cần kiểm chứng. Hàn chưa đến, nhắn đang làm việc với đại diện kỹ thuật của khu nhà. Văn Thâm hẹn sẽ qua phòng xét nghiệm lấy dữ liệu, vừa tới hành lang đã gọi hỏi cô có uống gì không. Cô trả lời rằng đã uống, nhờ anh mang cuốn sổ hiện trường tới. Anh tới với một túi bánh bao, đưa cô một cái và giữ một chiếc cho mình.",
+      "zh-Hans": "她把打印材料带到队里的会议桌，用红色夹子夹起需要继续核实的初步结果。韩正还没到，他发来消息说正在跟小区的技术代表沟通。文深约好要到实验室取数据，刚到走廊就打电话问她要喝什么。她说已经喝过了，请他把现场记录本带来。他到时拿着一袋包子，给她一个，自己留了一个。",
+      "en": "She brought the printouts to the team's meeting table and fastened the preliminary results still requiring verification with a red clip. Burke hadn't arrived; he texted that he was working with the housing complex's technical representative. Simon had arranged to come to the laboratory to collect the data, and called as soon as he reached the corridor to ask whether she wanted anything to drink. She replied that she'd already had something and asked him to bring the field notebook. He arrived with a bag of steamed buns, gave her one and kept one himself."
+    },
+    {
+      "vi": "Anh nhìn chỗ kẹp đỏ, hỏi cô có bao giờ phải trả lại một mẫu vì không biết nó là gì không. Cô nói chưa định danh không đồng nghĩa phải trả lại, quan trọng là ai chịu trách nhiệm bảo quản và làm rõ. Nếu kết luận vội, hồ sơ sau đó có thể đi theo một hướng sai rất lâu.",
+      "zh-Hans": "他看见那个红夹子，问她以前有没有因为不知道样本是什么，就不得不退回样本。她说尚未鉴定并不等于必须退回，重要的是由谁负责保管和查明。要是急于下结论，档案后面的工作可能会朝错误的方向走很久。",
+      "en": "He looked at the red clip and asked whether she'd ever had to return a specimen because she didn't know what it was. She said failure to identify it didn't mean it must be sent back, and the important thing was who was responsible for preserving it and clarifying its nature. A hasty conclusion could send the case down a wrong path for a very long time."
+    },
+    {
+      "vi": "Khi Văn Thâm tới, cô đưa tai nghe cho anh.",
+      "zh-Hans": "文深到的时候，她把耳机递给他。",
+      "en": "When Simon arrived, she handed him the headphones."
+    },
+    {
+      "vi": "— Nghe phần này. Anh thấy gì?",
+      "zh-Hans": "——听这一段。你听到了什么？",
+      "en": "“Listen to this part. What do you notice?”"
+    },
+    {
+      "vi": "— Đứa trẻ gọi cha.",
+      "zh-Hans": "——小女孩在叫爸爸。",
+      "en": "“A child calling for her father.”"
+    },
+    {
+      "vi": "— Còn phía sau?",
+      "zh-Hans": "——后面呢？",
+      "en": "“And after that?”"
+    },
+    {
+      "vi": "Anh nghe lại. Tiếng chân đứa trẻ trong video ban đầu đi kèm tiếng tivi. Bản thu mới không có tiếng tivi. Nhưng cuối câu gọi lại có một tiếng đóng cửa khá rõ, vốn xảy ra trước đó vài giây trong video.",
+      "zh-Hans": "他又听了一遍。原来视频里孩子的脚步声伴着电视声。新录音里没有电视声。但在喊爸爸的那句话末尾，有一个相当清楚的关门声，而在视频里，这个声音是早几秒钟发生的。",
+      "en": "He listened again. The child's steps in the original video had been accompanied by television noise. The new recording had no television noise. But the last part of the call was followed by a fairly clear door-closing sound that had occurred several seconds earlier in the video."
+    },
+    {
+      "vi": "— Nó ghép các đoạn?",
+      "zh-Hans": "——它是在拼接这些片段？",
+      "en": "“It's joining the clips together?”"
+    },
+    {
+      "vi": "— Có thể. Chưa thấy nó tạo câu mới. Nếu làm được, chúng ta phải nghĩ lại về mức độ nhận thức của nó.",
+      "zh-Hans": "——有可能。还没发现它造出新的句子。如果能做到那一点，我们必须重新考虑它的认知程度。",
+      "en": "“Possibly. We haven't seen it make a new sentence. If it can do that, we'll have to reconsider its level of cognition.”"
+    },
+    {
+      "vi": "Văn Thâm nghe đoạn của Đỗ Bình thêm một lần nữa, ghi tên từng âm thanh theo những gì có thể nhận ra. Anh hỏi có thể có người thu âm trong căn hộ nhiều năm rồi lưu tất cả vào một máy không. Nhược Lan trả lời đây cũng là khả năng cần kiểm tra, nhưng nó đòi hỏi một nguồn ghi được cả âm hiện tại và âm từ trước, cộng với phương tiện phát chúng theo nhiều vị trí. Họ chưa tìm được thiết bị như vậy. Sự xuất hiện của các mô sống lạ khiến một giả thuyết khác có thể được đặt lên bàn, nhưng trước khi quan sát mô thực sự phát âm, cô vẫn không nói hai việc chắc chắn cùng nguyên nhân.",
+      "zh-Hans": "文深又听了一次杜平的片段，按照能辨认出来的东西逐个写下声音名称。他问会不会有人在公寓里录了很多年的音，再把所有声音存在一台机器里。若兰说这也是要检查的可能性，但需要一个能记录现在及过去声音的来源，还得有在多个位置播放这些声音的手段。他们还没有找到这样的设备。发现不明生物组织，让他们可以把其他假设列入讨论，可在没有观察到组织实际发声以前，她仍不会说两件事肯定出自同一个原因。",
+      "en": "Simon listened to Wade's recording once more, labeling each sound according to what he could recognize. He asked whether someone might have recorded sounds within the apartment for many years and saved them all on one device. Nora replied that this was another possibility to investigate, but it'd require a source able to record present and past sounds as well as a means to play them back at multiple locations. They had not found such equipment. The discovery of unidentified living tissue made it possible to put another hypothesis on the table, but until she observed that tissue actually producing sounds, she wouldn't claim that the two things necessarily had the same cause."
+    },
+    {
+      "vi": "— Nếu đó là thứ sống trong tường, nó có hiểu đứa nhỏ đang gọi cha không?",
+      "zh-Hans": "——要真是墙里活着的东西，它明白那个孩子是在叫爸爸吗？",
+      "en": "“If it's a living thing inside the wall, does it understand that the child is calling for her father?”"
+    },
+    {
+      "vi": "Cô nhìn anh.",
+      "zh-Hans": "她看着他。",
+      "en": "She looked at him."
+    },
+    {
+      "vi": "— Chúng ta còn chưa biết nó có cần hiểu để gọi được không.",
+      "zh-Hans": "——我们甚至还不知道，发出那种呼叫是不是必须得理解它。",
+      "en": "“We don't even know whether it needs to understand the words to make the call.”"
+    },
+    {
+      "vi": "Văn Thâm quay lại đọc phần nhật ký đêm. Khi Bành Lâm gõ trần, câu xin lỗi xuất hiện. Hôm qua, không có ai gõ mà nó vẫn phát câu đó. Lời gọi có vẻ gắn với một phản ứng từ trước, nhưng sau này có thể tách ra. Anh không chắc có thể dùng chữ \"nó\" để chỉ người điều khiển loa, sinh vật hoặc một cái gì khác. Trong báo cáo anh ghi là nguồn phát chưa xác định.",
+      "zh-Hans": "文深翻回前夜的记录。彭林敲天花板时，道歉的话出现了。昨天，没有人敲击，却仍然出现了那句话。说话似乎与先前的一个反应有关，可之后又能被分离出来。他不确定能不能用“它”来指操纵扬声器的人、生物，或者别的什么东西。报告里，他写下声源尚未确定。",
+      "en": "Simon went back to read the night log. When Iris Dunn struck the ceiling, the apology appeared. Yesterday the words had appeared again without anyone knocking. The utterance seemed associated with an earlier reaction but could subsequently be detached from it. He wasn't sure whether the word “it” could be used for someone controlling a speaker, an organism, or something else. In his report he wrote that the sound source remained unidentified."
+    },
+    {
+      "vi": "Nhược Lan hỏi đã liên hệ thêm được người chị trong video chưa. Văn Thâm bảo Đỗ Bình hứa sẽ hỏi chị, chị đang bận việc gia đình. Cô đề nghị chờ lời xác nhận độc lập về việc căn hộ có từng phát sinh âm thanh lạ trước lúc bỏ trống không, không nên kể trước giả thuyết khiến chị nhớ mọi việc theo một hướng.",
+      "zh-Hans": "若兰问他是否进一步联系上了视频里的姐姐。文深说杜平答应问姐姐，她正在忙家里的事。若兰建议等一个独立确认，了解公寓空置以前是否出现过异常声音。不要事先讲出假设，以免引导她往一个方向回忆。",
+      "en": "Nora asked whether he'd managed to contact the sister from the video. Simon said Adam Wade had promised to ask her; she was busy with family matters. Nora suggested waiting for independent confirmation of whether the apartment had produced unusual sounds before being left vacant. They shouldn't disclose their hypotheses in advance and steer her memory in one particular direction."
+    },
+    {
+      "vi": "Hàn gửi bản đồ âm thanh mới: không có báo cáo đáng tin ở các nhà ngoài khối ba, nhưng một kho cũ dưới tầng hầm cũng có những âm bất thường. Ông đề nghị tạm thời yêu cầu ban quản lý chuyển các hộ có phản ánh nhiều sang nơi khác, lấy lý do nguy cơ sự cố kết cấu và đường ống đang được đánh giá. Việc di chuyển tự nguyện trước, căn cứ pháp lý và chỗ ở tạm phải được chuẩn bị.",
+      "zh-Hans": "韩正发来一份最新声响分布图：三号楼之外没有可靠报告，但地下室里一间老仓库也出现了异常声音。他建议暂时要求物业将反映较多的住户安排到其他地方，说明建筑结构和管道故障的风险正在评估。先安排自愿转移，法律依据和临时住所必须准备妥当。",
+      "en": "Burke sent a new noise map: there were no reliable reports from homes outside Block Three, but an old basement storeroom also had unusual sounds. He suggested temporarily asking management to relocate households with frequent reports, explaining that the risks of structural and pipe failures were being assessed. Voluntary relocations would come first, while the legal basis and temporary accommodation had to be prepared."
+    },
+    {
+      "vi": "Văn Thâm hỏi sao không cho tất cả rời đi ngay. Hàn trả lời bằng danh sách cư dân: hơn bốn mươi hộ, có người nằm liệt, gia đình không đủ tiền khách sạn, người già không có họ hàng gần. Nếu nói dọn đi phải có xe, có nhà và có người tiếp nhận.",
+      "zh-Hans": "文深问为什么不让所有人立刻离开。韩正用住户名单来回答：四十多户，有卧床不起的人，有付不起旅馆费用的家庭，也有没有亲戚住在附近的老人。如果叫他们搬走，就得有车、有住处、有人接收安置。",
+      "en": "Simon asked why they couldn't have everyone leave immediately. Burke replied with the resident list: more than forty households, including people confined to bed, families unable to afford a hotel, and elderly people with no relatives nearby. If they told people to move out, they needed to have vehicles, housing, and someone to receive them."
+    },
+    {
+      "vi": "Hàn trở về trụ sở lúc gần trưa. Ông đem một bảng hiện trạng đã có thêm ghi chú của thợ. Nơi kho cũ dưới tầng hầm từng được dùng để chứa vật tư, một cửa phụ hiện không sử dụng. Nhân viên báo buổi sáng đi ngang nghe tiếng cọ kim loại nhưng không nhìn thấy nguyên nhân. Hàn đã yêu cầu quản lý không cho người tự đi vào những khoảng kỹ thuật chưa xác nhận an toàn, tiếp tục ghi nhận vị trí phát sinh.",
+      "zh-Hans": "韩正快到中午时回到了局里。他带来一份现状表，上面加了工人的注释。地下室的旧仓库曾用于放置物资，一个侧门如今不再使用。员工报告早上经过时听见金属摩擦声，却没看见原因。韩正已经让物业禁止人们自行进入尚未确认安全的设备空间，并继续记录声音出现的位置。",
+      "en": "Burke returned to headquarters shortly before noon. He brought a condition report with the workers' notes added. The old basement storeroom had once been used for supplies, and a side door was currently unused. An employee reported hearing metal scraping while passing that morning but had seen no cause. Burke had already asked management to prohibit people from entering unverified service spaces on their own and to continue recording the locations of sounds."
+    },
+    {
+      "vi": "Ông ngồi xuống, đọc hồ sơ mẫu của Nhược Lan, hỏi rõ đã có quan sát nguồn phát từ mô hay chưa. Cô đáp chưa. Ông đề nghị đánh giá nguy cơ cho những hộ nghe tiếng nhiều, có người già và trẻ nhỏ; không đợi tới khi định danh được sinh vật mới thực hiện biện pháp tạm thời mà họ có thể triển khai. Những vùng có dấu hiệu kết cấu yếu cần thuê đơn vị chuyên môn kiểm tra. Việc sơ tán cả khối phải đề nghị cơ quan địa phương chuẩn bị vì không thể nói người dân cứ bỏ nhà đi mà không có chỗ đến.",
+      "zh-Hans": "他坐下阅读若兰的样本档案，问清有没有实际观察到组织发声。她回答没有。他提出对经常听见声响、有老人或幼童的家庭进行风险评估，不要等到鉴定出那种生物再采取眼下能够实施的临时措施。有结构薄弱迹象的区域需要请专业单位检查。整栋楼的疏散必须请当地机构筹备，因为不能让居民直接弃家而去，却没有地方可去。",
+      "en": "He sat down to read Nora's sample file and asked whether they had directly observed sound coming from the tissue. She said they hadn't. He recommended risk assessments for households repeatedly exposed to the sounds and for those with elderly people or young children: they need not wait to identify an organism before implementing interim measures within their means. Areas showing signs of structural weakness required inspection by a professional body. Evacuation of the whole block required preparations by the local authorities, because residents couldn't simply be told to abandon their homes with nowhere to go."
+    },
+    {
+      "vi": "Văn Thâm nghe ông kể về một căn có cụ già sống với con trai. Họ chỉ có một xe đạp điện, nếu đi thì phải mang xe lăn của cụ. Một phụ nữ mang thai ở tầng tám không muốn chuyển xa phòng khám. Hàn bảo Văn Thâm lập danh sách nhu cầu, phối hợp quản lý và đại diện khu dân cư để hỏi từng hộ chứ không viết chung \"đã thông báo\".",
+      "zh-Hans": "文深听他讲起一户人家，一个老人和儿子一起住。他们只有一辆电动自行车，如果离开还得带上老人的轮椅。八楼有个孕妇不愿搬得离诊所太远。韩正让文深列出需求清单，请物业和社区代表配合，逐户询问，不要笼统写成“已经通知”。",
+      "en": "Simon listened as he described a household where an elderly man lived with his son. They had only one electric bicycle and would need to take the old man's wheelchair with them if they left. A pregnant woman on the eighth floor did not want to move too far from her medical clinic. Burke told Simon to list people's needs and work with management and community representatives to inquire household by household, instead of writing a blanket “notified.”"
+    },
+    {
+      "vi": "Hai người mang hồ sơ xuống An Hòa đầu giờ chiều. Ông Mã dành một góc phòng quản lý cho họ, in danh sách các chỗ thuê ngắn hạn hoặc lựa chọn ở với người thân. Ông muốn thông báo bằng tin nhắn nhóm. Văn Thâm nhắc có những người lớn tuổi không đọc được, nên phải gọi hoặc gặp trực tiếp. Anh cũng đề nghị dùng từ \"kiểm tra bất thường đường kỹ thuật\" thay vì \"thay ống nước\" vì chưa biết sẽ sửa phần nào.",
+      "zh-Hans": "下午刚开始，两人带着档案到了安和。马先生给他们腾出物业办公室的一角，又打印出可以短租的地方或投靠亲友的选择清单。他想发群消息通知住户。文深提醒还有识字困难的老人，所以需要打电话或者当面去说。他还提出用“检查设备通道异常”而不是“更换水管”，因为还不知道会维修哪一部分。",
+      "en": "The two of them brought the files to Anhe early that afternoon. Mr. Mason reserved a corner of the management office for them and printed out a list of short-term rentals and options for staying with relatives. He wanted to notify residents through the group chat. Simon reminded him that some older people had difficulty reading, so they needed phone calls or face-to-face contact. He also suggested wording it as an “inspection of abnormalities in service passages” rather than “replacing water pipes,” since they did not yet know which section would be repaired."
+    },
+    {
+      "vi": "Một chủ hộ ở cạnh 704 nghe hết lời giải thích, hỏi có phải cần dỡ bếp không. Hàn nói chưa có kết luận như vậy. Người ấy đồng ý ở nhà người anh trai hai đêm, yêu cầu ban quản lý giữ liên lạc vì còn một con mèo sẽ gửi ở nơi khác. Một hộ khác xin đợi tối khi cả hai vợ chồng về mới quyết định. Họ ghi rõ trường hợp đã chuyển, đang chuẩn bị và chưa đồng ý. Bà Bành đã ở nhà con, được liên hệ xác nhận bà có đủ thuốc dùng trong vài ngày.",
+      "zh-Hans": "704隔壁的一户听完解释，问是不是需要拆掉厨房。韩正说还没有这样的结论。那人同意到哥哥家住两晚，要求物业保持联络，因为还有一只猫要送到别处照料。另一户想等晚上夫妻两人都回来再决定。他们把已经转移、正在准备以及还没同意的状况分别记录清楚。彭女士已经住到孩子家里，经联系确认她有够用几天的药。",
+      "en": "A homeowner next to 704 listened to their explanation and asked if they needed to dismantle the kitchen. Burke said there was no such conclusion yet. The person agreed to stay at an older brother's house for two nights and asked management to stay in touch, since there was also a cat to be placed somewhere else. Another household wanted to wait until both spouses came home in the evening before deciding. They recorded clearly who had moved, who was preparing, and who had not agreed. Mrs. Dunn was already at her child's home, and contact with her confirmed she had enough medicine for several days."
+    },
+    {
+      "vi": "Họ bắt đầu từ ba hộ cạnh 704.",
+      "zh-Hans": "他们先从704旁边的三户人家开始。",
+      "en": "They began with the three households beside 704."
+    },
+    {
+      "vi": "Giữa buổi chiều, điện thoại Văn Thâm hiện tên Lưu Phúc. Ông đã về nhà con gái, muốn hỏi có thể lấy mấy món đồ cá nhân ở phòng trực không.",
+      "zh-Hans": "下午中段，文深的手机上出现了刘福的名字。他已经回到女儿家，想问能不能拿回值班室里的几件私人物品。",
+      "en": "Midafternoon, Paul Bell's name appeared on Simon's phone. Bell had gone to his daughter's home and wanted to ask whether he could collect a few personal items from the duty room."
+    },
+    {
+      "vi": "Khi nhận cuộc gọi của Lưu Phúc, Văn Thâm đang đứng cạnh máy bán nước trong sảnh. Anh hỏi ông còn mệt không. Ông nói đã ngủ được một giấc, bác sĩ dặn nghỉ và để ý những triệu chứng về sau. Đồ cá nhân chủ yếu là khăn, áo và một chiếc bình nước. Anh ghi danh sách, hẹn sẽ thu xếp chuyển đồ tới cho ông, rồi hỏi ông có muốn cung cấp một đoạn thoại gốc để đối chiếu không. Ông im lặng lâu đến nỗi Văn Thâm tưởng cuộc gọi bị ngắt.",
+      "zh-Hans": "接到刘福电话时，文深正站在大厅的自动售货机旁。他问刘福还觉得累不累。刘福说已经睡了一觉，医生叮嘱他休息，留意之后出现的症状。他的私人物品主要是毛巾、衣服和一只水杯。文深列了清单，答应安排将东西送给他，然后问他愿不愿意提供一段原始语音用于对照。刘福沉默了很久，文深几乎以为通话已经断了。",
+      "en": "Simon was standing beside the vending machine in the lobby when he took the call from Paul Bell. He asked whether Bell was still tired. Bell said he'd had a sleep, and the doctor had told him to rest and watch for further symptoms. His personal items were primarily a towel, clothes, and a water bottle. Simon noted the list and promised to arrange to have them brought to him, then asked whether he would be willing to provide part of the original voice message for comparison. Bell was silent for so long that Simon thought the call might have disconnected."
+    },
+    {
+      "vi": "— Sao các cậu cần cái tiếng ấy?",
+      "zh-Hans": "——你们为什么需要那个声音？",
+      "en": "“Why do you people need that voice?”"
+    },
+    {
+      "vi": "Anh giải thích tiếng nói ở 704 có thể bắt nguồn từ một âm thanh từng xuất hiện trong công trình. Nếu ông đã từng mở đoạn thoại tại phòng trực, họ cần biết âm gốc cụ thể thế nào. Ông có quyền từ chối, không cần đưa toàn bộ tin nhắn của vợ, và không được dùng ngoài mục đích đã nêu. Lưu bảo ông sẽ hỏi con gái trước vì file nằm trong ứng dụng cũ, ông không chắc cách gửi.",
+      "zh-Hans": "文深说明704里的声音可能源于在这栋建筑里曾经出现过的声响。如果刘福以前在值班室播放过那段语音，他们需要知道原声具体是什么样。他有权拒绝，不用交出妻子的全部留言，资料也不得用于所说明的用途之外。刘福说先问女儿，因为文件在一个旧软件里，他不太清楚怎么发送。",
+      "en": "He explained that the voice in 704 might have originated from a sound previously made somewhere in the building. If Bell had played the message in the duty room before, they needed to know precisely what the original audio sounded like. Bell had the right to refuse and didn't need to hand over all of his wife's messages; the material would not be used outside the stated purpose. Bell said he'd ask his daughter first, because the file was in an old app and he wasn't sure how to send it."
+    },
+    {
+      "vi": "Khoảng hai mươi phút sau, cô Lưu gọi lại và gửi file theo lựa chọn của cha. Ông Lưu nhờ anh đừng mở cho người khác nghe chơi. Văn Thâm xác nhận đã nhận được. Anh chuyển cho Nhược Lan theo phạm vi được cho phép, dùng mã hồ sơ thay vì tên của người đã mất trong danh sách phân tích. Cô nghe trước qua tai nghe, không mở trên loa trong phòng có người không liên quan.",
+      "zh-Hans": "约二十分钟后，刘女士回了电话，按父亲的选择发来了文件。刘福嘱咐不要拿给别人随便听。文深确认已经收到，将文件交给若兰，注明获准的使用范围，用档案编号而不是亡者姓名列入分析清单。若兰先通过耳机听了一遍，没有在有无关人员的房间里用扬声器播放。",
+      "en": "About twenty minutes later, Ms. Bell called back and sent the file her father had chosen. Bell asked Simon not to play it for other people out of curiosity. Simon acknowledged receipt and forwarded it to Nora within the authorized scope, using the case reference rather than the deceased woman's name in the analysis list. Nora first listened through headphones, not playing it aloud in a room with uninvolved personnel."
+    },
+    {
+      "vi": "Giọng người phụ nữ rất gần microphone. Sau câu gọi Phúc có tiếng động nhỏ rồi bà dặn ông để nước nguội hẵng uống. Một tiếng thìa va cốc vang lên ở nền. Nó làm cô nhớ lời ông Lưu kể rằng chiếc cốc sứ xanh đã vỡ. Những âm khác trong hồ sơ thường được chú thích bằng vật dụng hoặc thời điểm. Lần này phía sau âm thanh là một người đã mất, và một người khác vẫn mở tin nhắn vì không muốn giọng bà biến mất.",
+      "zh-Hans": "女人的声音离麦克风很近。在叫完福之后，有一点轻微的响动，接着她叮嘱他等水凉了再喝。背景里传来勺子碰杯子的声音。这让若兰想起刘福说过那只绿色瓷杯已经摔碎了。档案里其他声音的注释通常是物品或时间点。这一次声音背后是一个已故的人，还有一个因为不想让她声音消失而一直打开语音留言的人。",
+      "en": "The woman's voice was very close to the microphone. After she called Paul there was a slight noise, then she reminded him to wait for the water to cool before drinking it. The sound of a spoon striking a cup rang out in the background. It reminded Nora of Bell's account of the broken green ceramic cup. Other noises in the file were usually annotated with objects or times. Behind this sound there was a person who had died, and another who kept playing the message because he didn't want her voice to disappear."
+    },
+    {
+      "vi": "Câu nói trong file đúng như ông đã kể. Phía sau là tiếng thìa chạm cốc.",
+      "zh-Hans": "文件里的话跟刘福先前所讲的一样。后面是勺子碰杯子的声音。",
+      "en": "The words in the file matched what Bell had said. After them came the spoon touching the cup."
+    },
+    {
+      "vi": "Nhược Lan đối chiếu với bản thu được trong những đêm ở khu nhà. Có một đoạn rất ngắn giống âm thanh chiếc thìa. Câu gọi Lưu Phúc chưa được ghi trực tiếp nên cô chỉ đánh dấu là lời khai phù hợp, không phải bằng chứng độc lập.",
+      "zh-Hans": "若兰把文件与那几夜里在小区录到的声音进行对照。有一段极短的声音和勺子声很像。呼叫刘福的话还没有被直接录下，所以她只将其标为相符的证人陈述，而不是独立证据。",
+      "en": "Nora compared it with the recordings made on those nights at the housing complex. One very short fragment resembled the spoon noise. The call to Paul Bell hadn't been recorded directly, so she marked it only as consistent testimony, not independent evidence."
+    },
+    {
+      "vi": "Tối đó, họ gửi báo cáo lên Cục. Phó cục trưởng ký yêu cầu phối hợp khẩn, bổ sung nhân lực và phương tiện, nhưng giữ đội ba làm nòng cốt.",
+      "zh-Hans": "当天晚上，他们将报告呈交调查局。副局长签发紧急协作要求，增派人手及设备，但队伍仍以三人组为核心。",
+      "en": "That evening they sent the report to the Bureau. The deputy director signed a request for urgent coordination and additional personnel and equipment while retaining the team of three as the core."
+    },
+    {
+      "vi": "Cao Kỳ đã làm ở khu An Hòa gần bảy năm. Anh biết căn nào hay bị tắc nước vì dầu mỡ đổ xuống chậu rửa, nhớ mấy vị trí bóng đèn thường cháy sau khi mưa nhiều. Khi cần dùng đồ, anh thường xuống kho phía tây lấy từ một tủ đựng cờ lê và dụng cụ thông thường. Lối đi sau kho có những đoạn cũ đã ghi trong danh sách kiểm tra, không phải nơi nhân viên tự vào không có việc. Hôm nay Hàn đã nhắc anh tránh những ngách chưa được khảo sát. Ông Mã cũng dặn tạm dừng việc trên trục phía tây, chỉ hỗ trợ di chuyển cư dân, liên hệ thợ và công việc bình thường ở các khu vực an toàn.",
+      "zh-Hans": "高奇已经在安和小区工作了快七年。他知道哪套房子常因油倒进水槽而堵塞水管，记得几处下雨多了就经常烧灯泡的位置。要用东西时，他常下去西侧仓库，从一个装扳手及常用工具的柜子取用。仓库后面的走道有几段旧路，已经列入检查名单，并不是员工没事就自行进入的地方。韩正今天已经提醒他避开没有勘查过的狭窄通道。马先生也嘱咐西侧轴线上的工作暂时停下，只帮助居民搬迁、联络维修工，以及在安全区域做日常工作。",
+      "en": "Eric Holt had worked at Anhe for nearly seven years. He knew which apartments frequently had blocked pipes from grease poured down the sink, and remembered several places where light bulbs often burned out after heavy rain. When he needed something he'd usually go down to the west storeroom and take it from a cabinet of spanners and ordinary tools. The passage behind the storeroom had some old sections already on the inspection list; it wasn't somewhere employees went on their own without a task. Burke had reminded him today to stay away from unexamined recesses. Mr. Mason had also instructed him to suspend work on the western service axis, helping only with moving residents, contacting repair workers, and routine work in safe areas."
+    },
+    {
+      "vi": "Chiều muộn, Cao mang giúp một người ở tầng tám chiếc túi lớn xuống xe. Sau đó anh về phòng kỹ thuật, đóng hộp đồ, ký bàn giao những việc còn dở. Quản lý gọi anh sang thay một cái bóng ở sảnh khu phía đông, anh làm xong trước giờ tan ca. Ông Mã bảo để hôm sau mới kiểm tra tiếp lịch bảo trì. Hai người chia nhau chỗ bánh bao còn lại từ bữa phụ; anh mua thêm hai cái cho vợ ở tiệm ngoài cổng, nhờ người bán buộc chặt túi nilon.",
+      "zh-Hans": "临近傍晚，高奇帮八楼的一个人把大包提到车上。然后回技术室，收拾好工具箱，在还未完成的工作交接单上签了字。物业叫他去东侧区域的大厅换一个灯泡，他在下班前做完了。马先生说第二天再检查维修日程。两人分吃了点加餐剩下的包子，高奇又到大门外的小店给妻子买了两个，请店家把塑料袋扎紧些。",
+      "en": "Late that afternoon, Holt helped someone on the eighth floor carry a large bag down to a vehicle. Then he went back to the technical room, closed up his toolbox, and signed over his unfinished work. Management called him to replace a light bulb in the eastern hall, which he did before his shift ended. Mr. Mason said they'd check the maintenance schedule again tomorrow. The two shared the remaining buns from a snack, and Holt bought two more for his wife at the shop outside the gate, asking the vendor to tie up the plastic bag tightly."
+    },
+    {
+      "vi": "Anh muốn về sớm hơn mọi ngày. Vợ anh khoe con mới học được cách gọi cha, nhưng cứ lúc anh mở điện thoại gọi về thì nó im. Chị quay video cho anh xem, vừa quay được mấy giây đã bị đứa nhỏ giằng máy. Cao Kỳ cười suốt lúc nghe. Anh mặc áo khoác, nói với đồng nghiệp trực ca sau là anh về, nếu có việc không gấp thì ghi giấy cho anh làm mai.",
+      "zh-Hans": "他想比平常早点回家。妻子告诉他孩子刚学会叫爸爸了，可每次他拿手机打回去，孩子就不出声。她拍了段视频给他看，才拍几秒钟，孩子就伸手抢手机。高奇听着一直笑。他穿上外套，告诉接班的同事自己要回去了，有什么不急的活儿就写在纸上，他明天来做。",
+      "en": "He wanted to go home earlier than usual. His wife boasted that their child had just learned to call for Daddy, but whenever Holt called home on his phone, the child would fall silent. She filmed a video for him, only managing a few seconds before the little one grabbed the phone. Holt laughed throughout the playback. He put on his jacket and told his colleague on the next shift that he was leaving; any work that wasn't urgent could be written down for him to do tomorrow."
+    },
+    {
+      "vi": "Ở khu An Hòa, một nhân viên bảo trì tên Cao Kỳ chuẩn bị kết thúc ca. Anh gọi vợ, bảo sẽ mang bánh bao về. Khi đi qua cửa kho phía tây, anh nghe giọng người quản lý.",
+      "zh-Hans": "安和小区里，一个名叫高奇的维修工正在准备结束当班。他给妻子打电话，说要带包子回家。经过西侧仓库的门时，他听见了管理人员的声音。",
+      "en": "At the Anhe housing complex, a maintenance worker named Eric Holt was preparing to end his shift. He called his wife and told her he'd be bringing steamed buns home. As he passed the west storeroom door, he heard the manager's voice."
+    },
+    {
+      "vi": "— Cao Kỳ, qua đây một lát.",
+      "zh-Hans": "——高奇，过来一下。",
+      "en": "“Eric Holt, come over here for a moment.”"
+    },
+    {
+      "vi": "Anh tưởng có việc phát sinh. Anh quay đầu về phía kho, nhắn vợ đừng đợi mình ăn, rồi đi khuất khỏi vùng sáng của bóng đèn.",
+      "zh-Hans": "他以为是临时有了工作。他回头望向仓库，发消息叫妻子不用等他吃饭，然后走出了灯泡照亮的范围，消失在光亮之外。",
+      "en": "He thought something had come up. He turned back toward the storeroom, messaged his wife not to wait for him to eat, and then walked out of the area illuminated by the light bulb and disappeared beyond it."
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 14,
+  "chapter_title": {
+    "vi": "Người môi giới hy vọng",
+    "zh-Hans": "希望的中介",
+    "en": "The Broker of Hope"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Uyên nhận được cuộc hẹn vào lúc đang sửa hồ sơ cho một người bạn. Người gửi tin nhắn giới thiệu mình làm ở một trung tâm dịch vụ nghề nghiệp tư nhân phía Nam thành phố. Họ cần người từng có kinh nghiệm tuyển dụng, hiểu thị trường công việc văn phòng và có thể tư vấn cho những người muốn chuyển nghề.",
+      "zh-Hans": "静姝正在替一位朋友修改求职材料时，收到了一条约见消息。发消息的人自称在城市南部的一家私人职业服务中心工作。他们需要有过招聘经验、了解办公室就业市场并能为想转行的人提供咨询的人。",
+      "en": "Olivia received an invitation to meet while revising a friend's application materials. The sender introduced himself as working at a private career services centre in the south of the city. They needed someone with recruitment experience who understood the office job market and could advise people looking to change careers."
+    },
+    {
+      "vi": "Cô hỏi có phải công việc cố định không. Người kia nói lúc đầu có thể làm theo buổi, nếu lượng khách ổn thì bàn tiếp. Ngoài tiền công theo thỏa thuận, người tư vấn được hưởng thêm phần thưởng khi giới thiệu thành công khóa học có thu phí ở những cơ sở hợp tác.",
+      "zh-Hans": "她问这是不是一份固定工作。对方说一开始可以按场次工作，如果客流稳定，再进一步商议。除了约定的报酬，咨询人员成功介绍客户购买合作机构的收费课程后，还可以获得额外奖励。",
+      "en": "She asked whether it was a permanent job. The man said she could work by the session initially and they could discuss further arrangements if the volume of clients was steady. In addition to the agreed fee, advisers received bonuses for successful referrals to paid courses at their partner institutions."
+    },
+    {
+      "vi": "Uyên biết hình thức ấy. Hồi làm nhân sự, có khi cô liên hệ các đơn vị giới thiệu ứng viên, người ta được trả tiền nếu doanh nghiệp tuyển thành công. Lần này bên trả phí một phần lại là người đang cần học. Cô hỏi thêm về loại khóa học và cách tính thưởng. Người kia bảo tới xem trực tiếp sẽ rõ.",
+      "zh-Hans": "静姝了解这种模式。做招聘的时候，她有时会联系推荐候选人的机构，企业成功聘用之后，机构就能拿到报酬。不过这次支付部分费用的却是那些需要学习的人。她又问了问课程类型和奖金计算方法。对方说亲自过来看看就明白了。",
+      "en": "Olivia knew this model. When working in HR, she had sometimes contacted recruitment agencies, which were paid if a business successfully hired somebody. This time, however, part of the fee was paid by the person who needed to study. She asked more about the types of courses and the way the bonuses were calculated. The man said it would be clear if she came to see for herself."
+    },
+    {
+      "vi": "Trung tâm nằm trên tầng hai của một tòa nhà cạnh đường lớn. Họ có mấy phòng nhỏ ngăn bằng kính. Bên ngoài, một màn hình lớn liên tục hiện hình những người đang ngồi học, rồi các câu khẩu hiệu về khả năng thích nghi trong thời đại mới.",
+      "zh-Hans": "中心位于大路边一栋楼的二层，有几间玻璃隔断的小房间。外面一块大屏幕不断播放着正在上课的人们的画面，间或显示有关适应新时代能力的口号。",
+      "en": "The centre was on the second floor of a building by a main road. It had several small glass-partitioned rooms. Outside, a large screen continually displayed pictures of people sitting in classes, alternating with slogans about adaptability in the new era."
+    },
+    {
+      "vi": "Người phụ trách tên Lộc. Anh còn khá trẻ, từng điều hành một nhóm dịch vụ giáo dục trước khi chuyển sang lĩnh vực hỗ trợ người mất việc. Anh bắt tay Uyên, đưa cô xem chương trình hoạt động. Trung tâm có các buổi đánh giá kỹ năng, hướng dẫn hồ sơ, lớp dùng công cụ, kết nối học viên với nơi thực hành hoặc các đợt tuyển.",
+      "zh-Hans": "负责人叫家禄。他还相当年轻，转入失业人员帮扶领域之前，曾管理一支提供教育服务的团队。他与静姝握手，给她看中心的业务计划。中心设有技能测评、求职材料指导、工具使用课程，并为学员联系实习地点或招聘活动。",
+      "en": "The person in charge was named Felix. Still quite young, he had previously run an educational services team before moving into support for people who had lost their jobs. He shook hands with Olivia and showed her the centre's programme. It offered skills assessments, guidance on applications, classes on using tools and links between learners and work experience providers or recruitment events."
+    },
+    {
+      "vi": "— Bây giờ rất nhiều người không biết bắt đầu từ đâu — Lộc nói. — Có người nộp hồ sơ mấy chục nơi, không ai đọc. Bọn em muốn hướng dẫn họ chọn đúng.",
+      "zh-Hans": "“现在好多人不知道从哪儿开始，”家禄说，“有人给几十个地方投简历，根本没人看。我们想指导他们选对方向。”",
+      "en": "“A lot of people don't know where to begin now,” Felix said. “Some submit applications to dozens of places and nobody reads them. We want to help them choose the right direction.”"
+    },
+    {
+      "vi": "Uyên hỏi nơi nào đảm nhận việc đào tạo và ai chịu trách nhiệm nếu kết quả không giống quảng cáo. Lộc cho cô xem danh sách các cơ sở hợp tác, nói trung tâm chỉ giới thiệu một số khóa, còn hợp đồng học ký theo từng trường hợp. Phần hướng dẫn hồ sơ riêng do nhân viên trung tâm thực hiện.",
+      "zh-Hans": "静姝问在哪里接受培训，如果结果不像宣传的那样，由谁负责。家禄给她看了合作机构的名单，说中心只推荐其中一些课程，学习合同按个别情况签订。而单独的求职材料指导，由中心自己的工作人员来做。",
+      "en": "Olivia asked where the training took place and who was responsible if the results differed from the advertising. Felix showed her the list of partner institutions and said the centre only referred people to certain courses, with training contracts signed for individual cases. Separate application guidance was done by the centre's staff."
+    },
+    {
+      "vi": "Mấy điều ấy có vẻ không khác nhiều với công việc tư vấn thông thường. Uyên muốn thử. Trong nhà, thu nhập của chồng cô cũng không đều, số tiền còn lại sau khi rời công ty đang giảm dần. Con cô bắt đầu một đợt học mới ở trường, cần mua thêm sách. Những người bạn cũ thỉnh thoảng nhờ cô xem lại hồ sơ, nhưng cô chưa từng lấy tiền. Mỗi ngày làm hai, ba buổi miễn phí không còn là cách sống được lâu.",
+      "zh-Hans": "这些内容看起来和一般的咨询业务没有太大不同。静姝想试一试。家里丈夫的收入也不稳定，她离开公司后剩下的钱在逐渐减少。孩子在学校开始了一个新的学习阶段，需要再买些书。以前的朋友偶尔请她帮忙检查求职材料，她从未收费。一天无偿做两三场这样的事，已经不是能长期维持生计的办法。",
+      "en": "It all seemed fairly similar to ordinary consultancy work. Olivia wanted to give it a try. At home, her husband's income was irregular too, and the money remaining after she left the company was dwindling. Her child had started a new period of study at school and needed more books. Old friends sometimes asked her to look over their applications, but she had never charged them. Holding two or three unpaid sessions a day was no longer a sustainable way to live."
+    },
+    {
+      "vi": "Trước khi về, Lộc đưa cô một tập tài liệu giới thiệu dịch vụ. Cô mở trang đầu, đọc dòng chữ in đậm giữa tấm hình một lớp học:",
+      "zh-Hans": "临走前，家禄给了她一套服务介绍材料。她打开第一页，读到课堂照片中央的一行粗体字：",
+      "en": "Before she left, Felix handed her a pack introducing their services. She opened the first page and read the bold text across a picture of a classroom:"
+    },
+    {
+      "vi": "Học đúng kỹ năng, chắc chắn có việc làm.",
+      "zh-Hans": "学对技能，保证就业。",
+      "en": "Learn the right skills, and a job is guaranteed."
+    },
+    {
+      "vi": "Cô nhìn Lộc.",
+      "zh-Hans": "她看向家禄。",
+      "en": "She looked at Felix."
+    },
+    {
+      "vi": "— Chắc chắn là thế nào?",
+      "zh-Hans": "“保证是什么意思？”",
+      "en": "“What does ‘guaranteed’ mean here?”"
+    },
+    {
+      "vi": "— Ý là những khóa này có kết nối tuyển dụng, không phải học xong rồi thôi.",
+      "zh-Hans": "“意思是这些课程有招聘对接，不是让人学完就算了。”",
+      "en": "“It means these courses have employment connections rather than leaving people to fend for themselves after studying.”"
+    },
+    {
+      "vi": "— Thế có hợp đồng nhận việc không?",
+      "zh-Hans": "“那有聘用合同吗？”",
+      "en": "“Is there an employment contract, then?”"
+    },
+    {
+      "vi": "Lộc lắc đầu.",
+      "zh-Hans": "家禄摇摇头。",
+      "en": "Felix shook his head."
+    },
+    {
+      "vi": "— Chị cũng từng tuyển người, sao cam kết trước người ta có phù hợp được. Bọn em giới thiệu, còn ứng viên phải tự cố gắng.",
+      "zh-Hans": "“您也招聘过人，怎么能预先保证对方一定合适呢？我们负责推荐，求职者也得自己努力呀。”",
+      "en": "“You've recruited people yourself. How could anyone promise in advance that somebody will be a suitable candidate? We make introductions; the applicants have to make an effort themselves.”"
+    },
+    {
+      "vi": "Uyên gấp tài liệu lại.",
+      "zh-Hans": "静姝把材料合上。",
+      "en": "Olivia folded the material closed."
+    },
+    {
+      "vi": "— Vậy phải nói là có cơ hội kết nối tuyển dụng.",
+      "zh-Hans": "“那就得说，有对接招聘机会的渠道。”",
+      "en": "“Then it needs to say there are opportunities to connect with recruiters.”"
+    },
+    {
+      "vi": "Lộc bảo câu ấy nghe yếu quá, nhiều nơi cũng dùng. Uyên nói cô sẽ không nói với khách rằng họ chắc chắn có việc nếu chính trung tâm không thể bảo đảm điều đó. Anh nghe, rồi đồng ý cô có thể tư vấn theo cách của mình miễn giới thiệu được dịch vụ phù hợp.",
+      "zh-Hans": "家禄说这么写太没力度，很多地方也是这样说的。静姝说，如果中心本身不能保证结果，她就不会告诉客户肯定能找到工作。他听完，同意她可以按自己的方式提供咨询，只要能推荐合适的服务。",
+      "en": "Felix said that sounded too weak and a lot of places said the same thing. Olivia said she wouldn't tell clients they were certain to get a job if the centre itself could not guarantee it. After listening, he agreed she could advise in her own way as long as she referred them to suitable services."
+    },
+    {
+      "vi": "Hôm bắt đầu làm, Uyên đem theo một cuốn sổ mới. Cô không mang tài liệu của Lam Trục đến, chỉ chuẩn bị vài câu hỏi tổng quát để tìm hiểu kinh nghiệm và hoàn cảnh của người tới tư vấn. Sau khi khách đồng ý, ghi chú được lưu theo cách trung tâm quy định. Cô không yêu cầu ai đưa mật khẩu tài khoản, không giữ bản hồ sơ ngoài nơi được phép.",
+      "zh-Hans": "开始上班那天，静姝带着一本新的笔记本。她没有拿来蓝轴的资料，只准备了一些通用问题，以了解来咨询的人的经历和处境。客户同意之后，她按照中心规定的方式保存记录。她不要求任何人提供账户密码，也不会在未经授权的地方保留求职材料的副本。",
+      "en": "On her first day at work, Olivia brought a new notebook. She took none of Lam Trục's documents with her and prepared only some general questions to find out about the backgrounds and circumstances of people coming for advice. With the clients' consent, she stored notes as specified by the centre. She did not ask anyone for their account passwords or keep copies of their applications in unauthorised places."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Người khách thứ hai trong ngày là một phụ nữ tên Hảo, vừa nghỉ việc tại một đơn vị xử lý hồ sơ bán hàng. Chị đã ngoài bốn mươi, mang theo một tập giấy có cả thông tin về những công việc mình từng làm hồi còn rất trẻ. Chị đặt cả tập xuống bàn, hỏi Uyên nên học lớp nào thì dễ tìm việc nhất.",
+      "zh-Hans": "当天的第二位客户是一名叫佳怡的女士，刚从一家处理销售单据的单位离职。她四十多岁，带来了一叠纸，其中还有她年轻时做过的工作的资料。她把整叠纸放在桌上，问静姝学哪个班最容易找工作。",
+      "en": "The second client of the day was a woman named Hannah who had just left a company that processed sales records. She was over forty and had brought a stack of papers, including details of jobs she'd done when she was very young. She placed the whole pile on the desk and asked Olivia which class would make it easiest to find work."
+    },
+    {
+      "vi": "Uyên hỏi hiện giờ chị có thể dành bao nhiêu thời gian, công việc cũ gồm những nhiệm vụ gì và muốn mức thu nhập ra sao. Hảo trả lời mình có thể học buổi tối, ban ngày cần đưa cha đi một số nơi. Chị mong một việc có thu nhập đủ đều, có thể thấp hơn chỗ cũ, miễn không phải chờ từng đơn lẻ.",
+      "zh-Hans": "静姝问她目前能腾出多少时间，以前的工作具体有哪些任务，希望收入达到什么水平。佳怡回答说晚上可以学习，白天还要带父亲去一些地方。她希望找一份收入比较稳定的工作，可以比以前少一些，只要不用等待零散的订单。",
+      "en": "Olivia asked how much time she could devote at present, what tasks her former work entailed and what level of income she wanted. Hannah replied that she could study in the evenings, as during the day she needed to take her father to various places. She wanted work offering reasonably steady earnings, even if they were lower than before, as long as she didn't have to wait for individual jobs to come in."
+    },
+    {
+      "vi": "Uyên xem hồ sơ. Hảo từng kiểm tra chứng từ, hỏi lại khi giao nhận sai, nhập và đối chiếu thông tin. Chị có những kỹ năng chuyển sang một số việc khác được, nhưng chưa biết dùng công cụ hỗ trợ mới. Trong danh sách trung tâm có một khóa ngắn về tự động hóa văn phòng. Học phí không quá cao so với nhiều khóa khác, nhưng vẫn là khoản đáng kể đối với người chưa có thu nhập.",
+      "zh-Hans": "静姝看了她的资料。佳怡曾经核查凭证、在收发货有误时进行询问、录入并比对信息。她拥有一些可以迁移到其他工作的技能，但还不会使用新的辅助工具。中心的课程清单里有一个办公自动化短期班。学费比很多其他课程都低，但对尚无收入的人而言仍是一笔不小的开支。",
+      "en": "Olivia reviewed the papers. Hannah had checked transaction documents, followed up on delivery discrepancies, entered and reconciled information. She had skills transferable to some other occupations but didn't yet know how to use the new assistance tools. The centre's list included a short course in office automation. The fee wasn't very high compared with many other courses, but was still a significant expense for somebody without an income."
+    },
+    {
+      "vi": "— Có lớp này, nhưng chị nên xem cả chương trình hỗ trợ công ở địa phương — Uyên nói. — Chị đủ điều kiện thì có thể tìm khóa phù hợp với phiếu học nghề, ở bên ấy.",
+      "zh-Hans": "“有这么一个班，不过您也该看看当地的公共帮扶项目，”静姝说，“如果符合条件，您或许可以在那边找到适合用职业培训券参加的课程。”",
+      "en": "“There's this class, but you should also look at the local public support programme,” Olivia said. “If you're eligible, you may be able to find a suitable course there using the vocational training voucher.”"
+    },
+    {
+      "vi": "Hảo nghe tới đây, ngạc nhiên hỏi trung tâm này không làm hồ sơ cho phiếu ấy sao. Uyên giải thích một số khóa có thể nằm trong chương trình được công nhận, một số không. Phải kiểm tra điều kiện trực tiếp với đầu mối của chương trình. Chị chưa xem nên chưa quyết định ngay.",
+      "zh-Hans": "好听到这里很吃惊，问这个中心难道不能办理培训券的申请吗？静姝解释说，有些课程可能属于认可项目，有些则不是。必须直接与该项目的对接部门确认条件。她还没核实佳怡这位女士的情况，所以暂时没有作出结论。",
+      "en": "Hannah was surprised and asked whether this centre didn't handle applications for those vouchers. Olivia explained that some courses might qualify under the recognised scheme and others might not. The conditions had to be confirmed directly with the programme's contact. Hannah had not yet looked into it and did not make an immediate decision."
+    },
+    {
+      "vi": "— Nhưng ngoài kia người ta bảo học ở đây xong chắc chắn xin được việc.",
+      "zh-Hans": "“可外头宣传说，在这里学完就一定找得到工作。”",
+      "en": "“But out there it says that if you finish studying here, you're guaranteed to find a job.”"
+    },
+    {
+      "vi": "Uyên nhìn tấm màn hình bên ngoài. Đúng lúc đó, dòng chữ trên tài liệu lần trước xuất hiện.",
+      "zh-Hans": "静姝望向外面的屏幕。正好那一刻，先前材料上的那行文字出现了。",
+      "en": "Olivia looked at the screen outside. At that very moment the words from the earlier brochure appeared."
+    },
+    {
+      "vi": "— Cái đó chị cần hỏi rõ. Có lớp từng giới thiệu học viên phỏng vấn, nhưng không có nghĩa ai học xong cũng được nhận.",
+      "zh-Hans": "“这一点您一定要问清楚。有些班曾经为学员介绍过面试机会，但并不代表所有人学完都会被录用。”",
+      "en": "“You need to clarify that. Some classes have referred learners for interviews, but that doesn't mean everybody who finishes will be hired.”"
+    },
+    {
+      "vi": "Hảo trầm ngâm.",
+      "zh-Hans": "佳怡若有所思。",
+      "en": "Hannah was thoughtful."
+    },
+    {
+      "vi": "— Tôi cứ tưởng nếu không kiếm được việc thì họ sẽ trả lại tiền.",
+      "zh-Hans": "“我还以为要是找不到工作，他们就会把钱还给我。”",
+      "en": "“I thought if I couldn't get work they'd give me my money back.”"
+    },
+    {
+      "vi": "— Chính vì thế mình cần đọc điều khoản hoàn phí. Em không thấy điều khoản nào hứa như vậy trong bản này.",
+      "zh-Hans": "“所以才需要读清楚退款条款。我在这份文件里没有看到这样的承诺。”",
+      "en": "“That's exactly why we need to read the refund conditions. I don't see a clause promising that in this version.”"
+    },
+    {
+      "vi": "Uyên mở bản mô tả khóa học, cùng Hảo xem từng mục. Có phí trả lại khi lớp không mở hoặc một số trường hợp hủy theo thời hạn hẹn, còn chuyện không xin được việc không nằm trong ấy. Hảo bắt đầu hỏi nhiều hơn, muốn biết lớp có bao nhiêu người đã học, bao nhiêu người tìm được công việc và dữ liệu ấy được theo dõi đến lúc nào.",
+      "zh-Hans": "静姝打开课程说明，同佳怡一起逐项看完。有退款的情况，例如课程没有开班，或者在规定期限内符合某些退课条件，可找不到工作不在这些情况之内。佳怡开始提出更多问题，想知道这个班曾有多少人学习、多少人找到了工作，以及这些数据追踪到了什么时候。",
+      "en": "Olivia opened the course description and went through each item with Hannah. Refunds were available when the course did not run, or in some cases when cancellation occurred within the specified period, but failure to find a job was not among them. Hannah began asking more questions. She wanted to know how many people had taken the course, how many had obtained work, and how long their outcomes were tracked."
+    },
+    {
+      "vi": "Uyên không có câu trả lời ngay. Cô nói sẽ hỏi lại người phụ trách, hẹn gửi phần thông tin được xác nhận sau. Khi buổi tư vấn kết thúc, Hảo chưa đóng tiền. Chị xin mang bản giới thiệu đã được giải thích về nhà, bảo còn phải tính với gia đình.",
+      "zh-Hans": "静姝一时没有答案。她说会再问负责人，约好之后把经过确认的信息发给佳怡。咨询结束时，佳怡没有交钱，只请求把那份经过解释的介绍带回家，说还要同家里人算一算。",
+      "en": "Olivia did not have an immediate answer. She said she would ask the person responsible and send across whatever information was confirmed later. When the consultation finished, Hannah had not paid anything. She asked to take the brochure they had gone over home with her, saying she still had to work things out with her family."
+    },
+    {
+      "vi": "Sau giờ nghỉ trưa, Lộc tới bàn Uyên, hỏi khách có vấn đề gì mà chưa đăng ký. Cô kể lại. Anh ngồi xuống, vẻ hơi khó xử.",
+      "zh-Hans": "午休之后，家禄来到静姝的桌旁，问那个客户是不是有什么问题，为什么没报名。静姝讲了经过。他坐下来，神情略显为难。",
+      "en": "After lunch, Felix came over to Olivia's desk and asked what problem the client had had and why she hadn't enrolled. Olivia told him what had happened. He sat down, looking rather uncomfortable."
+    },
+    {
+      "vi": "— Chị cứ đưa họ xem lớp đang có thôi. Nếu ai cũng về hỏi hết nơi nọ nơi kia thì bọn em không giữ được khách.",
+      "zh-Hans": "“您就让他们看我们现有的班就行了。如果每个人都回去到处问，我们就留不住客户了。”",
+      "en": "“Just show them the available classes. If everyone goes home and asks around everywhere, we won't retain our customers.”"
+    },
+    {
+      "vi": "— Người ta cần biết có phải công việc mình muốn không, chứ giữ khách để họ học xong không dùng được thì sao?",
+      "zh-Hans": "“人家需要知道那是不是自己想做的工作。如果为了留住客户，让他们学完却用不上怎么办？”",
+      "en": "“They need to know whether it's the work they want to do. What happens if we retain them and they can't use what they've learned afterwards?”"
+    },
+    {
+      "vi": "— Bọn em đâu cố tình bán thứ vô ích. Cơ sở có giáo trình, có giảng viên. Chị biết đấy, nhiều người phải có ai thúc một chút thì mới chịu học.",
+      "zh-Hans": "“我们又不是故意卖没用的东西。培训机构有教材，也有老师。您也知道，好多人非得有人推一把，才肯去学。”",
+      "en": "“We're not deliberately selling something useless. The institutions have curricula and instructors. You know how many people need a little encouragement before they'll agree to study.”"
+    },
+    {
+      "vi": "Uyên biết có những người chần chừ mãi vì sợ thay đổi. Cô cũng từng hỏi ứng viên có thật sự muốn nhận một công việc mới không khi người ấy nói cần thêm thời gian. Nhưng lần này một phần tiền sẽ đi từ túi người đang hỏi sang trung tâm. Cô không thể giải thích sự chần chừ ấy hoàn toàn bằng nỗi sợ.",
+      "zh-Hans": "静姝知道，有人因为害怕改变，一再犹豫不决。她以前也曾在候选人说需要更多时间时，问他们是否真的想接受一份新工作。不过这一次，一部分钱会从提问者的口袋里转到中心。她不能把这种迟疑完全归因于恐惧。",
+      "en": "Olivia knew there were people who hesitated endlessly out of a fear of change. She had sometimes asked applicants whether they really wanted to accept a new job when they said they needed more time. But this time some of the money would go from the questioner's pocket to the centre. She could not explain their hesitation purely in terms of fear."
+    },
+    {
+      "vi": "— Em có dữ liệu của những khóa cũ không? — cô hỏi. — Bao nhiêu người hoàn thành, bao nhiêu người được giới thiệu vào buổi phỏng vấn, bao nhiêu người báo lại đã có việc? Nếu chưa biết đủ thì ghi là chưa theo dõi được.",
+      "zh-Hans": "“你有以前那些课程的数据吗？”她问，“多少人学完，多少人获得面试推荐，多少人反馈自己找到了工作？如果掌握得不全面，就写还没有追踪到。”",
+      "en": "“Have you got data for the previous courses?” she asked. “How many completed them, how many were referred for interviews, and how many reported that they'd found a job? If the figures aren't complete, record them as not tracked yet.”"
+    },
+    {
+      "vi": "Lộc nói trung tâm còn mới, có khóa chưa có đủ số liệu. Một số người tìm được việc nhưng không quay lại thông báo, một số chuyển sang nghề khác. Anh không muốn công bố một bảng số thiếu.",
+      "zh-Hans": "家禄说中心成立不久，有些课程还没有足够的数据。部分人找到了工作却没有回来报告，也有人转到了其他行业。他不想公开一张不完整的数据表。",
+      "en": "Felix said the centre was still new and did not have sufficient figures for some classes. Some people found work but did not come back to report it, while others moved into different occupations. He didn't want to publish a table with missing figures."
+    },
+    {
+      "vi": "— Thế đừng lấy số người dự khai giảng làm số người có việc. Và bỏ chữ chắc chắn đi.",
+      "zh-Hans": "“那就不要把参加开班仪式的人数当成就业人数。还有，把‘保证’两个字去掉。”",
+      "en": "“Then don't use the number of people at the course opening as the number who got jobs. And take out the word ‘guaranteed’.”"
+    },
+    {
+      "vi": "Anh đứng lên, bảo sẽ đề xuất với người phụ trách nội dung. Uyên nhìn anh trở về phòng, không biết họ sẽ sửa bao nhiêu.",
+      "zh-Hans": "他站起来，说会向内容负责人提出建议。静姝看着他回办公室，不知道他们会改掉多少。",
+      "en": "He stood up and said he'd propose it to the person responsible for the content. Olivia watched him return to his room, not knowing how much they would change."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Buổi tối, chồng Uyên hỏi công việc ở trung tâm mới có khá không. Cô nói làm được vài buổi, tiền công cơ bản đủ bù chi phí đi lại và có thêm chút ít. Còn phần thưởng phụ thuộc khách mua dịch vụ.",
+      "zh-Hans": "晚上，静姝的丈夫问她在新中心的工作怎么样。她说已经干了几场，基本报酬足够覆盖交通费，还能剩一点。至于提成，要看客户有没有购买服务。",
+      "en": "In the evening Olivia's husband asked how the work at the new centre was going. She said she'd done a few sessions and her basic pay covered the travel costs with a little to spare. As for bonuses, those depended on clients buying services."
+    },
+    {
+      "vi": "— Thế em có giới thiệu được ai chưa?",
+      "zh-Hans": "“那你已经给他们推荐到什么人了吗？”",
+      "en": "“Have you got any referrals yet?”"
+    },
+    {
+      "vi": "— Có người đang cân nhắc. Em gửi họ cả thông tin nơi công nữa.",
+      "zh-Hans": "“有人还在考虑。我也把公共服务机构的信息发给他们了。”",
+      "en": "“One person's considering it. I sent her information about public providers too.”"
+    },
+    {
+      "vi": "Chồng cô nhíu mày.",
+      "zh-Hans": "丈夫皱了皱眉。",
+      "en": "Her husband frowned."
+    },
+    {
+      "vi": "— Nếu họ đi chỗ khác thì em không được gì à?",
+      "zh-Hans": "“人家要是去了别的地方，你就什么都没有吗？”",
+      "en": "“If she goes elsewhere, don't you get anything?”"
+    },
+    {
+      "vi": "— Không có thưởng ở chỗ này.",
+      "zh-Hans": "“这里的奖励就没有了。”",
+      "en": "“No bonus from this place.”"
+    },
+    {
+      "vi": "— Anh không nói em phải nói dối người ta. Nhưng mình cũng cần tiền. Em bỏ công tư vấn, người ta quay về học miễn phí, em được cái gì?",
+      "zh-Hans": "“我不是要你骗人。不过我们也缺钱。你花工夫咨询，人家回头去免费学，你自己得到了什么？”",
+      "en": "“I'm not telling you to lie to people. But we need money too. You put in the time to advise someone and they go away and study somewhere for free. What do you get?”"
+    },
+    {
+      "vi": "Uyên lấy bát trong tủ, dừng lại một lúc. Cô biết chồng không bắt mình làm việc xấu. Mấy ngày vừa rồi anh nhận được hai việc nhỏ rồi lại có ngày ở nhà. Khi cần mua đồ cho con, cả hai đều nhìn bảng chi tiêu mà không muốn nói đến tháng sau.",
+      "zh-Hans": "静姝从橱柜里拿出碗，停了一会儿。她知道丈夫不是逼她做坏事。这几天他接过两个小活儿，又有一天在家没事做。每次需要给孩子买东西，两人都看着支出表，却不愿提起下个月。",
+      "en": "Olivia took bowls from the cupboard and stopped for a moment. She knew her husband was not making her do something wrong. In recent days he'd received two small jobs and then spent another day at home. Whenever they needed to buy something for their child, both looked at the expenditure sheet without wanting to talk about next month."
+    },
+    {
+      "vi": "— Em muốn biết người ta trả tiền cho cái gì — cô đáp. — Nếu họ trả tiền cho buổi tư vấn, mình làm đúng việc ấy. Nếu em chỉ được thêm tiền lúc họ mua khóa học, thì có khi lời khuyên của em cứ phải nghiêng về một phía.",
+      "zh-Hans": "“我想弄清楚人家是为了什么付钱，”她回答，“如果他们为咨询付钱，我就好好做咨询。如果只有他们买课，我才能多拿点钱，有时我的建议就不得不偏向一边了。”",
+      "en": "“I want to know what people are paying for,” she answered. “If they're paying for the consultation, I can give them that service properly. If I only earn extra when they buy a course, then sometimes my advice will be pulled in one direction.”"
+    },
+    {
+      "vi": "Chồng cô không đáp ngay. Sau đó anh nói nếu như vậy, cô có thể tính tiền ngay cho người muốn cô sửa hồ sơ, chứ không nhất thiết ngồi làm miễn phí rồi đợi tới lúc có người giới thiệu khóa học.",
+      "zh-Hans": "丈夫没有立刻回答。过了一会儿，他说，如果是这样，她不妨直接向那些想请她修改求职材料的人收钱，而不必免费坐在那里干活，再等着有人接受课程推荐。",
+      "en": "Her husband didn't respond immediately. After a while he said that in that case she could charge the people who wanted their applications revised directly, rather than doing the work for free and waiting for someone to accept a course referral."
+    },
+    {
+      "vi": "Uyên tưởng tượng một người vừa mất việc phải trả tiền để biết công việc nào có thể hợp với mình. Cô thấy không dễ chịu. Nhưng cô đã bỏ cả buổi để xem hồ sơ của người bạn hôm trước, giúp họ chọn cách mô tả kinh nghiệm trung thực rồi còn sửa lại hai lần. Việc ấy nếu làm đều đặn thì rõ ràng mất thời gian. Không thể gọi là giúp một chút mãi được.",
+      "zh-Hans": "静姝想象一个刚失去工作的人必须付钱，才能知道自己可能适合哪种工作。她觉得不舒服。但前几天，她已经花了整段时间来检查朋友的资料，帮助对方找到如实描述经历的方式，后来又改了两次。如果经常做，这件事显然是很耗时间的。不能永远当成只是帮一个小忙。",
+      "en": "Olivia imagined someone who had just lost their job having to pay to find out what occupation might suit them. It didn't feel comfortable. But she had spent an entire session the other day reviewing her friend's application, helping them describe their experience honestly and then revising it twice. Doing such work regularly was clearly time-consuming. She couldn't keep calling it a little favour forever."
+    },
+    {
+      "vi": "Cô đem chuyện hỏi vài người trong nhóm cũ. Trúc nói nếu là mình, cô sẽ muốn biết buổi tư vấn có bao nhiêu thời gian, sau buổi đó nhận được gì, có phải trả thêm cho lần sửa hồ sơ không. Khải bảo lúc tìm việc anh sẵn sàng trả cho người chỉ ra phần kinh nghiệm còn thiếu, nhưng không muốn trả cho lời động viên chung chung. Mẫn chỉ nhắn một câu rằng nhiều khi người cần giúp nhất lại chính là người không còn tiền trả.",
+      "zh-Hans": "她拿这件事去问以前团队的几个人。青竹说如果换了自己，会想知道咨询的时长、咨询结束后能得到什么，以及再修改一次求职资料需不需要额外付费。明凯说找工作的时候，他愿意付钱请人指出自己尚缺哪些经验，却不愿为泛泛的鼓励付钱。思敏只发来一句话，说很多时候，最需要帮忙的人恰恰是已经拿不出钱的人。",
+      "en": "She put the matter to a few people in the old team. Chloe said that in her position she would want to know how long the consultation lasted, what she would receive afterwards, and whether she would have to pay for another revision of her application. Alex said that when looking for work, he would willingly pay somebody to identify gaps in his experience, but wouldn't pay for generic encouragement. Alice sent just one sentence saying that often the people most in need of help were precisely those who couldn't afford to pay."
+    },
+    {
+      "vi": "Những câu ấy không cùng một ý, nhưng đều có lý.",
+      "zh-Hans": "这些话说的并不是同一件事，却都各有道理。",
+      "en": "They were not all saying the same thing, but each had a point."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Trung tâm sửa một phần tài liệu sau vài ngày. Câu nói chắc chắn có việc làm ở tờ giới thiệu mới được thay bằng dòng có hỗ trợ kết nối cơ hội việc làm. Tuy nhiên ở màn hình quảng cáo cũ, dòng chữ vẫn tiếp tục chạy, vì người phụ trách hình ảnh chưa chỉnh xong. Lộc còn đề nghị những lúc gặp khách, nhân viên nhấn mạnh rằng những người chăm chỉ làm theo sẽ có kết quả tốt.",
+      "zh-Hans": "几天后，中心修改了一部分材料。新版宣传页上“保证就业”的表述已经换成了“提供就业机会对接支持”。不过旧广告屏上，原来的文字仍然不断播放，因为负责图像的人还没来得及改完。家禄还建议员工在见客户的时候强调，只要勤奋地按照要求做，就会得到好的结果。",
+      "en": "After several days the centre revised some of the materials. The line guaranteeing employment in the new brochure was changed to “Support in connecting with employment opportunities”. However, the old wording kept running on the advertising screen, since the person in charge of the visuals had not yet finished editing it. Felix also suggested that staff meeting clients emphasise that anyone who worked hard and followed the programme would have good results."
+    },
+    {
+      "vi": "Uyên đem vụ Hảo nhắc lại. Cô muốn khách được nhận bản thông tin rõ trước khi trả tiền. Lộc đồng ý cung cấp các điều khoản, còn số liệu về kết quả học viên thì hiện chưa có đủ. Anh nói đang bàn làm hệ thống theo dõi tốt hơn.",
+      "zh-Hans": "静姝再次提起佳怡的事情。她希望客户付款前拿到明确的信息。家禄同意提供相关条款，但关于学员学习结果的数据目前依旧不足。他说正商量着建立更好的追踪系统。",
+      "en": "Olivia brought up Hannah's case again. She wanted clients to receive clear information before paying. Felix agreed to provide the terms, but sufficient data about learner outcomes was not currently available. He said they were discussing a better tracking system."
+    },
+    {
+      "vi": "Hảo gọi lại vào hôm sau. Chị đã tìm được nơi công có một buổi tìm hiểu nghề miễn phí và sẽ tham gia trước. Chị cảm ơn Uyên vì đã giải thích phần hoàn phí, nói chưa đủ tiền để học ngay nếu chưa biết có hợp không.",
+      "zh-Hans": "第二天，佳怡打来电话。她已经找到一家公共服务机构，那里有一场免费的职业了解活动，她决定先去参加。她感谢静姝解释了退款部分，并说如果还没确定适不适合自己，就没有足够的钱马上报名学习。",
+      "en": "Hannah called back the next day. She had found a public provider holding a free career exploration session and would attend that first. She thanked Olivia for explaining the refund conditions and said she couldn't afford to enrol straightaway while she was unsure whether the course would suit her."
+    },
+    {
+      "vi": "Uyên trả lời cứ tìm hiểu, khi nào muốn hỏi thêm về nội dung khóa này thì liên hệ trung tâm theo cách đã ghi trên bản giới thiệu.",
+      "zh-Hans": "静姝回答说先去了解，什么时候想再问这门课程的内容，可以按介绍材料上的联系方式联系中心。",
+      "en": "Olivia told her to go and find out more, and to get in touch with the centre using the details in the brochure if she wanted to ask more about the course."
+    },
+    {
+      "vi": "Cô không có phần thưởng từ buổi ấy.",
+      "zh-Hans": "她没有从那场咨询里拿到奖励。",
+      "en": "She received no bonus for that session."
+    },
+    {
+      "vi": "Lộc nghe cô báo kết quả thì thở dài.",
+      "zh-Hans": "家禄听到她汇报结果，叹了一口气。",
+      "en": "Felix sighed when she reported the result."
+    },
+    {
+      "vi": "— Chị làm thế nhiều quá bên em khó xếp lịch tư vấn cho chị. Các buổi kéo dài, mà không có đăng ký.",
+      "zh-Hans": "“您这样做得太多次，我们很难继续给您排咨询。每场都拖得很长，却没有人报名。”",
+      "en": "“If you do that too often, we'll have trouble scheduling consultations for you. The sessions run long and nobody enrols.”"
+    },
+    {
+      "vi": "Uyên không muốn tranh luận nữa. Cô hỏi liệu có thể phụ trách phần hướng dẫn hồ sơ có phí cố định, không gắn với việc giới thiệu lớp hay không. Lộc nói hiện mảng đó chưa đủ khách, chỉ có thể gọi cô khi cần. Hai người thống nhất kết thúc những buổi đã hẹn; sau đó trung tâm có thể liên hệ nếu có công việc đúng phạm vi.",
+      "zh-Hans": "静姝不想继续争论。她问能否负责收取固定费用的求职材料指导，与课程推荐不挂钩。家禄说这项业务目前客户不够，有需要时才能打电话叫她。两人同意完成已经预约的咨询；此后如果有符合她要求范围的工作，中心可以再联系她。",
+      "en": "Olivia did not want to argue any longer. She asked whether she could handle fixed-fee application guidance independent of course referrals. Felix said they did not yet have enough customers for that service and could call her only when needed. They agreed to finish the sessions already booked; after that the centre could contact her if work within that scope came up."
+    },
+    {
+      "vi": "Cô rời tòa nhà, đứng dưới bảng quảng cáo, nhìn xe qua lại. Tiền công hôm nay sẽ được thanh toán, nhưng tuần tới cô chưa biết có bao nhiêu buổi. Cô đã mất chỗ mà mình tưởng có thể trở thành một công việc lâu dài. Không ai trả thêm chỉ vì cô đã làm điều mình thấy đúng.",
+      "zh-Hans": "她走出大楼，站在广告牌下面，看着车辆来来往往。今天的工钱会照付，但下周会有几场咨询，她还不知道。她失去了一个曾以为可能成为长期工作的地方。没人仅仅因为她做了自己认为正确的事，就愿意多付她一分钱。",
+      "en": "She left the building and stood beneath the advertisement, watching the traffic. Today's pay would be processed, but she did not know how many sessions there would be next week. She had lost a place that she'd thought could become a long-term job. Nobody was paying her more simply because she had done what she believed was right."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Uyên đăng một lời giới thiệu ngắn về công việc riêng. Cô ghi mình có kinh nghiệm nhân sự, có thể hướng dẫn người đang tìm việc rà soát hồ sơ, chuẩn bị câu hỏi phỏng vấn và xác định những kỹ năng còn thiếu. Phí tính theo phạm vi buổi đã hẹn, không bao gồm lời hứa tìm được việc. Những ai chỉ cần địa chỉ dịch vụ công thì cô có thể gửi thông tin mà không tính phí.",
+      "zh-Hans": "静姝发布了一段关于自己独立业务的简短介绍。她写道自己有人力资源工作经验，可以指导求职者检查求职材料、准备面试问题和明确自己尚缺的技能。费用按事先约定的一场咨询所包含的内容计算，不包含找到工作的承诺。只需要公共服务机构地址的人，她可以免费提供信息。",
+      "en": "Olivia posted a brief introduction to her freelance services. She wrote that she had experience in human resources and could guide job seekers in reviewing applications, preparing interview questions and identifying missing skills. Fees were charged according to the scope agreed for a session and did not include a promise of obtaining work. If someone only needed contact information for public services, she could send it free of charge."
+    },
+    {
+      "vi": "Ngày đầu không có ai hỏi. Ngày thứ hai có người muốn cô sửa hồ sơ nhưng đề nghị trả tiền khi xin được việc. Cô từ chối vì không kiểm soát được quyết định của bên tuyển. Một người khác gửi ảnh hồ sơ cũ, hỏi có thể trao đổi trong buổi ngắn không. Uyên trả lời được, nhắc chỉ cung cấp những thông tin cần thiết qua nơi đã thống nhất.",
+      "zh-Hans": "第一天无人问津。第二天，有人请她修改求职材料，却提议找到工作后再付钱。她拒绝了，因为自己无法控制招聘方的决定。另一个人发来旧求职材料的照片，问能不能进行一次简短交流。静姝回答可以，提醒对方只通过约定好的方式提供必要的信息。",
+      "en": "Nobody enquired on the first day. On the second day someone wanted her to revise an application but proposed paying only after getting a job. She declined because she could not control the recruiter's decision. Another person sent a picture of an old application and asked whether they could have a short session. Olivia said they could and reminded them to provide only the necessary information through the agreed channel."
+    },
+    {
+      "vi": "Sau buổi đầu có thu phí, cô xem số thời gian mình thực sự bỏ ra. Còn cả việc chuẩn bị, giải thích, gửi bản ghi đã thống nhất, hẹn lại nếu khách muốn thêm phần khác. Thu nhập chưa nhiều. Cô chưa thuê chỗ gặp riêng, chủ yếu đặt lịch qua mạng hoặc tại nơi công cộng phù hợp với việc trao đổi và giữ riêng tư.",
+      "zh-Hans": "第一次收费咨询结束后，她计算了自己实际花费的时间。其中还包括准备、解释、发送双方确认的记录，以及客户想增加其他内容时重新预约的工作。收入不多。她没有租用专门的会面场地，主要通过网络预约，线上交流或选择适合商谈并能保护隐私的公共场所会面。",
+      "en": "After her first paid session, she reviewed the time she had actually spent. There was also the preparation, explanation, sending the agreed notes and rescheduling if the client wanted additional services. The income was not much. She had not rented a private meeting space, arranging sessions primarily online or in public places suitable for conversations where privacy could be maintained."
+    },
+    {
+      "vi": "Chiều ấy cô tìm thấy một thông báo về khóa học ngắn hướng tới người cần nâng kỹ năng đọc hiểu tài liệu nghiệp vụ. Trong mục liên quan có nơi đang tìm người hướng dẫn từng buổi, yêu cầu hiểu cách dùng văn bản trong công việc, chưa cần cam kết cả khóa. Cô nghĩ đến Mẫn, gửi thông tin vào cuộc trò chuyện riêng.",
+      "zh-Hans": "那天下午，她发现一则短期培训课程的消息，面向需要提升业务文档阅读理解能力的人。相关栏目中还有一个地方正在招按场次工作的指导人员，要求懂得怎样在工作中使用文档，暂时不需要承诺教授整个课程。她想起思敏，把消息发到两人的私聊里。",
+      "en": "That afternoon, she came across an announcement about a short course for people needing to improve their understanding of business documents. A related section listed an opening for sessional instructors who understood the use of written material in the workplace and did not need to commit to the entire course. She thought of Alice and sent the information to their private conversation."
+    },
+    {
+      "vi": "— Chị hỏi xem họ còn cần người không nhé. Em mới thấy tin, chưa xác nhận.",
+      "zh-Hans": "“姐，您问问人家还需不需要人吧。我刚看见消息，还没确认过。”",
+      "en": "“Ask if they still need somebody, Alice. I've only just seen the notice and haven't confirmed it.”"
+    },
+    {
+      "vi": "Mẫn nhắn cảm ơn. Uyên đặt điện thoại xuống, mở bảng lịch. Tuần tới mới có vài ô được ghi tên người hẹn. Cô gạch lại những khung giờ không nhận khách để dành cho gia đình, rồi tự ghi phần thời gian rảnh có thể tìm công việc khác.",
+      "zh-Hans": "思敏回复了感谢。静姝放下手机，打开日程表。下周只有几个时段填上了预约者的姓名。她再次划出不接客户的时段留给家人，然后另外注明空闲时段可以拿去找其他工作。",
+      "en": "Alice messaged her thanks. Olivia set down the phone and opened her schedule. Only a few slots for the following week had clients' names in them. She crossed out the hours when she wouldn't take bookings to reserve them for her family, then made a note of free time she could spend looking for other work."
+    },
+    {
+      "vi": "Con cô đi học về, thấy mẹ đang viết thì hỏi ngày mai mẹ đi làm ở đâu. Uyên chỉ vào cái bàn nhỏ trong nhà và nói sáng mai mẹ có một buổi tư vấn ở đây, buổi chiều sẽ ra ngoài gặp người khác.",
+      "zh-Hans": "孩子放学回来，见妈妈正在写字，便问她明天在哪里上班。静姝指着家里的那张小桌子，说明天早晨妈妈在这里有一场咨询，下午会出去见另一个人。",
+      "en": "Her child came home from school, saw her mother writing and asked where she was going to work the next day. Olivia pointed to the little table at home and said she'd have a consulting session here in the morning, and afterwards would go out to meet someone in the afternoon."
+    },
+    {
+      "vi": "— Thế mẹ làm cho công ty nào?",
+      "zh-Hans": "“那妈妈是在哪家公司工作的？”",
+      "en": "“Which company do you work for, then?”"
+    },
+    {
+      "vi": "Cô nghĩ một lát.",
+      "zh-Hans": "她想了一会儿。",
+      "en": "She thought for a moment."
+    },
+    {
+      "vi": "— Mẹ đang làm thử cho chính mẹ.",
+      "zh-Hans": "“妈妈在试着给自己打工。”",
+      "en": "“I'm trying working for myself.”"
+    },
+    {
+      "vi": "Nó ừ, đặt tập sách lên bàn, xin mẹ dời máy tính sang bên để lấy chỗ học. Uyên thu cuốn sổ, chừa cho con một khoảng ngay dưới đèn. Cô vẫn chưa biết câu trả lời của mình có thể kéo dài được bao lâu.",
+      "zh-Hans": "孩子应了一声，把书放到桌上，请妈妈把电脑移到一边，腾出地方写作业。静姝合上笔记本，在灯底下给孩子留了一块空间。她还不知道自己的这个答案能维持多久。",
+      "en": "The girl said okay, put her schoolbooks on the table and asked her mother to move the computer aside to make room for studying. Olivia put away her notebook and left a space for her child directly beneath the lamp. She still did not know how long her answer would last."
+    }
+  ]
+}

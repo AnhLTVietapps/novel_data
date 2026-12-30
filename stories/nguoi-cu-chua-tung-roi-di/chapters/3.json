@@ -1,0 +1,516 @@
+{
+  "story_id": "nguoi-cu-chua-tung-roi-di",
+  "story_title": {
+    "zh-Hans": "故人未曾远去",
+    "en": "The One Who Never Left",
+    "vi": "Người Cũ Chưa Từng Rời Đi"
+  },
+  "story_status": "ongoing",
+  "volume": 1,
+  "volume_title": {
+    "zh-Hans": "已故之人",
+    "en": "The Dead Man",
+    "vi": "Người đã chết"
+  },
+  "chapter": 3,
+  "hui": 3,
+  "chapter_title": {
+    "zh-Hans": "第三章　虾油",
+    "en": "Chapter 3 — Shrimp Oil",
+    "vi": "Chương 3 – Mỡ tôm"
+  },
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_style": "Modern Literary English",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "zh-Hans": "冯大厨不肯下来。",
+      "en": "Chef Miller refused to come down.",
+      "vi": "Bếp trưởng Phùng không chịu xuống."
+    },
+    {
+      "zh-Hans": "小冯打到第二通电话，他才肯说缘故。“你跟那个姓沈的小伙子说，下午谁在电梯封条上签的字，现在就叫谁上来跟我抬锅。”",
+      "en": "It took a second call from his son to get a reason out of him. “Tell that young fellow Hart that whoever signed the seal on the lift this afternoon can come up here and help me carry this pot.”",
+      "vi": "Tiểu Phùng gọi đến cuộc thứ hai, ông mới cho biết lý do. “Mày thử bảo cái cậu họ Thẩm ấy, hồi chiều ai ký tên vào giấy niêm phong thang máy thì bây giờ người ấy lên đây khiêng nồi với tao.”"
+    },
+    {
+      "zh-Hans": "怀安看向唐姨。唐姨仰起脸看他。两人同时想起夹在一沓调岗申请里的一张白纸条，只有两指宽。他的名字签得太长，越过纸边，安字末尾的一截落在了一个洗衣房女工的申请上。",
+      "en": "Nathaniel looked at Auntie Morris. Auntie Morris looked up at him. They both remembered a strip of white paper two fingers wide tucked into a stack of transfer requests. His signature had run over the edge, leaving the tail of the last character of his name on a laundry worker’s application.",
+      "vi": "Hoài An nhìn dì Đường. Dì ngẩng mặt lên nhìn cậu. Hai người cùng nhớ đến tờ giấy trắng hẹp bằng hai ngón tay kẹp giữa một xấp đơn xin chuyển công tác. Chữ ký của cậu dài quá, thò ra ngoài mép giấy một đoạn, in hẳn cái đuôi chữ An lên đơn của một cô thợ giặt là."
+    },
+    {
+      "zh-Hans": "“您说那是运布草的梯子。”",
+      "en": "“You said it was the linen lift.”",
+      "vi": "“Dì bảo cháu đấy là thang chở đồ vải.”"
+    },
+    {
+      "zh-Hans": "“是啊。早上运床单，晚上运台布。”",
+      "en": "“It is. Sheets in the morning, tablecloths at night.”",
+      "vi": "“Đúng rồi. Sáng chở ga giường, tối chở khăn bàn.”"
+    },
+    {
+      "zh-Hans": "“那锅是哪儿来的？”",
+      "en": "“Where does the pot come in?”",
+      "vi": "“Thế nồi ở đâu ra?”"
+    },
+    {
+      "zh-Hans": "“这话你上去替我问问老冯。”",
+      "en": "“Do ask Miller that for me when you get up there.”",
+      "vi": "“Câu ấy cháu lên hỏi lão Phùng hộ dì.”"
+    },
+    {
+      "zh-Hans": "宴会厨房占了临江那排矮楼顶层的大半。早年江庭一晚上接三四场婚宴，站在楼梯口，能听见里头一人报菜名，三四人应声。最后一声刚落，两扇包铁皮的门就弹开了，十几盘热气腾腾的清蒸鱼排着队从眼前飘过，鱼头一律朝着端盘人的左手。",
+      "en": "The banquet kitchen took up most of the top floor of the low wing along the river. In the days when the Jiangting hosted three or four weddings a night, you could stand on the stairs and hear one voice call a dish and three or four answer. On the last syllable the metal-clad doors would fly open and a procession of a dozen steaming platters of fish would float past, every head pointing towards the waiter’s left hand.",
+      "vi": "Bếp tiệc chiếm gần hết tầng trên cùng của khối nhà thấp chạy dọc bờ sông. Thời Giang Đình còn nhận mỗi tối ba bốn đám cưới, đứng ở cầu thang bộ có thể nghe thấy một người xướng tên món, ba bốn người cùng đáp, đến tiếng cuối thì hai cánh cửa bọc tôn đã bật mở, hàng chục đĩa cá hấp nghi ngút khói nối đuôi nhau trôi qua trước mắt, con nào con nấy đầu quay về phía tay trái người bưng."
+    },
+    {
+      "zh-Hans": "小时候怀安跟着那队人下过两层楼，就想看看上了桌鱼头还朝不朝同一个方向。结果一到楼下就有人塞给他一个红包，把他推到女方家一堆孩子中间连拍了好几张照。直到新娘扔完捧花，才有人发现多了个孩子。",
+      "en": "As a child Nathaniel had once followed that procession down two flights to see if the fish still faced the same way on the tables. Someone had promptly slipped him a red envelope and bundled him in among the children on the bride’s side for several photographs. Only after she’d thrown her bouquet did anyone notice the extra child.",
+      "vi": "Hồi nhỏ Hoài An từng bám theo đoàn người ấy xuống hết hai tầng, cốt xem đến lúc đặt mâm, đầu cá có còn quay cùng một hướng nữa hay không. Đến nơi cậu được dúi cho một phong bao đỏ, bị đẩy vào giữa đám trẻ con nhà gái chụp liền mấy kiểu ảnh. Mãi đến lúc cô dâu tung hoa xong mới có người phát hiện ra thừa một đứa."
+    },
+    {
+      "zh-Hans": "眼下两扇门都敞着，各拿一只灌满水的油桶顶住。小冯走在前头，一进门就拐进了两排蒸柜之间的窄道。怀安慢了一步，险些一头扎进一排白衣裳里。衣裳就晾在平日挂烤鸭的铁杆上。",
+      "en": "Now both doors stood wide, each propped with a cooking-oil can full of water. Miller went first, turning sharply down a narrow aisle between two rows of steam cabinets. A step behind, Nathaniel nearly walked into a line of white shirts drying on the iron rail where the roast ducks usually hung.",
+      "vi": "Giờ cả hai cánh cửa đều mở rộng, mỗi bên chèn một can dầu ăn đổ đầy nước. Tiểu Phùng đi trước, vừa qua cửa đã rẽ ngoặt vào một lối hẹp giữa hai dãy tủ hấp. Hoài An chậm một bước, suýt đâm sầm vào một hàng áo trắng đang phơi trên thanh sắt treo móc vịt quay."
+    },
+    {
+      "zh-Hans": "“这儿还让晾衣服？”",
+      "en": "“You’re allowed to hang your washing here?”",
+      "vi": "“Chỗ này cho phơi quần áo cả cơ à?”"
+    },
+    {
+      "zh-Hans": "“瞧，我就说晾在外头准有人问吧。”",
+      "en": "“There, you see? I told you somebody would ask if you hung them out there.”",
+      "vi": "“Đấy, cậu xem, tôi đã bảo phơi ngoài kia thế nào cũng có người hỏi mà.”"
+    },
+    {
+      "zh-Hans": "说话的人蹲在一张装了轮子的小凳上，右手攥着钢丝球，左手戴了只长及肘弯的粉红橡胶手套。见他们过来，他脚后跟一蹬，连人带凳从洗碗池底下一溜滑了出来。",
+      "en": "The speaker was perched in a squat on a little stool with castors, a steel scourer in his right hand and a pink rubber glove up to his left elbow. At the sight of them he dug in his heels and shot out from under the sink, stool and all.",
+      "vi": "Người lên tiếng đang ngồi xổm trên một cái ghế con lắp bánh xe, tay phải cầm miếng cọ nồi bằng thép, tay trái đeo găng cao su màu hồng dài đến tận khuỷu. Thấy hai người, ông dùng gót chân đẩy một cái, cả người lẫn ghế trượt một mạch ra khỏi gầm chậu rửa."
+    },
+    {
+      "zh-Hans": "“冯伯伯。”",
+      "en": "“Uncle Miller.”",
+      "vi": "“Bác Phùng.”"
+    },
+    {
+      "zh-Hans": "“哎，长这么大了。还吃猪肝吗？”",
+      "en": "“Well, look how you’ve grown. Still eat pork liver?”",
+      "vi": "“Ừ, lớn tướng rồi. Còn ăn gan lợn không?”"
+    },
+    {
+      "zh-Hans": "怀安还没来得及答，他已经扭头朝里面喊了声：“把肝挑出来啊，这孩子不吃。”",
+      "en": "Before Nathaniel could answer, the old man turned and called over his shoulder, “Take the liver out. The boy won’t eat it.”",
+      "vi": "Hoài An chưa kịp đáp, ông đã quay đầu gọi với vào trong, “Bỏ gan ra nhé, thằng bé không ăn đâu.”"
+    },
+    {
+      "zh-Hans": "他只好把那声吃咽了回去。十九岁上大学，连吃了一学期食堂最便宜的盖饭，他早学会吃猪肝了。寒假回家，有回一家人吃饭，他点了这道菜。母亲听完默默把肝全夹进了自己碗里，留给他光秃秃一盘炒青椒。从此想吃就只好一个人上外头去吃。",
+      "en": "He swallowed his yes. At nineteen, after a term of living on the cheapest rice dish in the university canteen, he’d acquired a taste for liver. Home for the winter break, he’d ordered it at a family dinner. His mother had quietly picked every slice into her own bowl, leaving him a forlorn plate of fried green peppers. Ever since, when he fancied liver he went out alone.",
+      "vi": "Cậu đành nuốt chữ có xuống. Năm mười chín tuổi ở trường đại học, ăn liền một học kỳ món cơm đĩa rẻ nhất căng tin, cậu đã học được cách ăn gan lợn. Đến kỳ nghỉ đông về nhà, cậu gọi món ấy trong một bữa cơm gia đình. Mẹ cậu nghe xong lặng lẽ gắp hết gan vào bát mình, để lại cho cậu đĩa ớt xanh xào trơ trọi. Từ ấy về sau, hễ muốn ăn cậu đành ra ngoài ăn một mình."
+    },
+    {
+      "zh-Hans": "“您要抬哪口锅？”",
+      "en": "“Which pot needs moving?”",
+      "vi": "“Bác cần khiêng nồi nào ạ?”"
+    },
+    {
+      "zh-Hans": "老冯下巴一抬。就在他身后，贴墙码着两排红砖，上面坐了口婴儿澡盆那么大的铝锅。锅盖反扣，搁着双白胶靴和一卷麻绳。",
+      "en": "Miller jerked his chin. Behind Nathaniel, on two rows of red bricks against the wall, sat an aluminium stockpot the size of a baby bath. A pair of white rubber boots and a coil of hemp rope lay on the upturned lid.",
+      "vi": "Ông Phùng hất cằm. Ngay sau lưng cậu, trên hai hàng gạch đỏ kê sát chân tường là một cái nồi nhôm to bằng cái bồn tắm trẻ con. Vung nồi úp ngược, trên đặt một đôi ủng trắng cùng một cuộn dây thừng."
+    },
+    {
+      "zh-Hans": "“空的，试试。”",
+      "en": "“It’s empty. Give it a try.”",
+      "vi": "“Rỗng đấy, cứ thử xem.”"
+    },
+    {
+      "zh-Hans": "小冯拿下胶靴，提起一边锅耳。怀安握住另一边，两人刚一使劲，锅底就咣一声磕在砖上。他这边的锅耳松了两颗铆钉，跟个盒盖似的往上一翻。右手虎口猛地一疼。",
+      "en": "Young Miller removed the boots and took one handle. Nathaniel took the other. As soon as they lifted, the bottom struck the bricks with a clang. Two rivets had worked loose on his side and the handle flipped up like a box lid. A sharp pain shot through the web of his right thumb.",
+      "vi": "Tiểu Phùng bỏ đôi ủng xuống, cầm lấy một bên quai. Hoài An nắm bên còn lại, hai người vừa nhấc, đáy nồi đã đập đánh coong vào hàng gạch. Cái quai bên tay cậu long mất hai đinh tán, lật ngửa lên như một cái nắp hộp. Hổ khẩu tay phải cậu nhói một cái."
+    },
+    {
+      "zh-Hans": "“叫你试试，谁让你抬那么高了？”老冯一把捉住他的手，翻开手心看了看。“还好没破。你这手还知道冷热吧？”",
+      "en": "“I said try it. Who told you to lift it that high?” Old Miller seized his hand and turned it palm up. “Good, no broken skin. Can you still tell hot from cold with this hand?”",
+      "vi": "“Đã bảo là thử, ai bảo nhấc bổng lên?” Ông Phùng túm lấy tay cậu, lật lòng bàn tay ra xem. “May chưa rách. Cái tay này cháu còn biết nóng lạnh chứ?”"
+    },
+    {
+      "zh-Hans": "“这儿知道。从这儿到这儿慢一点。”",
+      "en": "“Here I can. From here to here it takes a little while.”",
+      "vi": "“Chỗ này biết. Từ đây sang đây thì hơi chậm.”"
+    },
+    {
+      "zh-Hans": "他用左手指甲在三根手指根部划了道弧。老冯点点头，褪下橡胶手套。他左手中指短了一节，指头圆滑光亮，泡久了水，白得发皱。",
+      "en": "He traced an arc beneath three fingers with his left thumbnail. Miller nodded and peeled off his rubber glove. His left middle finger was a joint short, the rounded end shiny and blanched from long immersion.",
+      "vi": "Cậu lấy móng tay trái vạch một đường vòng cung dưới gốc ba ngón tay. Ông Phùng gật gù, kéo tuột chiếc găng cao su. Bên dưới, ngón giữa bàn tay trái của ông hụt mất một đốt. Đầu ngón nhẵn bóng, trắng nhợt vì ngâm nước lâu."
+    },
+    {
+      "zh-Hans": "“刚掉那会儿，我切葱老切成斜的。你冯婶吃碗面能念叨半天，说斜葱滑，筷子夹不住。后来我把刀递给她，让她自己切。”",
+      "en": "“Just after I lost it, I kept cutting scallions on the slant. All through a bowl of noodles my wife would go on about how slippery they were, how she couldn’t pick them up. So I handed her the knife and told her to cut them herself.”",
+      "vi": "“Hồi mới mất, bác thái hành cứ thái chéo. Bác gái cháu ăn mì chê mãi, bảo hành thái chéo trơn, đũa gắp không lên. Sau bác đưa dao bảo bà ấy thái lấy.”"
+    },
+    {
+      "zh-Hans": "“那冯婶切得好吗？”",
+      "en": "“How did she do?”",
+      "vi": "“Rồi bác gái thái được không?”"
+    },
+    {
+      "zh-Hans": "“她戒葱了。”",
+      "en": "“She gave up scallions.”",
+      "vi": "“Bà ấy bỏ ăn hành.”"
+    },
+    {
+      "zh-Hans": "低头往两只锅耳里穿绳的小冯抬起头来。“我妈说她不吃葱，是因为第二天您又切着了另一只手。”",
+      "en": "Young Miller looked up from threading rope through the handles. “Mum says she gave them up because next day you cut your other hand.”",
+      "vi": "Tiểu Phùng đang cúi đầu xỏ dây thừng qua hai cái quai, nghe đến đấy liền ngẩng lên. “Mẹ con bảo mẹ bỏ ăn hành vì hôm sau bố thái nốt vào tay kia.”"
+    },
+    {
+      "zh-Hans": "“厨房的事你懂什么。都说了别往锅耳里穿。”",
+      "en": "“What do you know about kitchens? I told you to leave the handles out of it.”",
+      "vi": "“Chuyện bếp núc thì mày biết gì. Đã bảo đừng xỏ qua quai cơ mà.”"
+    },
+    {
+      "zh-Hans": "他把儿子赶开，亲手给锅肚子捆了两道绳，把锅侧过来，脚尖一勾，将带轮的小凳推到锅底。怀安会意，赶紧用肩膀抵住另一边。三个人连锅带凳一起扶正。四个轮子刚着地，老冯一屁股坐在地上，喘着气笑了。",
+      "en": "He shooed his son aside, bound two loops of rope round the belly of the pot, tipped it on its side and nudged the wheeled stool up against its base with his foot. Catching on, Nathaniel braced the other side with his shoulder. Together they righted pot and stool. As the four wheels touched down, Miller plumped onto the floor, laughing breathlessly.",
+      "vi": "Ông đuổi con trai sang một bên, tự tay buộc hai vòng dây ôm lấy bụng nồi, lật nồi nằm nghiêng xuống, dùng chân đẩy cái ghế lắp bánh xe vào sát đáy. Hoài An đã hiểu, vội ghé vai đỡ lấy bên kia. Ba người nghiêng cả nồi lẫn ghế trở lại. Khi bốn cái bánh chạm đất, ông Phùng ngồi thụp xuống sàn, hổn hển cười."
+    },
+    {
+      "zh-Hans": "“平地算是有着落了。接下来该沈先生出马了。”",
+      "en": "“That takes care of the flat stretches. Now we come to the part that calls for Mr. Hart.”",
+      "vi": "“Coi như xong đoạn đường bằng. Bây giờ mới đến đoạn của cậu Thẩm.”"
+    },
+    {
+      "zh-Hans": "原来这口锅得在夜里十一点前送到后院的废品库。收旧货的论斤给钱，称完这趟，明天就转去别家酒店了。没了运布草的电梯，从这里到后院一共五十六级水磨石台阶，三个直角弯，还有一扇只能开半边的防火门。",
+      "en": "The pot had to reach the scrap store in the back courtyard by eleven. The salvage crew paid by weight, and after this last weigh-in they were moving on to another hotel in the morning. Without the linen lift, the way to the yard involved fifty-six terrazzo steps, three right-angle turns and a fire door that opened only halfway.",
+      "vi": "Thì ra cái nồi ấy phải xuống đến tận kho phế liệu ở sân sau trước mười một giờ đêm. Tổ thu mua đồ cũ lấy cân tính tiền, cân xong chuyến này là mai chuyển sang khách sạn khác. Mất cái thang máy chở đồ vải, từ đây ra sân có tất cả năm mươi sáu bậc thang đá mài, ba chỗ ngoặt vuông thước thợ và một cánh cửa chống cháy chỉ mở được một nửa."
+    },
+    {
+      "zh-Hans": "怀安拨给唐姨。刚说了两句，唐姨让他别挂。楼下传来一阵急促的高跟鞋声，接着砰地关了门。过了一会儿，唐姨的声音又响起来，这回带着回音。",
+      "en": "Nathaniel rang Auntie Morris. Two sentences in, she asked him to hold. He heard quick heels downstairs, then a door slamming. When her voice came back there was an echo to it.",
+      "vi": "Hoài An gọi cho dì Đường. Đến câu thứ hai, dì bảo cậu chờ máy. Từ dưới lầu vọng lên tiếng giày cao gót đi rất nhanh, rồi tiếng sập cửa. Một lát sau, giọng dì trở lại, lần này nghe vang vang."
+    },
+    {
+      "zh-Hans": "“叫老冯把锅推到客梯口。我上来了。电梯里那块地毯谁也不许翻啊，我刚给它反面朝上铺好了。”",
+      "en": "“Tell Miller to bring the pot round to the guest lift. I’m coming up. Nobody turn that carpet over. I’ve just laid it wrong side up.”",
+      "vi": "“Bảo lão Phùng đẩy nồi ra thang khách. Dì đang lên. Cấm lật cái thảm trong thang ra, dì vừa trải mặt trái lên rồi.”"
+    },
+    {
+      "zh-Hans": "“好。对了，姨，这边的防火门……”",
+      "en": "“Right. Oh, Auntie, the fire door over here—”",
+      "vi": "“Vâng. À, dì ơi, cửa chống cháy bên này…”"
+    },
+    {
+      "zh-Hans": "“老冯家那小子要是还在，你把电话给他。”",
+      "en": "“If Miller’s boy is still there, put him on.”",
+      "vi": "“Cậu con trai lão Phùng mà còn ở đấy thì cậu đưa máy cho nó.”"
+    },
+    {
+      "zh-Hans": "小冯拿着电话去修门。回来还手机时，他凑到怀安耳边小声说：“下次十一点以前发现什么，麻烦您等到十一点零五分再给她打电话。”",
+      "en": "Young Miller took the phone off to mend the door. Returning it, he whispered in Nathaniel’s ear, “Next time you spot something before eleven, would you mind waiting till five past to tell her?”",
+      "vi": "Tiểu Phùng cầm máy đi sửa cửa. Lúc quay lại trả, anh ghé tai cậu nói nhỏ, “Lần sau cậu phát hiện gì trước mười một giờ, phiền cậu để đến mười một giờ năm hãy gọi cho dì ấy.”"
+    },
+    {
+      "zh-Hans": "电梯停在走廊上。唐姨一手挡着门，一手拿着清退物品登记簿。一看见锅，她便从后往前翻，翻到第三页，拿铅笔头敲了敲其中一行。",
+      "en": "The lift arrived. Auntie Morris held the doors with one hand, a disposal register in the other. At the sight of the pot she leafed backwards three pages and tapped an entry with the end of her pencil.",
+      "vi": "Thang máy dừng ngoài hành lang. Dì Đường một tay chặn cửa, tay kia cầm sổ kê đồ thanh lý. Vừa thấy cái nồi, dì liền lật sổ từ dưới lên, lật đến trang thứ ba thì dùng đầu bút chì gõ gõ vào một dòng."
+    },
+    {
+      "zh-Hans": "“老冯啊老冯，这口锅你早上不就卖给人家了吗？”",
+      "en": "“Miller, for heaven’s sake. You sold this pot this morning.”",
+      "vi": "“Phùng ơi là Phùng, cái nồi này ông đã bán cho người ta sáng nay rồi mà.”"
+    },
+    {
+      "zh-Hans": "“卖了才得交货呀。你把最后一栏给我念完。”",
+      "en": "“That’s why I have to deliver it. Read me the last column.”",
+      "vi": "“Bán rồi mới phải giao chứ. Bà đọc nốt cái cột cuối cho tôi.”"
+    },
+    {
+      "zh-Hans": "唐姨把本子转向亮处。“买方自运。”",
+      "en": "Auntie Morris turned the book towards the light. “Buyer to arrange transport.”",
+      "vi": "Dì Đường xoay quyển sổ ra phía có ánh sáng. “Bên mua tự vận chuyển.”"
+    },
+    {
+      "zh-Hans": "“翻过去。”",
+      "en": "“Turn the page.”",
+      "vi": "“Lật sang bên kia.”"
+    },
+    {
+      "zh-Hans": "“除……”她捏起纸页，背面密密麻麻全是小字。“你怎么什么都给除外了？”",
+      "en": "“Except…” She lifted the page. The back was covered in tiny writing. “Have you made an exception for everything?”",
+      "vi": "“Trừ…” Dì nhấc tờ giấy lên, mặt sau dày đặc chữ nhỏ li ti. “Sao cái gì ông cũng trừ thế này?”"
+    },
+    {
+      "zh-Hans": "“有个小伙子手伤了。早上来试着搬，血都洇出纱布了。他们领队说，你搬不动就扣你的钱雇别人。我听了不顺耳，就说放着吧，晚上我们自己送下去。谁知道下午你就把电梯封了。”",
+      "en": "“One lad’s hurt his hand. He tried shifting things this morning and bled through the dressing. His foreman said, ‘If you can’t lift it I’ll dock your pay and hire somebody who can.’ I didn’t care for that. Told him to leave it, we’d take it down ourselves tonight. How was I to know you’d seal the lift this afternoon?”",
+      "vi": "“Có một đứa tay đau. Sáng nó lên khiêng thử, máu thấm cả ra ngoài băng. Đội trưởng bảo nó, mày bê không nổi thì trừ tiền mày thuê thằng khác. Tôi nghe ngứa tai quá mới bảo cứ để đấy, tối bọn tôi tự chuyển xuống. Ai biết đến chiều bà đi niêm phong mất cái thang.”"
+    },
+    {
+      "zh-Hans": "“你带人家重新包扎了没有？”",
+      "en": "“Did you get his hand dressed again?”",
+      "vi": "“Ông đưa thằng bé đi băng lại chưa?”"
+    },
+    {
+      "zh-Hans": "“包了。你先下去吧，我还有几句话要问小沈。”",
+      "en": "“Yes. You go on down. I’ve got a few questions for young Hart.”",
+      "vi": "“Đưa rồi. Bà xuống trước đi, tôi còn mấy câu muốn hỏi cậu Thẩm.”"
+    },
+    {
+      "zh-Hans": "锅推进了电梯。小冯正好修完门，还没来得及溜，就让唐姨揪着裤腰带拽了进去。电梯门在他的喊声中合上了。“爸，凳子是我的啊，您可别一块儿卖了！”",
+      "en": "They wheeled the pot inside. Young Miller had just finished fixing the door. Before he could slip away, Auntie Morris caught him by the belt and hauled him in after it. The lift closed on his protest. “Dad, that stool’s mine! Don’t go selling it with the pot!”",
+      "vi": "Cái nồi được đẩy vào thang. Tiểu Phùng vừa khéo sửa xong cửa, chưa kịp tìm cách lẩn đi đã bị dì Đường túm lấy thắt lưng kéo vào theo. Cửa thang khép lại giữa tiếng anh phân trần, “Cái ghế của con đấy bố nhé, bố đừng có bán luôn đấy!”"
+    },
+    {
+      "zh-Hans": "老冯这才转过脸来。“还记得上哪儿吃饭吗？”",
+      "en": "Only then did Miller turn to him. “Remember where we eat?”",
+      "vi": "Bấy giờ ông Phùng mới quay sang cậu. “Còn nhớ đường đến chỗ ăn cơm không?”"
+    },
+    {
+      "zh-Hans": "他记得。穿过一排冰柜，撩起垂到肩头的塑料帘子，就是一截用推拉玻璃窗封起来的阳台。当中摆着张石面圆桌，四周的椅子没两把一样。桌面裂成了两半，灌胶粘合时夹进去几粒芝麻，过了这么些年还是乌黑发亮。",
+      "en": "He did. Past the freezers, through plastic strips that brushed his shoulders, lay a stretch of balcony enclosed with sliding windows. In the middle stood a round stone table surrounded by mismatched chairs. The top had cracked in two. A few sesame seeds trapped in the glue along the seam were still shiny black after all these years.",
+      "vi": "Cậu nhớ. Đi qua dãy tủ đông, vén tấm rèm nhựa rủ đến vai là một khoảng ban công được quây kín bằng cửa kính lùa. Giữa ban công kê một chiếc bàn tròn mặt đá, chung quanh mỗi cái ghế một kiểu. Mặt bàn nứt làm đôi, chỗ đổ keo gắn lại có mấy hạt vừng bị kẹt ở trong, bao nhiêu năm rồi vẫn đen nhánh."
+    },
+    {
+      "zh-Hans": "桌上两碗面，另搁着一盘炒肝。煮面的人已经不知上哪儿去了。老冯把炒肝拉到桌子当中，筷子往碗沿上一搁，正色问：“你看我们爷俩站一块儿，长得像吗？”",
+      "en": "There were two bowls of noodles and a separate plate of fried liver. Whoever had cooked had vanished. Miller drew the plate to the centre, laid his chopsticks across his bowl and asked in all seriousness, “When you see me and my boy side by side, do you reckon we look alike?”",
+      "vi": "Trên bàn bày hai bát mì, một đĩa gan xào để riêng. Người nấu đã đi đâu mất. Ông Phùng kéo đĩa gan đến giữa bàn, gác đôi đũa lên miệng bát, nghiêm túc hỏi, “Cậu xem bố con tôi đứng cạnh nhau có giống không?”"
+    },
+    {
+      "zh-Hans": "怀安斟酌片刻。“从眼睛往上像。”",
+      "en": "Nathaniel considered. “From the eyes up.”",
+      "vi": "Hoài An cân nhắc một lát. “Từ mắt trở lên thì giống.”"
+    },
+    {
+      "zh-Hans": "“那就好。明天你帮我把这两张照片换回来。别等人事处问起来。”",
+      "en": "“Good. Then do me a favour tomorrow and switch these pictures back before Personnel starts asking questions.”",
+      "vi": "“Thế thì được. Mai cậu đổi hai tấm ảnh này lại giúp tôi. Đừng để phòng nhân sự hỏi đến.”"
+    },
+    {
+      "zh-Hans": "他从围裙兜里掏出两张叠成四折的申请表。一张申请调去热菜组，一张申请去维修班。两张证件照上都是同一个十指齐全的男人。怀安刚刚还见那人拿着钳子修门。",
+      "en": "He drew two forms folded into quarters from his apron. One requested a transfer to the hot kitchen, the other to maintenance. Both photographs showed the same man, a man with all ten fingers. Nathaniel had just seen him wielding pliers at the door.",
+      "vi": "Ông rút trong túi tạp dề ra hai tờ đơn gấp tư. Một tờ xin chuyển sang tổ bếp nóng, một tờ xin theo tổ bảo trì. Cả hai tấm ảnh thẻ dán bên trên đều chụp một người đàn ông có đủ mười ngón tay, bằng chứng là cậu vừa thấy anh cầm kìm sửa cửa."
+    },
+    {
+      "zh-Hans": "“您打算让儿子打两份工？”",
+      "en": "“Are you putting your son on double shifts?”",
+      "vi": "“Bác định để con trai làm hai ca à?”"
+    },
+    {
+      "zh-Hans": "“我这眼睛最近看近处不行。他跟我上同一家照相馆，选的一个底色，他妈还给装在一个袋里。刚掏出来一看，我自己那六张一张不少，才知道贴错了。”",
+      "en": "“My close vision’s gone to pot. Same studio, same background, and his mother put them in the same packet. I just reached in and found all six of mine still there. That’s when I knew.”",
+      "vi": "“Mắt tôi dạo này đọc chữ gần kém lắm. Ảnh nó với ảnh tôi chụp ở cùng một hiệu, cùng một màu nền, mẹ nó lại đựng chung một túi. Lúc nãy móc ra thấy còn thừa nguyên sáu tấm của mình, tôi mới biết dán nhầm.”"
+    },
+    {
+      "zh-Hans": "“可我下午已经看过您的申请了。”",
+      "en": "“But I went through your application this afternoon.”",
+      "vi": "“Chiều cháu duyệt đơn của bác rồi mà.”"
+    },
+    {
+      "zh-Hans": "“那是内部报个名。这才是交给人家酒店的。”老冯压低了声音。“听说那边不大爱要岁数大的。”",
+      "en": "“That was just the internal list. These go to the other hotel.” Miller lowered his voice. “I hear they’re not keen on taking older people.”",
+      "vi": "“Cái ấy chỉ sang tên trong danh sách. Đây mới là đơn nộp bên khách sạn người ta.” Ông Phùng hạ giọng. “Nghe nói bên ấy không thích người nhiều tuổi.”"
+    },
+    {
+      "zh-Hans": "怀安低头看出生年月那一栏。老冯用黑钢笔写了个四，大概怕人家看成九，特意把那一横又描了一遍。",
+      "en": "Nathaniel looked at the date of birth. Miller had written a four in black ink and, apparently afraid it might be mistaken for a nine, gone over the cross stroke twice.",
+      "vi": "Hoài An nhìn xuống chỗ ghi ngày tháng năm sinh. Ông Phùng dùng bút mực đen viết số bốn, chắc sợ người ta đọc nhầm thành số chín, còn cẩn thận tô thêm một lượt ở nét ngang."
+    },
+    {
+      "zh-Hans": "“您有胶水吗？”",
+      "en": "“Have you got any glue?”",
+      "vi": "“Bác có keo không?”"
+    },
+    {
+      "zh-Hans": "“浆糊行不行？下午打的，还温着呢。”",
+      "en": "“Will flour paste do? Made some this afternoon. It’s still warm.”",
+      "vi": "“Hồ bột được chứ? Tôi quấy lúc chiều, còn ấm đấy.”"
+    },
+    {
+      "zh-Hans": "大厨跑去拿浆糊。怀安夹了片肝，连吃两筷子面，趁人没回来又夹了一片。面是蛤蜊汤下的，碗底卧了个溏心蛋。他把蛋挑上来，盯了半天才敢戳破，生怕一会儿底下又冒出一个来。今天吃了一天的蛋，人人都要把自己的让给他。",
+      "en": "The chef went off for the paste. Nathaniel took a slice of liver, followed it with two mouthfuls of noodles and sneaked another slice before Miller came back. The noodles were cooked in clam broth. A soft poached egg nestled at the bottom. He fished it up and eyed it for some time before venturing to break the yolk, half afraid another would surface. All day long people had been giving him their eggs.",
+      "vi": "Bếp trưởng chạy đi lấy hồ. Hoài An gắp một miếng gan, ăn liền hai đũa mì, nhân lúc ông chưa về lại gắp thêm miếng nữa. Mì nấu bằng nước luộc ngao, dưới đáy bát có một quả trứng chần lòng đào. Cậu khều quả trứng lên, nhìn mãi mới dám chọc vỡ, chỉ sợ lát nữa dưới đáy lại lòi ra một quả thứ hai. Cả ngày hôm nay đến quả trứng nào cũng có người nhường cậu."
+    },
+    {
+      "zh-Hans": "浆糊装在茶盅里，面上结了层皮。两人对坐，各拿一根筷子从照片的一角慢慢挑。揭下来时小冯后脑勺上少了块头发，好在他爸照片的衣领上恰好有道褶子，往上一贴刚好盖住。",
+      "en": "The paste came in a teacup, a skin already forming on top. Facing each other, they each took a chopstick and worked at a corner of the photograph. By the time they got it off, a tuft of young Miller’s hair remained on the paper. Fortunately a crease in his father’s collar landed squarely over it when they put the right picture in place.",
+      "vi": "Hồ đựng trong một cái chén uống trà, trên đã se một lớp màng. Hai người ngồi đối diện, mỗi người dùng một đầu đũa cạy một góc ảnh. Đến lúc bóc ra được, sau gáy Tiểu Phùng đã mất một mẩu tóc, may mà trên cổ áo bố anh lại có một nếp gấp vừa vặn che đi chỗ ấy."
+    },
+    {
+      "zh-Hans": "“干吗不问我？”",
+      "en": "“Why don’t you ask me?”",
+      "vi": "“Sao cậu không hỏi tôi đi?”"
+    },
+    {
+      "zh-Hans": "“啊？”",
+      "en": "“Sorry?”",
+      "vi": "“Dạ?”"
+    },
+    {
+      "zh-Hans": "“进来就一个劲儿瞟我手机。有什么事就问。眼镜我都戴上老半天了，你以为我没看见你夹猪肝啊？”",
+      "en": "“You’ve had one eye on my phone since we came in. Out with it. I’ve had my glasses on for a good while now. Think I didn’t see you helping yourself to the liver?”",
+      "vi": "“Từ nãy đến giờ cậu cứ ngó cái điện thoại của tôi. Có việc gì muốn hỏi thì hỏi. Tôi đeo cái kính này cả buổi rồi, cậu tưởng tôi không nhìn thấy cậu gắp gan đấy à?”"
+    },
+    {
+      "zh-Hans": "怀安讪讪地搁下筷子。“您今天早上是不是上去擦宴会厅那两盏大灯了？”",
+      "en": "Nathaniel put his chopsticks down sheepishly. “Did you go up and clean the two big lamps in the banquet hall this morning?”",
+      "vi": "Hoài An ngượng ngùng buông đũa. “Sáng nay bác lên lau hai cái đèn lớn trong phòng tiệc phải không ạ?”"
+    },
+    {
+      "zh-Hans": "“我就知道。”老冯拿小碟盖上浆糊。“男方打来的还是女方打来的？”",
+      "en": "“I knew it.” Miller covered the paste with a saucer. “Who rang? Bride’s side or groom’s?”",
+      "vi": "“Tôi biết ngay.” Ông Phùng đậy chén hồ lại bằng một cái đĩa con. “Bên nhà trai gọi hay nhà gái gọi?”"
+    },
+    {
+      "zh-Hans": "“您儿子。”",
+      "en": "“Your son.”",
+      "vi": "“Con trai bác.”"
+    },
+    {
+      "zh-Hans": "“这小子嘴快。说到哪儿了？”",
+      "en": "“That boy can’t hold his tongue. How far did he get?”",
+      "vi": "“Thằng lắm mồm. Thế nó kể đến đoạn nào rồi?”"
+    },
+    {
+      "zh-Hans": "“您借梯子那段。”",
+      "en": "“You borrowed a ladder.”",
+      "vi": "“Đoạn bác mượn thang.”"
+    },
+    {
+      "zh-Hans": "“那他什么都不知道。”",
+      "en": "“Then he knows nothing.”",
+      "vi": "“Thế thì nó chả biết gì cả.”"
+    },
+    {
+      "zh-Hans": "他用筷子没入口的那一头蘸点浆糊粘好还翘着的一角，拿杯底压平。等他把四角都压过一遍，怀安才把手机推过去，屏幕上是灯圈的照片。“您上去的时候，这里头已经有这行字了吗？”",
+      "en": "Using the clean end of his chopstick, he pasted down a curling corner and smoothed it with the base of the cup. Once he’d pressed all four corners, Nathaniel slid his own phone across, the picture of the rim on the screen. “Was this writing on the inside when you went up?”",
+      "vi": "Ông trở đũa, chấm đầu sạch vào chén hồ, dán nốt góc ảnh còn vểnh lên, lấy đáy chén miết cho phẳng. Đợi ông miết xong cả bốn góc, Hoài An mới đẩy điện thoại của cậu qua, trên màn hình là tấm ảnh chụp vành đèn. “Lúc bác lên đã có hàng chữ ở trong này chưa?”"
+    },
+    {
+      "zh-Hans": "老冯横过来竖过去，最后摘了眼镜看。“我那个在外头。再说我那块是黄的。”",
+      "en": "Miller tried landscape, portrait and finally taking his glasses off. “Mine was on the outside. And mine was yellow.”",
+      "vi": "Ông Phùng xoay ngang, xoay dọc, cuối cùng tháo kính ra nhìn. “Của tôi ở mặt ngoài cơ. Với lại, vết của tôi màu vàng.”"
+    },
+    {
+      "zh-Hans": "他打开自己手机里的相册，翻到早上九点拍的一张照片。玻璃莲瓣上侧躺着一只通红的虾，须子翘着，尾巴垂下来，底下悬着一滴金亮的虾油，将落未落。",
+      "en": "He opened his own gallery and found a photograph taken at nine that morning. A scarlet shrimp lay on its side in a glass lotus petal, whiskers up, tail dangling. Beneath it a drop of golden oil hung on the point of falling.",
+      "vi": "Ông mở album trong máy mình, tìm đến bức ảnh chụp lúc chín giờ sáng. Trên một cánh sen bằng thủy tinh, một con tôm đỏ au nằm nghiêng, râu vểnh cao, đuôi thõng xuống, bên dưới đọng một giọt mỡ vàng óng, chực rơi."
+    },
+    {
+      "zh-Hans": "怀安把照片拉近，仔细看了看虾尾。“这只是不是……”",
+      "en": "Nathaniel drew the picture closer to inspect the tail. “Is that one of—”",
+      "vi": "Hoài An kéo tấm ảnh lại gần, nhìn kỹ cái đuôi tôm. “Con này có phải…”"
+    },
+    {
+      "zh-Hans": "“茶香河虾。没错，就你妈爱吃那个。昨天的新郎不知哪儿学了手魔术，吃到一半站起来叫新娘把嘴张开，说我给你露一手。一手抛虾，一手抛筷子，打算接住筷子，半空中把虾夹住。”",
+      "en": "“River shrimp with tea leaves. That’s right, your mother’s favourite. Yesterday’s groom had picked up a magic trick somewhere. Halfway through dinner he stood up and told his bride to open wide, he’d show her something. Tossed the shrimp with one hand and the chopsticks with the other. The idea was to catch the sticks and pluck the shrimp out of the air.”",
+      "vi": "“Tôm rang trà. Đúng rồi, cái món mẹ cậu thích đấy. Chú rể hôm qua học làm ảo thuật ở đâu ấy, đang ăn đứng dậy bảo cô dâu cứ há miệng ra, anh biểu diễn cho mà xem. Một tay tung con tôm lên, một tay tung đũa, định đón lại đôi đũa rồi gắp con tôm giữa trời.”"
+    },
+    {
+      "zh-Hans": "“筷子掉哪儿了？”",
+      "en": "“Where did the chopsticks land?”",
+      "vi": "“Đũa rơi vào đâu ạ?”"
+    },
+    {
+      "zh-Hans": "“一根进了老丈人的上衣口袋。另一根没影了。今早老爷子打电话来，说昨晚回去在裤腿里找着了，顺便问我虾找到没有。”",
+      "en": "“One in his father-in-law’s breast pocket. The other disappeared. The old gentleman rang this morning to say he’d found it up his trouser leg when he got home. And had we found the shrimp by any chance?”",
+      "vi": "“Một chiếc vào túi áo bố vợ. Chiếc kia mất tích. Sáng nay ông cụ gọi điện đến bảo đêm qua về thấy nó trong ống quần, tiện thể hỏi tôi đã tìm được con tôm chưa.”"
+    },
+    {
+      "zh-Hans": "“师父说，从来没人吃他这一门做的虾能剩下整只。找到了记得拍给他看。近的来一张，远的来一张，好叫他知道飞了多高。快到中午又来个电话，问江庭那把折梯多少钱买的。”",
+      "en": "“My teacher said nobody had ever left a whole shrimp cooked his way. If I found it I was to take a picture. One close up, one from a distance so he could see how high it went. Just before lunch he rang again to ask how much the Jiangting paid for that folding ladder.”",
+      "vi": "“Thầy bác bảo chưa thấy ai ăn tôm nhà ông ấy mà bỏ thừa cả con bao giờ. Nếu tìm được thì nhớ chụp cho ông ấy tấm hình. Chụp gần một tấm, xa một tấm để ông ấy biết nó bay cao đến đâu. Đến gần trưa ông ấy lại gọi, hỏi ở Giang Đình mua cái thang gấp ấy bao nhiêu tiền.”"
+    },
+    {
+      "zh-Hans": "“他要干吗？”",
+      "en": "“What for?”",
+      "vi": "“Để làm gì thế ạ?”"
+    },
+    {
+      "zh-Hans": "“老头儿一个人住，女儿嫁出去了，门廊的灯坏了三个礼拜。自打两人领了证，每回叫女婿来换，女婿都问，爸，咱家有梯子了没有？老头说这回索性买两把。一把留家里，一把给他带回去，算补的嫁妆。”",
+      "en": "“He lives alone now his daughter’s married. His porch light’s been out three weeks. Ever since they registered the marriage, every time he asks his son-in-law round to change it, the lad says, ‘Dad, have we got a ladder yet?’ The old man’s buying two this time. One to keep and one for the boy to take home as a belated dowry.”",
+      "vi": "“Ông cụ ở nhà một mình, con gái lấy chồng rồi, cái bóng đèn ngoài hiên hỏng ba tuần nay. Từ hôm hai đứa đăng ký kết hôn, mỗi lần gọi con rể sang thay, nó đều hỏi bố ơi nhà mình có thang chưa. Ông cụ bảo lần này mua luôn hai cái. Một cái để nhà, một cái cho nó mang theo làm của hồi môn.”"
+    },
+    {
+      "zh-Hans": "“那您一早就开始找，一直找到九点？”",
+      "en": "“So you spent all morning looking, right up till nine?”",
+      "vi": "“Thế bác tìm suốt từ sáng đến chín giờ ạ?”"
+    },
+    {
+      "zh-Hans": "“那是我师父。他就这么随口一问，当年我有一回翻了三百个烧饼看底儿。”",
+      "en": "“That man taught me my trade. One little question like that once had me turning over three hundred sesame buns to inspect the bottoms.”",
+      "vi": "“Ông ấy là thầy dạy nghề của tôi. Ông ấy hỏi một câu thế thôi, hồi trước có bận tôi phải lật ba trăm cái bánh nướng lên xem đít bánh.”"
+    },
+    {
+      "zh-Hans": "老冯指着那滴油。“正下方就是你外婆那桌。你想想，老太太刚坐稳，头顶滴下一滴油，一抬脸又掉下来一只虾。到了新酒店，离职原因那栏我填什么？”",
+      "en": "Miller pointed at the drop of oil. “Your grandmother’s table was directly underneath. Imagine her sitting down, getting oil dripped on her head, looking up and catching a shrimp in the face. What am I supposed to put under ‘Reason for leaving’ at the new hotel?”",
+      "vi": "Ông Phùng chỉ vào vệt mỡ. “Ngay dưới này là bàn bà ngoại cậu. Cậu thử nghĩ xem, bà cụ vừa ngồi xuống, trên đầu nhỏ xuống một giọt, ngẩng lên lại rơi tiếp con tôm. Đến khách sạn mới tôi biết lấy cái gì viết vào chỗ lý do thôi việc?”"
+    },
+    {
+      "zh-Hans": "怀安笑得呛了汤。老冯在他背上拍了两下，给自己那碗凉面添了点热水，坐下来慢悠悠地拌。窗外驶过一艘拖轮，驾驶舱顶晾着两床格子被。下游起了风，掀得被角啪啪响。",
+      "en": "Nathaniel laughed and choked on his broth. Miller thumped his back twice, added hot water to his own cold noodles and sat stirring them at leisure. A tug passed outside, two checked quilts airing on the wheelhouse roof. A wind from downriver set one corner snapping.",
+      "vi": "Cậu cười đến mức sặc cả nước canh. Ông vỗ vào lưng cậu hai cái, rót thêm nước nóng vào bát mì đã nguội của mình rồi thong thả ngồi trộn. Bên kia cửa kính, một chiếc tàu kéo đi ngang, trên nóc buồng lái phơi hai cái chăn kẻ ô. Gió nổi lên từ phía hạ lưu, kéo một góc chăn bay phần phật."
+    },
+    {
+      "zh-Hans": "“我只擦了外头。”他忽然说，“里头那小伙子说别动。”",
+      "en": "“I only wiped the outside,” he said suddenly. “The young fellow said to leave the inside alone.”",
+      "vi": "“Tôi chỉ lau bên ngoài.” Ông bỗng nói. “Bên trong cậu kia bảo cứ để nguyên.”"
+    },
+    {
+      "zh-Hans": "怀安的筷子停了。“哪个小伙子？”",
+      "en": "Nathaniel’s chopsticks stopped. “Which young fellow?”",
+      "vi": "Đũa Hoài An khựng lại. “Cậu nào ạ?”"
+    },
+    {
+      "zh-Hans": "“伤手那个。那时候还没出血。我刚拿手指头试着抹了抹油，他在底下一喊，吓得我差点踩空。他说大爷，您擦别处吧，这儿我来护着。我以为他说梯子呢。”",
+      "en": "“The one with the bad hand. It hadn’t started bleeding yet. I’d barely touched the grease with a finger when he yelled up at me so loud I nearly missed my footing. ‘Uncle, clean the other part. I’ll look after this.’ Thought he meant the ladder.”",
+      "vi": "“Cậu đau tay ấy. Lúc đấy còn chưa chảy máu. Tôi lấy ngón tay quẹt thử chỗ có dầu, nó ở dưới kêu to đến nỗi suýt nữa tôi tuột chân. Bảo bác ơi, bác lau chỗ khác đi, để cháu giữ cho. Tôi tưởng nó nói cái thang.”"
+    },
+    {
+      "zh-Hans": "“那他护着什么？”",
+      "en": "“What was he looking after?”",
+      "vi": "“Thế anh ấy giữ cái gì?”"
+    },
+    {
+      "zh-Hans": "“你看他的手。”",
+      "en": "“Look at his hand.”",
+      "vi": "“Cậu nhìn tay nó đi.”"
+    },
+    {
+      "zh-Hans": "他把照片往下拉。宴会厅尽头的大镜子里，一个穿蓝工装的男人在给他扶梯子。左手紧握梯边，缠着白纱布的右手抬起来，微微拢在铜圈底下，像在护着一支快灭的蜡烛。老冯的胶鞋底正巧挡住了他的脸。",
+      "en": "He dragged the picture down. In the big mirror at the end of the banquet hall a man in blue work clothes steadied Miller’s ladder. His left hand gripped the rail. His right, wrapped in white gauze, was cupped beneath the brass rim as if shielding a guttering candle. The rubber sole of Miller’s shoe covered his face exactly.",
+      "vi": "Ông kéo bức ảnh xuống. Trong tấm gương lớn cuối phòng tiệc, một người đàn ông mặc áo công nhân xanh đang giữ thang cho ông. Bàn tay trái nắm chặt thành thang, bàn tay phải quấn băng gạc trắng giơ lên, khum khum hứng dưới vành đồng như người ta che một ngọn nến khỏi tắt. Vừa đúng chỗ khuôn mặt anh là đế giày cao su của ông Phùng."
+    },
+    {
+      "zh-Hans": "他把手指从屏幕上移开。往旁边一划就行了。可这是别人的手机，他还是得问一声。",
+      "en": "He drew his finger back from the screen. All it would take was one sideways swipe. But this was somebody else’s phone. He had to ask.",
+      "vi": "Cậu lùi ngón tay khỏi màn hình. Chỉ cần kéo sang bên một cái là được. Nhưng đây là điện thoại của người khác, cậu vẫn phải hỏi."
+    },
+    {
+      "zh-Hans": "“您还有别的照片吗？”",
+      "en": "“Have you got any more pictures?”",
+      "vi": "“Bác còn tấm nào không?”"
+    },
+    {
+      "zh-Hans": "“有。十二张。”",
+      "en": "“Yes. Twelve.”",
+      "vi": "“Có. Mười hai tấm.”"
+    },
+    {
+      "zh-Hans": "“谁给您拍的？”",
+      "en": "“Who took them for you?”",
+      "vi": "“Ai chụp cho bác thế?”"
+    },
+    {
+      "zh-Hans": "“还能有谁，就他呀。他拿筷子盒把手机支在桌上，定好时连拍，才跑回来扶梯子。喏，这个角上还看得见半个盒子呢。”",
+      "en": "“He did, of course. He propped my phone against a chopstick box on the table, set the timer for a burst and ran back to hold the ladder. Look, you can still see half the box in this corner.”",
+      "vi": "“Cậu ấy chứ ai. Nó lấy hộp đũa chèn điện thoại trên bàn, bấm hẹn giờ chụp liên tiếp rồi mới chạy lại giữ thang. Đấy, góc này còn thấy nửa cái hộp đây này.”"
+    },
+    {
+      "zh-Hans": "老冯用筷子尖点了点屏幕一角。筷子抬起来，留下一小点油。这回怀安伸出自己的袖子，替他擦了。",
+      "en": "Miller tapped the corner of the screen with a chopstick. When he lifted it there was a tiny spot of grease. This time Nathaniel wiped it away with his own sleeve.",
+      "vi": "Ông Phùng chạm đầu đũa vào góc màn hình. Lúc nhấc lên, ông để lại trên ấy một chấm mỡ nhỏ. Lần này Hoài An lấy tay áo mình lau đi."
+    }
+  ]
+}

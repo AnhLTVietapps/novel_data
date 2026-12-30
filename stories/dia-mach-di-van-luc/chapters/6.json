@@ -1,0 +1,564 @@
+{
+  "story_title": "Địa Mạch Dị Văn Lục",
+  "story_title_zh-Hans": "地脉异闻录",
+  "story_title_en": "Chronicles of the Hidden Earth",
+  "volume": 1,
+  "volume_title": "Bạch Cốt Động",
+  "volume_title_zh-Hans": "白骨洞",
+  "volume_title_en": "White Bone Cave",
+  "chapter": 6,
+  "chapter_title": {
+    "vi": "Chương 6 – Người nhận mặt",
+    "zh-Hans": "第六章 — 辨认面孔的人",
+    "en": "Chapter 6 — The Face Identifier"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Nơi Tống Nghiên Thu hẹn tôi là một căn phòng trên tầng hai của một dãy nhà cũ có sân trồng hoa. Phía trước cửa có bốn cái chậu cảnh, trong ba cái trồng cùng một loại cây lá dài, cái thứ tư đựng tàn thuốc lá.",
+      "zh-Hans": "宋砚秋约我见面的地方，是一排带花圃院子的老房子二楼的一间屋子。门前摆着四个花盆，三个种着同一种长叶植物，第四个盛的是烟灰。",
+      "en": "The place Audrey Inkster had arranged to meet me was a second-floor room in a row of old buildings with a flower garden in the courtyard. Four pots stood outside the door. Three contained the same kind of long-leaved plant, and the fourth held cigarette ash."
+    },
+    {
+      "vi": "Mã Tiểu Lục đi cùng tôi. Cậu ta bảo năm ngoái từng đến đây, biết chỗ gửi xe miễn phí. Dắt tôi qua hai dãy nhà, cuối cùng lại phải gửi xe ở đúng chỗ lúc đầu đi qua.",
+      "zh-Hans": "马小六陪我一起去。他说去年就来过这里，知道哪里可以免费停车。领着我绕过两排房子，最后却还得把自行车停在刚才经过的原来的地方。",
+      "en": "Toby Wells accompanied me. He said he had been here last year and knew somewhere we could park our bicycles for free. He led me past two rows of buildings, only for us to end up parking in the very spot we had passed at the beginning."
+    },
+    {
+      "vi": "Người trông xe đòi hai hào.",
+      "zh-Hans": "看车的人要两毛钱。",
+      "en": "The bicycle attendant asked for two mao."
+    },
+    {
+      "vi": "Mã móc trong túi quần ra một đồng, hỏi có trả lại được không. Người trông xe bảo vậy thì để ghi nợ, lát nữa nếu còn chỗ gửi xe khác thì đem tám hào về trả ông. Mã nghe thấy thế thành ra chẳng dám bỏ cái đồng tiền vào túi, cứ cầm trên tay đi tìm cửa.",
+      "zh-Hans": "马小六从裤袋里摸出一块钱，问能找开吗。看车的说那就先记账吧，待会儿要是还有别处能停车，就把八毛钱拿回来还他。马听了这话，反倒不敢把那一块钱收进口袋，只能一路攥在手里找门。",
+      "en": "Wells dug one yuan out of his trouser pocket and asked whether the attendant had change. The attendant said they would put it on the tab, then, and if there was anywhere else to park later, Wells could bring the eight mao back and repay him. Hearing that, Wells no longer dared to pocket the coin. He held it in his hand as we went looking for the door."
+    },
+    {
+      "vi": "Căn phòng không lớn. Bên ngoài treo một tấm bảng ghi tên phòng tư liệu, dưới tấm bảng có một cái ghế kê chân bị hỏng. Một người phụ nữ đang quỳ trên ghế, tay với lên nóc tủ lấy mấy cuốn sách. Nghe Mã gọi chị Tống, chị nói cứ vào trong ngồi, đừng đứng giữa cửa cho bụi bay vào.",
+      "zh-Hans": "屋子不大。外面挂着一块写着资料室的牌子，牌子下面是一把脚踏坏了的椅子。一个女人正跪在椅子上，伸手从柜顶取几本书。听马叫宋姐，她说进来坐吧，别堵在门口让灰吹进来。",
+      "en": "The room was not large. Outside hung a sign identifying it as the reference room, and beneath it stood a chair with a broken footrest. A woman was kneeling on the chair, reaching to get some books from the top of a cupboard. When Wells called her Sister Inkster, she told us to come in and sit down and not stand in the doorway letting dust blow in."
+    },
+    {
+      "vi": "Tôi đặt túi xuống, tự giới thiệu tên.",
+      "zh-Hans": "我放下包，报上自己的姓名。",
+      "en": "I put down my bag and introduced myself by name."
+    },
+    {
+      "vi": "Chị xuống ghế, tầm ba mươi tuổi, tóc buộc ở sau gáy, trên sống mũi đeo cặp kính có cái gọng rất mảnh. Vạt áo khoác có dính một đường bụi màu xám. Chị vỗ vỗ lên áo, lấy ba cái cốc từ trong ngăn tủ dưới bàn, tráng qua nước nóng.",
+      "zh-Hans": "她从椅子上下来，年纪在三十岁上下，头发扎在脖子后面，鼻梁上架着一副镜框非常细的眼镜。外套下摆沾了一道灰色的灰尘。她拍了拍衣服，从桌子下面的柜格里拿出三个杯子，用热水烫了一遍。",
+      "en": "She climbed down from the chair. She was around thirty, with her hair tied at the nape of her neck and a pair of very thin-framed glasses perched on her nose. A grey streak of dust marked the hem of her coat. She brushed at it, took three cups from a cabinet beneath the table, and rinsed them with hot water."
+    },
+    {
+      "vi": "\"Mấy tấm ảnh của anh đâu?\"",
+      "zh-Hans": "“您的那几张照片呢？”",
+      "en": "“Where are your photographs?”"
+    },
+    {
+      "vi": "Tôi lấy phong bì mới ra, nói ảnh ban đầu được đựng trong một phong bì cũ, tôi đã chuyển sang cái này lúc nhận đồ. Phong bì gốc tôi cũng giữ, có cả mảnh vải bọc gương vì lúc cất gương tôi thay giấy lót hộp.",
+      "zh-Hans": "我取出新信封，说照片原先装在一只旧信封里，收东西的时候我已经换到了这个信封里。原信封我也保留了，还有包镜子的那块布，因为存放镜子时我换了盒里的垫纸。",
+      "en": "I took out the new envelope and explained that the pictures had originally been held in an old envelope, but I had transferred them to this one when I received the items. I had kept the original envelope too, along with the cloth that had wrapped the mirror, because I had changed the lining paper when I put the mirror away."
+    },
+    {
+      "vi": "Chị xin xem cái phong bì cũ trước. Mã chồm sang nhìn, hỏi một cái phong bì thì có gì mà phải xem.",
+      "zh-Hans": "她请我先给她看旧信封。马凑过来看，问一个信封有什么好看的。",
+      "en": "She asked to see the old envelope first. Wells leaned over to look and asked what could possibly be worth examining about an envelope."
+    },
+    {
+      "vi": "Tống Nghiên Thu quay mặt sang.",
+      "zh-Hans": "宋砚秋转过脸。",
+      "en": "Audrey Inkster turned toward him."
+    },
+    {
+      "vi": "\"Cậu đem cái hộp thuốc lá đi hỏi giá, người ta có xem cả hộp đựng không?\"",
+      "zh-Hans": "“你拿烟盒去打听价钱，人家会不会连外面的盒子一起看？”",
+      "en": "“When you take a cigarette case to have it valued, do people examine its outer box too?”"
+    },
+    {
+      "vi": "\"Cái ấy khác.\"",
+      "zh-Hans": "“那个不一样。”",
+      "en": "“That's different.”"
+    },
+    {
+      "vi": "\"Khác ở đâu?\"",
+      "zh-Hans": "“哪儿不一样？”",
+      "en": "“How is it different?”"
+    },
+    {
+      "vi": "Mã đành cầm cốc nước uống.",
+      "zh-Hans": "马只好端起水杯喝水。",
+      "en": "Wells could only pick up his cup and drink."
+    },
+    {
+      "vi": "Chị ghi lại tình trạng phong bì. Rồi trải một tờ giấy trắng lên bàn, lấy ra sáu tấm ảnh, hỏi thứ tự tôi lấy chúng từ phong bì hồi ấy có còn giữ nguyên không. Tôi bảo có.",
+      "zh-Hans": "她记下信封的状况，然后在桌面铺了一张白纸，取出六张照片，问当时我从信封里取出照片的顺序还保持着吗。我说是的。",
+      "en": "She recorded the condition of the envelope, then spread a sheet of white paper on the table, took out the six photographs, and asked whether they were still in the same order I had taken them out of the envelope that day. I said they were."
+    },
+    {
+      "vi": "\"Tấm trên cùng là cái hang?\"",
+      "zh-Hans": "“最上面那张是石洞？”",
+      "en": "“The top one shows the cave?”"
+    },
+    {
+      "vi": "\"Phải.\"",
+      "zh-Hans": "“对。”",
+      "en": "“Yes.”"
+    },
+    {
+      "vi": "\"Anh đánh số ở ngoài giấy thôi. Đừng viết vào ảnh.\"",
+      "zh-Hans": "“您在外面的纸上编号就好，不要写在照片上。”",
+      "en": "“Number them on separate pieces of paper. Don't write on the photographs.”"
+    },
+    {
+      "vi": "Tôi lấy mấy mẩu giấy nhỏ chị đưa, đánh từ một đến sáu, đặt cạnh ảnh. Tống Nghiên Thu chỉnh cái đèn ở đầu bàn, nhìn từng tấm. Lúc nhìn đến tấm thứ tư, chị ngẩng lên hỏi người mang ảnh cho tôi đã nói địa điểm chụp hay chưa.",
+      "zh-Hans": "我拿过她给的几张小纸片，从一编到六，放在照片旁边。宋砚秋调整桌头的台灯，一张张看过去。看到第四张的时候，她抬起头，问把照片交给我的那个人有没有说过拍摄地点。",
+      "en": "I took the small slips she handed me, numbered them from one to six, and set them beside the photographs. Audrey Inkster adjusted the lamp at the end of the table and examined the pictures one by one. When she got to the fourth, she looked up and asked whether the man who had brought me the photographs had told me where they were taken."
+    },
+    {
+      "vi": "\"Chưa. Anh ấy mất mấy ngày trước rồi.\"",
+      "zh-Hans": "“没有。他前几天去世了。”",
+      "en": "“No. He died a few days ago.”"
+    },
+    {
+      "vi": "Mã ngồi bên cạnh tiếp lời, kể rằng Lâm Dư chết ở nhà trọ. Tôi chưa muốn đem việc mất gương nói cho người mới gặp, bèn gạt lời cậu, chỉ nói người trong ảnh có vẻ giống nhau ở cả sáu tấm.",
+      "zh-Hans": "坐在一旁的马接过话，讲起林余死在旅店的事。我还不想对初次见面的人提镜子失踪的事，便打断了他，只说六张照片里的人似乎长得都一样。",
+      "en": "Wells, sitting beside us, picked up the conversation and told her Miles Green had died in a guesthouse. I did not yet want to tell someone I had only just met about the missing mirror, so I cut him off and said only that the people in all six photographs appeared to look alike."
+    },
+    {
+      "vi": "Chị dùng thước làm dấu ở dưới từng ảnh, xem hết lượt rồi đặt thước xuống.",
+      "zh-Hans": "她用尺子在每张照片下方做标记，全部看过之后才放下尺子。",
+      "en": "She used a ruler to mark beneath each photograph, examined the whole series, then laid the ruler down."
+    },
+    {
+      "vi": "\"Anh nhận ra khuôn mặt này à?\"",
+      "zh-Hans": "“您认得这张脸？”",
+      "en": "“Do you recognize this face?”"
+    },
+    {
+      "vi": "\"Không. Tôi nghĩ có thể là người bố tôi quen.\"",
+      "zh-Hans": "“不认识。我想可能是我父亲认识的人。”",
+      "en": "“No. I thought he might be someone my father knew.”"
+    },
+    {
+      "vi": "\"Vậy thì ghi là người chưa xác định. Cả sáu ảnh cũng ghi thế.\"",
+      "zh-Hans": "“那就记为身份未确认。六张照片都这样记。”",
+      "en": "“Then we write 'unidentified person.' Record all six that way.”"
+    },
+    {
+      "vi": "Chị lấy một trang giấy, kẻ đường thẳng chia làm hai. Một bên ghi nhìn thấy, một bên ghi nhận định. Bên nhìn thấy, chị viết mấy hàng, gồm người nằm ngửa, đường viền vách đá, một vật hình chữ nhật ở thấp. Bên nhận định, chị ghi có thể là người đã chết.",
+      "zh-Hans": "她取出一页纸，画了一条直线将它分成两半。一边写所见，一边写判断。在所见一栏，她写了几行，包括仰卧的人、石壁轮廓、低处的长方形物体。在判断一栏，她写的是可能已经死亡。",
+      "en": "She took a sheet of paper and drew a straight line down the middle. On one side she wrote Observations, and on the other, Inferences. Under Observations she wrote several entries, including person lying on back, outline of rock face, and low rectangular object. Under Inferences she wrote, possibly deceased."
+    },
+    {
+      "vi": "\"Mặt người ấy cả sáu tấm đều trông giống nhau,\" tôi nói.",
+      "zh-Hans": "“六张里那人的脸看起来都很相像。”我说。",
+      "en": "“The person's face looks very similar in all six,” I said."
+    },
+    {
+      "vi": "Chị ghi thêm một dòng.",
+      "zh-Hans": "她又添了一行。",
+      "en": "She added another line."
+    },
+    {
+      "vi": "\"Trông giống nhau.\"",
+      "zh-Hans": "“看起来相像。”",
+      "en": "“Appear similar.”"
+    },
+    {
+      "vi": "Tôi nghĩ chắc Mã từng tức với chị cũng vì những việc như thế này.",
+      "zh-Hans": "我想马以前生她的气，大概也是因为这些事。",
+      "en": "I imagined that the things she did to irritate Wells in the past must have been much like this."
+    },
+    {
+      "vi": "Ở cửa có một người đàn ông ôm xấp giấy đi vào, hỏi chị có mượn quyển sách in chữ màu xanh của ông không. Chị chỉ nó trên nóc tủ. Ông trèo lên, lấy sách, trước lúc đi lại hỏi có khách đến xin xem bát cổ nữa à. Chị bảo xem ảnh. Ông tỏ ý tiếc, nói ông cũng có một cái bát ở nhà, mẹ ông nhất định bảo giữ, mỗi lần rửa lại phải lấy đũa gẩy mấy chỗ sứt ra.",
+      "zh-Hans": "门口进来一个抱着一叠纸的男人，问她是不是借了他那本用蓝绿色字印的书。她指了指柜顶。他爬上去拿了书，临走还问是不是又来了想看古碗的客人。她说是看照片。他显得有点遗憾，说自己家里也有一只碗，他母亲执意要留着，每次洗的时候都得拿筷子把几个缺口里的东西剔出来。",
+      "en": "A man carrying a stack of papers came in and asked if she had borrowed his book printed in blue-green lettering. She pointed to the top of the cupboard. He climbed up to get it, then, as he was going, asked whether they had another visitor wanting to have an old bowl examined. She said we were looking at photographs. He seemed disappointed and said he had a bowl at home too. His mother refused to let it go, and every time she washed it she had to pick things out of the chipped places with a chopstick."
+    },
+    {
+      "vi": "Tôi bảo bát sứt nếu dùng để ăn hàng ngày thì nên mua cái mới.",
+      "zh-Hans": "我说缺口的碗要是天天用来吃饭，还是买只新的好。",
+      "en": "I said that if the chipped bowl was used daily for meals, he would be better off getting a new one."
+    },
+    {
+      "vi": "Ông nhìn tôi, cười rất to.",
+      "zh-Hans": "他看着我，哈哈大笑。",
+      "en": "He looked at me and laughed loudly."
+    },
+    {
+      "vi": "\"Thấy chưa, tôi đã bảo bà ấy từ lâu rồi.\"",
+      "zh-Hans": "“瞧瞧，我早就这么跟她说了。”",
+      "en": "“See? I've been telling her that for ages!”"
+    },
+    {
+      "vi": "Ông đi ra rồi mới nhớ hỏi tôi làm nghề gì, thò đầu vào nghe tôi trả lời. Đến lúc biết tôi sửa đồ, ông dặn lấy số điện thoại, bảo biết đâu hôm nào mẹ đổi ý thì lại mang bát tới.",
+      "zh-Hans": "他出了门才想起来问我是做什么的，又探进头来听我回答。知道我是修东西的，他便说得记一下电话号码，说不定哪天母亲改主意了，还要拿碗来找我。",
+      "en": "Only once he had left did he remember to ask what I did for a living, so he stuck his head back inside to hear my answer. When he learned I restored objects, he made sure to get my phone number, saying that his mother might change her mind one day and bring the bowl to me."
+    },
+    {
+      "vi": "Tống Nghiên Thu đợi ông đi hẳn, lấy trong ngăn bàn một cái kính lúp, ghé sát tấm ảnh đầu.",
+      "zh-Hans": "宋砚秋等他走远了，从抽屉里拿出一只放大镜，凑近第一张照片。",
+      "en": "Audrey Inkster waited until the man had gone altogether, then took a magnifying glass from a desk drawer and held it close to the first photograph."
+    },
+    {
+      "vi": "\"Anh thấy ở đây có chữ không?\"",
+      "zh-Hans": "“您看这里是不是有字？”",
+      "en": "“Can you see any writing here?”"
+    },
+    {
+      "vi": "Tôi nhìn theo hướng chị chỉ. Đằng sau chỗ người nằm, sát chân vách có một hòn đá dẹt, trên mặt đá loáng thoáng mấy nét sáng. Tôi đã nhìn nó nhiều lần, cứ nghĩ chỗ ấy bị nước làm mòn đi. Bây giờ dưới kính lúp mới thấy một nét xiên, một nét ngang, phía dưới còn một vết như cái chân thò sang bên phải.",
+      "zh-Hans": "我顺着她指的方向看去。那人躺着的地方后面，紧挨壁脚有一块扁平的石头，石面上隐约可见几道浅色痕迹。我以前看过很多次，总以为那里是被水磨蚀了。现在透过放大镜，才看清一道斜画、一道横画，下面还有一道像是腿脚往右伸出去的痕迹。",
+      "en": "I looked where she was pointing. Behind the place where the man lay, hard against the foot of the rock wall, was a flat stone with a few faint bright marks on its surface. I had looked at it many times and always thought the place had been worn down by water. Now through the magnifying glass I could make out a diagonal stroke, a horizontal stroke, and, below, something like a foot extending toward the right."
+    },
+    {
+      "vi": "\"Chữ nham?\"",
+      "zh-Hans": "“岩字？”",
+      "en": "“The character yan, meaning rock?”"
+    },
+    {
+      "vi": "\"Giống. Phía trước còn một chữ, mất gần hết.\"",
+      "zh-Hans": "“像。前面还有一个字，差不多都没了。”",
+      "en": "“It looks like it. There's another character in front of it, almost completely gone.”"
+    },
+    {
+      "vi": "Chị đi lấy một cái kính lớn hơn. Mã lấy cây bút bi vẽ thử vào giấy, vẽ xong đưa cho tôi. Cậu viết cả một chữ sơn. Tôi bảo cái nét ấy chưa chắc là chữ, cậu thêm vào làm gì.",
+      "zh-Hans": "她去拿更大的放大镜。马拿起圆珠笔试着在纸上画了画，画完递给我。他把山字也完整写了出来。我说那一笔还不一定是字呢，你加上去做什么。",
+      "en": "She went to fetch a larger magnifier. Wells picked up a ballpoint pen and tried sketching on a sheet of paper, then handed it to me. He had included a complete shan character. I said the mark in question might not even be part of a character, so why had he added it?"
+    },
+    {
+      "vi": "\"Em tưởng càng viết nhiều chữ thì càng dễ nhận ra.\"",
+      "zh-Hans": "“我以为字写得越多，越容易认出来嘛。”",
+      "en": "“I thought the more characters you wrote, the easier it would be to recognize them.”"
+    },
+    {
+      "vi": "Tống Nghiên Thu cười.",
+      "zh-Hans": "宋砚秋笑了。",
+      "en": "Audrey Inkster laughed."
+    },
+    {
+      "vi": "\"Vậy cậu chép lại ảnh rồi đi bán làm câu đối đi.\"",
+      "zh-Hans": "“那你把照片上的笔画抄好，拿去当对联卖吧。”",
+      "en": "“Then copy those marks from the photograph and go sell them as couplets.”"
+    },
+    {
+      "vi": "Mã cũng cười, lấy tay xóa nét bút, xóa được một lúc mới nhớ bút bi thì không tẩy được.",
+      "zh-Hans": "马也笑起来，用手擦自己的笔画，擦了一会儿才想起圆珠笔是擦不掉的。",
+      "en": "Wells laughed as well and tried to rub his markings away with his hand. Only after doing it for a little while did he remember ballpoint pen ink could not be erased."
+    },
+    {
+      "vi": "Tống kéo từ một ngăn tủ ra mấy tờ bản chụp giấy cũ. Chị cho biết trước đây từng làm cùng một người nghiên cứu các tập tục vùng núi ở Quý Châu, đã đi qua một số địa phương. Trong những tài liệu ấy có bản vẽ và ảnh các tấm bia do người địa phương giữ, nhiều nét chữ đã mất vì mưa nắng. Chị chưa xác định được hòn đá trong ảnh của tôi, nhưng kiểu hốc và phần địa hình phía sau khiến chị nghĩ đến các làng vùng núi đá.",
+      "zh-Hans": "宋砚秋从一个柜格里抽出几张旧纸的复印件。她说以前跟一个研究贵州山区风俗的人一起工作过，去过一些地方。这些资料里有当地人保存的石碑的图和照片，碑上很多笔画经过风吹日晒已经磨灭了。她还不能确定我照片上的石块，不过石龛的样式和后面的地形使她联想到石山地区的村落。",
+      "en": "Inkster pulled several copies of old documents from a compartment. She said she had once worked with someone who researched the customs of the mountain regions of Guizhou and had been to several localities. These documents contained drawings and photographs of stone stelae preserved by local people, with many of their inscriptions worn away by rain and sun. She had not yet identified the stone in my photograph, but the shape of the hollow and the terrain behind it made her think of villages in rocky mountain country."
+    },
+    {
+      "vi": "\"Vùng núi đá phía nam nhiều lắm,\" tôi nói.",
+      "zh-Hans": "“南方的石山区很多。”我说。",
+      "en": "“There are lots of rocky mountain regions in the south,” I said."
+    },
+    {
+      "vi": "\"Cho nên phải tìm thêm.\"",
+      "zh-Hans": "“所以还要继续找。”",
+      "en": "“Which is why we have to keep looking.”"
+    },
+    {
+      "vi": "Chị lấy một xấp mục lục kê ở dưới chồng sách. Tìm được một cái tên, chị chép ra giấy rồi đứng dậy đi gọi điện. Tôi nghe chị hỏi người đầu dây có nhớ chuyến khảo sát cũ, ở vùng Song Hà, huyện Tuy Dương ấy, từng nhận được bản dập có hai chữ Bạch Nham hay không. Chị nghe một lúc, bảo nếu tiện cho em xin số người đã gửi bản sao. Anh giữ được bản nào thì hôm khác em xin xem.",
+      "zh-Hans": "她从书堆下面拿出一叠目录清单。找到一个名字后，她抄在纸上，起身去打电话。我听她问电话那头的人还记不记得以前的一次调查，在绥阳县双河一带，有没有收到过带“白岩”两个字的拓片。她听了一会儿，说要是方便的话，把送复印件的人的电话号码给我吧。您留着哪份资料，改天我再找您看看。",
+      "en": "She took a stack of catalogue lists from beneath the books. When she found a name, she copied it onto a sheet of paper, got up, and telephoned. I heard her ask the person at the other end whether he remembered an old survey around Shuanghe, in Suiyang County, and whether he had ever received a rubbing bearing the characters Baiyan, or White Rock. After listening for a while, she said that if it was convenient, she would appreciate the telephone number of the person who had sent the copy. She could come another day to look at whatever he had kept."
+    },
+    {
+      "vi": "Lúc quay lại, chị chỉ vào mặt sau tấm ảnh. Dưới mấy nét chữ không rõ có một chữ viết bằng chì, đầu chữ nghiêng sang bên. Chị hỏi tôi có nhận ra được không.",
+      "zh-Hans": "回来时，她指向照片背面。在几道模糊的字迹下面，有一个铅笔写的字，字头歪向一边。她问我能认出来吗。",
+      "en": "When she returned, she pointed to the back of the photograph. Beneath some indistinct markings was one character written in pencil, with its top slanting to one side. She asked me whether I recognized it."
+    },
+    {
+      "vi": "Tôi lật quyển từ điển cha từng mua cho mình, mở trang đầu cho chị xem.",
+      "zh-Hans": "我翻开父亲曾给我买的词典，打开第一页给她看。",
+      "en": "I took out the dictionary my father had bought for me and opened it to the first page for her."
+    },
+    {
+      "vi": "\"Hai nét móc này giống nhau.\"",
+      "zh-Hans": "“这两个钩很像。”",
+      "en": "“These two hooked strokes are alike.”"
+    },
+    {
+      "vi": "Chị đặt quyển sách cạnh ảnh, viết lại ở bên cột nhận định rằng người nhà cho rằng nét chữ có khả năng là chữ Tần Chí Viễn.",
+      "zh-Hans": "她把书放在照片旁边，在判断一栏写下：家属认为笔迹可能是秦志远的字。",
+      "en": "She set the book beside the photograph and wrote under Inferences that a member of the family believed the handwriting might be that of Vincent Cairn."
+    },
+    {
+      "vi": "\"Mấy tấm ảnh khác cũng viết như thế,\" tôi nói.",
+      "zh-Hans": "“其他几张照片上也是这么写的。”我说。",
+      "en": "“The other photographs have writing like that as well,” I said."
+    },
+    {
+      "vi": "\"Thế người nhà còn ai có thể nhận ra chữ nữa không?\"",
+      "zh-Hans": "“那家里还有谁能认出这个笔迹吗？”",
+      "en": "“Is there anyone else in the family who could recognize the handwriting?”"
+    },
+    {
+      "vi": "\"Mẹ tôi. Bà cũng nhận ra.\"",
+      "zh-Hans": "“我母亲。她也认出来了。”",
+      "en": "“My mother. She recognized it too.”"
+    },
+    {
+      "vi": "Chị ghi thêm tên mẹ tôi, xin phép tôi lưu lời xác nhận của bà nếu có dịp gặp. Tôi hỏi chị có tin đây là ảnh bố tôi chụp không.",
+      "zh-Hans": "她添上我母亲的名字，征求我的同意说如果有机会见她，想把她的确认也记录下来。我问她是否相信这些照片是我父亲拍的。",
+      "en": "She added my mother's name and asked permission to preserve her confirmation if she had the opportunity to meet her. I asked whether she believed my father had taken the photographs."
+    },
+    {
+      "vi": "\"Anh có bằng chứng ông ấy cầm máy chụp thì tốt. Còn hiện tại, ảnh có thể do ai khác chụp rồi ông viết lên cũng được.\"",
+      "zh-Hans": "“要是您有他拿相机拍照的证据当然最好。眼下照片也可能是别人拍的，后来由他写上去。”",
+      "en": "“It would be good if you had proof of him actually holding the camera and taking the pictures. As things stand, someone else might have taken the photographs and he could have written on them afterward.”"
+    },
+    {
+      "vi": "Tôi nhìn mặt sau tấm ảnh. Tôi đã tự nghĩ rất nhiều chuyện của cha, chỉ từ một cái móc bút.",
+      "zh-Hans": "我望着照片背面。仅凭一个笔钩，我竟已经在脑子里设想出父亲的许多事情。",
+      "en": "I looked at the back of the photograph. I had already imagined so many things about my father, all from a single hook of a pen."
+    },
+    {
+      "vi": "Mã đi ra mua cơm. Trở vào phòng, cậu xách ba hộp, bảo không biết ai ăn cay nên cả ba hộp đều dặn người bán cho ít cay. Tống nhận một hộp, mở ra lập tức gọi cậu.",
+      "zh-Hans": "马小六出门买饭。回到屋里时他拎着三盒饭，说不知道谁吃辣，三盒都叫老板少放辣椒。宋砚秋接过一盒，打开立刻喊了他一声。",
+      "en": "Wells went out to buy lunch. He returned to the room carrying three boxed meals, saying he did not know who ate spicy food and had asked the vendor to make all three only mildly hot. Inkster took one, opened it, and immediately called out to him."
+    },
+    {
+      "vi": "\"Thế này là ít à?\"",
+      "zh-Hans": "“这叫少放？”",
+      "en": "“You call this mild?”"
+    },
+    {
+      "vi": "Mã vội đổi hộp cho chị. Hộp của cậu còn thêm cả một dúm ớt đỏ. Cậu nhìn hai hộp rồi chạy ra ngoài xin thêm bát cơm trắng.",
+      "zh-Hans": "马赶忙跟她换了一盒。他那盒里还多放了一撮红辣椒。他看看这两盒饭，只好跑出去又要了一碗白米饭。",
+      "en": "Wells hurriedly swapped boxes with her. His own contained an extra handful of red chilies. He looked at both boxes, then ran back out to ask for another bowl of plain rice."
+    },
+    {
+      "vi": "Ba người ăn trên một cái bàn khác, chừa nguyên những tấm ảnh ở chỗ cũ. Tống hỏi tôi mở cửa hàng được bao lâu. Tôi trả lời gần ba năm. Chị hỏi trước đấy làm gì. Tôi nói đi theo người ta mua đồ cũ.",
+      "zh-Hans": "三个人在另一张桌上吃饭，把那些照片原封不动地留在原处。宋砚秋问我店开了多久，我回答快三年了。她问之前做什么，我说跟着人收旧货。",
+      "en": "The three of us ate at a different table, leaving the photographs just as they were. Inkster asked how long I had run my shop. I told her almost three years. She asked what I had done before that, and I said I had gone around with others buying old things."
+    },
+    {
+      "vi": "\"Mã nói anh xem đồ khá giỏi.\"",
+      "zh-Hans": "“马小六说您看东西挺有本事。”",
+      "en": "“Toby Wells says you're quite good at evaluating objects.”"
+    },
+    {
+      "vi": "\"Tôi cũng biết một ít.\"",
+      "zh-Hans": "“我也略懂一点。”",
+      "en": "“I know a little, that's all.”"
+    },
+    {
+      "vi": "\"Anh từng đến những chỗ chụp ảnh ấy chưa?\"",
+      "zh-Hans": "“您以前去过拍那些照片的地方吗？”",
+      "en": "“Have you been to any of the places in the photographs?”"
+    },
+    {
+      "vi": "Tôi bảo chưa biết nó ở đâu thì làm sao trả lời được.",
+      "zh-Hans": "我说我连那些地方在哪儿都还不知道，怎么回答。",
+      "en": "I said that since I did not yet know where they were, how could I answer that?"
+    },
+    {
+      "vi": "Chị gật đầu ăn tiếp.",
+      "zh-Hans": "她点点头，继续低头吃饭。",
+      "en": "She nodded and went on eating."
+    },
+    {
+      "vi": "Tôi có cảm giác chị sẽ hỏi đến cái chuyện mà tôi muốn tránh nhất. Cứ mỗi lần nhìn ảnh hang đá, tôi lại nhớ đến cái ngôi mộ năm 1998. May là chị chẳng hỏi gì thêm, chỉ đi rửa cốc rồi quay lại hỏi tôi có cần mượn bản đồ vùng Quý Châu không.",
+      "zh-Hans": "我有种感觉，她会问起我最不愿提的事。每次看到那张石洞照片，我都会想起一九九八年的那座墓。好在她没有再问下去，只去洗了杯子，回来后问我需不需要借一张贵州一带的地图。",
+      "en": "I had the feeling she was going to ask about the thing I most wanted to avoid. Every time I looked at the cave photograph, I was reminded of the tomb in 1998. Fortunately she asked nothing more, just went to wash the cups and came back to ask if I needed to borrow a map of the Guizhou region."
+    },
+    {
+      "vi": "Gần cuối buổi, người chị gọi lúc trước điện thoại lại. Chị lấy bút ghi một địa chỉ và tên một người họ Trần. Ông ta từng thu một số bản dập ở một vùng gần Song Hà, bây giờ không còn đi khảo sát nữa nhưng có người quen ở làng.",
+      "zh-Hans": "快到结束的时候，她之前联系的人回了电话。她提笔记下一个地址和一位陈姓男子的姓名。那人曾在双河附近一个地方收集过几份拓片，现在不再出门调查了，不过在村里还有熟人。",
+      "en": "Toward the end of the visit, the person she had called earlier telephoned back. She wrote down an address and the name of a man surnamed Hall. He had collected several rubbings from somewhere near Shuanghe and no longer conducted field surveys, but still knew people in the village."
+    },
+    {
+      "vi": "Họ có một bản sao ảnh cũ kèm theo bản dập. Thứ hai tới ông Trần lên thành phố có việc, sẽ nhờ người gửi bản sao để chị đối chiếu.",
+      "zh-Hans": "他们有一份随拓片附上的旧照片副本。下周一陈先生进城有事，会托人送来副本供她比对。",
+      "en": "They had a copy of an old photograph that accompanied the rubbing. Next Monday Mr. Hall was coming to the city on business and would ask someone to send her the copy for comparison."
+    },
+    {
+      "vi": "Tôi hỏi vậy có thể xác định được nơi chụp ảnh không.",
+      "zh-Hans": "我问这样就能确定拍摄地点了吗。",
+      "en": "I asked whether that would allow us to identify the place where my photographs had been taken."
+    },
+    {
+      "vi": "Tống nói hãy đợi xem bản sao.",
+      "zh-Hans": "宋砚秋说先等看了副本再说。",
+      "en": "Inkster told me to wait and see the copy first."
+    },
+    {
+      "vi": "Mã ngồi bên cạnh bảo cứ mua vé đi Quý Châu luôn, nếu không đúng thì ba người đi chơi mấy hôm cũng được. Chị hỏi công việc ở nhà cậu giao cho ai. Cậu nói em làm gì có công việc đứng một chỗ, đi Quý Châu cũng có thể kiếm được tiền. Chị nhìn tôi, tôi hiểu lời ấy khiến chị phải dè chừng.",
+      "zh-Hans": "马小六坐在一旁，说干脆现在买票去贵州，搞错了地方也可以三个人玩上几天。她问他家里的工作交给谁。他说我的活儿哪有什么固定的地方，去贵州也能挣钱。她看了我一眼，我知道他这句话让她有了戒心。",
+      "en": "Wells, sitting beside us, suggested that we just buy tickets for Guizhou straightaway. If it turned out to be the wrong place, the three of us could spend a few days there having fun anyway. She asked him who would take care of his work at home. He said his work was not tied to any particular place and he could make money in Guizhou too. She looked at me. I understood that his words had made her wary."
+    },
+    {
+      "vi": "Tôi bảo Mã nếu đi thì phải rõ việc trước, ảnh là chuyện của tôi và cha tôi, có liên quan đến người vừa chết. Còn những chuyện mua bán đồ dọc đường, tôi không có ý định làm.",
+      "zh-Hans": "我对马说，要去也得先把事情搞清楚，那些照片是我和我父亲之间的事，跟刚去世的人也有关系。至于路上买卖东西的那些事，我没打算做。",
+      "en": "I told Wells that if we went, we would need to establish things properly beforehand. The photographs concerned me and my father, and a man who had just died. As for dealing in objects along the way, I had no intention of doing any such thing."
+    },
+    {
+      "vi": "Mã giơ hai tay.",
+      "zh-Hans": "马举起双手。",
+      "en": "Wells held up both hands."
+    },
+    {
+      "vi": "\"Được rồi, anh mà đi thì em không đem cái gì về cả. Cùng lắm mua một túi lạc.\"",
+      "zh-Hans": "“好好好，只要秦哥你去，我什么东西都不带回来。最多买一包花生。”",
+      "en": "“All right, all right. If you go, Brother Cairn, I won't bring anything back. At most I'll buy a bag of peanuts.”"
+    },
+    {
+      "vi": "Tôi lấy tờ giấy của Tống, hỏi có phải trả chị tiền xem ảnh không. Chị bảo không cần, chỉ muốn xin giữ ghi chép ngày hôm nay, còn ảnh phải mang về. Khi có bản sao chị gọi lại.",
+      "zh-Hans": "我拿过宋砚秋写的纸，问是不是得付给她看照片的费用。她说不用，只想保留今天的记录，照片我得带回去。等有了副本她再给我回电话。",
+      "en": "I took Inkster's sheet of notes and asked if I needed to pay her for examining the photographs. She said there was no need; she only wanted to keep the record of the day, and I needed to take the photographs home with me. When she had the copy she would call me back."
+    },
+    {
+      "vi": "Tôi thu ảnh, xếp từng tấm theo thứ tự từ sáu xuống một để tấm đầu nằm ngoài cùng. Tống đứng nhìn, chỉ vào cái dấu màu tối ở cằm của người trong tấm thứ hai.",
+      "zh-Hans": "我收起照片，按从六到一的顺序逐一叠好，让第一张放在最外面。宋砚秋站着看，指了指第二张照片里那人下巴处的一个深色痕迹。",
+      "en": "I gathered the photographs and stacked them one by one in order from six down to one, so the first would be on the outside. Inkster stood watching and pointed to a dark mark on the chin of the person in the second picture."
+    },
+    {
+      "vi": "\"Tấm này và tấm thứ năm, chỗ đó trông rất giống nhau.\"",
+      "zh-Hans": "“这张和第五张，这个地方看起来很像。”",
+      "en": "“In this one and the fifth one, that part looks very similar.”"
+    },
+    {
+      "vi": "\"Tôi cũng để ý.\"",
+      "zh-Hans": "“我也留意到了。”",
+      "en": "“I noticed it too.”"
+    },
+    {
+      "vi": "\"Anh có thể tìm thêm ảnh chụp người quen của bố anh khi còn sống. Ảnh mặt người lúc đang nằm, góc chụp và ánh sáng thay đổi nhiều, chỉ dựa vào một cái nốt thì khó xác định.\"",
+      "zh-Hans": "“您可以再找一些您父亲的熟人在世时拍的照片。在人躺着的时候拍脸，拍摄角度和光线变化很大，只凭一个斑点很难认定身份。”",
+      "en": "“You could try finding more photographs of the people your father knew, taken when they were alive. With photographs of a face while the person is lying down, the angle and lighting can vary a great deal. It's difficult to identify anyone from one mark alone.”"
+    },
+    {
+      "vi": "Tôi gấp nắp phong bì lại.",
+      "zh-Hans": "我把信封盖折好。",
+      "en": "I folded the envelope flap closed."
+    },
+    {
+      "vi": "Hai ngày sau, chị gọi điện tới cửa hàng. Bản sao của ông Trần đã được gửi đến, có hình một tấm bia đá và một đoạn ghi chú công việc ngày xưa. Chữ Bạch Nham trên bản sao còn đủ, nét cuối của chữ Nham gần giống mấy nét sáng trong ảnh của tôi. Người gửi bản dập ngày trước ghi gần vùng Song Hà.",
+      "zh-Hans": "两天后，她给店里打来电话。陈先生的副本已经送到了，里面有一张石碑的图和过去的一段工作记录。副本上的“白岩”两字还完整，岩字的最后一笔跟我照片上的几道浅色痕迹很相似。当年送拓片的人记录地点在双河一带附近。",
+      "en": "Two days later she called the shop. Mr. Hall's copy had arrived. It contained a picture of a stone stele and a passage of old field notes. The two characters Baiyan on the copy were intact, and the final stroke of yan closely resembled the bright marks in my picture. The person who had sent the rubbing back then had recorded the location as near the Shuanghe area."
+    },
+    {
+      "vi": "Chị nói cần xem tận nơi mới biết hai cái có phải cùng một chỗ hay không. Trước mắt đã có thể liên hệ người quê ở vùng ấy.",
+      "zh-Hans": "她说得亲自去现场看看，才能知道是不是同一个地方。目前已经可以联系那一带的当地人了。",
+      "en": "She said we would have to see the site in person to establish whether the two were from the same place. For now, we could start contacting people who came from that area."
+    },
+    {
+      "vi": "Hôm ấy mẹ giữ tôi ở nhà đến gần trưa. Bà mua được một khúc củ sen, định hầm xương, sai tôi ra đầu ngõ đổi bình gas. Người bán gas đang cân hàng cho một quán ăn. Tôi phải ngồi đợi bên một đống vỏ bình rỗng.",
+      "zh-Hans": "那天母亲留我在家待到快中午。她买了一截藕，打算炖骨头，叫我到巷口去换液化气罐。卖液化气的正在给一家饭馆称货。我只好坐在一堆空罐边上等。",
+      "en": "That day my mother kept me at home until nearly noon. She had bought a piece of lotus root to stew with bones and sent me to the end of the alley to exchange the gas cylinder. The gas seller was weighing supplies for a restaurant. I had to sit beside a pile of empty cylinders and wait."
+    },
+    {
+      "vi": "Đối diện có hiệu may. Một bà già đem đến một cái áo bông, nhất định đòi người thợ cắt bớt ống tay bên phải. Người thợ mặc thử cho bà, bảo hai bên đang bằng nhau, nếu bà muốn sửa thì nên sửa cả đôi. Bà già cởi áo ra, đưa tay phải lên, chỉ vào những ngón tay bị co quắp. Người thợ không nói gì nữa, lấy phấn làm dấu trên vải.",
+      "zh-Hans": "对面有一家裁缝店。一位老奶奶拿去一件棉袄，坚持让裁缝把右边的袖子剪短一些。裁缝让她穿上试试，说两边本来就是一样长的，如果要改，最好一起改两只。老太太脱下衣服，举起右手，指给他看蜷缩变形的手指。裁缝不再说什么，拿粉笔在布料上做了记号。",
+      "en": "Across the street was a tailor's shop. An old woman had brought in a padded jacket and insisted that the tailor shorten its right sleeve. The tailor had her try it on and told her both sleeves were even at present; if she wanted one altered she ought to have both altered. The old woman took off the jacket, raised her right hand, and showed him her contracted fingers. The tailor said nothing more, but took his chalk and marked the fabric."
+    },
+    {
+      "vi": "Tôi nghĩ đến người nằm trong ảnh. Nếu chỉ nhìn mặt, người lạ rất khó biết hai người có giống nhau thật hay không. Nhưng nếu họ có cùng một vết thương, cùng một thói quen khi đứng ngồi, việc nhận người có lẽ sẽ dễ hơn.",
+      "zh-Hans": "我想到了照片里躺着的人。如果光看脸，外人很难判断两个人究竟是不是长得相像。不过如果他们身上有一样的伤，站着坐着的时候有同样的习惯，辨认起来或许就容易些。",
+      "en": "I thought of the man lying down in the photographs. If all you looked at was a face, a stranger would have a hard time telling whether two people really resembled each other. But if they had the same injury or the same habits when standing or sitting, identifying them might be easier."
+    },
+    {
+      "vi": "Tôi về nhà, đem mấy bản ảnh sao ra xem lại. Mẹ bê rổ hành đến, ngồi ở đầu bàn nhặt. Tôi hỏi lúc cha đi có mang theo thuốc gì không.",
+      "zh-Hans": "我回到家，把几张照片的副本拿出来重新查看。母亲端着一篮葱走来，坐在桌头择葱。我问父亲走的时候带没带什么药。",
+      "en": "I went home and took out the copies of the photographs for another look. My mother carried over a basket of scallions and sat at the end of the table to trim them. I asked whether Father had taken any medicine when he left."
+    },
+    {
+      "vi": "\"Bố con ít uống thuốc. Còn thuốc đau dạ dày thì mẹ gói cho một vỉ, không nhớ ông ấy có dùng hết không.\"",
+      "zh-Hans": "“你爸很少吃药。胃疼的药我给他包了一板，也不知道他有没有吃完。”",
+      "en": "“Your father rarely took medicine. I packed him a strip of tablets for his stomach, though. I don't remember if he finished them.”"
+    },
+    {
+      "vi": "\"Tay bố có vết sẹo nào không mẹ?\"",
+      "zh-Hans": "“爸的手上有伤疤吗，妈？”",
+      "en": "“Did Father's hands have any scars, Wells?”"
+    },
+    {
+      "vi": "Bà cầm hai cọng hành, nhổ rễ cho vào cái bát nhỏ.",
+      "zh-Hans": "她拿着两根葱，揪掉根须放进小碗里。",
+      "en": "She held two scallions and pulled their roots off into a small bowl."
+    },
+    {
+      "vi": "\"Ngón cái bên trái. Hồi đóng cái giường cho con, ông ấy dùng đục, mẹ bảo đưa đây cho mẹ băng lại mà không chịu. Máu dây ra cả chiếu.\"",
+      "zh-Hans": "“左手拇指上。那年给你打床，拿凿子弄伤的。我叫他把手伸过来，我帮他包扎，他还不肯。血都蹭到席子上了。”",
+      "en": "“Left thumb. He'd been making you a bed and hurt himself with the chisel. I told him to give me his hand so I could wrap it, but he wouldn't. He got blood all over the mat.”"
+    },
+    {
+      "vi": "Tôi đưa ảnh sang. Mẹ phải lấy kính mới nhìn được. Bà bảo bàn tay cái người trong ảnh mờ thế này, đến móng tay cũng không phân biệt được, hỏi làm gì.",
+      "zh-Hans": "我把照片递过去。母亲戴上眼镜才看得见。她说照片里那人的手这么模糊，连指甲都分辨不清，还问这个干什么。",
+      "en": "I passed her a photograph. My mother had to put on her glasses to see it. She said the man's hand was so blurry she could not even distinguish the fingernails, so what was the point of asking?"
+    },
+    {
+      "vi": "Tôi nói tôi chỉ muốn học cách nhận một người.",
+      "zh-Hans": "我说我只是想学学怎么辨认一个人。",
+      "en": "I said I only wanted to learn how to recognize a person."
+    },
+    {
+      "vi": "\"Sao? Con sợ gặp bố ngoài đường mà không nhận ra à?\"",
+      "zh-Hans": "“怎么？你怕在大街上遇见爸，却认不出他来？”",
+      "en": "“Why? Are you afraid you'll meet your father in the street and not recognize him?”"
+    },
+    {
+      "vi": "Bà hỏi rất bình thường. Tôi lại không biết trả lời ra sao.",
+      "zh-Hans": "她问得很平常，我反倒不知道该怎么回答。",
+      "en": "She asked it quite naturally. I was the one who did not know how to answer."
+    },
+    {
+      "vi": "Cha tôi lúc rời nhà tóc vẫn còn đen. Đến tuổi này, nếu còn sống, ông có lẽ đã bạc tóc. Tôi có thể trông thấy ông trên một chuyến xe mà chẳng biết ông là ai. Ông cũng vậy. Hai người cách nhau mười mấy năm, có gặp nhau thì chưa chắc câu đầu tiên đã là lời gọi cha con.",
+      "zh-Hans": "父亲离家的时候头发还是黑的。如今这个年纪，要是还活着，头发可能已经花白了。我可能会在一趟车上看见他，却不知道他是谁。他也一样。两个人隔了十几年，真见到了，第一句话还不一定叫爹或叫儿子呢。",
+      "en": "My father's hair had still been black when he left home. At his age now, if he was alive, it had probably gone grey. I might see him on a bus without knowing who he was. And the same might happen to him. After being separated for more than a decade, even if two people met, the first thing they said might not be to call each other Father or Son."
+    },
+    {
+      "vi": "Mẹ đặt kính xuống, bảo hồi nhỏ tôi hay đi chân nọ xỏ nhầm dép chân kia. Cha tôi cứ phải bảo đổi lại. Đến lúc vào lớp một tôi mới bỏ tật ấy.",
+      "zh-Hans": "母亲搁下眼镜，说我小时候老把左右脚的拖鞋穿反，父亲总要提醒我换回来。上了一年级我才改掉那个毛病。",
+      "en": "My mother put down her glasses and said that as a child I was always putting my slippers on the wrong feet. My father had constantly had to tell me to switch them. I had not broken the habit until I started first grade."
+    },
+    {
+      "vi": "\"Gặp thì hỏi thôi. Có ai cấm hỏi đâu.\"",
+      "zh-Hans": "“碰见了就问呗。又没人不让你问。”",
+      "en": "“If you meet him, just ask. No one can stop you from asking.”"
+    },
+    {
+      "vi": "Tôi ngồi thêm một lúc, giúp mẹ xếp hành vào rổ. Cuối cùng tôi không hỏi thêm về mấy năm trước khi cha mất tích. Bà đã trả lời tôi rất nhiều lần những câu hỏi ấy, mà mỗi lần nhắc lại lại mất ngủ. Tôi cuộn ảnh sao bỏ vào túi, đem bình gas vào bếp cho bà.",
+      "zh-Hans": "我又坐了一会儿，帮母亲把葱整好放进篮子里。最后我没再问父亲失踪前那几年的事。那些问题她已经回答过很多遍了，每次再提起来，她又要睡不着觉。我把照片副本卷起来放进包里，把液化气罐搬进厨房给她。",
+      "en": "I sat for a while longer and helped my mother arrange the scallions in the basket. In the end I did not ask any more about the years before Father disappeared. She had answered those questions many times, and every time they were brought up again, she would lose sleep. I rolled the copies of the photographs up and put them in my bag, then carried the gas cylinder into the kitchen for her."
+    },
+    {
+      "vi": "Khi sang cửa hàng, Tiểu Khương đang bóc một tờ giấy dán trên cửa kính. Có người quảng cáo chữa bệnh bằng máy rung, dán đè lên giờ mở cửa. Cậu xé mãi còn nguyên một lớp keo trắng, hỏi tôi có thể nghỉ buổi chiều mai để đưa em gái đi mua sách không. Tôi bảo cứ nghỉ, cuối tuần đổi ca cho tôi là được.",
+      "zh-Hans": "来到店里时，小姜正在揭玻璃门上的一张纸。有人贴了用振动机治病的广告，盖住了营业时间。他揭了半天，还有一层白胶粘着，问明天下午能不能请个假，陪妹妹去买书。我说去吧，周末帮我换个班就行。",
+      "en": "When I got to the shop, Young Drake was peeling a sheet of paper off the glass door. Someone had pasted an advertisement for medical treatment with a vibrating machine over our opening hours. He kept pulling at it but a layer of white glue remained. He asked if he could take tomorrow afternoon off to bring his little sister out to buy books. I said he could, as long as he swapped shifts with me at the weekend."
+    },
+    {
+      "vi": "Cậu đứng lên, chỉ chiếc quạt bàn đã sửa xong, hỏi có gọi người tới lấy luôn không. Tôi bảo gọi đi, rồi viết một số tiền còn thiếu vào phiếu sửa. Việc ở cửa hàng vẫn phải làm. Tôi không thể bỏ hết mọi thứ chỉ vì có thêm một manh mối, dù trong đầu đã nghĩ đến một nơi cách nhà rất xa.",
+      "zh-Hans": "他站起身，指着已经修好的台式电风扇，问要不要马上叫客人来取。我说打电话吧，又在维修单上写了尚未结清的金额。店里的生意还得照做。我不可能因为多了一条线索就把什么都丢下，虽然脑子里已经想着一个离家很远的地方。",
+      "en": "He stood up and pointed at the desk fan that had been repaired, asking whether he should call someone to collect it straightaway. I told him to call, then wrote the amount still outstanding on the repair slip. The business at the shop still had to be done. I could not drop everything merely because another clue had turned up, even though I was already thinking of a place very far from home."
+    },
+    {
+      "vi": "Tôi đặt điện thoại xuống, lấy trong ngăn kéo quyển sổ cũ. Ở bìa trong, tôi từng ghi số nhà của mấy người cùng đi năm 1998. Những con số cũ hơn cả cuốn sổ địa chỉ mẹ tôi đang dùng.",
+      "zh-Hans": "我放下电话，从抽屉里取出那本旧笔记本。封面内侧，我曾写过一九九八年同行的几个人的门牌地址。这些数字比母亲现在用的通讯录还老。",
+      "en": "I put down the telephone and took the old notebook out of the drawer. On the inside cover I had once written the home addresses of several people who had gone with me in 1998. The numbers were older even than the address book my mother was still using."
+    },
+    {
+      "vi": "Tôi tìm được dòng tên Hàn Thiết Sinh.",
+      "zh-Hans": "我找到了韩铁生那一行名字。",
+      "en": "I found the line with Conrad Smith's name."
+    },
+    {
+      "vi": "Bên cạnh số điện thoại có một chữ rất nhỏ do chính tôi viết, nhà máy.",
+      "zh-Hans": "电话号码旁有我亲手写的一个小小的词：工厂。",
+      "en": "Beside the telephone number was a tiny word in my own handwriting: factory."
+    },
+    {
+      "vi": "Tôi thử gọi, chỉ nghe giọng báo không có số ấy.",
+      "zh-Hans": "我试着拨打，只听见语音提示查无此号。",
+      "en": "I tried the number, but all I heard was a recorded voice saying it did not exist."
+    },
+    {
+      "vi": "Tôi lấy giấy chép địa chỉ ra, đưa Tiểu Khương trông cửa, đi tìm anh.",
+      "zh-Hans": "我把地址抄到纸上，叫小姜看着门，便出门找他。",
+      "en": "I copied the address onto a sheet of paper, left Young Drake in charge of the shop, and went to find him."
+    }
+  ]
+}

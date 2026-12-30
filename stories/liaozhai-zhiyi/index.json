@@ -19,6 +19,23 @@
       "file": "chapters/1.json"
     },
     {
+      "chapter": 2,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "耳中人",
+        "en": "The Man in the Ear",
+        "vi": "Người trong tai"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/2.json"
+    },
+    {
       "chapter": 3,
       "volume": 1,
       "hui": null,
@@ -34,6 +51,669 @@
       ],
       "updated_at": "2026-12-15T17:31:17Z",
       "file": "chapters/3.json"
+    },
+    {
+      "chapter": 4,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "噴水",
+        "en": "The Water Spouter",
+        "vi": "Phun nước"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/4.json"
+    },
+    {
+      "chapter": 5,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "瞳人語",
+        "en": "The Talking Pupils",
+        "vi": "Đồng tử trò chuyện"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/5.json"
+    },
+    {
+      "chapter": 6,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "畫壁",
+        "en": "The Painted Wall",
+        "vi": "Họa bích"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/6.json"
+    },
+    {
+      "chapter": 7,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "山魈",
+        "en": "The Mountain Demon",
+        "vi": "Sơn tiêu"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/7.json"
+    },
+    {
+      "chapter": 8,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "咬鬼",
+        "en": "Biting a Ghost",
+        "vi": "Cắn ma"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/8.json"
+    },
+    {
+      "chapter": 9,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "捉狐",
+        "en": "Catching a Fox",
+        "vi": "Bắt cáo"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/9.json"
+    },
+    {
+      "chapter": 10,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "蕎中怪",
+        "en": "The Monster in the Buckwheat",
+        "vi": "Quái vật trong ruộng kiều mạch"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/10.json"
+    },
+    {
+      "chapter": 11,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "宅妖",
+        "en": "Strange Things in a House",
+        "vi": "Yêu quái trong nhà"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/11.json"
+    },
+    {
+      "chapter": 12,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "王六郎",
+        "en": "Wang Liulang",
+        "vi": "Vương Lục Lang"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/12.json"
+    },
+    {
+      "chapter": 13,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "偷桃",
+        "en": "Stealing a Peach",
+        "vi": "Trộm đào"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/13.json"
+    },
+    {
+      "chapter": 14,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "種梨",
+        "en": "Planting a Pear",
+        "vi": "Trồng lê"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/14.json"
+    },
+    {
+      "chapter": 15,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "勞山道士",
+        "en": "The Taoist of Mount Lao",
+        "vi": "Đạo sĩ núi Lao"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/15.json"
+    },
+    {
+      "chapter": 16,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "長清僧",
+        "en": "The Monk of Changqing",
+        "vi": "Nhà sư ở Trường Thanh"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/16.json"
+    },
+    {
+      "chapter": 17,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "蛇人",
+        "en": "The Snake Charmer",
+        "vi": "Người làm trò rắn"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/17.json"
+    },
+    {
+      "chapter": 18,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "斫蟒",
+        "en": "Striking the Python",
+        "vi": "Chém trăn"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/18.json"
+    },
+    {
+      "chapter": 19,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "犬奸",
+        "en": "Adultery with a Dog",
+        "vi": "Gian dâm với chó"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/19.json"
+    },
+    {
+      "chapter": 20,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "雹神",
+        "en": "The God of Hail",
+        "vi": "Thần mưa đá"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/20.json"
+    },
+    {
+      "chapter": 21,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "狐嫁女",
+        "en": "The Fox Gives His Daughter in Marriage",
+        "vi": "Hồ ly gả con gái"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/21.json"
+    },
+    {
+      "chapter": 22,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "嬌娜",
+        "en": "Jiaona",
+        "vi": "Kiều Na"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/22.json"
+    },
+    {
+      "chapter": 23,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "僧孽",
+        "en": "The Monk’s Reckoning",
+        "vi": "Nghiệp chướng của nhà sư"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/23.json"
+    },
+    {
+      "chapter": 24,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "妖術",
+        "en": "Sorcery",
+        "vi": "Yêu thuật"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/24.json"
+    },
+    {
+      "chapter": 25,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "野狗",
+        "en": "The Wild Dog",
+        "vi": "Chó hoang"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/25.json"
+    },
+    {
+      "chapter": 26,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "三生",
+        "en": "Three Lives",
+        "vi": "Ba kiếp"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/26.json"
+    },
+    {
+      "chapter": 27,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "狐入瓶",
+        "en": "The Fox in the Jar",
+        "vi": "Hồ ly chui vào bình"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/27.json"
+    },
+    {
+      "chapter": 28,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "鬼哭",
+        "en": "The Weeping of Ghosts",
+        "vi": "Tiếng quỷ khóc"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/28.json"
+    },
+    {
+      "chapter": 29,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "真定女",
+        "en": "The Girl of Zhending",
+        "vi": "Cô bé đất Chân Định"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/29.json"
+    },
+    {
+      "chapter": 30,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "焦螟",
+        "en": "Jiao Ming",
+        "vi": "Tiêu Minh"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/30.json"
+    },
+    {
+      "chapter": 31,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "葉生",
+        "en": "Scholar Ye",
+        "vi": "Diệp sinh"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/31.json"
+    },
+    {
+      "chapter": 32,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "四十千",
+        "en": "Forty Thousand Cash",
+        "vi": "Bốn vạn đồng tiền"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/32.json"
+    },
+    {
+      "chapter": 33,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "成仙",
+        "en": "Becoming Immortals",
+        "vi": "Thành tiên"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/33.json"
+    },
+    {
+      "chapter": 34,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "新郎",
+        "en": "The Bridegroom",
+        "vi": "Chú rể"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/34.json"
+    },
+    {
+      "chapter": 35,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "靈官",
+        "en": "The Divine Marshal",
+        "vi": "Linh Quan"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/35.json"
+    },
+    {
+      "chapter": 36,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "王蘭",
+        "en": "Wang Lan",
+        "vi": "Vương Lan"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/36.json"
+    },
+    {
+      "chapter": 37,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "鷹虎神",
+        "en": "The Hawk and Tiger Gods",
+        "vi": "Thần Ưng Hổ"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/37.json"
+    },
+    {
+      "chapter": 38,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "王成",
+        "en": "Wang Cheng",
+        "vi": "Vương Thành"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/38.json"
+    },
+    {
+      "chapter": 39,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "青鳳",
+        "en": "Qingfeng",
+        "vi": "Thanh Phượng"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/39.json"
+    },
+    {
+      "chapter": 40,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "畫皮",
+        "en": "The Painted Skin",
+        "vi": "Họa Bì"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/40.json"
+    },
+    {
+      "chapter": 41,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "賈兒",
+        "en": "The Merchant’s Son",
+        "vi": "Con nhà buôn"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/41.json"
+    },
+    {
+      "chapter": 42,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hant": "蛇癖",
+        "en": "A Taste for Snakes",
+        "vi": "Tật mê ăn rắn"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-16T04:40:28Z",
+      "file": "chapters/42.json"
     }
   ]
 }

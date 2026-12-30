@@ -1,0 +1,345 @@
+{
+  "story_id": "the-maltese-falcon",
+  "chapters": [
+    {
+      "chapter": 1,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "SPADE & ARCHER",
+        "vi": "Spade và Archer",
+        "zh-Hans": "斯佩德与阿彻"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/1.json"
+    },
+    {
+      "chapter": 2,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "DEATH IN THE FOG",
+        "vi": "Cái chết trong sương mù",
+        "zh-Hans": "雾中之死"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/2.json"
+    },
+    {
+      "chapter": 3,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THREE WOMEN",
+        "vi": "Ba người đàn bà",
+        "zh-Hans": "三个女人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/3.json"
+    },
+    {
+      "chapter": 4,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE BLACK BIRD",
+        "vi": "Con chim đen",
+        "zh-Hans": "黑鸟"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/4.json"
+    },
+    {
+      "chapter": 5,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE LEVANTINE",
+        "vi": "Gã miền đông Địa Trung Hải",
+        "zh-Hans": "东地中海人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/5.json"
+    },
+    {
+      "chapter": 6,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE UNDERSIZED SHADOW",
+        "vi": "Cái bóng nhỏ thó",
+        "zh-Hans": "小个子暗影"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/6.json"
+    },
+    {
+      "chapter": 7,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "G IN THE AIR",
+        "vi": "Chữ G giữa không trung",
+        "zh-Hans": "空中的G"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/7.json"
+    },
+    {
+      "chapter": 8,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "HORSE FEATHERS",
+        "vi": "Vớ vẩn",
+        "zh-Hans": "放屁"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/8.json"
+    },
+    {
+      "chapter": 9,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "BRIGID",
+        "vi": "Brigid",
+        "zh-Hans": "布里吉德"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/9.json"
+    },
+    {
+      "chapter": 10,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE BELVEDERE DIVAN",
+        "vi": "Chiếc đi văng ở khách sạn Belvedere",
+        "zh-Hans": "贝尔维德尔饭店的长沙发"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/10.json"
+    },
+    {
+      "chapter": 11,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE FAT MAN",
+        "vi": "Lão béo",
+        "zh-Hans": "胖子"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/11.json"
+    },
+    {
+      "chapter": 12,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "MERRY-GO-ROUND",
+        "vi": "Vòng quay ngựa gỗ",
+        "zh-Hans": "旋转木马"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/12.json"
+    },
+    {
+      "chapter": 13,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE EMPEROR’S GIFT",
+        "vi": "Món quà của hoàng đế",
+        "zh-Hans": "皇帝的礼物"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/13.json"
+    },
+    {
+      "chapter": 14,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "LA PALOMA",
+        "vi": "La Paloma",
+        "zh-Hans": "拉帕洛马号"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/14.json"
+    },
+    {
+      "chapter": 15,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "EVERY CRACKPOT",
+        "vi": "Thằng khùng nào cũng vậy",
+        "zh-Hans": "每个疯子"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/15.json"
+    },
+    {
+      "chapter": 16,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE THIRD MURDER",
+        "vi": "Vụ giết người thứ ba",
+        "zh-Hans": "第三桩命案"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/16.json"
+    },
+    {
+      "chapter": 17,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "SATURDAY NIGHT",
+        "vi": "Đêm thứ Bảy",
+        "zh-Hans": "星期六之夜"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/17.json"
+    },
+    {
+      "chapter": 18,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE FALL-GUY",
+        "vi": "Kẻ chịu tội thay",
+        "zh-Hans": "替罪羊"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/18.json"
+    },
+    {
+      "chapter": 19,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE RUSSIAN’S HAND",
+        "vi": "Bàn tay người Nga",
+        "zh-Hans": "俄国人的手"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/19.json"
+    },
+    {
+      "chapter": 20,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "IF THEY HANG YOU",
+        "vi": "Nếu họ treo cổ em",
+        "zh-Hans": "要是他们绞死你"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T07:36:05Z",
+      "file": "chapters/20.json"
+    }
+  ]
+}

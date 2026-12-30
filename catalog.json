@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T02:54:16Z",
+  "updated_at": "2026-12-30T09:57:47Z",
   "genres": [
     {
       "id": "classic",
@@ -25,6 +25,150 @@
         "en": "Courtroom mysteries",
         "zh-Hans": "公案"
       }
+    },
+    {
+      "id": "slice-of-life",
+      "name": {
+        "vi": "Đời thường",
+        "en": "Slice of life",
+        "zh-Hans": "日常"
+      }
+    },
+    {
+      "id": "friendship",
+      "name": {
+        "vi": "Tình bạn",
+        "en": "Friendship",
+        "zh-Hans": "友情"
+      }
+    },
+    {
+      "id": "business",
+      "name": {
+        "vi": "Kinh doanh",
+        "en": "Business",
+        "zh-Hans": "商战"
+      }
+    },
+    {
+      "id": "mystery",
+      "name": {
+        "vi": "Bí ẩn",
+        "en": "Mystery",
+        "zh-Hans": "悬疑"
+      }
+    },
+    {
+      "id": "adventure",
+      "name": {
+        "vi": "Phiêu lưu",
+        "en": "Adventure",
+        "zh-Hans": "冒险"
+      }
+    },
+    {
+      "id": "horror",
+      "name": {
+        "vi": "Kinh dị",
+        "en": "Horror",
+        "zh-Hans": "恐怖"
+      }
+    },
+    {
+      "id": "detective",
+      "name": {
+        "vi": "Trinh thám",
+        "en": "Detective fiction",
+        "zh-Hans": "侦探小说"
+      }
+    },
+    {
+      "id": "workplace",
+      "name": {
+        "vi": "Công sở",
+        "en": "Workplace",
+        "zh-Hans": "职场"
+      }
+    },
+    {
+      "id": "danmei",
+      "name": {
+        "vi": "Đam mỹ",
+        "en": "Danmei",
+        "zh-Hans": "耽美"
+      }
+    },
+    {
+      "id": "fantasy",
+      "name": {
+        "vi": "Kỳ ảo",
+        "en": "Fantasy",
+        "zh-Hans": "奇幻"
+      }
+    },
+    {
+      "id": "sci-fi",
+      "name": {
+        "vi": "Khoa học viễn tưởng",
+        "en": "Science fiction",
+        "zh-Hans": "科幻"
+      }
+    },
+    {
+      "id": "war",
+      "name": {
+        "vi": "Chiến tranh",
+        "en": "War",
+        "zh-Hans": "战争"
+      }
+    },
+    {
+      "id": "drama",
+      "name": {
+        "vi": "Chính kịch",
+        "en": "Drama",
+        "zh-Hans": "剧情"
+      }
+    },
+    {
+      "id": "wuxia",
+      "name": {
+        "vi": "Võ hiệp",
+        "en": "Wuxia",
+        "zh-Hans": "武侠"
+      }
+    },
+    {
+      "id": "court",
+      "name": {
+        "vi": "Cung đình",
+        "en": "Royal court",
+        "zh-Hans": "宫廷"
+      }
+    },
+    {
+      "id": "politics",
+      "name": {
+        "vi": "Chính trị",
+        "en": "Politics",
+        "zh-Hans": "政治"
+      }
+    },
+    {
+      "id": "folklore",
+      "name": {
+        "en": "Folk tales",
+        "vi": "Truyện dân gian",
+        "zh-Hans": "民间故事"
+      }
+    },
+    {
+      "id": "crime",
+      "name": {
+        "en": "Crime",
+        "vi": "Tội phạm",
+        "zh-Hans": "犯罪"
+      }
     }
   ],
   "stories": [
@@ -41,24 +185,25 @@
         "zh-Hant": "蒲松齡"
       },
       "description": {
-        "vi": "Những chuyện kỳ lạ giữa người, ma quỷ và thần linh.",
-        "en": "Tales of encounters between mortals, ghosts and gods.",
-        "zh-Hant": "記述人與鬼神相遇的奇聞異事。"
+        "zh-Hant": "《聊齋志異》卷一，收錄四十二篇，始於〈考城隍〉，終於〈蛇癖〉。",
+        "vi": "Tập 1 gồm 42 thiên truyện của Bồ Tùng Linh, mở đầu bằng Khảo Thành Hoàng và khép lại với Tật mê ăn rắn.",
+        "en": "Volume One comprises 42 tales by Pu Songling, from The Examination for City God to A Taste for Snakes."
       },
-      "cover_image": null,
+      "cover_image": "stories/liaozhai-zhiyi/cover.jpg",
       "genres": [
         "classic",
         "supernatural"
       ],
       "story_status": "ongoing",
-      "featured_rank": null,
+      "featured_rank": 1,
       "languages": [
         "zh-Hant",
         "en",
         "vi"
       ],
       "index": "stories/liaozhai-zhiyi/index.json",
-      "updated_at": "2026-12-15T17:31:17Z"
+      "updated_at": "2026-12-16T04:40:28Z",
+      "chapter_count": 42
     },
     {
       "id": "hai-gong-an",
@@ -77,7 +222,7 @@
         "en": "A novel about the life and cases of Hai Rui, an incorruptible official.",
         "zh-Hans": "讲述清官海瑞生平与断案故事的公案小说。"
       },
-      "cover_image": null,
+      "cover_image": "stories/hai-gong-an/cover.jpg",
       "genres": [
         "classic",
         "gongan"
@@ -90,7 +235,635 @@
         "vi"
       ],
       "index": "stories/hai-gong-an/index.json",
-      "updated_at": "2026-12-15T17:59:12Z"
+      "updated_at": "2026-12-15T17:59:12Z",
+      "chapter_count": 2
+    },
+    {
+      "id": "chung-ta-tung-nghi-minh-se-khac",
+      "title": {
+        "vi": "Chúng Ta Từng Nghĩ Mình Sẽ Khác",
+        "zh-Hans": "我们曾以为自己会不一样",
+        "en": "We Once Thought We Would Be Different"
+      },
+      "author": {
+        "vi": "Hạ Miên Chi",
+        "zh-Hans": "夏眠枝",
+        "en": "Ha Mien Chi"
+      },
+      "description": {
+        "vi": "Gần nửa đêm, Lâm Dư Thành còn ở công ty, đổi chữ “tận hưởng” thành “trải nghiệm” trên quảng cáo máy lọc nước. Ở bàn số bảy, năm người bạn đại học gặp lại nhau sau năm năm ra trường. Nếu được kể cho mình của năm ấy nghe về một ngày ở tuổi hai mươi bảy, họ sẽ bắt đầu từ đâu?",
+        "zh-Hans": "快到半夜了，林余成还在公司，把净水器广告里的“享受”改成“体验”。毕业五年，五个大学好友又在七号桌围坐到了一起。要是给当年的自己讲讲二十七岁的一天，他们会从哪儿讲起？",
+        "en": "It’s nearly midnight and Alexander Ward is still at work, changing “enjoy” to “experience” in an ad for a water filter. Five years out of college, he and four old friends meet at table seven. If they could tell their younger selves about a day in the life of a twenty-seven-year-old, where would they start?"
+      },
+      "cover_image": "stories/chung-ta-tung-nghi-minh-se-khac/cover.jpg",
+      "genres": [
+        "slice-of-life",
+        "friendship"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "index": "stories/chung-ta-tung-nghi-minh-se-khac/index.json",
+      "updated_at": "2026-12-27T10:00:08Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "de-che-tu-hai-ban-tay",
+      "title": {
+        "vi": "Đế Chế Từ Hai Bàn Tay",
+        "zh-Hans": "白手起家的帝国",
+        "en": "An Empire Built from Nothing"
+      },
+      "author": {
+        "zh-Hans": "陆沉沙",
+        "en": "Luc Tram Sa",
+        "vi": "Lục Trầm Sa"
+      },
+      "description": {
+        "zh-Hans": "丢了货运调度的工作，邓明在家里腾出一块桌面，刚好够放电脑和笔记本。本子上写了三个名字，订单却一张也没有。要做成第一笔生意，他得先答上一个看似简单的问题。一个袋子到底多少钱？",
+        "en": "Out of a job in dispatch, Alex Turner clears just enough space at home for a computer and a notebook. He has three names on the page and no orders on the books. To land his first sale, he’ll have to answer a deceptively simple question. How much does a bag cost?",
+        "vi": "Mất việc điều phối hàng, Đặng Minh dọn chỗ trên chiếc bàn ở nhà cho máy tính và một quyển vở. Trong vở mới có ba cái tên, còn đơn hàng thì chưa có lấy một. Muốn có đơn đầu tiên, anh phải trả lời được một câu tưởng chừng rất dễ. Một cái túi giá bao nhiêu?"
+      },
+      "cover_image": "stories/de-che-tu-hai-ban-tay/cover.jpg",
+      "genres": [
+        "business",
+        "slice-of-life"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/de-che-tu-hai-ban-tay/index.json",
+      "updated_at": "2026-12-28T06:40:10Z",
+      "chapter_count": 5
+    },
+    {
+      "id": "dia-mach-di-van-luc",
+      "title": {
+        "vi": "Địa Mạch Dị Văn Lục",
+        "zh-Hans": "地脉异闻录",
+        "en": "Chronicles of the Hidden Earth"
+      },
+      "author": {
+        "vi": "Mặc Đăng Khách",
+        "zh-Hans": "墨灯客",
+        "en": "Mac Dang Khach"
+      },
+      "description": {
+        "vi": "Năm tôi hai mươi chín tuổi, một người mang gương vỡ đến tiệm tôi nhờ sửa. Ba ngày sau anh ta chết, còn nợ tôi một khoản tiền công. Tôi là Tần Hoài Sơn, làm nghề phục chế cổ vật. Vậy mà thứ khiến tôi phải nhìn đi nhìn lại hôm ấy là một nét móc nhỏ sau tấm ảnh, gợi tôi nhớ đến người cha mất tích đã mười bốn năm.",
+        "zh-Hans": "我二十九岁那年，有人拿了一面碎镜子来店里找我修。三天后，人死了，工钱还欠着一截。我叫秦怀山，干的是修复古玩的活儿。可那天我翻来覆去看的，是照片背面的一笔小钩，它让我想起了失踪十四年的父亲。",
+        "en": "I was twenty-nine when a man brought a broken mirror into my shop. Three days later he was dead, and he still owed me money. My name is Peter Cairn, and I restore antiques for a living. But what I kept coming back to that day was a tiny hook of ink on the back of a photograph that reminded me of my father, missing for fourteen years."
+      },
+      "cover_image": "stories/dia-mach-di-van-luc/cover.jpg",
+      "genres": [
+        "mystery",
+        "adventure"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "index": "stories/dia-mach-di-van-luc/index.json",
+      "updated_at": "2026-12-26T15:13:24Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "ho-so-vat-song",
+      "title": {
+        "vi": "Hồ Sơ Vật Sống",
+        "zh-Hans": "异生档案",
+        "en": "The Anomalous Life Archives"
+      },
+      "author": {
+        "vi": "Kha Dạ Kính",
+        "zh-Hans": "柯夜镜",
+        "en": "Kha Da Kinh"
+      },
+      "description": {
+        "vi": "Nửa đêm, có người phàn nàn về tiếng ồn từ một căn hộ bỏ trống. Người bảo vệ lên tầng bảy một mình, còn bên trong căn hộ, một chiếc thìa đang khuấy vào thành cốc. Với Lục Văn Thâm, cảnh sát hình sự vừa chuyển công tác, vụ việc ở phòng 704 đặt ra một câu hỏi đáng sợ. Khi có thứ biết nhại giọng người, làm sao biết ai đang lên tiếng sau cánh cửa?",
+        "zh-Hans": "半夜，有住户投诉一间空屋太吵。保安独自上了七楼，空屋里传来勺子搅动时碰着杯壁的声音。刚调任的刑警陆文深接手了704室的案子。有东西会模仿人声，隔着一道门，怎么知道说话的是谁？",
+        "en": "At midnight, a tenant complains about noise from an empty apartment. A guard rides up to the seventh floor alone as a spoon clinks against a cup inside the vacant flat. For newly transferred detective Simon Vale, the case of apartment 704 raises a chilling question. When something can mimic a human voice, how do you tell who’s speaking on the other side of the door?"
+      },
+      "cover_image": "stories/ho-so-vat-song/cover.jpg",
+      "genres": [
+        "horror",
+        "detective"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": 3,
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "index": "stories/ho-so-vat-song/index.json",
+      "updated_at": "2026-12-27T02:14:08Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "ngay-mai-lam-nghe-gi",
+      "title": {
+        "vi": "Ngày Mai Làm Nghề Gì?",
+        "zh-Hans": "明天做什么工作？",
+        "en": "What Will We Do for Work Tomorrow?"
+      },
+      "author": {
+        "vi": "An Mộc Thư",
+        "zh-Hans": "安木书",
+        "en": "An Moc Thu"
+      },
+      "description": {
+        "vi": "Hôm ấy Sơn chỉ mong về trước sáu giờ để kịp đón con. Có AI giúp sức, ba ngày việc có thể làm gọn trong một ngày. Rồi Sơn và bảy đồng nghiệp mất việc. Sáng mai, những người từng giúp công ty tiết kiệm từng giờ sẽ làm gì để kiếm sống?",
+        "zh-Hans": "那天，远山只盼着六点前能走，好去接儿子。有了人工智能，三天的活儿一天就能干完。后来，远山和七名同事丢了工作。替公司省下那么多时间的人，明天靠什么吃饭？",
+        "en": "All Adam wants that afternoon is to leave before six to pick up his son. With AI, three days of work can fit into one. Then Adam and seven colleagues lose their jobs. How will the people who saved the company so much time make a living tomorrow?"
+      },
+      "cover_image": "stories/ngay-mai-lam-nghe-gi/cover.jpg",
+      "genres": [
+        "slice-of-life",
+        "workplace"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "index": "stories/ngay-mai-lam-nghe-gi/index.json",
+      "updated_at": "2026-12-27T16:28:42Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "nguoi-cu-chua-tung-roi-di",
+      "title": {
+        "zh-Hans": "故人未曾远去",
+        "en": "The One Who Never Left",
+        "vi": "Người Cũ Chưa Từng Rời Đi"
+      },
+      "author": {
+        "zh-Hans": "夏眠枝",
+        "en": "Ha Mien Chi",
+        "vi": "Hạ Miên Chi"
+      },
+      "description": {
+        "zh-Hans": "二十四岁生日那天，沈怀安收到一家快要关门的酒店。灯沿积了厚厚的灰，有人刚用手指在上面写了一行字，说现在租的房间只有一张床。沈怀安又见到了曾经爱过的陆沉舟。那些迟迟没说出口的话，如今还来得及说吗？",
+        "en": "For his twenty-fourth birthday, Nathaniel Hart gets a hotel on the verge of closing. Someone has just traced a message in the dust on a lamp, saying the room he rents now has only one bed. Then Nathaniel comes face to face with Julian Blake, the man he once loved. After all this time, is there still a chance to say what went unsaid?",
+        "vi": "Quà sinh nhật tuổi hai mươi tư của Thẩm Hoài An là một khách sạn sắp đóng cửa. Trên vành một chiếc đèn phủ bụi, ai đó vừa viết bằng ngón tay rằng phòng anh thuê bây giờ chỉ có một giường. Rồi Hoài An gặp lại Lục Trầm Chu, người cậu từng yêu. Có những lời để muộn đến thế này, liệu còn kịp nói với nhau?"
+      },
+      "cover_image": "stories/nguoi-cu-chua-tung-roi-di/cover.jpg",
+      "genres": [
+        "danmei",
+        "supernatural"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/nguoi-cu-chua-tung-roi-di/index.json",
+      "updated_at": "2026-12-21T08:59:42Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "nguoi-gac-cong-than-linh",
+      "title": {
+        "zh-Hans": "神灵守门人",
+        "en": "The Gatekeeper of the Spirits",
+        "vi": "Người Gác Cổng Thần Linh"
+      },
+      "author": {
+        "zh-Hans": "墨灯客",
+        "en": "Mac Dang Khach",
+        "vi": "Mặc Đăng Khách"
+      },
+      "description": {
+        "zh-Hans": "那天早上，师父当差穿的三件衣裳都在家，人却不见了。编竹篱的林青苇还没学会怎么当个守门人，就得守着通往异界的那道门。刚点着灯芯，他忽然想不起来，手边这个打惯了的绳结，究竟是不是外婆教的。",
+        "en": "All three of his teacher’s work shirts are home that morning. His teacher is nowhere to be found. Reed Alder, a weaver of bamboo screens still learning the gatekeeper’s trade, must watch the passage to the world beyond. As he lights the wick, he suddenly can’t remember whether it was his grandmother who taught him to tie a familiar knot.",
+        "vi": "Sáng ấy, cả ba chiếc áo đi làm của thầy đều ở nhà, còn thầy thì biệt tăm. Lâm Sậy, anh thợ đan phên đang học việc gác cổng, phải trông coi lối sang Cõi Ngoài. Vừa châm bấc đèn dấu, Sậy bỗng không nhớ nổi có phải bà ngoại đã dạy mình thắt nút dây quen thuộc ấy hay không."
+      },
+      "cover_image": "stories/nguoi-gac-cong-than-linh/cover.jpg",
+      "genres": [
+        "fantasy"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": 5,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/nguoi-gac-cong-than-linh/index.json",
+      "updated_at": "2026-12-28T06:51:44Z",
+      "chapter_count": 5
+    },
+    {
+      "id": "nhung-con-duong-khong-con-tren-ban-do",
+      "title": {
+        "vi": "Những Con Đường Không Còn Trên Bản Đồ",
+        "zh-Hans": "地图之外",
+        "en": "Beyond the Map"
+      },
+      "author": {
+        "zh-Hans": "柯夜镜",
+        "en": "Kha Da Kinh",
+        "vi": "Kha Dạ Kính"
+      },
+      "description": {
+        "zh-Hans": "巨变过去二十年了。清晨传来一道信号，目的地是桥那头的城市。勘测助理陆远和七名同伴乘着同一辆卡车出发了。在连时间和空间都会变动的地方，怎样才能为后来的人标出一条彼此往来的路？",
+        "en": "Twenty years after the disaster, a morning signal heralds a journey to the city across the bridge. Survey assistant Elias West sets out with seven others in a single truck. Where space and time can both shift, how do you chart a route that others can follow to find one another?",
+        "vi": "Hai mươi năm sau Ngày Giao Thoa, một tín hiệu lúc bình minh mở đầu chuyến đi tới thành phố bên kia cầu. Lục Viễn, trợ lý khảo sát, cùng bảy người khác lên đường trên một chiếc xe tải. Ở nơi cả không gian lẫn thời gian đều có thể biến đổi, làm sao vạch được một con đường để những người đi sau còn tìm đến nhau?"
+      },
+      "cover_image": "stories/nhung-con-duong-khong-con-tren-ban-do/cover.jpg",
+      "genres": [
+        "sci-fi",
+        "adventure"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/nhung-con-duong-khong-con-tren-ban-do/index.json",
+      "updated_at": "2026-12-22T10:41:24Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "nhung-dieu-chung-ta-khong-dong-y",
+      "title": {
+        "vi": "Những Điều Chúng Ta Không Đồng Ý",
+        "zh-Hans": "我们意见不一的事",
+        "en": "Things We Disagree On"
+      },
+      "author": {
+        "vi": "Hạ Miên Chi",
+        "zh-Hans": "夏眠枝",
+        "en": "Ha Mien Chi"
+      },
+      "description": {
+        "vi": "Nhân đã mặc sơ mi chỉnh tề để gặp khách qua mạng thì nhận tin dự án tạm dừng. Chữ “tạm” kéo dài bao lâu, người thuê cậu đọc tin nhắn mà chẳng trả lời. Từ chuyện ai gặp may đến chuyện mái nhà là của ai, những người ở hai dãy nhà tập thể cũ hiếm khi nhìn sự việc giống nhau. Sáng ra, họ vẫn là hàng xóm.",
+        "zh-Hans": "仁杰早早穿好衬衫准备跟客户视频，等来的却是项目暂停的消息。他追问要停多久，对方已读不回。从谁走了好运到楼顶究竟归谁，两栋老楼里的住户各有各的道理。天一亮，大家还得做邻居。",
+        "en": "Simon has dressed up for a video call when his client puts the project on hold. His message asking how long gets a read receipt and no reply. Across two aging apartment blocks, neighbors disagree about everything from who got lucky to who owns the roof. Come morning, they’re still neighbors."
+      },
+      "cover_image": "stories/nhung-dieu-chung-ta-khong-dong-y/cover.jpg",
+      "genres": [
+        "slice-of-life"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "index": "stories/nhung-dieu-chung-ta-khong-dong-y/index.json",
+      "updated_at": "2026-12-27T10:17:50Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "nhung-la-thu-tu-bien-gioi",
+      "title": {
+        "vi": "Những Lá Thư Từ Biên Giới",
+        "zh-Hans": "来自边境的信",
+        "en": "Letters from the Border"
+      },
+      "author": {
+        "zh-Hans": "安木书",
+        "en": "An Moc Thu",
+        "vi": "An Mộc Thư"
+      },
+      "description": {
+        "zh-Hans": "邮局停收寄往北方的信件前，一个男人带来了四张写给妻子的明信片。他拜托木棉每周一替他寄出一张。战事到了第二个寒季，在边境小镇邮局上班的木棉还记得这份嘱托。邮路断了，怎么让远方的人知道，这一周也有人惦记着她？",
+        "en": "Just before the post office stops accepting mail for the north, a man brings in four postcards for his wife. He asks Marta Linden to send one every Monday. In the second cold season of the war, the border town postal clerk still remembers his request. With the mail route cut, how do you let someone far away know you thought of them this week, too?",
+        "vi": "Trước ngày bưu cục ngừng nhận thư đi phía bắc, một người đàn ông mang tới bốn tấm bưu thiếp cho vợ. Ông nhờ Mộc Miên cứ mỗi thứ hai gửi đi một tấm. Chiến tranh bước vào mùa lạnh năm thứ hai, cô nhân viên bưu cục vùng biên vẫn nhớ lời nhờ vả ấy. Khi đường thư bị cắt, người ở xa biết bằng cách nào rằng tuần này vẫn có người nhớ đến mình?"
+      },
+      "cover_image": "stories/nhung-la-thu-tu-bien-gioi/cover.jpg",
+      "genres": [
+        "war",
+        "drama"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/nhung-la-thu-tu-bien-gioi/index.json",
+      "updated_at": "2026-12-28T06:50:42Z",
+      "chapter_count": 5
+    },
+    {
+      "id": "nhung-ngay-khong-giong-moi-ngay",
+      "title": {
+        "vi": "Những Ngày Không Giống Mọi Ngày",
+        "zh-Hans": "不寻常的日子",
+        "en": "Days Unlike Any Other"
+      },
+      "author": {
+        "vi": "An Mộc Thư",
+        "zh-Hans": "安木书",
+        "en": "An Moc Thu"
+      },
+      "description": {
+        "vi": "Tiệm giặt nơi Mộc làm đóng cửa lúc tám giờ tối, nhưng có một giờ chẳng nằm trên mặt đồng hồ. Đến lượt người đưa thư Hậu, anh lại có thư cần giao cho một căn nhà đã biến mất. Trong những câu chuyện này, ngay cả cái bóng cũng có hôm đi làm trước chủ. Nếu được thêm một giờ ngoài đồng hồ, bạn sẽ dành nó cho ai?",
+        "zh-Hans": "小木上班的洗衣店晚上八点打烊，可有一个钟头，表盘上怎么也找不到。轮到邮递员忠厚，他得把一封信送到一座已经消失的房子里。在这些故事里，连影子也会抢在主人前头去上班。要是你也多出这么一个钟头，你想和谁一起过？",
+        "en": "The laundry where Hazel works closes at eight, but there’s an hour that never shows up on the clock. Martin, a postman, has a letter to deliver to a house that’s gone. In these stories, even a shadow can leave for work ahead of its owner. If you had an hour outside the clock, who would you spend it with?"
+      },
+      "cover_image": "stories/nhung-ngay-khong-giong-moi-ngay/cover.jpg",
+      "genres": [
+        "fantasy",
+        "slice-of-life"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "index": "stories/nhung-ngay-khong-giong-moi-ngay/index.json",
+      "updated_at": "2026-12-27T02:31:40Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "nhung-nguoi-mua-thoi-gian",
+      "title": {
+        "zh-Hans": "购买时间的人",
+        "en": "The People Who Buy Time",
+        "vi": "Những Người Mua Thời Gian"
+      },
+      "author": {
+        "zh-Hans": "柯夜镜",
+        "en": "Kha Da Kinh",
+        "vi": "Kha Dạ Kính"
+      },
+      "description": {
+        "zh-Hans": "四点二十分，带齐材料到锚区服务台。调查员阮明祥从医院拿到的纸条上，约定的时间精确到分。可看管那间屋子的人坚称没见过赴约的老人。究竟是谁答应替他办事，办的又是什么事？",
+        "en": "Bring the documents to the Anchor Desk at four twenty. The slip that reaches investigator Daniel Mercer from the hospital gives the appointment down to the minute. Yet the person in charge of the room insists the man was never seen there. Who had promised to act on his behalf, and what exactly had they agreed to do?",
+        "vi": "Bốn giờ hai mươi, mang đủ giấy tờ đến bàn Mỏ Neo. Lời hẹn trên mảnh giấy điều tra viên Nguyễn Minh Tường nhận từ bệnh viện rõ ràng đến từng phút. Vậy mà người trông phòng lại quả quyết không thấy người được hẹn đâu. Rốt cuộc, ai đã hứa làm thay ông việc gì?"
+      },
+      "cover_image": "stories/nhung-nguoi-mua-thoi-gian/cover.jpg",
+      "genres": [
+        "mystery"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/nhung-nguoi-mua-thoi-gian/index.json",
+      "updated_at": "2026-12-28T06:40:36Z",
+      "chapter_count": 5
+    },
+    {
+      "id": "quan-tro-cuoi-duong",
+      "title": {
+        "vi": "Quán Trọ Cuối Đường",
+        "zh-Hans": "路尽头的客栈",
+        "en": "The Inn at the End of the Road"
+      },
+      "author": {
+        "zh-Hans": "墨灯客",
+        "en": "Mac Dang Khach",
+        "vi": "Mặc Đăng Khách"
+      },
+      "description": {
+        "zh-Hans": "秦雁从前走镖，如今在河边开客栈，看草叶上的泥点就能猜出昨天路过了几个人。那天下午草叶干干净净，她早早就叫人收桌子避雨。到了晚上，却有两个带剑的人先后坐下来吃饭。雨季里，一个干爽的座位、一顿饭，值多少钱？",
+        "en": "Once a caravan guard, Agnes Vale now keeps a riverside inn and can read yesterday’s foot traffic in the mud on the grass. That afternoon the blades are clean and she’s already called for the tables to be brought in before the rain. By supper, two sword bearers have taken seats in turn. In the rainy season, what’s a dry seat and a hot meal worth?",
+        "vi": "Từng làm nghề áp tải, giờ Tần Nhạn trông một quán trọ ven sông, nhìn bùn trên lá cỏ cũng đoán được hôm qua có mấy người qua đường. Chiều ấy cỏ vẫn sạch, chị đã giục dọn bàn tránh mưa. Vậy mà tối đến, hai người mang kiếm lại lần lượt ngồi xuống ăn cơm. Giữa mùa mưa, một chỗ ngồi khô và một bữa cơm đáng giá bao nhiêu?"
+      },
+      "cover_image": "stories/quan-tro-cuoi-duong/cover.jpg",
+      "genres": [
+        "wuxia",
+        "slice-of-life"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": 2,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/quan-tro-cuoi-duong/index.json",
+      "updated_at": "2026-12-28T06:41:16Z",
+      "chapter_count": 5
+    },
+    {
+      "id": "thanh-pho-khong-co-vua",
+      "title": {
+        "vi": "Thành Phố Không Có Vua",
+        "en": "The City Without a King",
+        "zh-Hans": "无王之城"
+      },
+      "author": {
+        "zh-Hans": "陆沉沙",
+        "en": "Luc Tram Sa",
+        "vi": "Lục Trầm Sa"
+      },
+      "description": {
+        "zh-Hans": "第二笼蒸糕还没熟，宫里的一声钟响就传到了李宁家门口的小巷。君王驾崩，王位无人继承。李宁只是个保管诏书的小吏，如今却和满城百姓一样，想知道一件事。从今天起，谁说了算？",
+        "en": "The second batch of buns is still steaming when a single toll from the palace reaches Edmund’s alley. The king is dead and there is no heir. Edmund is a junior clerk who files royal edicts, and now the whole capital has a question. Whose orders count from this morning on?",
+        "vi": "Mẻ bánh thứ hai còn chưa chín thì tiếng chuông lẻ từ trong cung vọng đến ngõ nhà Lý Ninh. Vua băng hà, ngai vàng chưa có người kế vị. Giữa kinh thành, một thư lại nhỏ chuyên lưu giữ chiếu chỉ như Ninh bỗng đứng trước câu hỏi mà cả thành đều cần lời đáp. Từ hôm nay, ai có quyền ra lệnh?"
+      },
+      "cover_image": "stories/thanh-pho-khong-co-vua/cover.jpg",
+      "genres": [
+        "court",
+        "politics"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "index": "stories/thanh-pho-khong-co-vua/index.json",
+      "updated_at": "2026-12-28T06:40:36Z",
+      "chapter_count": 5
+    },
+    {
+      "id": "korean-folk-tales",
+      "title": {
+        "en": "Korean Folk Tales: Imps, Ghosts and Fairies",
+        "vi": "Truyện dân gian Triều Tiên – Yêu tinh, ma quỷ và thần tiên",
+        "zh-Hans": "朝鲜民间故事：精怪、鬼魂与神仙"
+      },
+      "author": {
+        "en": "Im Bang and Yi Ryuk",
+        "vi": "Im Bang và Yi Ryuk",
+        "zh-Hans": "任埅、李陆"
+      },
+      "description": {
+        "en": "Fifty-three Korean folk tales, including three anonymous stories, translated into English by James Scarth Gale.",
+        "vi": "Tuyển tập 53 truyện dân gian Triều Tiên, trong đó có ba truyện khuyết danh. Bản tiếng Anh do James Scarth Gale dịch từ tiếng Triều Tiên.",
+        "zh-Hans": "朝鲜民间故事五十三篇，含佚名作品三篇。詹姆斯·斯卡思·盖尔译为英文。"
+      },
+      "cover_image": "stories/korean-folk-tales/cover.jpg",
+      "genres": [
+        "folklore",
+        "supernatural",
+        "classic"
+      ],
+      "story_status": "completed",
+      "featured_rank": null,
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "index": "stories/korean-folk-tales/index.json",
+      "updated_at": "2026-12-18T05:56:57Z",
+      "chapter_count": 56
+    },
+    {
+      "id": "kwaidan",
+      "title": {
+        "en": "Kwaidan: Stories and Studies of Strange Things",
+        "vi": "Quái đàm – Những câu chuyện và khảo cứu về điều kỳ lạ",
+        "zh-Hans": "怪谈：奇异事物的故事与研究"
+      },
+      "author": {
+        "en": "Lafcadio Hearn",
+        "vi": "Lafcadio Hearn",
+        "zh-Hans": "小泉八云（拉夫卡迪奥·赫恩）"
+      },
+      "description": {
+        "en": "Seventeen tales of Japan, from the blind musician Hōïchi to the snow woman, followed by three studies of butterflies, mosquitoes and ants.",
+        "vi": "Mười bảy truyện lạ xứ Nhật, từ chàng nhạc công mù Hōïchi đến nàng Tuyết nữ, cùng ba bài khảo cứu về bướm, muỗi và kiến.",
+        "zh-Hans": "十七篇日本奇谈，从盲乐师芳一到雪女，另附蝴蝶、蚊子和蚂蚁三篇昆虫研究。"
+      },
+      "cover_image": "stories/kwaidan/cover.jpg",
+      "story_status": "completed",
+      "featured_rank": 4,
+      "genres": [
+        "classic",
+        "supernatural",
+        "folklore"
+      ],
+      "index": "stories/kwaidan/index.json",
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T16:49:18Z",
+      "chapter_count": 24
+    },
+    {
+      "id": "the-maltese-falcon",
+      "title": {
+        "en": "The Maltese Falcon",
+        "vi": "Chim ưng Malta",
+        "zh-Hans": "马耳他之鹰"
+      },
+      "author": {
+        "en": "Dashiell Hammett",
+        "vi": "Dashiell Hammett",
+        "zh-Hans": "达希尔·哈米特"
+      },
+      "description": {
+        "en": "A woman walks into a San Francisco detective agency looking for her sister. By morning Sam Spade’s partner is dead, and the search leads to a black bird.",
+        "vi": "Một phụ nữ đến văn phòng thám tử ở San Francisco nhờ tìm em gái. Sáng hôm sau, cộng sự của Sam Spade đã chết. Những manh mối lần lượt dẫn anh đến một con chim đen.",
+        "zh-Hans": "一名女子走进旧金山的一家侦探事务所，请人寻找妹妹。到了第二天早晨，萨姆·斯佩德的合伙人已死，寻人的线索却指向一只黑鸟。"
+      },
+      "cover_image": "stories/the-maltese-falcon/cover.jpg",
+      "genres": [
+        "detective",
+        "crime",
+        "classic"
+      ],
+      "story_status": "completed",
+      "featured_rank": null,
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "index": "stories/the-maltese-falcon/index.json",
+      "updated_at": "2026-12-17T07:36:05Z",
+      "chapter_count": 20
+    },
+    {
+      "id": "shi-gong-an",
+      "title": {
+        "zh-Hant": "施公案",
+        "en": "The Cases of Judge Shi",
+        "vi": "Thi Công Án"
+      },
+      "author": {
+        "zh-Hant": "佚名",
+        "en": "Anonymous",
+        "vi": "Khuyết danh"
+      },
+      "description": {
+        "zh-Hant": "施世綸偵破奇案的故事。",
+        "en": "The investigations of Shi Shilun, a magistrate of the Qing dynasty.",
+        "vi": "Chuyện quan Thi Thế Luân phá những vụ kỳ án dưới triều Thanh."
+      },
+      "cover_image": "stories/shi-gong-an/cover.jpg",
+      "genres": [
+        "classic",
+        "gongan"
+      ],
+      "story_status": "ongoing",
+      "featured_rank": null,
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "index": "stories/shi-gong-an/index.json",
+      "updated_at": "2026-12-18T14:45:36Z",
+      "chapter_count": 33
+    },
+    {
+      "id": "trents-last-case",
+      "title": {
+        "en": "Trent’s Last Case",
+        "vi": "Vụ án cuối cùng của Trent",
+        "zh-Hans": "特伦特最后一案"
+      },
+      "author": {
+        "en": "E. C. Bentley",
+        "vi": "E. C. Bentley",
+        "zh-Hans": "E. C. 本特利"
+      },
+      "description": {
+        "en": "A financier is found shot dead in a quiet corner of England. Philip Trent, an artist who reports on crimes, sets out to reconstruct the events of the night.",
+        "vi": "Một nhà tài chính bị bắn chết ở vùng quê yên tĩnh nước Anh. Philip Trent, họa sĩ chuyên viết báo về các vụ án, lần tìm từng manh mối để dựng lại những gì đã xảy ra đêm ấy.",
+        "zh-Hans": "一位金融家在英国僻静的乡间中枪身亡。为报纸撰写罪案报道的画家菲利普·特伦特循着线索，试图还原当夜发生的一切。"
+      },
+      "cover_image": "stories/trents-last-case/cover.jpg",
+      "genres": [
+        "detective",
+        "classic"
+      ],
+      "story_status": "completed",
+      "featured_rank": null,
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "index": "stories/trents-last-case/index.json",
+      "updated_at": "2026-12-17T15:45:15Z",
+      "chapter_count": 16
     }
   ]
 }

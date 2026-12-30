@@ -1,0 +1,125 @@
+{
+  "story_id": "thanh-pho-khong-co-vua",
+  "story_title": {
+    "vi": "Thành Phố Không Có Vua",
+    "en": "The City Without a King",
+    "zh-Hans": "无王之城"
+  },
+  "cover_image": null,
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "planned_chapters": null,
+  "opening_batch_target": 5,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第1章　单声钟鸣",
+        "en": "Chapter 1 — The Single Toll of the Bell",
+        "vi": "Chương 1 – Chuông đánh lẻ"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2927,
+      "en_words": 3152,
+      "zh_hans_characters": 3696,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第2章　五个签名的文书",
+        "en": "Chapter 2 — A Document with Five Signatures",
+        "vi": "Chương 2 – Tờ giấy năm chữ ký"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2826,
+      "en_words": 3133,
+      "zh_hans_characters": 3479,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第3章　发黑的米粒",
+        "en": "Chapter 3 — Black Grains of Rice",
+        "vi": "Chương 3 – Những hạt gạo đen"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2814,
+      "en_words": 3274,
+      "zh_hans_characters": 3673,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第4章　别人的米",
+        "en": "Chapter 4 — Someone Else's Rice",
+        "vi": "Chương 4 – Gạo của người khác"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2837,
+      "en_words": 3247,
+      "zh_hans_characters": 3650,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第5章　空着的座位",
+        "en": "Chapter 5 — The Empty Seat",
+        "vi": "Chương 5 – Chỗ ngồi còn trống"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2889,
+      "en_words": 3124,
+      "zh_hans_characters": 3857,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    }
+  ],
+  "completed_draft_chapters": 5,
+  "opening_batch_status": "completed",
+  "vi_words": 14293,
+  "source_draft_chapters": 5,
+  "translated_chapters": 5
+}

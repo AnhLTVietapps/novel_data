@@ -1,0 +1,339 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 20,
+  "chapter_title": {
+    "vi": "Ngày mai làm nghề gì?",
+    "zh-Hans": "明天做什么工作？",
+    "en": "What Will We Do for Work Tomorrow?"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Sáng ngày làm việc cuối cùng của năm 2027, Sơn đưa con tới trước cổng trường rồi đi bộ về nhà. Hạ đã đến thư viện từ sớm. Trên đường, anh ghé mua hai quả trứng và một bó rau. Những thứ ấy trước đây anh thường quên mua, chỉ nhớ tới lúc vợ nhắn hỏi anh đang ở đâu.",
+      "zh-Hans": "2027年最后一个工作日的早晨，远山把孩子送到校门口，然后步行回家。夏晴一早就去了图书馆。路上，他顺便买了两个鸡蛋和一把青菜。以前他常忘了买这些东西，直到妻子发消息问他在哪儿，才想起来。",
+      "en": "On the morning of the last working day of 2027, Adam took his child to the school gate and walked home. Julia had gone to the library early. On the way he stopped to buy two eggs and a bunch of greens. These were things he often forgot to buy before, only remembering when his wife messaged to ask where he was."
+    },
+    {
+      "vi": "Anh về nhà, mở cửa sổ cho thoáng, đặt một nồi nước lên bếp rồi bật máy tính. Có một thư hỏi về việc kết nối phần mềm của một cửa hàng với hệ thống riêng của họ. Người gửi biết anh qua một người từng thuê dịch vụ, chưa nói rõ họ có quyền sử dụng những dữ liệu nào. Sơn không gửi ngay một bản mẫu. Anh hẹn một cuộc gọi vào đầu tuần tới để hiểu công việc và đưa ra phạm vi.",
+      "zh-Hans": "他回到家，打开窗户透气，把一锅水放到灶上，然后打开电脑。有一封邮件咨询如何把一家商店的软件与该店自己的系统连接起来。发送者是经一位以前的客户认识他的，还没说清楚他们有权使用哪些数据。远山没有立即回过去一个样板，而是约在下周初通话，以便了解工作内容并确定范围。",
+      "en": "He returned home, opened the window to let in some fresh air, put a pot of water on the stove and turned on his computer. There was an email asking about connecting a store's software to its own system. The sender had heard of him through someone who had hired him before and had not specified what data they had the right to use. Adam did not send a sample immediately. He arranged a call for the beginning of the next week to understand the work and establish its scope."
+    },
+    {
+      "vi": "Bên dưới thư ấy là tin nhắn của cô Vinh. Cô đang dùng thử chức năng lịch của bộ công cụ mới, muốn hỏi một chỗ hiển thị không giống hệ thống cũ. Sơn trả lời phần nằm trong hỗ trợ đã thỏa thuận, nói thêm rằng nếu cần tích hợp khác thì phải xem như việc mới. Cô Vinh cảm ơn. Hai bên chưa gia hạn dịch vụ.",
+      "zh-Hans": "那封邮件下面是欣荣女士的消息。她正在试用新工具集的日程功能，想问一个与原系统显示方式不同的地方。远山回答了商定的支持范围之内的问题，又补充说如果需要其他集成，就必须视为新的工作。欣荣向他道了谢。双方尚未续订服务。",
+      "en": "Beneath that email was a message from Vera. She was trying out the scheduling function of the new toolkit and wanted to ask about something that appeared differently from the old system. Adam answered the part covered under the agreed support, adding that another integration would have to be treated as new work. Vera thanked him. They had not yet renewed the service."
+    },
+    {
+      "vi": "Anh mở bảng theo dõi, chuyển một khoản chi phí công cụ sang cột đến hạn tháng tới. Ngoài tiền đã nhận, có vài việc chưa thanh toán, có việc chỉ mới được hỏi. Anh không cộng chúng vào khoản dùng để trả góp nhà. Hạ và anh đã có một lịch khá rõ cho những việc của gia đình, dù những hôm khách gặp trục trặc, anh lại phải xin đổi giờ đón con.",
+      "zh-Hans": "他打开跟踪表格，把一项工具费用移到下个月到期的那一栏。除了已经收到的款项，还有几项工作尚未结款，有些甚至只是收到询问。他没有把这些钱算进还房贷的钱里面。夏晴和他已经为家里的事情安排了颇为明确的日程，不过有些日子客户遇到问题，他还是需要请求调整接孩子的时间。",
+      "en": "He opened his tracking spreadsheet and moved one of the tool costs to the column for payments due next month. Apart from the money he had received, several jobs remained unpaid and some were only enquiries. He did not count them as money available for the mortgage payments. He and Julia had a fairly clear schedule for family matters, although on days when a customer ran into problems he still had to ask to change the pick-up time for their child."
+    },
+    {
+      "vi": "Hôm qua, Hạ hỏi anh có muốn thuê thêm người giúp mấy việc hành chính không. Sơn nói chưa đủ công việc để thuê thường xuyên, có lẽ chỉ dùng dịch vụ theo lần. Cô không phản đối, nhưng yêu cầu anh đừng dành mọi tối cho việc sửa những thứ mà khách chưa chắc đã trả tiền. Anh đã tắt thông báo của vài kênh ít liên quan sau một giờ nhất định, còn để riêng một phương thức cho những vấn đề đã cam kết hỗ trợ.",
+      "zh-Hans": "昨天夏晴问他，想不想再雇个人帮着处理一些行政工作。远山说暂时没有足够的工作量经常雇人，或许只能按次使用服务。她没有反对，却要求他不要把每个晚上都耗在修理客户还不确定愿不愿付钱的东西上。他已经在固定时间之后关闭了几个关联度不高的渠道的通知，另外保留了一种处理已承诺提供支持的问题的联系方式。",
+      "en": "Yesterday Julia had asked if he wanted to hire someone to help with the administrative tasks. Adam had said there was not enough work for a regular employee yet, and that he might use services on an occasional basis. She did not object, but asked him not to spend every evening fixing things his customers might not even pay for. He had silenced notifications from several less relevant channels after a certain time, leaving a separate contact method for the issues he had committed to support."
+    },
+    {
+      "vi": "Nồi nước sôi. Anh đứng dậy cho rau vào, trở lại bàn kịp thấy đồng hồ chuyển sang một giờ khác. Trước đây, trong hệ thống của Lam Trục, ngày cuối năm có một mục để đăng ký thời gian nghỉ. Bây giờ anh có thể ngừng làm bất cứ lúc nào, với điều kiện những người đang chờ anh biết được điều ấy.",
+      "zh-Hans": "锅里的水开了。他站起来把菜放进去，回到桌边时正好看见钟表进入了新的一个小时。以前在蓝轴的系统中，到年底会有一项登记休假时间的功能。现在他随时可以停工，前提是那些正在等他的人知道这件事。",
+      "en": "The water was boiling. He got up to put the vegetables in, and arrived back at his desk in time to see the clock turn to another hour. Previously, in Lam Trục's system, there was a place to register leave at the end of the year. Now he could stop working whenever he wanted, provided the people waiting for him knew he was doing so."
+    },
+    {
+      "vi": "Anh viết một lời nhắc về lịch nghỉ, gửi cho từng khách có liên quan, rồi xuống bếp tắt bếp. Trong căn phòng nhỏ, ánh đèn trên máy tính không cho biết anh đang làm việc cho ai. Trên màn hình cũng không còn tên đội ngũ đã từng có tên anh.",
+      "zh-Hans": "他写了一条休假日程的提醒，分别发给有关客户，又去厨房关火。小房间里，电脑上的灯光并不能说明他正在替谁工作。屏幕上也再没有那个曾经有他名字的团队的名称。",
+      "en": "He wrote a reminder about his leave schedule, sent it to each relevant customer and went to the kitchen to turn the stove off. In the little room, the light on the computer gave no indication of whom he was working for. Nor did the screen any longer display the name of the team that had once included him."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Trúc ngồi trong xe buýt, điện thoại mở một bản hồ sơ cô vừa cập nhật. Cô có cuộc hẹn với một đơn vị đang tìm người giúp đánh giá quy trình của trợ lý phần mềm trong những trường hợp nhiều thông tin chưa chắc chắn. Họ không cần một người chỉ kiểm tra xem câu trả lời có lịch sự không. Cô đọc kỹ mô tả, ghi vài câu hỏi về dữ liệu và người xác nhận đúng sai trong tình huống thực tế.",
+      "zh-Hans": "青竹坐在公交车上，手机里打开一份刚更新的求职材料。她约了一个单位见面，对方正在寻找能够评估软件助手在大量信息不确定的情况下的工作流程的人。他们需要的不是一个仅仅检查回答是否礼貌的人。青竹认真读完岗位说明，记下几个有关数据，以及实际情境中由谁确认对错的问题。",
+      "en": "Chloe sat on the bus with an application she had just updated open on her phone. She had an appointment with an organisation looking for someone to help evaluate the processes of software assistants when much of the information was uncertain. They did not need somebody who merely checked whether an answer was polite. She read the description carefully and noted several questions about the data and about who would determine right and wrong in real situations."
+    },
+    {
+      "vi": "Cầu Mây đã đồng ý giữ một nhóm công việc theo phạm vi mới. Số giờ dự kiến thấp hơn, phần còn lại phải đợi kết quả kiểm thử tự động. Trúc chưa tìm được hợp đồng thứ hai. Cô vẫn gửi tiền về cho mẹ khi có khoản thu đủ, tháng này đã báo có thể chậm một chút vì ngày thanh toán khác trước.",
+      "zh-Hans": "云桥已经同意按新的范围保留一组工作任务。预计需要的工时减少了，其余的部分得等自动化测试的结果。青竹还没找到第二份合同。有足够收入的时候，她仍然会给母亲汇钱，这个月已经说明可能会晚一点，因为支付日期和以前不同。",
+      "en": "Cầu Mây had agreed to retain a group of tasks under a revised scope. The expected hours were lower, and the remaining work would have to await the results of automated testing. Chloe had not found a second contract yet. She still sent money home to her mother whenever she had received enough, and had warned her that it might be slightly late this month because the payment date was different."
+    },
+    {
+      "vi": "Xe qua một đoạn đường có nhiều tòa nhà mới xây. Trúc ngẩng lên nhìn ra ngoài. Có một bảng quảng cáo tuyển người làm ở một trung tâm vận hành, phía dưới là mã để xem thông tin. Cô chụp lại, gửi cho Khải hỏi có giống chỗ anh làm không. Anh trả lời khác, nhưng sẽ xem giúp.",
+      "zh-Hans": "公交车经过一段有许多新楼的路。青竹抬头向外望去。有一块招聘运营中心工作人员的广告牌，底下还有一个查看信息的二维码。她拍下来发给明凯，问这家和他工作的地方是不是差不多。他回答说不是，但会帮她看看。",
+      "en": "The bus passed a stretch of road with many newly built buildings. Chloe raised her head and looked out. An advertisement was recruiting people for an operations centre, with a code underneath to view information. She took a picture and sent it to Alex, asking if it was the same kind of place as his workplace. He replied that it was different but he'd look into it for her."
+    },
+    {
+      "vi": "Trúc để điện thoại trong túi, nhìn trạm tiếp theo. Cô không nghĩ bản hồ sơ mới chắc chắn sẽ tồn tại tới cuối năm sau. Tuy vậy, nó ghi được những việc cô đã thực sự làm, những lỗi cô đã tìm ra và những giới hạn cô từng đề nghị người khác không được bỏ qua. Chỉ riêng việc đó đã khiến cô thấy nó đúng với mình hơn cái dòng tên nghề rất ngắn mà cô viết ngay sau khi mất việc.",
+      "zh-Hans": "青竹把手机放进口袋，望着下一站。她并不觉得这份新的求职材料一定能用到明年年底。不过上面记下了她实际做过的事、发现过的错误，以及曾要求别人不能忽略的限制条件。单是这一点，她就觉得比刚失业时自己写下的那一行短短的职业名称更符合实际的自己。",
+      "en": "Chloe put her phone in her pocket and looked towards the next stop. She did not expect the new application to necessarily last until the end of the following year. But it recorded the tasks she had actually done, the errors she had found and the limitations she had asked others not to ignore. That alone made it feel truer to her than the short line with a job title she had written immediately after losing her job."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Việt đến xưởng của ông Kỳ khi Chí đang dọn một khoảng bàn để kiểm tra tấm biển đã gia công. Việt đặt lên đó bản mẫu của một đơn khác, lần này chừa sẵn chỗ cho những chi tiết mà thợ cần xem. Anh còn mang theo ảnh vị trí đo từ hôm trước, chụp với sự đồng ý của người đặt hàng, không dùng ảnh có người đi ngang để đưa vào công cụ tạo mẫu.",
+      "zh-Hans": "卓越来到子奇先生的车间时，志扬正在清出一块工作台来检查已经加工好的招牌。卓越在台上放了另一份订单的样稿，这次已经留好了工人需要查看的各项细节的位置。他还带着前几天测量安装位置时拍下的照片，拍摄经过下单者同意，也没有将带有路人的照片用于原型生成工具。",
+      "en": "Evan arrived at Mr Oscar's workshop as Leo was clearing a work surface to inspect a sign that had already been fabricated. Evan set down a mock-up for another order, this time leaving room for the details the fabricators needed to see. He also brought photographs of the location measured the other day, taken with the customer's consent, and used no images of passers-by in the prototyping tool."
+    },
+    {
+      "vi": "Chí nhìn tờ giấy, hỏi anh đã xác nhận chiều cao lắp đặt với chủ tiệm chưa. Việt đáp chưa, nhưng người ta cho rằng đặt ở vị trí cũ là được. Chí chỉ vào một chỗ trên ảnh.",
+      "zh-Hans": "志扬看了看那张纸，问他是否已向店主确认安装高度。卓越回答还没有，但对方认为装在以前的位置就行了。志扬指向照片上的一个地方。",
+      "en": "Leo looked at the paper and asked if he had confirmed the mounting height with the shop owner. Evan replied that he hadn't, but the people there thought the old position would be fine. Leo pointed to a place on the photograph."
+    },
+    {
+      "vi": "— Cái mái họ thay rồi. Đo lại thì chắc hơn.",
+      "zh-Hans": "“他们换了顶棚了。还是重新量一下更保险。”",
+      "en": "“They've changed the awning. Measuring again would be safer.”"
+    },
+    {
+      "vi": "Việt nhắn khách để hẹn xác nhận. Ông Kỳ từ bên kia xưởng đi tới, bảo hôm nay có thể về sớm, phần việc còn lại để người đã nhận làm tiếp. Việt không tranh thủ nhận hết mọi thứ về mình. Anh được giao một ít công việc chuẩn bị phù hợp, không tự dùng thiết bị mà mình chưa được hướng dẫn.",
+      "zh-Hans": "卓越给客户发消息，约时间确认。子奇先生从车间另一头走过来，说今天可以早点回去，余下的工作交给已经接手的人继续做。卓越没有趁机把所有工作都揽过来。他被分配了一些适合自己的准备工作，没有擅自操作未经指导的设备。",
+      "en": "Evan messaged the customer to arrange a confirmation. Mr Oscar came over from the other side of the workshop and said he could go home early that day, leaving the rest of the work to the people already assigned to it. Evan did not take the opportunity to claim all the tasks for himself. He had been given a few appropriate preparatory tasks and did not use equipment he had not been taught to operate."
+    },
+    {
+      "vi": "Hôm trước, có người quen hỏi anh làm một tấm biển lớn gửi sang thành phố bên cạnh được không. Việt có thể thiết kế hình ảnh với AI và sửa chi tiết theo yêu cầu, nhưng không thể tự bảo đảm vật liệu, gia công và lắp đặt. Anh đã hỏi xưởng có nhận không, sau đó báo rõ phần anh làm, phần thợ thực hiện. Khách thấy chi phí cao hơn giá một bản mẫu trên mạng, chưa quyết định.",
+      "zh-Hans": "前几天，一个熟人问卓越能不能做一块大型招牌送到邻近的城市去。卓越可以用AI设计图像，并按照要求修改细节，但不能自己保证材料、加工和安装的质量。他已经先问了车间是否愿意接活，然后明确报出自己负责的部分和工人负责的部分。客户觉得费用比网上的一份样稿还高，尚未决定。",
+      "en": "The other day an acquaintance had asked him whether he could make a large sign to send to the next city. Evan could design the image with AI and revise details as requested, but could not personally guarantee the materials, manufacturing and installation. He had asked the workshop if they would take the job, then specified the part he would handle and the part the fabricators would do. The customer considered the price higher than that of an online mock-up and had not yet decided."
+    },
+    {
+      "vi": "Anh vẫn giữ một vài việc thiết kế số, chủ yếu theo từng yêu cầu nhỏ. Khoản công học việc ở xưởng không đủ để coi như lương của một nhà thiết kế cũ. Cha anh có lần bảo con không cần về nhà đúng giờ mọi ngày, nhưng Việt biết có những hôm cha cần người giúp đi mua đồ hoặc mang những thứ nặng lên.",
+      "zh-Hans": "他仍保留着几项数字设计工作，主要是接受一个个小需求。在车间做学徒的收入，还不足以当成一名原来的设计师的工资。父亲有一次说儿子每天不必准时到家，但卓越知道，有些日子父亲需要有人帮忙买东西，或者把重物提上楼。",
+      "en": "He still kept a few pieces of digital design work, mainly small individual requests. His apprentice's pay at the workshop was not enough to be considered a replacement for his old designer's salary. His father had once told him he did not need to get home on time every day, but Evan knew there were days when his father needed help buying things or carrying heavy items upstairs."
+    },
+    {
+      "vi": "Khi về, anh mang theo một mẫu vật liệu thừa đã xin ông Kỳ, định thử hình dung cách sửa tay vịn chiếc ghế cũ của cha. Chưa chắc nó dùng được. Anh không vứt cái ghế đi chỉ vì một hình ảnh do máy tạo trông tốt hơn.",
+      "zh-Hans": "回家时，他带走了一块向子奇先生要来的余料，打算试着想象父亲旧椅子扶手的修理办法。还不一定能用。他不会仅仅因为机器生成的图像看起来更好，就把那把椅子扔掉。",
+      "en": "When he left, he took along a scrap of material he had asked Mr Oscar for, intending to try to work out a way of repairing the armrest of his father's old chair. It might not be suitable. He wasn't throwing the chair away simply because a machine-generated image looked better."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Nhi đặt lịch tiếp một người khách tại trung tâm hỗ trợ thủ tục khu Đông. Cô đọc lại các ghi chú do công cụ nội bộ đề xuất, sửa đoạn ghi nhầm thời gian người khách có thể đến. Việc sửa chỉ mất một chút. Sau khi xác nhận, cô gọi điện báo giờ, nhắc người đó tự mang những giấy tờ cần thiết và không gửi mật khẩu cho bất kỳ ai.",
+      "zh-Hans": "可儿在东区手续办理支援中心预约接待一名客户。她重新阅读内部工具建议的记录，改正其中一处弄错的客户到访时间。修改只花了一小会儿。确认之后，她打电话通知对方时间，提醒他亲自携带必要文件，不要把密码发给任何人。",
+      "en": "Mia arranged an appointment to see a client at the Eastern District procedure support centre. She reread the notes suggested by the internal tool, correcting a passage that had got the time the client could come wrong. The correction took only a moment. Once it was confirmed, she called to tell the client the time and reminded them to bring the necessary documents themselves and never send a password to anyone."
+    },
+    {
+      "vi": "Thư hỏi cô tuần tới có thể đăng ký thêm một ca không. Nhi mở lịch của Mi. Một buổi chiều con gái có hoạt động ở trường, những ngày khác cô chưa biết thời gian về. Cô nhận thêm một ca phù hợp, từ chối ca còn lại. Thu nhập tháng này chưa cao như lúc làm ở Lam Trục, nhưng lịch có một số khoảng mà cô có thể dùng để chăm con.",
+      "zh-Hans": "书雅问她下周能不能再报名一个班次。可儿打开蜜的日程。女儿有一个下午要参加学校的活动，其他日子什么时候回来暂时还不清楚。她接受了一个合适的班次，拒绝了另一个。这个月的收入还比不得在蓝轴的时候，不过日程里有一些时间可以留给自己照顾孩子。",
+      "en": "Sophie asked her whether she could sign up for another shift next week. Mia opened Millie's calendar. Her daughter had an activity at school one afternoon, and Mia did not know what time she would return on the other days. She accepted another suitable shift and turned down the other one. Her income this month was not as high as it had been at Lam Trục, but there were slots in her schedule she could use to look after her child."
+    },
+    {
+      "vi": "Một người khách đến chỉ để hỏi tờ giấy mình nhận được từ một cơ quan khác. Nhi hướng dẫn ông xem dòng chỉ địa điểm, giải thích rằng cô không phải người quyết định hồ sơ được chấp thuận. Ông muốn cô gọi hỏi thay vì sợ nói không rõ. Nhi đề nghị ông ngồi cạnh, cùng mở loa khi gọi đúng đầu mối, để người phụ trách hỏi những thông tin nào cần chính ông trả lời.",
+      "zh-Hans": "一名客户过来，只是想问问从另一个机构收到的纸是怎么回事。可儿指导老人查看标明地点的一行，解释自己不是决定他的申请有没有通过的人。老人想让她代替自己打电话询问，因为害怕讲得不清楚。可儿建议他坐在旁边，一起拨打正确联系人的电话并开启免提，让负责人提出那些需要老人本人回答的问题。",
+      "en": "One client came only to ask about a sheet of paper he had received from another agency. Mia showed him the line indicating the location and explained that she was not the person who decided whether his application was approved. He wanted her to call on his behalf because he was afraid he could not explain things clearly. Mia asked him to sit beside her and put their call to the correct contact on speakerphone, allowing the responsible person to ask him the questions he needed to answer himself."
+    },
+    {
+      "vi": "Cuộc gọi kéo dài. Khi xong, người ấy bảo cô nói dễ nghe hơn tiếng trong máy. Nhi cười, chỉ cho ông một mẩu thông tin để sau này có thể tự liên hệ. Cô không nghĩ được khen là đã có một nghề không bao giờ bị máy móc thay thế. Máy cũng giúp cô tránh phải gõ lại nhiều thứ. Nếu trung tâm thay đổi cách cung cấp dịch vụ, vẫn có khả năng số ca của cô giảm.",
+      "zh-Hans": "通话持续了很久。结束时，客户说她说话比机器里的声音好懂。可儿笑了，指给他一小块信息，以便下次可以自己联系。她不认为别人夸奖自己，就代表自己找到了一份永远不会被机器替代的职业。机器也让她避免了许多重复输入。如果中心改变提供服务的方式，她的班次仍然有可能减少。",
+      "en": "The call went on for a long time. When it was over, the man said her voice was easier to understand than the voice in the machine. Mia smiled and showed him a little piece of information so that he could make contact himself next time. She did not think a compliment meant that she'd found an occupation machines would never replace. Machines helped her avoid a lot of retyping too. If the centre changed the way it provided services, the number of shifts available to her could still fall."
+    },
+    {
+      "vi": "Đến giờ về, Nhi kiểm tra bàn giao với đồng nghiệp. Mi nhắn hỏi tối nay hai mẹ con ăn gì. Cô nói để con chọn một món trong hai món đã chuẩn bị, rồi ra trạm xe. Trong túi cô có một cuốn sổ, một hộp thức ăn rỗng và một thông báo ca làm mới. Những thứ ấy không giống chiếc thẻ nhân viên cô từng đeo, nhưng cô vẫn cần giữ cho khỏi quên.",
+      "zh-Hans": "下班时，可儿和同事核对交接工作。蜜发消息问今晚母女俩吃什么。她让女儿在自己已经准备好的两样菜中选一样，然后出门前往公交站。她的包里放着一本笔记本、一个已经空了的饭盒以及一份新班次的通知。这些东西不像以前挂在胸前的员工工牌，但她还是得妥善收好，免得忘了。",
+      "en": "When it was time to leave, Mia checked the handover with her colleague. Millie messaged asking what the two of them were having for dinner tonight. She told her daughter to choose between the two dishes she had prepared, then went to the bus stop. In her bag were a notebook, an empty food container and a notice of a new shift. They were not like the employee name badge she used to wear, but she still needed to keep them safe so she did not forget them."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Khải nhìn bảng phân công tại nơi làm mới. Trước mắt anh là mấy yêu cầu cần xử lý trong ngày, có một việc đã được người trước ghi chú là chờ xác nhận. Anh hỏi lại đồng nghiệp, không vội thay trạng thái. Lần trước vì nghĩ việc đã hoàn tất nên anh đóng yêu cầu quá sớm, lần này anh đợi thấy người có trách nhiệm xác nhận.",
+      "zh-Hans": "明凯看着新工作地点的分工表。眼前有几项当天需要处理的工单，其中一项已经被上一个接手的人注明等待确认。他向同事询问，没有急着改变状态。上回他以为事情已经完成，过早关闭了工单；这一次，他要等到看到负责人确认之后再说。",
+      "en": "Alex looked at the assignments board in his new workplace. In front of him were a few requests to deal with that day, one marked by the previous person handling it as awaiting confirmation. He checked with his colleague rather than rushing to change the status. The last time he had closed a request too early because he thought the work was finished. This time he waited to see the responsible person confirm it."
+    },
+    {
+      "vi": "Một người mới tới nhận ca hỏi anh đã làm ở đây lâu chưa. Khải nói chưa lâu, mới học xong khóa cơ bản. Cậu thanh niên trông mệt, kể từng làm một công việc nhập liệu, giờ phải học lại mấy thứ liên quan đến vận hành. Khải nghe, bảo khi chưa rõ thì hỏi người hướng dẫn, đừng vì muốn làm nhanh mà bỏ mất một vấn đề.",
+      "zh-Hans": "一个刚来接班的人问明凯在这里工作多久了。明凯说没多久，才学完基础课程。那个年轻人看起来很疲惫，说自己曾经做数据录入工作，现在得重新学习几项运营相关的知识。明凯听了，让他没弄明白的时候向指导人员询问，不要因为想做得快，就漏掉一个问题。",
+      "en": "Someone who had just arrived for a shift asked how long Alex had been working there. Alex said not long and that he had only just finished the basic course. The young man looked tired and said he had previously done a data entry job and now had to learn new things about operations. Alex listened and told him to ask the instructor whenever he was uncertain, rather than overlook a problem because he wanted to work fast."
+    },
+    {
+      "vi": "Cậu kia hỏi trước đó anh làm nghề gì.",
+      "zh-Hans": "那个人问明凯以前做的是什么职业。",
+      "en": "The man asked what Alex used to do."
+    },
+    {
+      "vi": "— Quản lý dự án ở một công ty phần mềm.",
+      "zh-Hans": "“在一家软件公司做项目管理。”",
+      "en": "“Project management at a software company.”"
+    },
+    {
+      "vi": "— Thế sao anh lại sang đây?",
+      "zh-Hans": "“那您怎么到这里来了？”",
+      "en": "“So why did you come here?”"
+    },
+    {
+      "vi": "Khải nghĩ một lúc, đáp chỗ cũ hết vị trí của anh.",
+      "zh-Hans": "明凯想了一会儿，回答说以前的单位已经没有他的岗位了。",
+      "en": "Alex thought for a moment and replied that his previous workplace no longer had a position for him."
+    },
+    {
+      "vi": "Người kia gật đầu, kể còn một người trong lớp học nghề cũng từng làm quản lý. Cậu không tỏ ra bất ngờ như Khải tưởng. Hai người cùng đứng xem bảng lịch, tìm chỗ còn cần người nhận việc.",
+      "zh-Hans": "对方点点头，说职业培训班里还有一个人曾经也是管理人员。他不像明凯想象的那样惊讶。两个人一起站在日程表前，找到还有哪些地方需要人接手工作。",
+      "en": "The man nodded and said another person in the vocational training class had once been a manager too. He did not seem as surprised as Alex had imagined. The two stood looking at the schedule and finding the places that still needed somebody assigned to a task."
+    },
+    {
+      "vi": "Anh có thể chưa giữ được mức thu nhập trước đây. Về nhà cũng chưa chắc đã thấy vui khi phải sắp xếp bữa tối, giờ học của con và giờ ngủ cho vừa lịch ca. Nhưng lúc anh nhận tin một yêu cầu đã hoàn tất, nghe đồng nghiệp nói để lại cho nhóm sau biết, anh hiểu công việc của mình có một điểm kết thúc cụ thể.",
+      "zh-Hans": "明凯可能还没能恢复以前的收入水平。回家以后，必须依照轮班时间安排晚饭、孩子的学习时间和睡觉时间，他也未必觉得高兴。不过当他收到一个工单已经完成的消息，听见同事提醒把信息留给下一组人时，他知道自己的工作有一个具体的终点。",
+      "en": "He might not yet have regained his old income level. At home he did not necessarily feel happy arranging dinner, his child's study hours and his own sleep around the shift schedule. But when he received word that a request had been completed and heard a colleague say to leave a note for the next team, he understood that his work had a definite finishing point."
+    },
+    {
+      "vi": "Anh ghi nội dung bàn giao, cầm túi ra khỏi chỗ làm. Trên điện thoại có một thông báo tuyển người. Anh lưu lại để xem vào ngày nghỉ. Có việc không đồng nghĩa với không còn muốn tìm việc khác.",
+      "zh-Hans": "他记录交接内容，提着包走出工作地点。手机上有一条招聘消息，他保存下来，打算休息日再看。有了工作，并不代表不再想找别的工作。",
+      "en": "He recorded the handover details and took his bag out of the workplace. There was a recruitment notice on his phone. He saved it to look at on his day off. Having work did not mean he no longer wanted to look for another job."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Thịnh đang ở nhà anh trai, xem bản tổng hợp cuối kỳ cho một khách. Anh Đông muốn giữ phần hỗ trợ thêm một thời gian. Chị Vân đã chuyển sang tự tạo một số báo cáo sau buổi hướng dẫn, nhắn hỏi riêng về một mục chưa hiểu. Thịnh trả lời bằng cách chỉ lại phần đã thống nhất trong hướng dẫn, nếu cần thêm công việc khác thì sẽ báo rõ phạm vi.",
+      "zh-Hans": "昌盛正在哥哥家里，查看一份给客户的期末汇总。旭东想把支持服务再延长一段时间。晓云已在接受指导之后转为自行生成一些报告，又单独发消息询问一个没弄懂的项目。昌盛答复时只指出指南里已经说好的部分，如果需要增加工作，就另外明确服务范围。",
+      "en": "Marcus was at his brother's home, looking at a period-end compilation for a client. Eric wanted to retain support for a little while longer. Clara had moved on to generating some of her own reports following the instruction session, and had sent a separate message asking about an item she did not understand. Marcus responded by directing her back to the information they'd agreed on in the instructions. He would define the scope clearly if extra work was needed."
+    },
+    {
+      "vi": "Anh hoàn tất một bản bàn giao, gửi thông tin thanh toán rồi mở bảng theo dõi của mình. Những tháng gần đây, anh thu được nhiều tiền hơn hồi mới nghỉ việc. Tuy nhiên có khoản đang chờ và có khoản phải dành cho công cụ, đi lại, thời gian làm lại. Anh chưa định thuê người thường xuyên. Anh muốn làm việc có giới hạn hơn, dành một ít thời gian thử sản phẩm mới mà không lấy dữ liệu của khách làm vật liệu tự do.",
+      "zh-Hans": "他完成一份交接文件，发送付款信息，然后打开自己的跟踪表。这几个月来，他挣的钱比刚离开公司时多了。不过有些款项还在等，有些钱必须用于工具、出行和返工时间。他还没打算经常雇人。昌盛想让自己的工作更有边界，拿出一些时间试做新产品，不把客户的数据当成可以自由使用的材料。",
+      "en": "He finished a handover document, sent the payment details and opened his own tracking sheet. In recent months he had earned more than he had immediately after leaving his job. But some amounts were still pending, and some had to go towards tools, travel and time spent redoing things. He had not planned to take on a regular employee yet. He wanted to work within clearer limits and leave a little time to experiment with a new product without treating clients' data as material he was free to use."
+    },
+    {
+      "vi": "Anh trai gọi ra ăn trưa. Thịnh bảo chờ một lát, vừa nói xong liền nhìn đồng hồ, gập máy.",
+      "zh-Hans": "哥哥叫他出来吃午饭。昌盛说等一会儿，刚说完又看了一眼钟，把电脑合了起来。",
+      "en": "His brother called him out for lunch. Marcus said to give him a minute, then, as soon as he said it, looked at the clock and closed the computer."
+    },
+    {
+      "vi": "— Em ăn ngay đây.",
+      "zh-Hans": "“我马上就来吃。”",
+      "en": "“I'll eat right now.”"
+    },
+    {
+      "vi": "Hôm ấy có người nhắn hỏi anh có thể chỉ cách dùng AI để kiếm tiền dễ hơn không. Thịnh gửi một câu hỏi lại: họ hiểu nghề nào, biết người nào đang gặp vấn đề gì. Anh không gửi lời hứa rằng mua một bộ công cụ là có thể làm ra thu nhập. Sau đó anh tắt màn hình, đi lấy bát.",
+      "zh-Hans": "当天，有人发消息询问他能不能教教对方怎样用AI更容易赚钱。昌盛回了一个问题：对方了解哪种职业？知道哪些人遇到了什么问题？他没有发一句保证说只要购买一套工具，就能创造收入。随后他关掉屏幕，去拿碗。",
+      "en": "That day somebody messaged to ask if Marcus could show them how to make money more easily using AI. He sent a question back: what line of work did they understand, and who did they know who was encountering a particular problem? He did not send a promise that buying some tools would be enough to generate an income. He then turned off the screen and went to fetch a bowl."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Uyên hẹn một phụ nữ vừa mất việc tại một chỗ uống nước. Người ấy mang theo hồ sơ, hỏi có nên ghi mình đã biết sử dụng một hệ thống mà thực tế mới xem một đoạn phim giới thiệu không. Uyên bảo có thể ghi đang tìm hiểu, còn nếu họ cần kỹ năng thực hành thì hãy chuẩn bị một ví dụ thật và nói rõ mức độ của mình.",
+      "zh-Hans": "静姝约一名刚失业的女士在一个喝饮料的地方会面。对方带着求职材料，问要不要写自己已经会使用一个系统，其实只看过一段介绍视频。静姝说可以写正在了解，而如果招聘方需要实际操作技能，就准备一个真实的例子，并说清楚自己的掌握程度。",
+      "en": "Olivia arranged to meet a woman who had just lost her job at a place serving drinks. The woman brought her application and asked if she should write that she knew how to use a system when she'd actually only seen an introductory video. Olivia told her she could say she was finding out about it, but if practical skills were required, she should prepare a real example and make her level of experience clear."
+    },
+    {
+      "vi": "Cô đưa thông tin một khóa công và một khóa có phí. Với khóa có phí, cô cho người ấy đọc điều kiện, nói rõ không phải ai đăng ký cũng có chỗ làm. Người phụ nữ hỏi cô có nhận tiền giới thiệu không. Uyên đáp trường hợp này không; phí cuộc tư vấn đã thống nhất từ trước. Nếu cô có quan hệ lợi ích với một nơi nào thì sẽ nói rõ.",
+      "zh-Hans": "她给了对方一个公共培训班和一个收费班的信息。有关收费的课程，她让那位女士自己读条款，明确说明不是每个报名的人都能找到工作。女士问她是否拿推荐费。静姝回答说，在这种情况下没有，咨询费用已经提前商定。如果她与某个机构有利益关系，则会明确告知。",
+      "en": "She gave her information about a public course and a paid one. For the fee-paying course, she let the woman read the conditions and made it clear that not everybody who enrolled would get a job. The woman asked if she received a referral fee. Olivia said she did not in this case; they had already agreed on the consultation fee in advance. If she had a financial relationship with any provider, she would disclose it."
+    },
+    {
+      "vi": "Hai người sửa lại hồ sơ. Uyên giúp gọi tên những việc người kia đã làm nhiều năm, không thêm những thành tựu không có thật. Khi cuộc gặp kết thúc, người phụ nữ hỏi nếu không được nhận thì có thể quay lại hỏi lần nữa không. Uyên nói có thể, nhưng đừng đợi cô. Hãy tìm cả những đầu mối miễn phí và cân nhắc từng công việc khác.",
+      "zh-Hans": "两人把求职材料重新修改了一遍。静姝帮对方给那些多年实际做过的工作找到恰当名称，却没有增添不存在的成就。会面结束时，女士问如果没有被录用，还可以回来再问一次吗。静姝说可以，但是别专门等着她。也要寻找那些免费的联系渠道，同时考虑其他的工作。",
+      "en": "They revised the application together. Olivia helped name the tasks the other woman had done for many years, without adding achievements that weren't real. When the meeting was over, the woman asked whether she could come back and ask again if she wasn't hired. Olivia said she could, but that she shouldn't wait for her. She should also look for free contacts and consider other jobs individually."
+    },
+    {
+      "vi": "Cô ghi khoản thu hôm nay. Chồng cô tháng này có một số việc, còn chi phí học của con vẫn đến hạn. Việc tư vấn nhỏ này chưa bảo đảm được sinh kế, có ngày Uyên nghĩ giá như mình còn ở phòng nhân sự cũ, dù cô nhớ rất rõ mình đã khó chịu đến mức nào trong những ngày cầm danh sách người phải rời đi.",
+      "zh-Hans": "她记录了今天的收入。丈夫这个月接了一些工作，孩子的学习费用仍然陆续到期。这门小小的咨询业务还不能保障生计。有些日子静姝会想，如果自己还在原来的人力资源部门就好了，尽管她十分清楚地记得，手里拿着需要离职的人员名单的那些日子，自己有多么难受。",
+      "en": "She recorded that day's earnings. Her husband had some work this month, while the cost of their child's schooling still fell due. This little consultancy did not yet guarantee a livelihood. Some days Olivia thought how much she wished she were still in her old human resources department, even though she remembered very clearly how uncomfortable she had felt in those days when she held the list of people who had to leave."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Mẫn nhận được tin trung tâm có đủ người cho một buổi hướng dẫn khác, không phải lớp dài. Cô hỏi giờ, xác nhận với chồng rồi chuẩn bị một tài liệu mới. Buổi này có người muốn biết cách đọc hướng dẫn do máy dịch mà không để mất những phần quan trọng. Cô lấy ví dụ tự viết, không lấy tài liệu chưa được phép của bất cứ khách hàng nào.",
+      "zh-Hans": "思敏得到消息，中心已经为另一场短时指导课凑到了足够人数，不是一个长期班。她询问具体时间，跟丈夫确认过之后，便准备一份新的资料。这一次，有人想知道怎样阅读机器翻译的操作指南，又不遗漏重要部分。她使用自己编写的示例，没有擅自拿任何客户的资料来用。",
+      "en": "Alice received word that the centre had enough people for another instructional session, not a long course. She enquired about the time, confirmed it with her husband and prepared new material. This session included people wanting to know how to read machine-translated instructions without losing the important parts. She used her own examples rather than unauthorised documents from any client."
+    },
+    {
+      "vi": "Trợ cấp cũ đến mốc kết thúc, chương trình thí điểm vẫn chưa gửi cho cô thông báo được chấp thuận. Cô còn chờ một người hỏi hiệu đính vài trang xác nhận phạm vi. Trong nhà, những khoản thu vẫn không đều.",
+      "zh-Hans": "原来的失业补助已经到了结束的时间，试点项目仍未向她发来获批的通知。她还在等待一位曾询问校订几页文字的人明确工作范围。家中各项收入依旧不稳定。",
+      "en": "Her earlier benefits had reached their end date, and the pilot programme had not sent her any confirmation of approval. She was still waiting for someone who had enquired about copy-editing a few pages to confirm the scope. The household's income remained irregular."
+    },
+    {
+      "vi": "Buổi hướng dẫn kết thúc trước khi trời tối. Một người học gật gù, nói lần sau gặp một văn bản dài sẽ thử xác định người sử dụng trước khi đưa vào công cụ. Mẫn thấy vui. Cô nhận phí cho buổi dạy, tính lại thời gian đi và về rồi thu dọn.",
+      "zh-Hans": "指导课在天黑前结束。有个学员连连点头，说下次碰到长文档，会试着先确定使用者到底是谁，再将它放进工具里。思敏感到高兴。她收取了这堂课的费用，把往返时间重新计算了一遍，便收拾东西。",
+      "en": "The session finished before dark. A learner nodded several times, saying next time he encountered a long document he would try to establish who the user was before entering it into a tool. Alice was pleased. She received her fee for the session, recalculated the time spent getting there and back and packed up."
+    },
+    {
+      "vi": "Tối ấy, mẹ cô ngồi gần cửa sổ, hỏi mai cô có đi làm không.",
+      "zh-Hans": "那天晚上，母亲坐在窗旁，问她明天去不去上班。",
+      "en": "That evening her mother sat near the window and asked if she was going to work tomorrow."
+    },
+    {
+      "vi": "Mẫn đặt túi xuống ghế.",
+      "zh-Hans": "思敏把包放到椅子上。",
+      "en": "Alice put her bag down on a chair."
+    },
+    {
+      "vi": "— Mai con ở nhà. Có người hẹn gửi tài liệu, chưa biết họ có thuê không.",
+      "zh-Hans": "“明天我在家。有人约好要发一些资料给我，还不知道会不会雇我。”",
+      "en": "“I'll be at home tomorrow. Someone has arranged to send me documents, but I don't know yet whether they'll hire me.”"
+    },
+    {
+      "vi": "— Thế con làm nghề gì bây giờ?",
+      "zh-Hans": "“那你现在是做什么工作的？”",
+      "en": "“What do you do for work now, then?”"
+    },
+    {
+      "vi": "Bà không có ý làm cô khó xử. Trước kia bà thường trả lời thay cô khi hàng xóm hỏi, rằng con bà làm ở một công ty lớn trong thành phố. Bây giờ bà không biết phải nói thế nào.",
+      "zh-Hans": "老人并没有要让女儿为难的意思。以前邻居问起来，她经常替女儿回答，说自己的女儿在城里一家大公司上班。现在她不知道该怎么说了。",
+      "en": "Her mother did not mean to put her on the spot. Before, when the neighbours asked, she often answered on her daughter's behalf, saying her daughter worked at a large company in the city. Now she did not know what to say."
+    },
+    {
+      "vi": "Mẫn kéo ghế lại gần mẹ, cầm chiếc đĩa trên tay bà.",
+      "zh-Hans": "思敏把椅子拉到母亲跟前，接过她手中的盘子。",
+      "en": "Alice pulled her chair closer to her mother and took the plate the old woman was holding."
+    },
+    {
+      "vi": "— Con vẫn làm những việc liên quan đến chữ nghĩa. Có người thuê sửa tài liệu, có người thuê chỉ cách đọc.",
+      "zh-Hans": "“我还是做跟文字有关的工作。有人雇我修改文档，有人雇我教他们怎么读文档。”",
+      "en": "“I still do things involving words. Some people hire me to edit documents and some hire me to show them how to read.”"
+    },
+    {
+      "vi": "— Mai thì làm cái nào?",
+      "zh-Hans": "“那明天做哪个？”",
+      "en": "“And which will you do tomorrow?”"
+    },
+    {
+      "vi": "Cô nhìn chiếc điện thoại vẫn còn sáng. Chưa có thư mới.",
+      "zh-Hans": "她望着仍亮着的手机。还没有收到新邮件。",
+      "en": "She looked at the phone, its screen still illuminated. There was no new email yet."
+    },
+    {
+      "vi": "— Mai xem người ta gửi gì đã.",
+      "zh-Hans": "“明天先看看人家发来什么吧。”",
+      "en": "“I'll see what they send tomorrow first.”"
+    },
+    {
+      "vi": "Mẫn đứng dậy mang đĩa vào bếp. Chồng cô đang lấy thức ăn ra, hỏi có muốn ăn ngay không. Cô bảo để cô rửa tay.",
+      "zh-Hans": "思敏站起身，把盘子带进厨房。丈夫正在端出饭菜，问她要不要现在就吃。她说先让她洗个手。",
+      "en": "Alice stood up and took the plate into the kitchen. Her husband was putting the food out and asked if she wanted to eat straightaway. She said she would wash her hands first."
+    },
+    {
+      "vi": "Trên màn hình, nhóm tám người vừa có một tin nhắn. Khải gửi lịch nghỉ, hỏi đầu năm sau có ai muốn hẹn gặp không. Nhi trả lời cần xem lịch ca. Sơn nói cứ hẹn dần. Thịnh gửi một lời chúc năm mới. Mẫn đọc, chưa biết mình rảnh hôm nào, cũng không muốn từ chối trước.",
+      "zh-Hans": "屏幕上，八个人的群聊刚刚出现一条新消息。明凯发了自己的休息日程，询问来年年初有没有人想约着见面。可儿回复得先看轮班表。远山说慢慢约好了。昌盛送了一句新年祝福。思敏看完了，还不知道自己哪一天有空，却也不想预先拒绝。",
+      "en": "A message had just appeared on the screen in the group chat of the eight friends. Alex shared his leave schedule and asked if anybody wanted to arrange a meeting early in the new year. Mia replied that she needed to check her shifts. Adam said they could work out a date in their own time. Marcus sent a new year greeting. Alice read the messages, not knowing which day she might be free, but not wanting to turn down the invitation just yet."
+    },
+    {
+      "vi": "Cô cất điện thoại, đi giúp chồng dọn bàn. Ngày mai là ngày đầu tiên của một năm khác. Cô chưa biết bao giờ câu trả lời cho câu hỏi của mẹ mới lại ngắn gọn như trước.",
+      "zh-Hans": "她收好手机，去帮丈夫摆桌子。明天是另一个年份的第一天。她还不知道什么时候，母亲的问题才能再次得到一个像从前那样简短的答案。",
+      "en": "She put away her phone and went to help her husband set the table. Tomorrow was the first day of a different year. She did not yet know when the answer to her mother's question would once again be as simple as it had been before."
+    }
+  ]
+}

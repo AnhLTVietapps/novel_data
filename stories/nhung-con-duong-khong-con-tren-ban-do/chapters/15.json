@@ -1,0 +1,249 @@
+{
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "chapter": 15,
+  "chapter_title": {
+    "zh-Hans": "第15章 — 第二次勘察",
+    "en": "Chapter 15 — The Second Survey",
+    "vi": "Chương 15 — Khảo sát lần thứ hai"
+  },
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trên bảng đen ở phòng làm việc, Lâm Tiểu Vũ đã kẻ ba cột. Một cột ghi trường nghề, một cột ghi vùng rìa, cột còn lại là đầu cầu. Dưới mỗi cột có tên người phụ trách và những dấu cần quan sát, nhưng chưa có hàng nào ghi giờ cầu sẽ mở.",
+      "zh-Hans": "林小雨在工作室的黑板上画了三栏。一栏写着职业学校，一栏写着外围区域，另一栏写着桥头。每栏下面都有负责人的姓名和需要观测的标志，不过还没有哪一行注明桥会在什么时间开启。",
+      "en": "Iris Reed had ruled three columns on the blackboard in the workroom. One was labeled vocational school, one peripheral area, and the last bridgehead. Beneath each column were the names of those responsible and the signs to observe, but no row yet said when the bridge would open."
+    },
+    {
+      "vi": "Hôm qua, đoàn mới nhìn thấy góc một nhà kho thay đổi vị trí so với mốc phía trong. Dữ liệu ấy có thể giải thích tại sao một số đoạn đường ở ngoại vi không còn đúng theo bản đồ trước, nhưng chưa đủ liên hệ hiện tượng đó với sự thay đổi của cây cầu Bạch Thủy. Họ cần những ghi nhận ở nhiều vị trí trong cùng thời đoạn, đồng thời xác định được tín hiệu liên lạc có hay không khi nào.",
+      "zh-Hans": "昨天，勘察队只看到一处仓库转角的位置相对于里面的标志物发生了变化。这些数据或许可以解释为何外围部分路段不再符合先前的地图，却不足以将此现象与白水桥的变化联系起来。他们需要在同一时段记录多个位置的观测结果，并同时确定何时有或没有联络信号。",
+      "en": "Yesterday, the expedition had seen only the position of a warehouse corner change in relation to landmarks farther inside. That data might explain why some of the roads on the outskirts no longer matched the earlier maps, but it was not enough to link the phenomenon to changes in Baishui Bridge. They needed records from several locations during the same period, as well as indications of when communications signals were or were not available."
+    },
+    {
+      "vi": "Trần Bắc Sơn cùng mọi người rà lại lộ trình. Chỉ những đường đã được đối chiếu và các điểm quan sát được đánh giá mới sử dụng. Nếu có thay đổi khiến nơi đó không tiếp cận được, người đi khảo sát phải báo, không tự tìm cách vượt qua rìa. Đoàn chưa đưa Viễn Hành ra khỏi sân trường nghề, và trong lượt khảo sát này không có người nào qua cầu.",
+      "zh-Hans": "陈北山和大家重新检查了路线。只能使用经过核对的道路和已经评估过的观测点。如果发生变化，导致某处无法接近，前往勘察的人必须报告，不得自行设法穿过外围区域。勘察队尚未把远行号开出职业学校的院子，本轮勘察也不会有任何人过桥。",
+      "en": "Conrad Ridge went over the routes with everyone again. Only cross-checked roads and assessed observation sites were to be used. If a change rendered a site inaccessible, the surveyors had to report it and not try to cross the fringes by themselves. The team had not yet moved Farwalker out of the vocational schoolyard, and no one would be crossing the bridge during this survey."
+    },
+    {
+      "vi": "Lục Viễn nghe phân công. Cậu cùng Lâm Tiểu Vũ và Chu Mặc đến vị trí gần nhà kho đã quan sát hôm qua. Phương Cảnh phối hợp ở trường nghề cùng Tống Ninh và Hứa Đại Dũng. Trần Bắc Sơn đi với Tô Thanh Hà tới điểm quan sát an toàn đầu cầu dưới sự hỗ trợ dẫn đường tại chỗ của người địa phương. Hội giúp việc liên lạc từ trường nghề, nơi bộ phát đã được sửa và có người trực.",
+      "zh-Hans": "陆远听取了分工安排。他和林小雨、周默前往昨天观测过的仓库附近。方景与宋宁、许大勇一起留在职业学校协调工作。陈北山带苏清河在当地人的引导下前往桥头的安全观测点。黎文会协助职业学校的联络工作，那里的发射机已经修复，并有人员值班。",
+      "en": "Elias West listened to the assignments. He, Iris Reed, and Silas Gray would go to the site near the warehouse observed the day before. Felix Ford would coordinate at the vocational school with Nora Vale and Victor Hale. Conrad Ridge would go with Clara Brook to the safe observation point at the bridgehead with the help of local guides. Walter Hill would assist communications at the vocational school, where the transmitter had been repaired and an operator was on duty."
+    },
+    {
+      "vi": "Bắc Sơn nhắc các nhóm chỉ tách nhau theo vùng khảo sát trong phạm vi công việc. Phải trở về sân trường theo điểm tập hợp đã thống nhất. Nếu mất liên lạc, họ sẽ dừng lượt quan sát và làm theo phương án đã bàn. Không ai đi tìm đồng đội bằng các lối mới chỉ nhìn thấy trên bản đồ.",
+      "zh-Hans": "北山提醒各小组只可在工作范围内按勘察区域分开行动。他们必须按商定的集合点返回学校院子。如果失去联络，就停止本轮观测，按照讨论好的方案行事。谁也不准沿着只在地图上刚看到的新路线去寻找队友。",
+      "en": "Conrad reminded them that the groups were splitting up only by survey area and within the scope of their assigned work. They had to return to the schoolyard at the agreed assembly point. If contact was lost, they would stop the observation session and follow the plan already discussed. Nobody was to search for teammates along new routes seen only on the map."
+    },
+    {
+      "vi": "Hội mang tới hai cuốn sổ dùng từ trước, một cuốn đã có mấy trang ghi lần kiểm tra máy phát. Ông nhìn Phương Cảnh đối chiếu các đồng hồ cơ của đoàn, hỏi đồng hồ của Minh Tân được lấy từ đâu để dùng cùng. Phương Cảnh đề nghị những đồng hồ dùng trong khảo sát được đối chiếu tại cùng một chỗ trước lúc tách nhóm, thời điểm bắt đầu ghi rõ trong sổ. Nếu trong quá trình đo phát sinh chênh lệch, phải tiếp tục ghi nhận, không điều chỉnh hồi tố sao cho các mốc có vẻ phù hợp.",
+      "zh-Hans": "黎文会带来两本过去使用过的记录簿，其中一本已有几页记载发射机历次检查的情况。他看着方景比对勘察队的机械钟表，问明新用于一同观测的钟表应当从哪里取来。方景建议在分组之前，把勘察中会用到的钟表放在同一个地方比对，并在簿中明确记录开始时刻。如果在测量过程中产生偏差，就要继续记录下来，不能事后回调，使各个时间标记显得一致。",
+      "en": "Walter brought two previously used notebooks, one of which already contained a few pages of transmitter inspection records. He watched Felix Ford comparing the team's mechanical timepieces and asked where Mingxin should obtain clocks for the observations. Ford suggested comparing the timepieces to be used in the survey at the same place before the groups separated, with the starting time clearly entered in the log. If discrepancies arose during the measurements, they had to continue recording them rather than adjust past readings to make the timestamps appear to match."
+    },
+    {
+      "vi": "Lục Viễn giữ một đồng hồ ở vị trí dễ xem, ghi thời điểm kiểm tra và đưa Tiểu Vũ đối chiếu. Cậu cũng mang theo bản chép những trang nhật ký cũ có giờ quan sát. Bên cạnh từng mốc ấy vẫn còn phần ghi nguồn và mức độ xác định. Phần lớn các ngày không thể đưa lên bảng theo dõi chung, bởi không biết đồng hồ nào được sử dụng hoặc không có đủ mô tả về đầu đối diện. Những dòng còn dùng được chỉ là gợi ý để biết có hiện tượng từng xảy ra.",
+      "zh-Hans": "陆远将一只钟表放在容易查看的位置，记下检查时间，再交给小雨核对。他也带上了过去那些有观测时间的日记页的抄本。每个时间标记的旁边仍然保留着来源和确定程度。大部分日期上的记录无法放到共同的观察表里，因为不知道当时使用的是哪只钟表，或者缺少对桥的另一端的充分描述。尚可使用的那些记录，只能提示他们某种现象以前发生过。",
+      "en": "Elias West kept a timepiece somewhere easy to see, recorded the time it was checked, and handed it to Iris to compare. He also brought copies of the old diary pages containing observation times. Beside each of those times he retained notes of the source and degree of certainty. Entries for most of the days could not be placed on the shared monitoring chart, since they did not know which timepiece had been used or lacked adequate descriptions of the far end. The few usable lines were only indications that certain phenomena had occurred before."
+    },
+    {
+      "vi": "Khi nhóm khởi hành, Đại Dũng đứng cạnh Viễn Hành, giơ tay bảo họ đợi. Anh nhắc Lục Viễn buổi chiều nếu kết thúc ở rìa muộn, không được ăn nốt đồ dự trữ của cả nhóm để đỡ phải đi lại. Tống Ninh đã chia phần ăn cho từng người. Cậu cười, kiểm túi đồ. Đại Dũng quay lại bàn làm việc, mở cuốn sổ kiểm tra xe còn dang dở.",
+      "zh-Hans": "小组出发时，大勇站在远行号旁边，举手示意他们等一等。他提醒陆远，如果下午外围的工作结束得晚，不能为了省去来回跑的麻烦，就把整个小组的储备食物吃完。宋宁已经给每个人分好了口粮。陆远笑着检查了自己的袋子。大勇回到工作台前，打开尚未完成的车辆检查记录簿。",
+      "en": "As the group set off, Victor stood beside Farwalker and raised his hand to stop them for a moment. He reminded Elias West that if the work on the fringes ran late in the afternoon, he was not to finish the entire group's reserve rations simply to save himself a trip back and forth. Nora Vale had already divided the food into portions for each person. Elias West laughed and checked his bag. Victor went back to the workbench and opened the unfinished vehicle inspection log."
+    },
+    {
+      "vi": "Trong vùng lõi, các hoạt động buổi sáng vẫn diễn ra. Một nhóm người chuyền những thùng nhỏ vào dãy nhà phía sau trường. Lục Viễn thấy một thùng có vết sơn giống màu biển của khu nhà kính, làm cậu nhớ đến chuyện hôm qua phải đối chiếu từng linh kiện trao nhận. Minh Tân có công việc hàng ngày của riêng mình. Dù đoàn có thành công hay không, những người này vẫn phải tiếp tục làm những việc đó.",
+      "zh-Hans": "核心区内，早晨的各种活动依旧在进行。一群人把小箱子传递到学校后面的一排房屋里。陆远看见一个箱子上有一道漆痕，颜色很像温室区的标牌，令他想起昨天他们必须逐件核对交换的零件。明新有自己的日常事务。无论勘察队能否成功，这些人仍然得继续做那些事情。",
+      "en": "Morning activities went on within the central area. A group of people passed small crates into a row of buildings behind the school. Elias West noticed a painted mark on one crate in a color similar to the sign for the greenhouse area, which reminded him of how they had had to verify every component in yesterday's exchange. Mingxin had its own everyday work. Whether the expedition succeeded or not, these people still had to carry on with that work."
+    },
+    {
+      "vi": "Người dẫn đường của vùng rìa đã tới điểm hẹn. Anh báo phần sân bên cạnh cửa hàng cũ còn đúng vị trí đã xác nhận, lối ngoài thì chưa kiểm tra. Chu Mặc đi cùng hai người còn lại tới phạm vi được phép. Tiểu Vũ đặt lại mốc quan sát tương ứng với hôm qua, yêu cầu Lục Viễn đứng đúng vị trí đánh dấu trên bản ghi, nhìn qua cạnh khung cửa.",
+      "zh-Hans": "外围区域的向导已经到达约定地点。他报告说，旧店铺旁的院子仍在已确认的位置，外头的通路还没有检查。周默和另外两人一起走到获准的范围。小雨按照昨天的记录重新布置观测标志，要求陆远站在记录所注明的位置，透过门框边缘观察。",
+      "en": "The guide for the outskirts had already reached the appointed meeting place. He reported that the yard beside the old shop still occupied its verified location, but that the passage outside had not been checked. Silas Gray accompanied the other two into the permitted area. Iris set up the observation markers in correspondence with the previous day's and asked Elias West to stand precisely where the record indicated and look past the edge of the doorframe."
+    },
+    {
+      "vi": "Tiểu Vũ nói:",
+      "zh-Hans": "小雨问：",
+      "en": "Iris said:"
+    },
+    {
+      "vi": "— Cậu thấy gì?",
+      "zh-Hans": "——你看见什么？",
+      "en": "“What do you see?”"
+    },
+    {
+      "vi": "— Cột ở bên trái. Nhà kho hiện được một phần cửa. Chỗ gạch vỡ nhìn thấy cạnh cột.",
+      "zh-Hans": "——柱子在左边。仓库的一部分门能看见。柱子旁边能看到碎砖的位置。",
+      "en": "“The post is on the left. Part of the warehouse door is visible. I can see the broken bricks near the post.”"
+    },
+    {
+      "vi": "Cô đối chiếu, ghi lại hình ảnh. Hôm qua khi quan hệ vị trí thay đổi, phần gạch đó bị che. Bây giờ nó lại xuất hiện. Điều ấy không cho biết hai lần nhìn thấy này thuộc cùng một trạng thái theo nguyên nhân nào, nhưng có cơ sở ghi chúng giống nhau về những dấu quan sát đã chọn.",
+      "zh-Hans": "她进行核对，并记录图像。昨天相对位置发生变化时，那部分碎砖被遮住了。现在它重新出现。这并不能说明两次看到的情况是由什么原因造成的同一种状态，但他们有依据记录，在所选定的观测特征上，二者相似。",
+      "en": "She cross-checked and recorded the image. When the relative positions had changed yesterday, that patch of broken bricks had been obscured. Now it had reappeared. That did not establish that the two sightings represented the same state arising from any particular cause, but it was reasonable to record them as similar in the observed features they had selected."
+    },
+    {
+      "vi": "Lục Viễn lấy số giờ từ đồng hồ, đọc để cô xác nhận. Họ gửi một thông báo ngắn về trường nghề cùng mô tả đã ghi, tránh dùng một từ chung là đường mở. Cái lối gần nhà kho vẫn chưa được đánh giá cho phép đi vào. Có nhìn thấy một khoảng trống từ vị trí bên trong cũng không có nghĩa phần đường nối tới đó sử dụng được.",
+      "zh-Hans": "陆远从钟表上读出时间，让她确认。他们向职业学校发去一则简短通知和已经记录的描述，避免用“路开了”这样的笼统说法。靠近仓库的那条路仍没有通过允许进入的评估。从里面看到一片空隙，并不意味着通过去的那一段路可以使用。",
+      "en": "Elias West read out the time on the clock for her confirmation. They sent a short message to the vocational school together with the recorded description, avoiding a general phrase such as “the road is open.” The passage near the warehouse had still not been assessed and approved for entry. Seeing an opening from an inside position did not mean the road connecting to it was usable."
+    },
+    {
+      "vi": "Hội hồi âm đã nhận. Ở trường nghề, Phương Cảnh ghi tình trạng các thiết bị và mốc cố định ở sân, so sánh thời điểm nhận thông báo với giờ báo từ nhóm của Tiểu Vũ. Họ có thể liên lạc trong nội bộ Minh Tân ở những điểm đã chọn, nhưng việc liên lạc ra ngoài qua bộ phát là vấn đề khác. Sáng nay người trực trên mái đã thử theo lịch, chưa bắt được phản hồi từ Trạm Đông.",
+      "zh-Hans": "黎文会回信表示收到。在职业学校，方景记录设备的状态和院内的固定标志，并将接收通知的时刻与小雨小组报告的时间进行比较。他们在选定地点可以进行明新内部的联络，不过通过发射机对外联络是另一回事。今天早晨屋顶的值班员已按计划试过，还没有收到东站的回应。",
+      "en": "Walter replied that he had received it. At the vocational school, Felix Ford recorded the condition of the equipment and the fixed markers in the yard, comparing the time the message was received with the time reported by Iris's group. At the chosen points they could communicate within Mingxin, but external communication via the transmitter was another matter. That morning, the rooftop operator had already made the scheduled attempt and received no response from East Station."
+    },
+    {
+      "vi": "Nhóm ở đầu cầu gửi tin đã tới vị trí quan sát. Bắc Sơn báo đích phía xa lúc đó không xác nhận được là con đường dẫn ra vùng đã khảo sát bên ngoài; trong hình nhìn thấy có khoảng trống không đủ để cho xe qua. Ông không yêu cầu tiến lên để thử. Thanh Hà ghi tình trạng nhóm, chờ thêm dữ kiện.",
+      "zh-Hans": "桥头的小组发来消息，称已到达观测地点。北山报告，当时远处的目的地还不能确认为通往外部已勘察区域的那条道路；视野中有一片空隙不足以供车辆通过。他没有要求试着向前走。清河记录小组状况，等待更多数据。",
+      "en": "The bridgehead group sent word that it had reached its observation site. Conrad reported that the far destination at that time could not be confirmed as the road to the surveyed region outside; in the visible image, there was an opening insufficient for a vehicle to pass through. He did not call for anyone to advance and test it. Clara recorded the group's condition and waited for further data."
+    },
+    {
+      "vi": "Lục Viễn nhìn mặt đường sáng dần trong nắng. Ở rìa, một người đưa đồ qua lối bên trong, dừng lại hỏi vì sao hôm nay có ba người ngồi ghi chép. Người dẫn đường giải thích họ đang đối chiếu những thay đổi ở nhà kho với đầu cầu, nhờ anh không tự đi sang vùng ngoài. Người kia nghe xong gật đầu, tự chọn lối vòng như những lần khác.",
+      "zh-Hans": "陆远看着路面在阳光下逐渐变亮。在外围，一个人从内部通路搬运东西经过，停下来问为什么今天有三个人坐在那里记笔记。向导解释，他们正在核对仓库与桥头的变化，请他不要自行走到外面区域。对方听后点点头，像其他时候一样自己选择绕行路线。",
+      "en": "Elias West watched the road brighten in the sunshine. On the fringes, a person carrying things along the inner route stopped to ask why three people were sitting there taking notes that day. The guide explained that they were comparing changes at the warehouse and bridgehead and asked him not to venture into the outer area on his own. The man nodded and chose the detour for himself, as on other occasions."
+    },
+    {
+      "vi": "Cậu nhìn thời gian. Những gì đoàn đang làm không giống hình dung lúc mới nghe tin về Minh Tân. Cậu từng tưởng việc khảo sát chủ yếu là đi qua một vùng để biết nơi ấy có gì. Hôm nay phần lớn thời gian là ở một chỗ, đợi, nhìn, ghi những điều có thể gần như không đổi. Nếu nóng ruột muốn tìm kết quả, cậu có thể bỏ qua ngay khoảnh khắc đáng ghi nhất khi quay đầu làm việc khác.",
+      "zh-Hans": "陆远看了看时间。勘察队此刻进行的工作和他初次听说明新时想象的不同。他曾以为勘察主要是走过一个区域，弄清那里有什么。今天大多数时间却是在同一个地方等待、观察和记录那些可能几乎没有变化的事情。若急于求得结果，他可能刚在转头做其他事情时就错过最值得记录的那一刻。",
+      "en": "He checked the time. What the expedition was doing did not resemble what he had imagined when he first heard the news about Mingxin. He used to think surveying meant principally traveling through an area to find out what was there. Today they spent most of their time in one place, waiting, looking, and recording things that might hardly change at all. If he grew impatient for results, he could miss the very moment most worth recording just by turning away to do something else."
+    },
+    {
+      "vi": "Sau một khoảng quan sát, Tiểu Vũ nhận thấy phần tường kho lại bắt đầu che một vệt gạch. Cô chưa bảo vị trí đã đổi mà cùng cậu đối chiếu các mốc. Dây đo dùng cho phần ổn định cho thấy quan hệ giữa các mốc phía trong không có thay đổi ghi nhận được. Tới lúc cửa cuốn ở nhà kho không còn nằm theo đường nhìn như trước, cô mới ghi một lần chuyển trạng thái quan sát.",
+      "zh-Hans": "观测过一段时间，小雨注意到仓库墙壁再次开始遮住一片碎砖。她没有立即宣称位置已经改变，而是与陆远核对标志物。在稳定区域使用的测量绳表明，内部各标志物的相对关系没有记录到任何变化。直到仓库卷帘门不再处于原先的视线上，她才记录了一次观测状态的转换。",
+      "en": "After a period of watching, Iris noticed the warehouse wall starting to obscure a patch of bricks again. She did not declare that its position had changed, but checked the landmarks with him. The measuring cord used in the stable part showed no observable changes in the relationship among the inner landmarks. Only when the warehouse shutter no longer lay along the previous line of sight did she record an observed state transition."
+    },
+    {
+      "vi": "Nhóm báo về trường nghề giờ thay đổi và sự khác biệt cụ thể. Phương Cảnh nhờ họ tiếp tục ghi cả những lúc vị trí giữ nguyên, bởi muốn so sánh với dữ liệu ở đầu cầu cần biết thời đoạn nào đã được quan sát liên tục. Một mốc đầu và một mốc cuối, không biết chuyện gì xảy ra giữa hai mốc, sẽ làm người đọc sau này tưởng trạng thái tồn tại ổn định suốt thời gian đó.",
+      "zh-Hans": "小组向职业学校报告了发生变化的时间及具体差异。方景请他们继续记录位置保持不变的那些时刻，因为要与桥头数据进行比较，就必须知道哪些时间段进行了连续观测。只有首尾两个标记而不知道两者之间发生了什么，会让以后读记录的人误以为整个时段内都处于稳定状态。",
+      "en": "The group reported the time of the change and its specific differences to the vocational school. Felix Ford asked them also to keep recording occasions when positions remained unchanged, since comparing their data with the bridgehead data required knowing which periods had been observed continuously. A start point and an end point without any knowledge of what had happened between them would lead later readers to assume erroneously that the state had remained stable throughout the interval."
+    },
+    {
+      "vi": "Cùng lúc, Thanh Hà truyền về thông tin đầu xa đã khác. Nhóm tại cầu nhìn thấy một dạng đường phù hợp hơn với các hình đoàn từng ghi từ phía ngoài. Nhưng chưa xác nhận đủ điều kiện; họ tiếp tục theo dõi. Tiểu Vũ viết mốc được báo bên cạnh giờ quan sát tại rìa, dùng ký hiệu riêng để giữ hai nguồn.",
+      "zh-Hans": "同一阵子，清河传来消息说远端已经不同。桥头的小组看到一种道路形态，与勘察队以前在外头记录的图像更为相符。不过仍未确认所有条件，他们继续观测。小雨在外围观测时间旁边写下报告的时间标记，用不同的符号来区分两个来源。",
+      "en": "At about the same time, Clara transmitted the information that the far end had changed. The bridge group saw a road configuration that better matched images the expedition had recorded from outside. They had not yet confirmed sufficient conditions, however, and continued watching. Iris wrote the reported timestamp beside the time observed on the fringes, using a separate symbol to preserve the two sources."
+    },
+    {
+      "vi": "Ở sân trường bên kia, Hội đã báo cho người trực bộ phát chuẩn bị. Họ gọi theo cách đã thống nhất trong lần liên lạc đưa đoàn tới Minh Tân. Không đưa các thông tin dài khi chưa biết lượt tín hiệu kéo dài bao lâu.",
+      "zh-Hans": "在另一边的学校院里，黎文会已通知发射机值班员准备。他们按照当初帮助勘察队来到明新时约定的联络方式呼叫。在不知道信号能持续多久以前，不要传输太长的信息。",
+      "en": "Over in the schoolyard, Walter had alerted the transmitter operator to prepare. They called in the way agreed during the communications that had brought the expedition to Mingxin. They did not try to transmit long messages without knowing how long the signal would last."
+    },
+    {
+      "vi": "Một lúc sau, Lục Viễn nghe tiếng Hội báo qua liên lạc trong thành phố: bắt được phản hồi từ Trạm Đông.",
+      "zh-Hans": "过了一会儿，陆远通过城内联络听到黎文会报告：已经收到东站的回应。",
+      "en": "A little later, Elias West heard Walter report over the local communications system: they had picked up a response from East Station."
+    },
+    {
+      "vi": "Cậu bật dậy, rồi ngồi xuống ngay vì Chu Mặc giơ tay ra hiệu vẫn giữ vị trí. Tiểu Vũ nhìn đồng hồ, đọc giờ đang thấy. Cậu ghi lại, không bỏ dở lượt đo.",
+      "zh-Hans": "他猛地站起来，又马上坐下，因为周默举手示意他保持原位。小雨看着钟表，念出当前的时间。他记了下来，没有中断测量。",
+      "en": "He sprang to his feet and immediately sat down again when Silas Gray raised a hand signaling him to remain in position. Iris looked at the clock and called out the time shown. He wrote it down and did not abandon the measurement."
+    },
+    {
+      "vi": "Thông tin từ Hội tới sau đó ngắt quãng. Trạm Đông xác nhận đã nhận được tin, yêu cầu báo số người và tình trạng đoàn. Phương Cảnh trả lời đủ tám, Viễn Hành đang đỗ tại trường nghề Minh Tân, đoàn an toàn, hiện chưa xác nhận đường về. Họ trao đổi được vài câu về việc thành phố còn người sinh sống và đang hợp tác khảo sát. Không kịp chuyển hết danh sách nhu cầu vật tư hoặc những lời nhắn tìm thân nhân trong lần liên lạc này.",
+      "zh-Hans": "之后黎文会传来的信息断断续续。东站确认已收到消息，要求报告人数和勘察队的状况。方景回答说八个人都在，远行号停在明新职业学校，队员们平安，目前尚未确认返程路线。他们还交流了几句话，说明城里仍有人居住，正在合作勘察。这次联络来不及把物资需求清单或寻找亲人的口信全部转交过去。",
+      "en": "The information from Walter was intermittent afterward. East Station confirmed that it had received word and asked for the headcount and the expedition's status. Felix Ford reported that all eight were present, Farwalker was parked at Mingxin's vocational school, the team was safe, and no route home had yet been verified. They exchanged a few sentences about people still living in the city and about the joint survey. There was no time to send the entire list of supply requests or the messages seeking relatives during that contact."
+    },
+    {
+      "vi": "Trạm Đông báo sẽ duy trì việc nghe theo điều kiện có thể. Đoàn yêu cầu ghi giờ nhận của phía đó, chưa coi hai thời điểm đồng nhất khi chưa đối chiếu đầy đủ. Kết nối chập chờn, sau đó không còn nghe được câu hỏi tiếp theo.",
+      "zh-Hans": "东站表示会在条件允许的情况下持续监听。勘察队要求那边记录接收的时间，在没有充分核对之前，不能认为两边的时刻相等。连接时断时续，随后也听不到下一句提问了。",
+      "en": "East Station said it would keep listening as circumstances permitted. The team asked them to record their reception time and not consider the two readings identical before a thorough comparison. The connection was patchy, and the next question could no longer be heard."
+    },
+    {
+      "vi": "Lục Viễn lại nhìn về phía thành phố. Cậu muốn hỏi đầu mối trực ở Trạm Đông có thể nhắn cho mẹ cậu rằng đoàn vẫn đủ người không. Nhưng lúc này nhóm đang ở xa bộ phát; lượt liên lạc ngắn được ưu tiên cho xác nhận nhiệm vụ. Phương Cảnh hẳn đã báo cả việc ấy trong tin an toàn. Chừng nào có thêm lượt, họ có thể gửi các lời nhắn. Cậu nhẩm lại câu mình vừa nghe, tự nhủ ít nhất phía ở nhà không còn phải chờ hoàn toàn trong im lặng.",
+      "zh-Hans": "陆远再次看向城里。他想问东站值班的联络人能不能告诉母亲，勘察队所有人都还在。但是此刻小组离发射机很远，而短暂的联络时间需要优先确认任务的情况。方景想必已经在平安消息中报告了这一点。只要还有下一次联络机会，他们就能传递口信。他在心中重复刚才听到的话，告诉自己至少家里的人不再只能在一片沉默中等候。",
+      "en": "Elias West looked back toward the city. He wanted to ask the duty contact at East Station whether someone could tell his mother that the entire team was still intact. But the group was far from the transmitter, and the brief contact opportunity was being prioritized for confirmation of the mission. Felix Ford must already have reported that fact in the safety message. When there was another opportunity, they could send personal messages. He repeated the words he had just heard in his mind and told himself that at least people at home no longer had to wait in complete silence."
+    },
+    {
+      "vi": "Nhóm ở đầu cầu tiếp tục quan sát những mốc đã có từ lần sang. Họ báo đã nhìn thấy vị trí dấu vật lý bên phía đối diện trong trạng thái đường phù hợp. Đèn thử được dùng như tín hiệu quan sát, cùng một sợi dây thử do đội chuyên trách đảm nhiệm từ điểm đã đánh giá, để bổ sung căn cứ về trạng thái thấy được của lối. Không người nào bước lên cầu, và họ không coi một sợi dây xuất hiện đúng hướng hay một mốc nhìn thấy rõ là lý do tự động cho phép xe đi.",
+      "zh-Hans": "桥头小组继续观测上次过桥时就存在的标志。他们报告，在道路状态相符时已经看到了对面实物标志的位置。试验灯被作为观测信号使用，同时由专门负责的小组从评估过的地点使用一根测试绳，以补充关于通路可见状态的证据。没有人踏上桥面，他们也不把一根绳子出现在正确方向上或一个标志清晰可见当作准许车辆通行的充分理由。",
+      "en": "The bridgehead group kept observing the landmarks present when they had crossed before. They reported seeing the position of the physical marker on the opposite side when the road was in a matching configuration. A test lamp served as an observation signal, along with a trial cord handled by the designated crew from an assessed point, to provide further evidence of the visible state of the passage. Nobody stepped onto the bridge, and they did not regard a cord appearing in the right direction or a clearly visible landmark as automatic permission for the truck to cross."
+    },
+    {
+      "vi": "Bắc Sơn giữ người tại vị trí đã quy định. Khi điều kiện quan sát biến đổi, ông báo ngừng lượt thử, ghi thời điểm. Những mốc nhìn từ đây và những gì đoàn từng nhận từ phía ngoài sẽ cần được đối chiếu tiếp; chưa thể tự xác nhận mọi yêu cầu ở đầu bên xa khi hiện không có phối hợp đầy đủ như một chuyến thông qua được giám sát.",
+      "zh-Hans": "北山让所有人留在规定的位置。观测条件发生变化时，他下令停止测试并记录时刻。从这里看到的标志和勘察队此前在外面收到的那些信号仍需进一步核对；眼下还缺少像受监控通行那样充分的协调，不能单方面确认远端的全部条件。",
+      "en": "Conrad kept the people at their assigned positions. When observation conditions changed, he ordered the test stopped and the time recorded. The markers seen from here and the information the team had previously received from outside would need further comparison; they could not independently verify all the requirements at the far end when full coordination such as that involved in a monitored crossing was not presently available."
+    },
+    {
+      "vi": "Nhóm của Tiểu Vũ cũng ghi lần thay đổi tiếp theo ở rìa. Không phải mọi dấu hiệu đều xuất hiện cùng lúc. Cô nhắc Lục Viễn không dùng từ đồng thời trong sổ nếu chỉ biết hai sự kiện xảy ra gần nhau. Họ phải giữ giờ thực ghi, và khi trở về sẽ xem từng mốc chênh nhau thế nào.",
+      "zh-Hans": "小雨的小组也记录了外围区域的下一次变化。并非所有迹象都同时出现。她提醒陆远，若只知道两个事件发生的时间相近，记录簿里不能写成“同时”。他们必须保留实际记录的时间，回去以后再看不同标记之间究竟有多少时间差。",
+      "en": "Iris's group also recorded the next change on the fringes. Not all the signs appeared at the same time. She reminded Elias West not to use the word simultaneous in the log if all they knew was that two events had occurred close together. They had to preserve the actual recorded times and review the differences between the timestamps on their return."
+    },
+    {
+      "vi": "Sau khi nghỉ ở vùng lõi và kiểm tra lại trang bị, họ thực hiện một lượt quan sát nữa tại các điểm đã xác nhận. Các nhóm tiếp tục ghi trạng thái ở ba nơi, đợi qua khoảng mà kinh nghiệm trước đó cho thấy có thể xuất hiện sự thay đổi của đích cầu. Có lúc phải dừng một việc khác vì bộ phát sắp có điều kiện thử; cũng có lúc chờ lâu nhưng không nhận được phản hồi bên ngoài. Đoàn không đi qua, chỉ thu dữ liệu. Những giờ có và không có tín hiệu đều được ghi.",
+      "zh-Hans": "在核心区休息并重新检查装备后，他们在已确认的地点进行了又一轮观测。各小组继续记录三个地点的状态，等待此前经验表明桥的目的地可能发生变化的时段。有时候发射机即将具备试验条件，就必须暂停另一项工作；有时则等了很久仍没有接到外面的回应。勘察队没有过桥，只是收集数据。有信号和没有信号的时间都记录在案。",
+      "en": "After resting in the central area and checking their equipment again, they conducted another round of observations at the verified points. The groups kept recording conditions in all three places and waited through the interval in which, according to previous experience, the destination of the bridge might change. At times some other work had to be paused because conditions for testing the transmitter were about to become favorable; at other times they waited a long while without any response from outside. The team did not cross, only collected data. Hours with and without a signal were all recorded."
+    },
+    {
+      "vi": "Cuối ngày, các nhóm quay lại sân trường, kiểm đủ tám thành viên, thiết bị và giấy tờ đã mang theo. Trần Bắc Sơn yêu cầu đối chiếu lại các đồng hồ cơ trước khi đưa những ghi chép vào cùng một bảng thời gian. Tiểu Vũ trải các tờ giấy cạnh nhau. Phương Cảnh đặt dữ liệu của trường nghề ở giữa, còn mấy dòng về cực gần đầu cầu và trạng thái rìa giữ ở hai bên. Hội bổ sung thời gian thử phát, lúc có phản hồi, lúc không còn nghe được.",
+      "zh-Hans": "工作结束时，各小组回到学校院子，核对八名成员以及带去的装备和文件，确认全部齐全。陈北山要求先重新比对机械钟表，再把记录汇入一份共同的时间表。小雨将纸张相邻摊开。方景把职业学校的数据放在中间，靠近桥头与外围状态的几行记录分别放在两边。黎文会补充了试发的时间、收到回应的时刻，以及听不到信号的时候。",
+      "en": "At the end of the day the groups returned to the schoolyard and confirmed all eight members, equipment, and documents they had taken along were present. Conrad Ridge required them to compare the mechanical timepieces again before combining the records in a single timeline. Iris spread the papers side by side. Felix Ford placed the vocational school's data in the middle, with entries from close to the bridgehead and the peripheral conditions to either side. Walter added the times of test transmissions, when responses came, and when they could no longer be heard."
+    },
+    {
+      "vi": "Hội bổ sung một điểm ông nghĩ trước đó chưa giải thích rõ. Việc bộ phát ở trường nghề đã hoạt động trở lại không phải mới xảy ra khi Viễn Hành đến. Ông đã thay những phần tìm được từ đồ cũ, đưa cột phát lên mái theo điều kiện có thể làm việc tại đây, rồi cùng người khác thử nhiều lần. Trước lúc nhận được câu đáp từ Trạm Đông, có những buổi họ chỉ biết máy bên này đang phát chứ không biết âm đã tới nơi nào.",
+      "zh-Hans": "黎文会又补充了一点，他觉得先前还没有解释清楚。职业学校的发射机恢复运转，并不是远行号来到以后才发生的事。他曾用从旧物中找到的部件更换坏掉的零件，并按照当地能够作业的条件把发射塔架到屋顶，再与其他人一起进行了多次试验。在收到东站回复之前，有些时候他们只知道这里的机器正在发射，却不清楚信号到了哪里。",
+      "en": "Walter added something he felt he had not explained clearly before. The vocational school's transmitter had not resumed operation only when Farwalker arrived. He had replaced parts with those salvaged from old equipment, mounted the mast on the roof within the working conditions available there, and conducted numerous tests with other people. Before getting an answer from East Station, there were occasions when they knew only that their transmitter was putting out a signal, not where it was going."
+    },
+    {
+      "vi": "Lục Viễn hỏi lần vừa rồi người trực có làm gì khác với lúc thử buổi sáng không. Hội nói theo sổ, hai lần đều dùng hệ thống đã chuẩn bị. Chưa có thay đổi nào đối với máy đủ để giải thích vì sao lần trước không nhận được, lần sau lại có. Phương Cảnh bảo vậy thì phần tín hiệu lọt sang cần được xem như một đặc điểm quan sát liên quan tới trạng thái vùng, không vội nói máy phát tự nhiên mạnh lên hoặc toàn bộ nơi đây đã có đường liên lạc thường xuyên.",
+      "zh-Hans": "陆远问刚才的值班员有没有做早晨试验时没做过的操作。黎文会说，按照记录，两次都用了准备好的系统。机器没有发生足以解释为什么前一次收不到、后一次却能收到的任何变化。方景说，那就必须把信号能传过去作为与区域状态有关的一项观测特征，不要急于宣称发射机突然变强了，或者这里已经完全恢复了常态联络。",
+      "en": "Elias West asked whether the operator had done anything different from when he tried in the morning. Walter said that according to the log, the same prepared system had been used both times. Nothing had changed in the equipment that could account for the lack of reception the first time and reception the second. Felix Ford said the fact that the signal had made it across should be regarded as an observed feature connected with the area's state, rather than rush to say that the transmitter had suddenly become more powerful or that the entire place now had regular communications links."
+    },
+    {
+      "vi": "Cậu nhờ ông Hội nếu có một lượt liên lạc tiếp theo thì cứ theo thứ tự thông tin mà đội trưởng phân công. Cậu có một lời nhắn riêng muốn gửi về nhà, nhưng chưa cần chen vào lúc các trạm hai bên đang xác nhận điều kiện làm việc. Hội gật đầu, chỉ cho cậu chỗ lưu những lời cần chuyển sau khi các mục ưu tiên hoàn thành.",
+      "zh-Hans": "陆远请黎文会如果有下一次联络机会，就照队长安排的优先顺序传递信息。他有条私人的口信想送回家，但还不必在两边站点确认工作条件时插进去。黎文会点头，指给他看优先事项完成之后需要转达的口信存放在哪里。",
+      "en": "He asked Walter to follow the order of information assigned by the expedition leader if there was another contact opportunity. He had a personal message for home, but there was no need to interrupt while the stations on either side were confirming working conditions. Walter nodded and showed him where messages to be passed on after the priority items were completed were kept."
+    },
+    {
+      "vi": "Lục Viễn điền phần dữ liệu cũ vào một tập riêng. Có một trang từng ghi chính xác giờ trong một lần người dân nhìn thấy đường sang bên kia. Nếu dùng giờ trong ngày của lần này, ở cùng con số đó họ lại ghi đích không phù hợp. Cậu tìm thêm trang khác. Ở đó điều xảy ra còn có vẻ ngược lại.",
+      "zh-Hans": "陆远将旧数据填进单独的记录集。某一页曾精确写下居民看见通往另一侧的道路的时刻。但若按照这次观测当天的时间，在同样的数字上，他们记录的目的地却不相符。他找出另一页，那里的情况似乎更是相反。",
+      "en": "Elias West entered the old data in a separate set of records. A page had once noted the exact time during one occasion when residents saw the road to the other side. But using the time of day from this survey, at that same number their record indicated an incompatible destination. He found another page on which the situation appeared to be just the opposite."
+    },
+    {
+      "vi": "— Vậy giờ ấy sai? — cậu hỏi.",
+      "zh-Hans": "——那就是说那个时间错了吗？——他问。",
+      "en": "“Does that mean that reading was wrong?” he asked."
+    },
+    {
+      "vi": "Phương Cảnh lắc đầu.",
+      "zh-Hans": "方景摇头。",
+      "en": "Felix Ford shook his head."
+    },
+    {
+      "vi": "— Chúng ta không biết đồng hồ họ đã dùng chạy ra sao. Có thể nó đúng trong ngày đó, có thể sai từ đầu. Ngoài ra giờ nhìn thấy đường không phải thời điểm đã xác nhận được cả hai bên. Điều chắc hơn là không thể lấy những giờ cũ ấy làm lịch qua cầu.",
+      "zh-Hans": "——我们不知道他们用的钟表运行得怎么样。也许那天它是准的，也许一开始就错了。另外，看到道路的时刻并不是两边都已确认通行条件的时刻。更能肯定的是，我们不能拿这些旧时间来当过桥时间表。",
+      "en": "“We don't know how the timepiece they used was running. Maybe it was correct that day, or maybe it was wrong from the start. Besides, the time someone sees the road is not the time both sides have been verified. What we can say with greater certainty is that we can't use those old readings as a bridge schedule.”"
+    },
+    {
+      "vi": "Ông đề nghị giữ tất cả bản chép, không viết lại giờ cũ bằng cách đoán chênh lệch. Những lần khảo sát vừa thực hiện có lợi thế là dữ liệu của ba điểm đã được đối chiếu và có nguồn ghi riêng. Đoàn cần tập hợp chúng với các lần quan sát trước khi đưa Viễn Hành vào Minh Tân để thử nhận ra sự lặp lại và xem các thời đoạn thực sự ổn định có thể giao nhau ra sao.",
+      "zh-Hans": "他建议保留所有抄本，不要通过猜测时差来改写旧时间。刚进行的几次勘察有一项优势，就是三个地点的数据已经经过核对，并且有各自独立的记录来源。勘察队需要把它们同远行号进入明新之前的历次观测汇总起来，试着找出重复现象，并看看真正稳定的时间段可能如何重叠。",
+      "en": "He recommended retaining all the copies and not rewriting old times by guessing at discrepancies. The surveys just conducted had the advantage of data cross-checked at three points and records preserving the separate sources. The expedition needed to combine them with observations made before bringing Farwalker into Mingxin to try to recognize repetitions and see how the genuinely stable intervals might intersect."
+    },
+    {
+      "vi": "Lục Viễn nhìn ba cột ngày một dài. Thông tin đầu cầu, dữ liệu rìa và các mốc ở trường không còn là ba chuyện được kể riêng biệt. Họ có thể xem chúng cạnh nhau, kể cả lúc chúng không phù hợp với điều đã dự đoán.",
+      "zh-Hans": "陆远看着越写越长的三栏。桥头信息、外围数据和学校的时间标记，不再是三个单独讲述的故事。他们能将这些记录并排查看，即使记录不符合原先的预想，也一样如此。",
+      "en": "Elias West watched the three columns grow longer. Information from the bridgehead, data from the edge, and the timestamps at the school were no longer three separately recounted stories. They could look at them alongside each other even where they did not accord with what had been predicted."
+    },
+    {
+      "vi": "Trần Bắc Sơn bảo buổi tối hôm ấy chưa đưa ra giờ cho ai qua cầu. Trước hết họ tổng hợp, kiểm chéo, xem phần dữ liệu nào đủ và phần nào cần ghi nhận thêm. Khi cần xác nhận từ phía đối diện, họ sẽ tiếp tục liên lạc. Những người phụ trách của Minh Tân được thông báo rằng hôm nay đã nối lại lời đáp từ Trạm Đông, nhưng chưa mở đường.",
+      "zh-Hans": "陈北山说，那天晚上暂时不会公布任何人过桥的时间。首先汇总、交叉检查，看看哪部分数据已经充分，哪部分还需要补充记录。需要对面确认时，他们会继续联系。明新的负责人得到通知，说今天已经重新收到东站的回应，但道路尚未开启。",
+      "en": "Conrad Ridge said they would not give anyone a time for crossing the bridge that evening. First they would aggregate the data, cross-check it, and see which portions were sufficient and which required additional observations. When they needed confirmation from the other side, they would continue to make contact. The people in charge of Mingxin were informed that an answer had been received from East Station that day, but the route had not been opened."
+    },
+    {
+      "vi": "Lục Viễn mang bản ghi lượt khảo sát về bàn. Cậu biết ít nhất có một người ở ngoài đã nghe được tin của đoàn. Còn vào lúc nào, bằng điều kiện nào, Viễn Hành có thể trở về, vẫn phải được giải thích bằng những mốc họ vừa ghi.",
+      "zh-Hans": "陆远把本轮勘察的记录带回桌上。他知道至少外面已经有一个人听到了勘察队的消息。至于远行号能在什么时候、什么条件下返程，仍须用他们刚记录的那些时间标记加以说明。",
+      "en": "Elias West carried the survey log back to the table. He knew that at least one person outside had heard news of the expedition. As for when Farwalker could return and under what conditions, that still had to be explained from the timestamps they had just logged."
+    },
+    {
+      "vi": "Cậu lấy trang ghi nhận lần cuối và đặt cạnh trang của Tiểu Vũ. Lần này không ai định lấy một con số thuận mắt rồi nói đó là giờ của cây cầu.",
+      "zh-Hans": "他把最后一次观测的记录页取出来，放到小雨的那一页旁边。这一次，没有人打算挑一个看着顺眼的数字就说那是桥的时间。",
+      "en": "He took out the page recording the final observation and laid it beside Iris's. This time no one intended to pick a conveniently appealing figure and call it the bridge's time."
+    }
+  ]
+}

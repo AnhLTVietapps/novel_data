@@ -1,0 +1,299 @@
+{
+  "story_title": "Địa Mạch Dị Văn Lục",
+  "story_title_zh-Hans": "地脉异闻录",
+  "story_title_en": "Chronicles of the Hidden Earth",
+  "volume": 1,
+  "volume_title": "Bạch Cốt Động",
+  "volume_title_zh-Hans": "白骨洞",
+  "volume_title_en": "White Bone Cave",
+  "chapter": 14,
+  "chapter_title": {
+    "vi": "Chương 14 – Mùi vôi ướt",
+    "zh-Hans": "第十四章——湿石灰的气味",
+    "en": "Chapter 14 – The Smell of Wet Lime"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trời đã tạnh từ chiều hôm trước. Buổi sáng, Ngô Lợi sang nhà ông Lưu, nói người phụ trách nhóm tìm kiếm muốn hỏi chúng tôi về bức ảnh. Một nhánh hang ngoài khu dân cư từng được người làng dùng làm chỗ nghỉ, hôm nay họ sẽ đi kiểm tra thêm khoảng đất quanh cửa hang. Nếu muốn xem, chúng tôi có thể theo tới chỗ tập trung. Người nào được đi tiếp thì nghe chỉ dẫn tại đó.",
+      "zh-Hans": "前一天下午雨就停了。早晨吴利来到刘先生家，说搜寻队的负责人想跟我们打听一下照片的事。居民区外有一条支洞，村民以前在那里歇脚，今天他们还要去检查洞口周围的那片地。我们要是想看看，可以跟到集合的地方。至于哪些人能继续往前走，到时候听那里人的安排。",
+      "en": "The rain had stopped the previous afternoon. In the morning Paul Fox came to Mr. Foster's house and said the man in charge of the search party wanted to ask us about our photograph. A branch cave outside the inhabited area had once been used by villagers as a resting place. Today they would make further checks of the ground around its entrance. If we wanted a look, we could go as far as the assembly point. As for who would be allowed to proceed, we would follow the instructions given there."
+    },
+    {
+      "vi": "Hàn hỏi tình hình nước. Ngô Lợi đáp ở một số khe vẫn chảy mạnh. Có chỗ hôm qua chưa tới gần được, hôm nay người ta sẽ đánh giá lại. Hàn nói chúng tôi chỉ theo phần nào đã được đồng ý.",
+      "zh-Hans": "韩铁生问水情怎么样。吴利回答说有些石缝里水流还是很急，昨天有几处无法靠近，今天会重新评估。韩说我们只跟着去已经获得同意的地方。",
+      "en": "Smith asked about the water conditions. Paul Fox replied that the flow was still strong in some fissures. Several places they had been unable to approach the day before would be reassessed today. Smith said we would follow only as far as they had agreed to let us go."
+    },
+    {
+      "vi": "Ông Lưu đem ra mấy cái bánh ngô gói trong lá. Bà bảo chúng tôi mang theo ăn lúc đói, không mất công quay về nấu giữa buổi. Tống lấy hai cái, tôi lấy một cái, Mã nói mình đã ăn no. Bà vẫn dúi cho cậu một cái, bảo một lát nữa xuống núi lại kêu đói.",
+      "zh-Hans": "刘先生拿出几个用叶子包着的玉米饼。刘家太太说让我们带着饿时吃，免得中途又费劲跑回来做饭。宋砚秋拿了两个，我拿了一个，马小六说自己已经吃饱了。她还是往马手里塞了一个，说待会儿下山准又喊饿。",
+      "en": "Mr. Foster brought out some corn cakes wrapped in leaves. His wife told us to take them along for when we got hungry, so we would not have to go to the trouble of coming back to cook in the middle of our outing. Inkster took two, I took one, and Wells said he had already eaten his fill. She pushed one into his hands anyway, saying that a little later, on the way down the mountain, he would surely be complaining of hunger again."
+    },
+    {
+      "vi": "Ông Thái cũng tới, mang cái gậy dài, nói sẽ đưa chúng tôi qua nơi có đường cũ, còn chỗ trơn thì ông đứng đợi. Từ hôm qua ông vẫn nhớ về người từng mượn bàn. Ông bảo đêm qua chợt nhớ họ có hỏi một chỗ dưới vách đá, nhưng người ấy là ai thì vẫn chịu.",
+      "zh-Hans": "潘老先生也来了，带着一根长木杖，说要领我们经过旧道路所在的地方，路滑的那段就留在一旁等我们。从昨天起，他还一直想着那个曾借桌子的人。他说昨夜猛然想起那些人曾打听过岩壁下面的一个地方，可那人究竟是谁，他还是想不起来。",
+      "en": "The elder Mr. Marsh came too, carrying a long walking stick. He said he would take us past the site of the old road and wait for us when we got to the slippery part. He had still been thinking about the person who had borrowed his table. Last night, he said, he had suddenly remembered that they had asked about a place under a rock face, yet he still could not recall who that person was."
+    },
+    {
+      "vi": "Tống nói chuyện đó để lúc ông nhìn địa hình rồi hãy kể. Chị không muốn ông cố nhớ đến mức lại lẫn những đoàn khách khác nhau.",
+      "zh-Hans": "宋砚秋说等他见到了地形再讲这事吧。她不希望老人勉强回忆，结果把不同批的客人弄混。",
+      "en": "Inkster said he could tell us about it after he had seen the terrain. She did not want him to try so hard to remember that he mixed up the different groups of visitors."
+    },
+    {
+      "vi": "Chỗ tập trung nằm ở một khoảng đất tương đối bằng, dưới mái che của căn nhà dùng chung trong làng. Người phụ trách tên Vi, hôm qua chúng tôi đã gặp. Ông mặc áo khoác đã sờn cổ, bên cạnh có mấy người địa phương và một số người ở huyện. Ông đang trao đổi về các nơi đã tìm, những chỗ nước chưa rút, những người còn ở bên ngoài.",
+      "zh-Hans": "集合地点在一片相对平坦的空地上，位于村里公共用房的遮棚下面。负责人姓韦，昨天我们已经见过他。他穿着一件领口磨旧的外衣，旁边有几个当地人和一些从县里来的人。他们正在商讨已经找过的地点、水还没退去的地方，以及那些仍在外面的人。",
+      "en": "The assembly point was on a relatively flat patch of ground beneath the covered roof of the village's communal building. The man in charge was surnamed Burke, whom we had met yesterday. He wore a coat with a worn collar, and beside him were several locals and some people from the county. He was discussing the areas already searched, the places where the water had not yet receded, and the people still out on the search."
+    },
+    {
+      "vi": "Chúng tôi đưa thông tin đã ghi, ông hỏi ai trong nhóm từng đi làm việc dưới đất. Hàn nói trước kia từng làm trong đội cứu hộ mỏ, hiện không còn ở đơn vị đó. Ông Vi nghe xong, nói công việc hôm nay do người của họ điều phối, chúng tôi không phải người tham gia tìm kiếm chính thức, nếu tới chỗ nào có biển hoặc có người yêu cầu dừng thì dừng.",
+      "zh-Hans": "我们递交了记录好的消息。他问我们有谁曾经在地下工作。韩铁生说以前在矿山救援队干过，现在已经不在那个单位。韦先生听完说，今天的事由他们的人负责协调，我们不是正式参加搜寻的人员，如果到了有告示牌的地方或有人让停下，就得停下。",
+      "en": "We handed over the information we had recorded. He asked who in our group had worked underground before. Smith said he had once served on a mine rescue team but was no longer with that organization. After hearing that, Mr. Burke said his people would coordinate all the work today. We were not official search participants, and if we reached a place with a warning sign or someone told us to stop, we must stop."
+    },
+    {
+      "vi": "Hàn đáp vâng.",
+      "zh-Hans": "韩铁生应了一声是。",
+      "en": "Smith answered in the affirmative."
+    },
+    {
+      "vi": "Tống trình bày mục đích xem vách đá, chụp ảnh từ khu vực được phép. Ông Vi bảo ông bác Phan biết chỗ khách trước đây từng ngồi ghi chép, có thể dẫn chúng tôi tới phản đá ở ngoài. Sau đấy, Ngô Lợi sẽ cùng người thuộc nhóm tìm kiếm đưa một số người tới đoạn nông đã kiểm tra điều kiện. Nếu thấy nước đổi nhiều thì tất cả ra ngay. Không tách đoàn, không tìm đồ.",
+      "zh-Hans": "宋砚秋说明了要看岩壁以及在许可区域拍照的目的。韦先生说潘家的那位大叔知道以前客人坐下来写东西的地方，可以带我们到外面的石台那里。之后由吴利和搜寻队的人带几个人去检查过状况的浅段。如果发现水情变化很大，所有人必须立即出去。不得擅自离队，也不得找东西。",
+      "en": "Inkster explained our purpose of looking at the rock face and taking photographs from the permitted area. Mr. Burke said the older man from the Marsh family knew where earlier visitors had sat taking notes and could lead us to the stone platform outside. After that, Paul Fox and a member of the search party would escort some people as far as the checked section near the entrance. If the water conditions changed markedly, everyone should leave at once. No splitting off from the group and no searching for objects."
+    },
+    {
+      "vi": "Mã đứng cạnh nghe, quay sang tôi hỏi có cần mang theo máy ảnh không. Tống tự mang máy của mình, còn chiếc máy ảnh cũ của tôi đang để ở nhà ông Lưu. Cậu muốn chạy về lấy, Hàn bảo khi nào thật sự cần chụp nhiều thì quay lại, hôm nay mang một cái đủ rồi.",
+      "zh-Hans": "马小六在旁边听着，转头问我要不要带相机。宋砚秋自己带着相机，我那部旧相机还放在刘先生家。马想跑回去拿，韩让他等真的需要多拍照片时再回去，今天带一部就够了。",
+      "en": "Wells stood nearby listening and turned to ask if we needed to take a camera. Inkster had brought her own, while my old camera was still at Mr. Foster's house. Wells wanted to run back for it, but Smith told him that we could come back once we genuinely needed to take more photographs. A single camera was enough today."
+    },
+    {
+      "vi": "Ông Thái nhìn trời, chống gậy đi trước cùng Ngô Lợi. Chúng tôi đi qua khoảnh đất có nhiều cây thấp. Có những chiếc lá dính đầy hạt nước, chạm vào là ướt tay áo. Ngô Lợi nhắc đi theo người phía trước, không tự bước sang mép dốc dù thấy chỗ kia ít bùn hơn. Hàn đi sau ông Thái, lúc ông dừng nghỉ thì cũng dừng, để những người phía ngoài không phải chen.",
+      "zh-Hans": "潘老先生看了看天，拄着杖跟吴利在前面走。我们穿过一片长着许多矮树的土地。一些叶子上满是水珠，一碰就弄湿衣袖。吴利提醒大家跟着前面的人走，别因旁边泥少一点就擅自往斜坡边上走。韩铁生在潘老先生身后，老人停下休息时他也停下，免得后面的人挤上来。",
+      "en": "Mr. Marsh looked at the sky, then went ahead with Paul Fox, leaning on his stick. We passed through a patch of ground with many low-growing plants. Some leaves were covered in drops of water, which soaked your sleeves if you brushed against them. Paul Fox told us to follow the person ahead and not wander toward the edge of the slope just because there seemed to be less mud there. Smith walked behind Mr. Marsh, stopping when the older man stopped to rest, so the people farther back would not crowd against him."
+    },
+    {
+      "vi": "Một người của nhóm tìm kiếm đi cùng chúng tôi, tên Dương. Anh chỉ những chỗ bùn mới và bảo mấy hôm trước có người đi kiểm tra dọc theo rìa vùng này. Anh mang theo một cuốn sổ ghi các nơi đã tới. Tôi hỏi anh Phan từng tới đây đặt ong à, anh Dương đáp lúc còn trẻ anh Phan đã làm việc quanh khu này, bây giờ chưa ai xác nhận hôm ấy ông có rẽ tới đây không.",
+      "zh-Hans": "搜寻队有个人跟我们一起来，姓杨。他指了指泥巴还新的地方，说前些天有人沿着这块区域的边缘检查过。他带着一本记录已到达地点的本子。我问潘以前到这里放过蜂箱吗，杨答道潘年轻时就在这一带干活，不过到现在还没人能确认那天他是不是拐到这儿来了。",
+      "en": "A search party member named Shaw accompanied us. He pointed to the areas of newly disturbed mud and said people had inspected the perimeter over the last few days. He carried a notebook recording the places already visited. I asked whether Marsh used to keep his bees here. Shaw said Marsh had worked around this area when he was young, but as yet no one had confirmed that he turned this way that day."
+    },
+    {
+      "vi": "Đi một lúc, ông Thái chỉ một khoảng đất sát vách đá, phía trước có mấy hòn đá xếp không đều. Ông nói đây là một trong những nơi khách từng ngồi mở giấy. Ông không nhớ tấm bia đặt đúng chỗ nào, vì năm ấy ông chỉ đứng ở ngoài đợi.",
+      "zh-Hans": "走了一段路，潘老先生指向一块紧贴岩壁的地面，前头乱七八糟地堆着几块石头。他说这是以前客人坐下来摊开纸张的地方之一。他记不清石碑具体放在哪儿，因为那一年他只在外面站着等。",
+      "en": "After a while, Mr. Marsh pointed to an area tight against the rock face, in front of which a few stones lay unevenly piled. He said it was one of the places where the visitors used to sit and spread out their papers. He could not remember the exact position of the stele, because he himself had only stood waiting outside that year."
+    },
+    {
+      "vi": "Tôi nhìn quanh. Vách đá màu xám sáng, nước đọng ở nhiều đường lõm. Có vài vệt cây rêu xanh. Tống lấy ảnh ra so, không thấy ngay chỗ giống. Chị chụp phần vách ở mức có thể quan sát, thêm một tấm toàn cảnh, ghi lại lời ông Thái.",
+      "zh-Hans": "我看了看四周。岩壁呈浅灰色，不少凹痕里面积着水。还有些绿色苔藓。宋砚秋拿出照片对比，一时间没看到哪处相像。她在可以观察的范围内拍下那片岩壁，又拍了一张全景，记下潘老先生的话。",
+      "en": "I looked around. The rock face was light grey, with water pooled in many of its grooves. Here and there were streaks of green moss. Inkster took out the photograph to compare but saw no match straightaway. She photographed the section of rock wall as far as it could be observed, took another photograph of the whole scene, and recorded Mr. Marsh's account."
+    },
+    {
+      "vi": "Ông ngồi xuống hòn đá bằng phẳng, thở một lúc. Mã đưa nước, ông chỉ uống một ngụm rồi trả, nói người trẻ đi mau quá. Ngô Lợi nhắc phía ngoài còn có người, ông có thể nghỉ ở đây. Ông Thái bảo đúng ý ông, ông chỉ đưa đến chỗ này thôi.",
+      "zh-Hans": "潘老先生坐到一块平整的石头上，喘了一阵气。马小六递水给他，他只喝了一口便还回去，说年轻人走得太快了。吴利提醒说外边还有别的人，他可以在这儿歇着。潘老先生说这正合他的意，他就送到这里了。",
+      "en": "He sat down on a flat stone and caught his breath for a while. Wells offered him water. He took only a sip before handing it back, saying young people walked much too quickly. Paul Fox reminded him that there were still people outside and he could rest here. Mr. Marsh said that was just what he wanted. This was as far as he was taking us."
+    },
+    {
+      "vi": "Tôi hỏi nơi năm xưa có người đặt bàn là đây à. Ông nói không, bàn ở nhà ông; ở chỗ này người ta ngồi ngay trên đá, lấy túi hoặc giấy lót bên dưới. Có một đoàn mang ghế xếp, bị người làng trêu là đi núi mà cứ như ngồi văn phòng. Họ cười, còn cho người già mượn ghế ngồi.",
+      "zh-Hans": "我问当年有人摆过桌子的是这里吗。他说不是，桌子在他家里；在这里，那些人就直接坐在石头上，下面垫个包或者一张纸。曾经有一帮人自带了折叠椅，村民打趣说上山也跟坐办公室似的。那几个人笑了，还把椅子让给了老人坐。",
+      "en": "I asked if this was the place where someone had set up a table years before. He said no, the table had been at his house. Here they sat directly on the stones with a bag or piece of paper under them. One group had brought folding chairs and the villagers teased them for going into the mountains as if they were sitting in an office. They had laughed, and even lent their chairs to the elderly."
+    },
+    {
+      "vi": "Tôi lục lại các ảnh sao. Chỗ vách phía sau người nằm trong ảnh khác với mặt đá ngoài này, ít nhất không thấy đường viền rộng. Có thể chụp ở một hốc khác. Tôi nói với Tống. Chị cất ảnh, bảo cứ ghi là không xác định, không cần cố tìm một chỗ gán vào.",
+      "zh-Hans": "我翻出几张照片副本。照片里那人身后的岩壁跟外面的这片不一样，至少看不见那么宽阔的轮廓。也许是在另外一个凹处拍的。我把这个想法告诉了宋砚秋。她收起照片，说只管记为未确认就好，用不着硬找个地方往上套。",
+      "en": "I rummaged through the photographic copies. The rock behind the figure in the picture was different from the face here, at least insofar as there was no visible broad outline. It might have been taken in another hollow. I told Inkster, who put the photograph away and said to note it as unconfirmed without trying to force a match with some location."
+    },
+    {
+      "vi": "Sau khi ông Vi trao đổi với nhóm có mặt ở phía ngoài, họ cho phép chúng tôi quan sát từ một đoạn gần cửa nhánh đã kiểm tra. Ông Thái ở lại cùng một người địa phương. Hàn nhắc Mã buộc lại dây giày trước khi đi, cậu cúi xuống làm ngay.",
+      "zh-Hans": "韦先生跟外面那组人交换意见后，他们准许我们在支洞入口附近已检查过的那一段观察。潘老先生留下来，身边有一位当地人。韩铁生提醒马小六出发前重新系好鞋带，马立刻弯腰系了起来。",
+      "en": "After Mr. Burke spoke to the team stationed outside, they gave us permission to observe from a checked section near the branch entrance. Mr. Marsh stayed behind with one of the locals. Smith reminded Wells to tie his shoelaces properly before setting off, and Wells immediately bent down to do so."
+    },
+    {
+      "vi": "Cửa hang nhìn từ xa chỉ là một phần tối ở dưới chân vách. Đất ở ngoài ướt, có những vệt nước nhỏ đi ngang qua mặt đá. Trong hang, hơi lạnh phả ra mang mùi giống tường vôi mới bị mưa làm ẩm. Tôi đứng chờ người đi trước, nhận ra mùi ấy không hẳn giống đất sau mưa. Nó có một chút vị khoáng khô, lẫn với mùi lá mục.",
+      "zh-Hans": "从远处望去，洞口只不过是岩壁脚下的一部分阴影。外面的地面是湿的，岩石表面有几道细小水迹横贯而过。洞里扑来一股寒气，带着好似新刷石灰的墙被雨淋湿的气味。我等着前面的人，觉出那气味又不完全像雨后的土腥味。里面带着一点干燥的矿物质味道，混杂着腐叶的气味。",
+      "en": "From a distance, the mouth of the cave was no more than a dark area at the base of the rock face. The earth outside was wet, and a few small trails of water ran across the surface of the rock. Cold air came out of the cave carrying a smell like a freshly limewashed wall dampened by rain. As I waited for the person ahead, I realized that the smell was not quite like wet earth after rain. It had a slightly dry mineral quality, mixed with the smell of decaying leaves."
+    },
+    {
+      "vi": "Anh Dương bảo đứng ở đây nhìn trước, không bước qua chỗ anh đang chỉ. Tống lấy máy ảnh, hỏi có thể chụp ngay tại đây không. Anh đồng ý, dặn đừng làm vướng đường người khác. Chị chỉnh máy, chụp vào khoảng phía ngoài. Tiếng màn trập nhỏ, vừa dứt đã bị tiếng nước lấn mất.",
+      "zh-Hans": "杨让我们先站在这里看，不要越过他手指的地方。宋砚秋拿出相机，问能不能就站在这里拍。他表示可以，提醒她别碍着别人的路。她调了调相机，对准外部的区域拍了一张。快门声很轻，一结束就被水声盖了过去。",
+      "en": "Shaw told us to stand there and look first, and not step past the place he pointed to. Inkster took out her camera and asked if she could take a photograph right here. He agreed and warned her not to get in anyone else's way. She adjusted the camera and took a picture of the outer area. The shutter clicked softly; as soon as it was done, the sound of the water swallowed it up."
+    },
+    {
+      "vi": "Hàn không nhìn ảnh. Anh nhìn mặt đất, ánh sáng và dòng nước chảy dưới khe đá. Anh hỏi người ở đây ngày thường có nước nhiều không. Một người địa phương tên Sử nói có lúc khô, song vùng xung quanh mưa mấy ngày liền, nước lên xuống không theo giờ nào rõ rệt.",
+      "zh-Hans": "韩铁生并不看照片。他看地面、光线，还有石缝下的水流。他问当地人平常这里的水多不多。一个姓史的当地人说有时这里是干的，但周围连续下了好几天雨，水的涨落也没什么明显的时辰可循。",
+      "en": "Smith was not looking at the photographs. He watched the ground, the light, and the flow of water below a fissure. He asked whether there was normally much water here. A local surnamed Stone said it could be dry at times, but rain had fallen in the surrounding area for several days in a row, and there was no clear time pattern to the rise and fall of the water."
+    },
+    {
+      "vi": "Hàn bảo vậy thì chúng tôi chỉ đứng một lúc.",
+      "zh-Hans": "韩铁生说这么一来，我们就站一会儿。",
+      "en": "Smith said we would only stand there for a little while, then."
+    },
+    {
+      "vi": "Người của nhóm tìm kiếm đi kiểm tra phần đã thống nhất, chúng tôi di chuyển theo khi được gọi. Chỗ bên trong vẫn có ánh sáng từ cửa hắt vào, đủ thấy mặt một số tảng đá. Vệt nước chạy ở phần thấp. Có một bức vách dính lớp bùn mỏng, phía trên còn sáng. Tôi tưởng thấy một nét ngang giống chữ, hỏi Tống. Chị nhìn, chưa chụp, bảo đứng từ đây khó phân biệt.",
+      "zh-Hans": "搜寻队的人去检查商定好的那一段，我们听到招呼后再跟着移动。里面还有洞口反射进来的亮光，可以看见几块岩石的表面。水从低处流过。一面石壁附着薄薄的泥层，上部还是浅色的。我仿佛看见一道像字的横痕，便问宋砚秋。她看了看，没有拍照，说站在这里还难以分辨。",
+      "en": "The search party went to inspect the section they had agreed upon. When called, we moved after them. Light was still reflected inside from the entrance, enough to see the surfaces of several rocks. Water ran across the lower portion. A rock wall carried a thin coating of mud, with the upper part still fairly bright. I thought I saw a horizontal mark that looked like part of a character and asked Inkster. She looked, did not take a photograph, and said it was hard to tell from here."
+    },
+    {
+      "vi": "Anh Dương dùng đèn chiếu về một tảng đá ở phía trước, nói trước kia người địa phương hay ngồi nghỉ ở chỗ bằng đó. Mấy vết cọ trên đá có thể do người ta đặt giỏ, chứ không phải dấu cổ. Ngô Lợi xác nhận hồi trẻ anh từng cùng cha tới một nơi tương tự, họ chỉ để đồ ở ngoài, không đi xa.",
+      "zh-Hans": "杨拿灯照向前面的一块石头，说这一片平坦的地方以前常有当地人坐着休息。岩石上的几处磨痕可能只是有人放篮子留下的，不是古代的痕迹。吴利证实小时候也跟父亲到过一个类似的地方，他们只是把东西放在外面，并没有往深处去。",
+      "en": "Shaw shone his light toward a rock ahead of us and said the locals had often sat resting in the flat section there in former times. The rub marks on the rock might have been left by people setting down their baskets, rather than being ancient marks. Paul Fox confirmed that when he was young, he had accompanied his father to a similar place. They had only put their things down outside and not ventured far inside."
+    },
+    {
+      "vi": "Tôi lấy tấm ảnh ra, trong ánh sáng yếu chẳng nhìn rõ. Hàn bảo đừng mở giấy ở đây nếu tay đã ướt. Tôi nhét lại vào túi.",
+      "zh-Hans": "我掏出照片，在昏暗光线下根本看不清楚。韩铁生说手已经湿了，就别在这里打开纸张。我又把照片塞回袋里。",
+      "en": "I took out the photograph, but could not see it clearly in the dim light. Smith told me not to open papers here with my hands already wet. I tucked the picture back into my bag."
+    },
+    {
+      "vi": "Đột nhiên có một tiếng lách cách ở phía bên kia. Mã quay đầu hỏi ai tới. Người địa phương nói có thể đá nhỏ rơi xuống theo nước. Chúng tôi đứng im, đợi tiếng ấy lặp lại. Một lát sau từ chỗ khác có tiếng nước lớn hơn trước, kéo dài rồi nhỏ xuống.",
+      "zh-Hans": "突然，那边传来一阵咔啦声。马小六一扭头，问是不是有人来了。当地人说可能是有小石头随水落下来。我们静立着，等着那声音重现。隔了一会儿，从别处传来比先前响亮的水声，持续了一阵又小下去。",
+      "en": "Suddenly there came a clattering sound from the other side. Wells turned his head and asked who was coming. The local said small stones might have been coming down with the water. We stood still, waiting for the sound to repeat. After a while, the noise of water grew louder somewhere else, continued for a time, and subsided."
+    },
+    {
+      "vi": "Anh Dương nhìn về phía người ở ngoài. Hàn hỏi có phải nước đang thay đổi không. Người địa phương nghe một lúc, nói hôm qua đứng phía ngoài đã từng nghe như vậy. Anh Dương bảo chờ, để anh hỏi người phụ trách.",
+      "zh-Hans": "杨朝外面的人看过去。韩铁生问水是不是正在变化。当地人听了一阵，说昨天站在外边的时候也听过这种声音。杨让我们等着，他去问一下负责人。",
+      "en": "Shaw looked toward the people outside. Smith asked whether the water was changing. The local listened for a little while and said he had heard this same noise yesterday while standing outside. Shaw told us to wait while he asked the person in charge."
+    },
+    {
+      "vi": "Tống đang đứng sát bên tôi, máy ảnh đã bỏ xuống. Mã lấy cái đèn nhỏ cậu mang theo, loay hoay vì quai đèn mắc vào nút túi. Tôi giúp kéo ra. Cậu mở đèn, chiếu vào một vũng nước, vừa nhìn vừa nói vật gì màu nâu ở phía dưới trông giống mảnh gỗ.",
+      "zh-Hans": "宋砚秋紧挨着我站着，相机已经放了下来。马小六拿出自己带的那只小灯，摆弄了半天，因为灯带卡在袋扣上。我替他扯了出来。他打开灯，朝一洼水照过去，边看边说下头有个棕色的东西，像一块木头碎片。",
+      "en": "Inkster stood close beside me, having lowered her camera. Wells got out the small flashlight he had brought and fumbled with it because the strap had caught in a button on his bag. I helped him pull it free. He switched on the light and shone it into a pool, remarking as he looked that something brown underneath appeared to be a piece of wood."
+    },
+    {
+      "vi": "Chưa kịp nói hết, người phía trước đã gọi tất cả trở ra. Mã vội tắt đèn, đi theo tôi. Qua mấy bước, cậu quay lại bảo khoan, còn cái túi vải nhỏ để cạnh tảng đá lúc cúi xuống. Tôi nhìn, quả nhiên ở đó có cái túi chứa cuộn phim dự phòng và một ít giấy của Tống, cậu đã nhận giữ giúp.",
+      "zh-Hans": "他话还没说完，前面的人已经喊大家全部出去。马匆匆关了灯，跟着我往外走。走了几步，他回头说等一下，还有小布袋在刚才弯腰的那块石头边上。我回头望去，那里果然有个袋子，装着备用胶卷和宋砚秋的一些纸张，马答应替她拿着了。",
+      "en": "Before he could finish speaking, the people ahead were calling for everyone to come back outside. Wells hurriedly switched off his light and followed me. After a few steps he turned and asked me to wait. There was still the little cloth bag beside the rock where he had bent down. I looked. There was indeed a bag there, containing spare film and some of Inkster's papers that Wells had agreed to carry for her."
+    },
+    {
+      "vi": "Cậu định bước trở lại. Hàn nắm tay áo cậu kéo nhẹ.",
+      "zh-Hans": "他打算迈步往回走。韩铁生抓着他的袖口轻轻一拉。",
+      "en": "He was about to step back. Smith grasped his sleeve and tugged it lightly."
+    },
+    {
+      "vi": "\"Ra.\"",
+      "zh-Hans": "“出去。”",
+      "en": "“Out.”"
+    },
+    {
+      "vi": "\"Chỉ ngay kia thôi.\"",
+      "zh-Hans": "“就在那儿。”",
+      "en": "“It's right there.”"
+    },
+    {
+      "vi": "\"Ra trước.\"",
+      "zh-Hans": "“先出去。”",
+      "en": "“Get out first.”"
+    },
+    {
+      "vi": "\"Túi của chị Tống...\"",
+      "zh-Hans": "“那是宋姐的袋子……”",
+      "en": "“It's Sister Inkster's bag…”"
+    },
+    {
+      "vi": "\"Tôi bảo ra.\"",
+      "zh-Hans": "“我叫你出去。”",
+      "en": "“I said get out.”"
+    },
+    {
+      "vi": "Tống nghe thấy, nói bỏ túi, còn phim khác ở nhà. Mã đứng khựng, nhìn chiếc túi rồi nhìn Hàn. Anh không lớn tiếng nữa, chỉ đứng chờ tới lúc cậu quay lại phía cửa. Tôi đi sau họ, cảm thấy mùi vôi ướt mạnh hơn khi gió từ trong hang thổi qua. Lúc ra đến vùng sáng, tôi mới nhận thấy một bên ống quần đã dính nước.",
+      "zh-Hans": "宋砚秋听见了，说扔下袋子，家里还有别的胶卷。马小六愣在原处，看看那袋子又看看韩铁生。韩没再提高声音，只是站着等他转过身朝洞口走去。我跟在他们后面，感觉洞里吹过来的风让湿石灰的气味更重了。直到走进亮处，才发觉一条裤腿已经沾上了水。",
+      "en": "Inkster heard and told him to leave the bag, as she had more film back at the house. Wells stood stock-still, looking from the bag to Smith. Smith did not raise his voice again. He just stood waiting for Wells to turn back toward the entrance. Walking after them, I found that the smell of wet lime grew stronger when the wind from the cave blew past me. It was not until we came into the light that I noticed one trouser leg had got wet."
+    },
+    {
+      "vi": "Ngô Lợi đếm người, anh Dương hỏi người ở ngoài đã đủ chưa. Chúng tôi đủ bốn người. Những người của nhóm tìm kiếm cũng tập hợp lại theo lời người phụ trách. Chỗ vừa nãy chưa thể tiếp tục xem vì nước từ phía sau đang dồn ra. Họ sẽ chờ tình hình rõ hơn, không thể kết luận có gì ở ngoài tầm nhìn.",
+      "zh-Hans": "吴利清点人数，杨问待在外面的人是不是都齐了。我们四个人一个不少。搜寻队的人员也按照负责人的吩咐集合起来。方才那个地方暂时不能继续观察，因为后面的水正在涌出来。他们会等情况明朗一些，现在无法判断视野以外有什么。",
+      "en": "Paul Fox counted us, and Shaw asked if everyone out here had been accounted for. All four of us were there. The search party members also assembled as instructed by the person in charge. We could not continue examining the previous location for the time being, as water was surging out from behind it. They would wait until the situation became clearer. They could draw no conclusion about what lay beyond the area they could see."
+    },
+    {
+      "vi": "Mã ngồi dưới mái đá ngoài, hai tay trống không. Cậu muốn xin anh Dương lúc nào vào lại giúp lấy chiếc túi. Hàn bảo báo vị trí túi để người ta biết đó là đồ của chúng tôi, nhưng không được ai vì nó mà quay lại chỗ vừa rời.",
+      "zh-Hans": "马小六坐在外面的岩檐下，两手空空。他想请杨什么时候再进去时顺手帮忙拿回袋子。韩告诉他，把袋子的位置报告给人家，让他们知道那是我们的东西就行，谁都不能为那个袋子回到刚离开的地方。",
+      "en": "Wells sat under the rock overhang outside, empty-handed. He wanted to ask Shaw to retrieve the bag the next time he went in. Smith told him to report the location of the bag so they would know it was ours, but no one was to return to the place they had just left on account of it."
+    },
+    {
+      "vi": "Cậu cúi đầu, nói vâng.",
+      "zh-Hans": "马低下头，说好。",
+      "en": "Wells lowered his head and answered that he would."
+    },
+    {
+      "vi": "Tống lấy từ túi máy ảnh cái nắp bị ướt, lau bằng khăn. Chị hỏi Mã có bị đau chân không. Cậu lắc đầu. Chị bảo nếu cậu lấy lại được cái túi mà bị thương thì người phải mang cậu ra cũng có thể bị thương. Mấy cuộn phim không đáng để người khác rơi vào tình cảnh ấy.",
+      "zh-Hans": "宋砚秋从相机包里拿出已经湿掉的镜头盖，用毛巾擦了擦。她问马小六脚疼不疼。他摇头。她说如果他为了拿回袋子自己受伤了，把他带出来的人也可能受伤。不值得为了几卷胶卷让别人落到这种处境。",
+      "en": "Inkster took a damp cap from her camera bag and wiped it with a cloth. She asked Wells whether he had hurt his foot. He shook his head. She said that if he had injured himself while retrieving the bag, the people getting him out might also have been injured. A few rolls of film were not worth putting anyone else in such a situation."
+    },
+    {
+      "vi": "Mã không cãi. Cậu đưa cho chị một túi nhựa sạch để bọc sổ, rồi ngồi yên.",
+      "zh-Hans": "马没有争辩。他递给她一只干净的塑料袋让她包好本子，随即安静地坐在那里。",
+      "en": "Wells did not argue. He handed her a clean plastic bag to cover her notebook, then sat there quietly."
+    },
+    {
+      "vi": "Ông Thái thấy chúng tôi quay lại, hỏi nhanh thế à. Ngô Lợi nói nước vẫn chưa ổn định. Ông đứng dậy, phủi bụi đất trên mông quần, bảo đã thấy đường hôm nay thế nào thì lần sau mới tính. Ông Vi ra hiệu về nơi tập trung. Hàn đi tới sau Mã, nhấc hộ một đoạn túi hành lý cậu vẫn mang.",
+      "zh-Hans": "潘老先生见我们回来，问怎么这么快。吴利说水情还不稳定。老人站起来，拍了拍裤子屁股上的泥土，说既然知道今天的路是这个样，下次再作打算。韦先生示意返回集合处。韩铁生走到马小六身后，替他拎住仍然带在身上的行李袋，拿了一段路。",
+      "en": "Seeing us returning, Mr. Marsh asked why we were back so soon. Paul Fox said the water was still unstable. The old man stood and brushed earthy dust off the seat of his trousers, remarking that now we had seen what the way was like today, we could consider it again next time. Mr. Burke signalled for everyone to return to the assembly point. Smith went behind Wells and helped carry the bag of luggage he still had with him for part of the way."
+    },
+    {
+      "vi": "Trên đường về, tôi nghe cậu nói nhỏ rằng cái túi kia cậu đã để ở chỗ tưởng sẽ chẳng ai đi qua, định lúc đứng dậy nhặt ngay. Hàn đáp biết rồi, lần sau khi được gọi ra thì cứ ra, chuyện đồ đạc xử lý sau. Mã gật đầu.",
+      "zh-Hans": "往回走时，我听见马小声说，那袋子当时是放在他以为没人会经过的地方的，本来想起身时马上拿起来。韩铁生说知道了，下回听到叫大家出去就只管出去，东西的事之后再处理。马点了点头。",
+      "en": "On the way back, I heard Wells say in a low voice that he had placed the bag somewhere he thought no one would be passing, intending to pick it up the minute he stood up. Smith told him he understood. Next time, when told to come out, he should simply do so, and belongings could be dealt with afterward. Wells nodded."
+    },
+    {
+      "vi": "Đi gần tới làng, ông Thái dừng lại bên một thân cây. Ông chỉ một chỗ dưới đường, nói ngày trước lối đi còn thấp hơn, mưa lớn có khi làm cả bùn tràn lên tới đầu gối. Sau này người ta sửa, những chỗ nhìn từ phía trên có vẻ rộng hơn. Ông dặn nếu chúng tôi đem ảnh cũ đi hỏi, phải tính cả chuyện đường sá đã thay đổi. Chỗ đứng của người chụp chưa chắc còn nguyên.",
+      "zh-Hans": "快到村子时，潘老先生在一棵树干旁停了下来。他指着路下面的一个地方，说以前的路要比现在还低，大雨时泥水有时会漫到膝盖。后来人们修了路，从上方看去有些地方就显得开阔多了。他提醒我们如果拿旧照片去问人，也应该把路的变化算进去。拍照片的人站过的地方未必还保持原样。",
+      "en": "As we approached the village, Mr. Marsh stopped by a tree trunk. He pointed to a place below the road, saying that in the past the track had been even lower and heavy rain sometimes washed mud up to one's knees. After people repaired the road, some places looked wider from above. He warned us that if we took old photographs to ask around, we would also need to account for changes to the roads. The spot where the photographer had stood was not necessarily still the same."
+    },
+    {
+      "vi": "Tống lấy sổ, ghi lời ông. Chị hỏi có bao giờ người làng tự dỡ những tảng đá có chữ đem đi nơi khác không. Ông nói chuyện đó không hiếm. Có tảng vốn nằm chỏng chơ, người ta thấy bằng thì kê đồ. Có tảng được coi là thứ của người trước, người già bảo để nguyên. Riêng cái bia trong bản giấy ông giữ thì chưa rõ tình trạng ra sao, ông đã lâu không tới chỗ ấy.",
+      "zh-Hans": "宋砚秋取出本子，记下他的话。她问村民会不会自行把刻着字的石块拆下来搬到其他地方。老人说那样的事情并不少见。有些石块原本就随便横在那里，人家见它平，就拿去垫东西。有的则被当作前人留下的物件，老人会叫大家不要动。至于他保留的那张纸上拓下来的石碑，现在是什么状况他也不清楚，已经很久没去那里了。",
+      "en": "Inkster took out her notebook and recorded his words. She asked whether the villagers ever removed stones with inscriptions and carried them to other places. He said that was not unusual. Some stones had lain haphazardly already; if people found them flat, they used them to prop up things. Others were regarded as objects left behind by ancestors, which the elderly told people not to move. As for the stele depicted on the sheet of paper he had kept, he did not know what state it was in, since he had not been to the spot for a long time."
+    },
+    {
+      "vi": "Mã đi sau, hỏi nếu tìm được bia có cần đem về làng cho dễ giữ không. Hàn đáp không phải chúng ta quyết. Tống nói nếu thực sự xác định có một di tích, phải báo người có trách nhiệm để họ ghi nhận. Chỗ một vật nằm cũng là tư liệu, tự chuyển đi có thể làm mất thông tin. Mã nghe xong bảo cậu chỉ hỏi thế thôi, chứ vác được một tảng đá như trên ảnh thì cậu cũng chẳng vác.",
+      "zh-Hans": "马小六走在后头，有些好奇地问要是找到了那块碑，要不要搬回村里保管方便些。韩说那不是咱们可以决定的。宋砚秋说如果确实认定是遗迹，就应该报告有关人员，请他们作记录。东西所在的地点也是资料，自行移走可能导致信息丢失。马听完便说，他也只是问问罢了，要真让他扛照片里那么大一块石头，他是扛不起来的。",
+      "en": "Wells, walking behind, asked whether, if we found the stele, we might want to bring it back to the village where it could be kept more easily. Smith replied that this was not for us to decide. Inkster said that if it was actually established as a historic site, we needed to report it to the relevant people to record it. The location of an object was information in itself, and moving it without authorization could cause information to be lost. Hearing this, Wells said he was only asking. If he had to carry a stone the size of the one in the photograph, he would not be carrying it anyway."
+    },
+    {
+      "vi": "Tôi nhìn ông Thái bước đi. Ông nhỏ người, gậy gỗ đã sẫm màu ở chỗ nắm. Ông không tỏ vẻ thất vọng vì không dẫn chúng tôi tới được nơi xa hơn; ông còn dừng mua cho vợ một bó rau từ người gánh hàng qua. Ngô Lợi trả giúp, ông nhất định lấy mấy đồng lẻ trong túi đưa lại. Hai người đôi co một lúc, cuối cùng anh Ngô chịu nhận đúng số tiền mua rau.",
+      "zh-Hans": "我看着潘老先生走路。他身材瘦小，木杖握手的地方已经磨得发黑。因为不能领着我们去更远的地方，他倒没表现得多么失望，还停下脚步，从一个挑担路过的人手里给老伴买了一把青菜。吴利替他付了钱，他执意从兜里摸出几枚零钱还给吴利。两个人争执了一会儿，最后吴利只好如数收下买菜的钱。",
+      "en": "I watched Mr. Marsh walking. He was a small man and his stick was darkened where he held it. He showed no sign of disappointment at not being able to lead us farther. He even stopped to buy a bundle of vegetables for his wife from a passing vendor carrying a load on a pole. Paul Fox paid for him, but he insisted on taking some small change from his pocket to give back to Fox. The two of them argued for a while until Fox finally agreed to accept the precise sum for the vegetables."
+    },
+    {
+      "vi": "Đến sân nhà anh Phan, chúng tôi gặp người cô đang giũ tấm vải cửa. Bà hỏi đã tới được núi chưa. Hàn nói mới xem một đoạn ngoài, người đi tìm vẫn đang làm việc, chưa có gì để xác nhận. Người cô gật đầu, đặt tấm vải lên dây. Bà bảo có ai đi qua chỗ những người đang tìm thì gửi cho họ một lời cảm ơn, sáng nay gia đình muốn đưa cơm mà bên họ đã chuẩn bị rồi.",
+      "zh-Hans": "到了潘家的院里，我们遇见他的姑姑正在抖门口的帘布。她问我们上山了吗。韩说只看了外面一段路，找人的人仍然在工作，现在还没什么可以确认的。姑姑点点头，把那块布搭上绳子。她说谁要是经过搜寻的人那边，就替她转达一句谢意，家里早晨原想送饭过去，可人家已经自己准备好了。",
+      "en": "When we reached Marsh's courtyard, we encountered his aunt shaking out the doorway curtain. She asked if we had got to the mountain. Smith said we had only looked at a section outside, the people searching were still at work, and there was nothing that could be confirmed yet. His aunt nodded, putting the cloth on a line. She said if anyone passed the people conducting the search, please give them her thanks. The family had wanted to bring food out in the morning, but they had already provided for themselves."
+    },
+    {
+      "vi": "Vợ anh Phan không ở sân. Bà nói chị sang nhà người quen hỏi tin. Đứa nhỏ cũng đi học, bà cố bảo nó đi để khỏi phải ngồi chờ từ sáng đến tối. Nó mang chiếc vợt ngày hôm qua ra sân một lúc rồi để lại trong buồng. Tôi không hỏi thêm.",
+      "zh-Hans": "潘的妻子不在院里。姑姑说她去熟人家打听消息了。孩子也去上学了，她硬让孩子去，免得从早到晚光坐着等。他把昨天的拍子拿到院里玩了一会儿，随后又放回了屋里。我没再问。",
+      "en": "Marsh's wife was not in the courtyard. His aunt said she had gone to acquaintances' houses to seek news. The child had gone to school too. His aunt had insisted he go so he would not have to sit waiting from morning till night. He had brought yesterday's racket into the courtyard for a moment, then left it in the room. I did not ask any more."
+    },
+    {
+      "vi": "Tống nhờ bà nếu biết anh Phan có từng nhắc đến những người tới chụp ảnh trước đây thì hôm nào tiện nói cho chị biết. Bà nghĩ một chút, bảo thời anh còn đi làm quanh núi, người ngoài tỉnh đến nhiều, có lúc về nhà anh kể chỉ vác đồ giúp họ. Chuyện nào cần nhớ anh mới nhắc, còn tên người thì bà chẳng để ý. Bây giờ anh chưa về, bà không biết hỏi ai thêm.",
+      "zh-Hans": "宋砚秋托她要是知道潘以前提起过那些来拍照的人，什么时候方便就跟她说一声。她想了想，说他那时候在山周围干活，外省来的人很多，有时回家他说自己只帮着背过行李。需要记住的事他才会提一句，那些人的名字她也没留意。现在他还没回来，她也不知道能再去问谁。",
+      "en": "Inkster asked that, if his aunt remembered Marsh ever mentioning people who had come to take photographs in the past, she should tell her whenever a convenient occasion arose. His aunt thought a little and said that when he worked around the mountains, many people came from outside the province. Sometimes he came home saying he had only helped them carry their belongings. He would only mention things that needed remembering, and she had paid no attention to their names. Now that he had not come home, she did not know whom else to ask."
+    },
+    {
+      "vi": "Tống nói vậy để đấy, không gấp. Chị lấy trong túi mấy quả lê mua ở ngoài đường, đặt cạnh cái rổ. Người cô định trả lại, chị bảo chúng tôi mua dư, đi một buổi ăn không hết, nếu để trong túi sẽ dập, bà mới nhận.",
+      "zh-Hans": "宋砚秋说那就先放一放，不着急。她从包里拿出几个在路边买的梨子，放在筐旁。姑姑要还给她，宋说我们多买了几个，出去一趟根本吃不完，放在包里又容易压坏，她这才收下。",
+      "en": "Inkster said they could leave it for now; there was no rush. She took a few pears she had bought by the roadside from her bag and put them beside the basket. The aunt was about to give them back, so Inkster said we had bought too many to finish during one day's outing and they would get crushed in her bag. Only then did the woman accept them."
+    },
+    {
+      "vi": "Tôi nhìn cái áo nâu đã khô một nửa trên dây phơi, rồi cùng cả đoàn đi tiếp. Bao lâu nay chúng tôi nghĩ đến tấm bia như một việc quan trọng, nhưng đối với nhà ấy hôm nay, một chiếc áo, một cái bình nước, một đôi giày mới là những thứ họ đang mong được nhìn thấy.",
+      "zh-Hans": "我看了看晾衣绳上已经干了一半的褐色衣服，跟着队伍继续走。这么多天来，我们一直把那块碑当成要紧事，然而对这一家人来说，今天他们想要看到的是一件衣服、一只水瓶和一双鞋。",
+      "en": "I looked at the half-dried brown shirt on the washing line, then went on with the group. For all this time we had considered the stele an important matter, yet for that family today, the things they desperately wanted to see were a shirt, a water bottle, and a pair of shoes."
+    },
+    {
+      "vi": "Ở căn nhà tập trung, bà bán hàng đem tới một phích trà. Chúng tôi mỗi người uống một ít. Tống lau máy, thử xem còn dùng được không, nói mấy ảnh hôm nay đều nằm trong máy, túi mất chỉ có phim chưa dùng. Cậu Mã lúc ấy mới có vẻ bớt căng.",
+      "zh-Hans": "在集合用的房子里，那位卖东西的妇人带来一暖瓶茶。我们每人喝了一点。宋砚秋擦了擦相机，试了试还能不能用，说今天的照片都在相机里，丢的袋子里只有没用过的胶卷。马小六这才显得没那么紧张了。",
+      "en": "At the building where the search party assembled, the woman who sold goods brought over a flask of tea. Each of us drank a little. Inkster wiped her camera and tried it to see whether it still worked, saying today's photographs were all still in the camera; the missing bag held only unused film. Only then did Wells seem a little less tense."
+    },
+    {
+      "vi": "Tôi ghi lại mùi vôi ướt, vị trí bản ghi và thời điểm chúng tôi rút theo lời người phụ trách. Không tìm được chữ, không nhận ra tấm bia, cũng không thấy dấu nào có thể xác nhận anh Phan đã tới đó.",
+      "zh-Hans": "我记录下湿石灰的气味、记录的位置，以及我们遵照负责人的指示撤出的时刻。没找到文字，没认出那块石碑，也没看见任何可以证明潘来过那里的痕迹。",
+      "en": "I recorded the smell of wet lime, the location of the observation, and the time we withdrew as instructed by the person in charge. We had found no writing, identified no stele, and seen no sign that could establish that Marsh had been there."
+    },
+    {
+      "vi": "Hàn nhìn tôi viết, bảo ghi thêm một dòng: không quay lại vì đồ bỏ quên.",
+      "zh-Hans": "韩铁生看着我写，叫我再添一行：没有为了落下的物品折返。",
+      "en": "Smith watched me write and told me to add another line: no return for items left behind."
+    },
+    {
+      "vi": "Tôi ghi đúng như vậy.",
+      "zh-Hans": "我如实写了进去。",
+      "en": "I wrote it just as he said."
+    }
+  ]
+}

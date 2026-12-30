@@ -1,0 +1,125 @@
+{
+  "story_id": "nguoi-gac-cong-than-linh",
+  "story_title": {
+    "zh-Hans": "神灵守门人",
+    "en": "The Gatekeeper of the Spirits",
+    "vi": "Người Gác Cổng Thần Linh"
+  },
+  "cover_image": null,
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "planned_chapters": null,
+  "opening_batch_target": 5,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第一章——灯还未灭",
+        "en": "Chapter 1 – The Lamp Still Burns",
+        "vi": "Chương 1 – Đèn chưa tắt"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2895,
+      "en_words": 3281,
+      "zh_hans_characters": 4033,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:51:44Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第二章——寄存物",
+        "en": "Chapter 2 – The Deposited Object",
+        "vi": "Chương 2 – Vật gửi"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2805,
+      "en_words": 3258,
+      "zh_hans_characters": 3953,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:51:44Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第三章——河岸在移动",
+        "en": "Chapter 3 – The Moving Bank",
+        "vi": "Chương 3 – Bờ đất đang đi"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2818,
+      "en_words": 3232,
+      "zh_hans_characters": 3890,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:51:44Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第四章——手心的一撮土",
+        "en": "Chapter 4 – A Pinch of Earth in the Hand",
+        "vi": "Chương 4 – Nhúm đất trong tay"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2806,
+      "en_words": 3357,
+      "zh_hans_characters": 3954,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:51:44Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第五章——归来的人失却了名号",
+        "en": "Chapter 5 – The Returnee Without a Title",
+        "vi": "Chương 5 – Người trở về thiếu tên"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2823,
+      "en_words": 3496,
+      "zh_hans_characters": 4212,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:51:44Z"
+    }
+  ],
+  "completed_draft_chapters": 5,
+  "opening_batch_status": "completed",
+  "vi_words": 14147,
+  "source_draft_chapters": 5,
+  "translated_chapters": 5
+}

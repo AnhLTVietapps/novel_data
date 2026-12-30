@@ -1,0 +1,464 @@
+{
+  "story_id": "dia-mach-di-van-luc",
+  "story_title": "Địa Mạch Dị Văn Lục",
+  "volume": 1,
+  "volume_title": "Bạch Cốt Động",
+  "story_status": "ongoing",
+  "planned_chapters": 180,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "vi",
+    "zh-Hans",
+    "en"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "vi_words": 56424,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Chương 1 – Mảnh gương thứ ba",
+      "vi_words": 2831,
+      "file": "chapters/1.json",
+      "title_vi": "Chương 1 – Mảnh gương thứ ba",
+      "title_zh-Hans": "第一章——第三块镜片",
+      "title_en": "Chapter 1 – The Third Mirror Fragment",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 1 – Mảnh gương thứ ba",
+        "zh-Hans": "第一章——第三块镜片",
+        "en": "Chapter 1 – The Third Mirror Fragment"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Chương 2 – Một chỗ ngồi trong ảnh",
+      "vi_words": 2824,
+      "file": "chapters/2.json",
+      "title_vi": "Chương 2 – Một chỗ ngồi trong ảnh",
+      "title_zh-Hans": "第二章——照片里的一个位置",
+      "title_en": "Chapter 2 – A Place in the Photograph",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 2 – Một chỗ ngồi trong ảnh",
+        "zh-Hans": "第二章——照片里的一个位置",
+        "en": "Chapter 2 – A Place in the Photograph"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Chương 3 – Sáu bát mì",
+      "vi_words": 2847,
+      "file": "chapters/3.json",
+      "title_vi": "Chương 3 – Sáu bát mì",
+      "title_zh-Hans": "第三章——六碗面",
+      "title_en": "Chapter 3 — Six Bowls of Noodles",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 3 – Sáu bát mì",
+        "zh-Hans": "第三章——六碗面",
+        "en": "Chapter 3 — Six Bowls of Noodles"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Chương 4 – Căn phòng khóa kín",
+      "vi_words": 2819,
+      "file": "chapters/4.json",
+      "title_vi": "Chương 4 – Căn phòng khóa kín",
+      "title_zh-Hans": "第四章——锁着的房间",
+      "title_en": "Chapter 4 — The Locked Room",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 4 – Căn phòng khóa kín",
+        "zh-Hans": "第四章——锁着的房间",
+        "en": "Chapter 4 — The Locked Room"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Chương 5 – Chiếc hộp trống",
+      "vi_words": 2902,
+      "file": "chapters/5.json",
+      "title_vi": "Chương 5 – Chiếc hộp trống",
+      "title_zh-Hans": "第五章 — 空盒子",
+      "title_en": "Chapter 5 — The Empty Box",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 5 – Chiếc hộp trống",
+        "zh-Hans": "第五章 — 空盒子",
+        "en": "Chapter 5 — The Empty Box"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Chương 6 – Người nhận mặt",
+      "vi_words": 2825,
+      "file": "chapters/6.json",
+      "title_vi": "Chương 6 – Người nhận mặt",
+      "title_zh-Hans": "第六章 — 辨认面孔的人",
+      "title_en": "Chapter 6 — The Face Identifier",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 6 – Người nhận mặt",
+        "zh-Hans": "第六章 — 辨认面孔的人",
+        "en": "Chapter 6 — The Face Identifier"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Chương 7 – Cỗ xe năm 1998",
+      "vi_words": 2849,
+      "file": "chapters/7.json",
+      "title_vi": "Chương 7 – Cỗ xe năm 1998",
+      "title_zh-Hans": "第七章——1998年的那辆车",
+      "title_en": "Chapter 7 – The Vehicle from 1998",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 7 – Cỗ xe năm 1998",
+        "zh-Hans": "第七章——1998年的那辆车",
+        "en": "Chapter 7 – The Vehicle from 1998"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Chương 8 – Đỗ Bình bán cháo",
+      "vi_words": 2828,
+      "file": "chapters/8.json",
+      "title_vi": "Chương 8 – Đỗ Bình bán cháo",
+      "title_zh-Hans": "第八章——卖粥的杜平",
+      "title_en": "Chapter 8 – Alan Wood Sells Porridge",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 8 – Đỗ Bình bán cháo",
+        "zh-Hans": "第八章——卖粥的杜平",
+        "en": "Chapter 8 – Alan Wood Sells Porridge"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Chương 9 – Vé giường nằm",
+      "vi_words": 2842,
+      "file": "chapters/9.json",
+      "title_vi": "Chương 9 – Vé giường nằm",
+      "title_zh-Hans": "第九章——卧铺车票",
+      "title_en": "Chapter 9 – Sleeper Tickets",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 9 – Vé giường nằm",
+        "zh-Hans": "第九章——卧铺车票",
+        "en": "Chapter 9 – Sleeper Tickets"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Chương 10 – Bến xe huyện",
+      "vi_words": 2801,
+      "file": "chapters/10.json",
+      "title_vi": "Chương 10 – Bến xe huyện",
+      "title_zh-Hans": "第十章——县汽车站",
+      "title_en": "Chapter 10 – The County Bus Station",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 10 – Bến xe huyện",
+        "zh-Hans": "第十章——县汽车站",
+        "en": "Chapter 10 – The County Bus Station"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Chương 11 – Bữa cơm nhà họ Phan",
+      "vi_words": 2837,
+      "file": "chapters/11.json",
+      "title_vi": "Chương 11 – Bữa cơm nhà họ Phan",
+      "title_zh-Hans": "第十一章——潘家的一顿饭",
+      "title_en": "Chapter 11 — A Meal with the Marsh Family",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 11 – Bữa cơm nhà họ Phan",
+        "zh-Hans": "第十一章——潘家的一顿饭",
+        "en": "Chapter 11 — A Meal with the Marsh Family"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Chương 12 – Tấm bia dưới mái hiên",
+      "vi_words": 2801,
+      "file": "chapters/12.json",
+      "title_vi": "Chương 12 – Tấm bia dưới mái hiên",
+      "title_zh-Hans": "第十二章——屋檐下的石碑",
+      "title_en": "Chapter 12 — The Stele Beneath the Eaves",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 12 – Tấm bia dưới mái hiên",
+        "zh-Hans": "第十二章——屋檐下的石碑",
+        "en": "Chapter 12 — The Stele Beneath the Eaves"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Chương 13 – Người trả giá",
+      "vi_words": 2800,
+      "file": "chapters/13.json",
+      "title_vi": "Chương 13 – Người trả giá",
+      "title_zh-Hans": "第十三章——出价的人",
+      "title_en": "Chapter 13 – The Prospective Buyer",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 13 – Người trả giá",
+        "zh-Hans": "第十三章——出价的人",
+        "en": "Chapter 13 – The Prospective Buyer"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Chương 14 – Mùi vôi ướt",
+      "vi_words": 2802,
+      "file": "chapters/14.json",
+      "title_vi": "Chương 14 – Mùi vôi ướt",
+      "title_zh-Hans": "第十四章——湿石灰的气味",
+      "title_en": "Chapter 14 – The Smell of Wet Lime",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 14 – Mùi vôi ướt",
+        "zh-Hans": "第十四章——湿石灰的气味",
+        "en": "Chapter 14 – The Smell of Wet Lime"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Chương 15 – Tiếng gõ bên kia nước",
+      "vi_words": 2800,
+      "file": "chapters/15.json",
+      "title_vi": "Chương 15 – Tiếng gõ bên kia nước",
+      "title_zh-Hans": "第十五章——水对岸的敲击声",
+      "title_en": "Chapter 15 – Knocking Across the Water",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 15 – Tiếng gõ bên kia nước",
+        "zh-Hans": "第十五章——水对岸的敲击声",
+        "en": "Chapter 15 – Knocking Across the Water"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Chương 16 – Hốc đá có khói",
+      "vi_words": 2812,
+      "file": "chapters/16.json",
+      "title_vi": "Chương 16 – Hốc đá có khói",
+      "title_zh-Hans": "第十六章——烟熏岩洞",
+      "title_en": "Chapter 16 – The Smoke-Stained Rock Hollow",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 16 – Hốc đá có khói",
+        "zh-Hans": "第十六章——烟熏岩洞",
+        "en": "Chapter 16 – The Smoke-Stained Rock Hollow"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Chương 17 – Vách không có cửa",
+      "vi_words": 2804,
+      "file": "chapters/17.json",
+      "title_vi": "Chương 17 – Vách không có cửa",
+      "title_zh-Hans": "第十七章——没有门的岩壁",
+      "title_en": "Chapter 17 – The Wall Without a Door",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 17 – Vách không có cửa",
+        "zh-Hans": "第十七章——没有门的岩壁",
+        "en": "Chapter 17 – The Wall Without a Door"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Chương 18 – Chiếc đèn của cha",
+      "vi_words": 2800,
+      "file": "chapters/18.json",
+      "title_vi": "Chương 18 – Chiếc đèn của cha",
+      "title_zh-Hans": "第十八章——父亲的灯",
+      "title_en": "Chapter 18 – Father’s Lamp",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 18 – Chiếc đèn của cha",
+        "zh-Hans": "第十八章——父亲的灯",
+        "en": "Chapter 18 – Father’s Lamp"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Chương 19 – Người nằm trong bùn",
+      "vi_words": 2800,
+      "file": "chapters/19.json",
+      "title_vi": "Chương 19 – Người nằm trong bùn",
+      "title_zh-Hans": "第十九章——躺在泥里的人",
+      "title_en": "Chapter 19 — The Man Lying in the Mud",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 19 – Người nằm trong bùn",
+        "zh-Hans": "第十九章——躺在泥里的人",
+        "en": "Chapter 19 — The Man Lying in the Mud"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Chương 20 – Đêm mưa trong trạm",
+      "vi_words": 2800,
+      "file": "chapters/20.json",
+      "title_vi": "Chương 20 – Đêm mưa trong trạm",
+      "title_zh-Hans": "第二十章——站房里的雨夜",
+      "title_en": "Chapter 20 – A Rainy Night in the Station",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 20 – Đêm mưa trong trạm",
+        "zh-Hans": "第二十章——站房里的雨夜",
+        "en": "Chapter 20 – A Rainy Night in the Station"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-26T15:13:24Z"
+    }
+  ],
+  "completed_translation_chapters": 20,
+  "story_title_zh_Hans": "地脉异闻录",
+  "story_title_en": "Chronicles of the Hidden Earth",
+  "volume_title_zh_Hans": "白骨洞",
+  "volume_title_en": "White Bone Cave"
+}

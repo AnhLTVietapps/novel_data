@@ -1,0 +1,579 @@
+{
+  "chapter": 12,
+  "volume": null,
+  "hui": null,
+  "chapter_title": {
+    "en": "MERRY-GO-ROUND",
+    "vi": "Vòng quay ngựa gỗ",
+    "zh-Hans": "旋转木马"
+  },
+  "translation_style": "Hard-boiled detective fiction",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "en": "Spade rode down from Gutman’s floor in an elevator. His lips were dry and rough in a face otherwise pale and damp. When he took out his handkerchief to wipe his face he saw his hand trembling. He grinned at it and said, “Whew!” so loudly that the elevator-operator turned his head over his shoulder and asked: “Sir?”",
+      "vi": "Spade đi thang máy từ tầng Gutman ở xuống. Môi anh khô ráp, còn cả mặt tái nhợt, ướt đẫm. Rút khăn ra lau mặt, anh thấy tay mình run. Anh nhe răng cười với bàn tay và thốt “Phù!” to đến nỗi người điều khiển thang máy phải ngoái đầu qua vai hỏi: “Ông bảo gì ạ?”",
+      "zh-Hans": "斯佩德从古特曼那层楼乘电梯下去。他嘴唇干涩粗糙，脸上其余地方却又白又湿。他掏出手绢擦脸时，发觉手在发抖。他冲着那只手咧嘴一笑，“呼！”了一声，声音大得开电梯的人都扭头从肩上望过来，问道：“先生，您说什么？”"
+    },
+    {
+      "en": "Spade walked down Geary Street to the Palace Hotel, where he ate luncheon. His face had lost its pallor, his lips their dryness, and his hand its trembling by the time he had sat down. He ate hungrily without haste, and then went to Sid Wise’s office.",
+      "vi": "Spade đi xuôi phố Geary đến khách sạn Palace ăn trưa. Đến khi anh ngồi vào bàn, mặt đã hết tái, môi hết khô, tay hết run. Đói ngấu, anh ăn ngon lành nhưng không vội, rồi đến văn phòng Sid Wise.",
+      "zh-Hans": "斯佩德沿吉里街走到皇宫饭店吃午饭。等坐下来，他脸色已不再苍白，嘴唇也不干了，手也不抖了。他饿得很，吃得却不慌不忙，吃完便去了西德·怀斯的事务所。"
+    },
+    {
+      "en": "When Spade entered, Wise was biting a fingernail and staring at the window. He took his hand from his mouth, screwed his chair around to face Spade, and said: “ ’Lo. Push a chair up.”",
+      "vi": "Khi Spade vào, Wise đang cắn móng tay, mắt đăm đăm nhìn cửa sổ. Ông bỏ tay khỏi miệng, xoay ghế lại đối diện Spade rồi nói: “Chào. Kéo ghế lại đây.”",
+      "zh-Hans": "斯佩德进去时，怀斯正咬着指甲，盯着窗户。他把手从嘴边拿开，转过椅子面对斯佩德，说：“嗨。拉把椅子过来。”"
+    },
+    {
+      "en": "Spade moved a chair to the side of the big paper-laden desk and sat down. “Mrs. Archer come in?” he asked.",
+      "vi": "Spade kéo ghế đến cạnh chiếc bàn viết lớn chất đầy giấy tờ, ngồi xuống. “Bà Archer có đến không?” anh hỏi.",
+      "zh-Hans": "斯佩德搬了把椅子到堆满文件的大写字台旁坐下。“阿彻太太来过吗？”他问。"
+    },
+    {
+      "en": "“Yes.” The faintest of lights flickered in Wise’s eyes. “Going to marry the lady, Sammy?”",
+      "vi": "“Có.” Một tia sáng cực mờ thoáng qua mắt Wise. “Định cưới bà ấy hả Sammy?”",
+      "zh-Hans": "“来过。”怀斯眼里闪过一丝几乎察觉不到的光。“打算娶这位太太吗，萨米？”"
+    },
+    {
+      "en": "Spade sighed irritably through his nose. “Christ, now you start that!” he grumbled.",
+      "vi": "Spade bực bội thở dài qua mũi. “Lạy Chúa, đến lượt ông giở cái giọng ấy!” anh càu nhàu.",
+      "zh-Hans": "斯佩德烦躁地从鼻子里长出了一口气。“天哪，连你也来这一套！”他嘟囔道。"
+    },
+    {
+      "en": "A brief tired smile lifted the corners of the lawyer’s mouth. “If you don’t,” he said, “you’re going to have a job on your hands.”",
+      "vi": "Một thoáng cười mệt mỏi nhếch hai khóe miệng viên luật sư lên. “Cậu mà không cưới,” ông nói, “thì sẽ có khối việc cho cậu lo đấy.”",
+      "zh-Hans": "律师嘴角扬起一丝转瞬即逝的倦笑。“你要是不娶她，”他说，“往后可有你忙的了。”"
+    },
+    {
+      "en": "Spade looked up from the cigarette he was making and spoke sourly: “You mean you are? Well, that’s what you’re for. What did she tell you?”",
+      "vi": "Spade ngước mắt khỏi điếu thuốc đang cuốn, chua chát bảo: “Ý ông là có khối việc cho ông ấy à? Thì tôi cần ông là để làm việc ấy mà. Cô ấy kể gì với ông?”",
+      "zh-Hans": "斯佩德从正卷着的烟上抬起眼，酸溜溜地说：“你是说有你忙的吧？我要你这律师就是干这个的。她都跟你说了什么？”"
+    },
+    {
+      "en": "“About you?”",
+      "vi": "“Về cậu à?”",
+      "zh-Hans": "“关于你的？”"
+    },
+    {
+      "en": "“About anything I ought to know.”",
+      "vi": "“Về bất cứ chuyện gì tôi nên biết.”",
+      "zh-Hans": "“凡是我该知道的。”"
+    },
+    {
+      "en": "Wise ran fingers through his hair, sprinkling dandruff down on his shoulders. “She told me she had tried to get a divorce from Miles so she could—”",
+      "vi": "Wise luồn mấy ngón tay vào tóc cào một lượt, rắc gàu xuống hai vai. “Cô ấy kể đã tìm cách ly dị Miles để có thể…”",
+      "zh-Hans": "怀斯用手指捋了捋头发，头皮屑纷纷落在肩头。“她告诉我，她一直想跟迈尔斯离婚，好让她能——”"
+    },
+    {
+      "en": "“I know all that,” Spade interrupted him. “You can skip it. Get to the part I don’t know.”",
+      "vi": "“Chuyện ấy tôi biết cả rồi,” Spade ngắt lời ông. “Bỏ qua đi. Kể đến đoạn tôi chưa biết ấy.”",
+      "zh-Hans": "“那些我都知道了，”斯佩德打断他。“跳过去。讲我不知道的那段。”"
+    },
+    {
+      "en": "“How do I know how much she—?”",
+      "vi": "“Làm sao tôi biết cô ấy đã…”",
+      "zh-Hans": "“我怎么知道她已经跟你——”"
+    },
+    {
+      "en": "“Quit stalling, Sid.” Spade held the flame of his lighter to the end of his cigarette. “What did she tell you that she wanted kept from me?”",
+      "vi": "“Đừng câu giờ nữa, Sid.” Spade ghé ngọn lửa bật lửa vào đầu điếu thuốc. “Cô ấy dặn ông giấu tôi chuyện gì?”",
+      "zh-Hans": "“少拖延了，西德。”斯佩德把打火机的火苗凑到烟头上。“她跟你说了什么又要你瞒着我？”"
+    },
+    {
+      "en": "Wise looked reprovingly at Spade. “Now, Sammy,” he began, “that’s not—”",
+      "vi": "Wise nhìn Spade trách móc. “Nào, Sammy,” ông mở lời, “thế là không…”",
+      "zh-Hans": "怀斯责备地望着斯佩德。“得了，萨米，”他开口说，“这可不——”"
+    },
+    {
+      "en": "Spade looked heavenward at the ceiling and groaned: “Dear God, he’s my own lawyer that’s got rich off me and I have to get down on my knees and beg him to tell me things!” He lowered at Wise. “What in hell do you think I sent her to you for?”",
+      "vi": "Spade ngửa mặt lên trần nhà kêu trời: “Lạy Chúa tôi, luật sư của chính con, làm giàu nhờ con mà có chuyện gì con cũng phải quỳ xuống van xin ông ta mới chịu kể cho nghe!” Anh quắc mắt nhìn Wise. “Ông tưởng tôi phái cô ấy đến chỗ ông làm quái gì?”",
+      "zh-Hans": "斯佩德仰望天花板，呻吟道：“老天爷呀，他是我自己的律师，靠我发了财，我还得跪下来求他告诉我点事！”他怒视着怀斯。“你他妈以为我叫她到你这儿来是干什么的？”"
+    },
+    {
+      "en": "Wise made a weary grimace. “Just one more client like you,” he complained, “and I’d be in a sanitarium—or San Quentin.”",
+      "vi": "Wise nhăn nhó mệt mỏi. “Thêm một thân chủ như cậu nữa thôi,” ông than, “là tôi vào nhà thương điên… hoặc nhà tù San Quentin.”",
+      "zh-Hans": "怀斯疲倦地做了个苦脸。“再来一个你这样的当事人，”他抱怨道，“我就得进疯人院了——或者进圣昆廷监狱。”"
+    },
+    {
+      "en": "“You’d be with most of your clients. Did she tell you where she was the night he was killed?”",
+      "vi": "“Thế thì ông được ở cùng hầu hết các thân chủ của ông. Cô ấy có khai đêm ông chồng bị giết cô ấy ở đâu không?”",
+      "zh-Hans": "“那你倒能跟大半当事人作伴了。她有没有告诉你，她丈夫被杀那晚她在哪儿？”"
+    },
+    {
+      "en": "“Yes.”",
+      "vi": "“Có.”",
+      "zh-Hans": "“说了。”"
+    },
+    {
+      "en": "“Where?”",
+      "vi": "“Đâu?”",
+      "zh-Hans": "“哪儿？”"
+    },
+    {
+      "en": "“Following him.”",
+      "vi": "“Bám đuôi anh ta.”",
+      "zh-Hans": "“在跟踪他。”"
+    },
+    {
+      "en": "Spade sat up straight and blinked. He exclaimed incredulously: “Jesus, these women!” Then he laughed, relaxed, and asked: “Well, what did she see?”",
+      "vi": "Spade ngồi thẳng người, chớp mắt. Anh kêu lên không tin nổi: “Lạy Chúa, mấy bà này!” Rồi anh bật cười, thả lỏng người, hỏi: “Nào, thế cô ấy thấy gì?”",
+      "zh-Hans": "斯佩德挺直身子，眨眨眼，难以置信地叫道：“天哪，这些女人！”随即他笑了，身子松下来，问：“那么，她看见什么了？”"
+    },
+    {
+      "en": "Wise shook his head. “Nothing much. When he came home for dinner that evening he told her he had a date with a girl at the St. Mark, ragging her, telling her that was her chance to get the divorce she wanted. She thought at first he was just trying to get under her skin. He knew—”",
+      "vi": "Wise lắc đầu. “Chẳng có gì mấy. Tối ấy lúc về nhà ăn cơm, Miles bảo cô ấy là mình có hẹn với một cô gái ở St. Mark, trêu cô ấy, bảo đây là dịp cho cô ấy được ly dị như vẫn hằng mong. Thoạt đầu cô ấy tưởng anh ta chỉ cố chọc tức mình. Anh ta biết…”",
+      "zh-Hans": "怀斯摇摇头。“没什么。那晚迈尔斯回家吃晚饭时，跟她说他约了个姑娘在圣马克饭店见面，拿她开涮，说这下她想离婚的机会来了。起先她以为他纯粹是想气她。他知道——”"
+    },
+    {
+      "en": "“I know the family history,” Spade said. “Skip it. Tell me what she did.”",
+      "vi": "“Gia phả nhà ấy tôi thuộc rồi,” Spade bảo. “Bỏ qua đi. Kể tôi nghe cô ấy đã làm gì.”",
+      "zh-Hans": "“他们家的家史我熟，”斯佩德说。“跳过去。告诉我她干了什么。”"
+    },
+    {
+      "en": "“I will if you’ll give me a chance. After he had gone out she began to think that maybe he might have had that date. You know Miles. It would have been like him to—”",
+      "vi": "“Cậu để tôi nói thì tôi kể. Anh ta đi khỏi, cô ấy bắt đầu nghĩ có khi chồng mình có hẹn thật. Cậu biết tính Miles rồi đấy. Cái ngữ anh ta thì dám…”",
+      "zh-Hans": "“你倒是给我个机会说呀。他走了以后，她开始琢磨，也许他还真约了人。你知道迈尔斯那个人。凭他的脾气，说不定会——”"
+    },
+    {
+      "en": "“You can skip Miles’s character too.”",
+      "vi": "“Tính tình Miles ông cũng bỏ qua được đấy.”",
+      "zh-Hans": "“迈尔斯的为人也可以跳过去。”"
+    },
+    {
+      "en": "“I oughtn’t to tell you a damned thing,” the lawyer said. “So she got their car from the garage and drove down to the St. Mark, sitting in the car across the street. She saw him come out of the hotel and she saw that he was shadowing a man and a girl—she says she saw the same girl with you last night—who had come out just ahead of him. She knew then that he was working, had been kidding her. I suppose she was disappointed, and mad—she sounded that way when she told me about it. She followed Miles long enough to make sure he was shadowing the pair, and then she went up to your apartment. You weren’t home.”",
+      "vi": "“Đúng ra tôi chẳng nên hé cho cậu một cái quái gì,” viên luật sư nói. “Thế là cô ấy lấy xe nhà ra khỏi ga ra, lái đến St. Mark, ngồi trong xe bên kia đường. Cô ấy thấy chồng ra khỏi khách sạn, thấy anh ta đang bám đuôi một gã đàn ông và một cô gái vừa ra trước anh ta… cô ấy bảo tối qua trông thấy chính cô gái ấy đi với cậu. Bấy giờ cô ấy mới biết chồng đang đi làm, hóa ra đùa mình. Chắc cô ấy vừa thất vọng vừa điên tiết… nghe giọng kể thì thấy thế. Cô ấy bám theo Miles đủ lâu để chắc anh ta đang theo dõi cặp nọ, rồi đến căn hộ của cậu. Cậu không có nhà.”",
+      "zh-Hans": "“我真他妈不该告诉你半个字，”律师说。“于是她去车库把自家的车开出来，开到圣马克饭店，坐在马路对面的车里。她看见丈夫从饭店出来，看出他在跟踪刚走在他前面出来的一男一女——她说昨晚看见跟你在一起的就是那个姑娘。这下她才知道丈夫是在办案，先前是逗她玩的。我猜她又失望又生气——跟我讲的时候听着就有那意思。她跟了迈尔斯一阵，等弄准了他是在盯那一男一女的梢，就上你公寓去了。你不在家。”"
+    },
+    {
+      "en": "“What time was that?” Spade asked.",
+      "vi": "“Lúc ấy mấy giờ?” Spade hỏi.",
+      "zh-Hans": "“那是几点？”斯佩德问。"
+    },
+    {
+      "en": "“When she got to your place? Between half-past nine and ten the first time.”",
+      "vi": "“Lúc đến nhà cậu ấy à? Lần đầu thì từ chín rưỡi đến mười giờ.”",
+      "zh-Hans": "“她到你那儿的时候？头一回是九点半到十点之间。”"
+    },
+    {
+      "en": "“The first time?”",
+      "vi": "“Lần đầu?”",
+      "zh-Hans": "“头一回？”"
+    },
+    {
+      "en": "“Yes. She drove around for half an hour or so and then tried again. That would make it, say, ten-thirty. You were still out, so she drove back downtown and went to a movie to kill time until after midnight, when she thought she’d be more likely to find you in.”",
+      "vi": "“Ừ. Cô ấy lái xe loanh quanh chừng nửa giờ rồi lại thử lần nữa. Thế thì cứ cho là mười rưỡi đi. Cậu vẫn đi vắng, cô ấy bèn lái trở xuống trung tâm, vào rạp xem phim giết thì giờ cho đến quá nửa đêm, lúc ấy cô ấy nghĩ dễ gặp cậu ở nhà hơn.”",
+      "zh-Hans": "“对。她开着车兜了半个钟头左右，又去试了一回。那就算是十点半吧。你还没回来，她又开回市中心，看场电影消磨时间，想等过了半夜再去，那时候你在家的可能性大些。”"
+    },
+    {
+      "en": "Spade frowned. “She went to a movie at ten-thirty?”",
+      "vi": "Spade cau mày. “Mười rưỡi cô ấy đi xem phim?”",
+      "zh-Hans": "斯佩德皱眉。“她十点半去看电影？”"
+    },
+    {
+      "en": "“So she says—the one on Powell Street that stays open till one in the morning. She didn’t want to go home, she said, because she didn’t want to be there when Miles came. That always made him mad, it seems, especially if it was around midnight. She stayed in the movie till it closed.” Wise’s words came out slower now and there was a sardonic glint in his eye. “She says she had decided by then not to go back to your place again. She says she didn’t know whether you’d like having her drop in that late. So she went to Tait’s—the one on Ellis Street—had something to eat and then went home—alone.” Wise rocked back in his chair and waited for Spade to speak.",
+      "vi": "“Cô ấy nói thế… cái rạp ở phố Powell mở đến một giờ sáng ấy. Cô ấy bảo không muốn về nhà vì không muốn lúc Miles về thì mình có mặt ở đấy. Ra tuồng lần nào thế anh ta cũng tức, nhất là vào quãng nửa đêm. Cô ấy ngồi xem phim đến khi rạp đóng cửa.” Wise nói chậm dần, mắt lóe một tia giễu cợt. “Cô ấy bảo lúc ấy đã quyết định thôi không trở lại nhà cậu nữa. Bảo không biết khuya khoắt thế mà cô ấy ghé chơi cậu có thích không. Thế là cô ấy đến quán Tait’s… cái quán ở phố Ellis ấy… ăn chút gì rồi về nhà… một mình.” Wise nhún người ngả ra lưng ghế, đợi Spade lên tiếng.",
+      "zh-Hans": "“她是这么说的——鲍威尔街上开到凌晨一点的那家。她说她不想回家，因为迈尔斯回去的时候她不想在家。听说这总能把他气坏，尤其是在半夜前后。她一直看到电影院关门。”怀斯说得慢了，眼里闪着讥诮的光。“她说到那时候她已经打定主意，不再上你那儿去了。她说她不知道那么晚去找你你会不会高兴。于是她去了泰特餐馆——埃利斯街那家——吃了点东西，然后回家去了——一个人。”怀斯在椅子里往后一仰，等斯佩德开口。"
+    },
+    {
+      "en": "Spade’s face was expressionless. He asked: “You believe her?”",
+      "vi": "Mặt Spade chẳng lộ vẻ gì. Anh hỏi: “Ông tin cô ấy à?”",
+      "zh-Hans": "斯佩德面无表情。他问：“你信她？”"
+    },
+    {
+      "en": "“Don’t you?” Wise replied.",
+      "vi": "“Cậu không tin à?” Wise hỏi lại.",
+      "zh-Hans": "“你不信？”怀斯反问。"
+    },
+    {
+      "en": "“How do I know? How do I know it isn’t something you fixed up between you to tell me?”",
+      "vi": "“Tôi biết thế quái nào được? Làm sao tôi biết đấy chẳng phải chuyện hai người thông đồng bịa ra để kể cho tôi?”",
+      "zh-Hans": "“我哪儿知道？我怎么知道这不是你们俩串通好了说给我听的？”"
+    },
+    {
+      "en": "Wise smiled. “You don’t cash many checks for strangers, do you, Sammy?”",
+      "vi": "Wise mỉm cười. “Chắc cậu chẳng mấy khi đổi séc lấy tiền mặt giùm người lạ nhỉ, Sammy?”",
+      "zh-Hans": "怀斯笑了。“萨米，你大概不常替陌生人兑现支票吧？”"
+    },
+    {
+      "en": "“Not basketfuls. Well, what then? Miles wasn’t home. It was at least two o’clock by then—must’ve been—and he was dead.”",
+      "vi": "“Cũng chẳng đến hàng thúng. Rồi sao nữa? Miles không có nhà. Lúc ấy ít nhất cũng hai giờ… hẳn thế… và anh ta chết rồi.”",
+      "zh-Hans": "“反正没成筐地换过。好，后来呢？迈尔斯不在家。那时至少两点了——准有了——他已经死了。”"
+    },
+    {
+      "en": "“Miles wasn’t home,” Wise said. “That seems to have made her mad again—his not being home first to be made mad by her not being home. So she took the car out of the garage again and went back to your place.”",
+      "vi": "“Miles không có nhà,” Wise nói. “Xem chừng thế lại làm cô ấy phát cáu… anh ta không chịu về nhà trước để mà phát cáu vì cô ấy không có nhà. Thế là cô ấy lại lấy xe trong ga ra, quay lại nhà cậu.”",
+      "zh-Hans": "“迈尔斯不在家，”怀斯说。“这好像又把她气着了——他没先回家，也就没法为她不在家而生气了。于是她又从车库把车开出来，又上你那儿去了。”"
+    },
+    {
+      "en": "“And I wasn’t home. I was down looking at Miles’s corpse. Jesus, what a swell lot of merry-go-round riding. Then what?”",
+      "vi": "“Và tôi không có nhà. Tôi đang ở dưới kia xem xác Miles. Lạy Chúa, quay đèn cù đến là vui. Rồi sao?”",
+      "zh-Hans": "“我又不在家。我在下头看迈尔斯的尸体呢。老天，这旋转木马坐得可真过瘾。再后来呢？”"
+    },
+    {
+      "en": "“She went home, and her husband still wasn’t there, and while she was undressing your messenger came with the news of his death.”",
+      "vi": "“Cô ấy về nhà, chồng vẫn chưa về, đang thay quần áo thì người cậu phái đến báo tin chồng chết.”",
+      "zh-Hans": "“她回家去，丈夫还是不在，她正脱衣服，你派去的人就带来了他的死讯。”"
+    },
+    {
+      "en": "Spade didn’t speak until he had with great care rolled and lighted another cigarette. Then he said: “I think that’s an all right spread. It seems to click with most of the known facts. It ought to hold.”",
+      "vi": "Spade tỉ mẩn cuốn rồi châm thêm một điếu thuốc xong mới lên tiếng: “Tôi thấy dàn bài như thế ổn đấy. Xem ra khớp với phần lớn những gì ta đã biết. Chắc đứng vững được.”",
+      "zh-Hans": "斯佩德极其仔细地又卷好一支烟，点着了才说：“我看这一套还成。跟已经查明的事实大都对得上。应该站得住脚。”"
+    },
+    {
+      "en": "Wise’s fingers, running through his hair again, combed more dandruff down on his shoulders. He studied Spade’s face with curious eyes and asked: “But you don’t believe it?”",
+      "vi": "Mấy ngón tay Wise lại cào qua tóc, chải thêm gàu xuống vai. Ông tò mò nhìn kỹ mặt Spade, hỏi: “Nhưng cậu không tin à?”",
+      "zh-Hans": "怀斯的手指又捋过头发，往肩头梳下更多头皮屑。他好奇地审视着斯佩德的脸，问：“可你不信？”"
+    },
+    {
+      "en": "Spade plucked his cigarette from between his lips. “I don’t believe it or disbelieve it, Sid. I don’t know a damned thing about it.”",
+      "vi": "Spade rút phắt điếu thuốc khỏi môi. “Tôi chẳng tin mà cũng chẳng không tin, Sid ạ. Tôi đâu có biết cái quái gì về chuyện ấy.”",
+      "zh-Hans": "斯佩德从唇间摘下烟。“谈不上信不信，西德。这事我他妈的一无所知。”"
+    },
+    {
+      "en": "A wry smile twisted the lawyer’s mouth. He moved his shoulders wearily and said: “That’s right—I’m selling you out. Why don’t you get an honest lawyer—one you can trust?”",
+      "vi": "Nụ cười méo xệch vặn miệng viên luật sư. Ông mệt mỏi nhúc nhích đôi vai, nói: “Phải rồi, tôi đang bán đứng cậu đấy. Sao cậu không kiếm một luật sư lương thiện… một người cậu tin được ấy?”",
+      "zh-Hans": "律师咧嘴苦笑，疲倦地动了动肩膀，说：“没错，我把你给卖了。你干吗不找个正直的律师——一个你信得过的？”"
+    },
+    {
+      "en": "“That fellow’s dead.” Spade stood up. He sneered at Wise. “Getting touchy, huh? I haven’t got enough to think about: now I’ve got to remember to be polite to you. What did I do? Forget to genuflect when I came in?”",
+      "vi": "“Tay ấy chết rồi.” Spade đứng lên. Anh cười khẩy với Wise. “Dễ tự ái rồi đấy hả? Tôi chưa đủ chuyện lo hay sao, giờ còn phải nhớ lễ phép với ông nữa. Tôi làm gì nào? Quên quỳ gối bái chào lúc vào à?”",
+      "zh-Hans": "“那位已经死了。”斯佩德站起来，冲怀斯冷笑。“碰不得了，嗯？嫌我操的心还不够多，现在还得记着对你客气。我干什么了？进门忘了给你行屈膝礼？”"
+    },
+    {
+      "en": "Sid Wise smiled sheepishly. “You’re a son of a gun, Sammy,” he said.",
+      "vi": "Sid Wise cười bẽn lẽn. “Cậu đúng là đồ trời đánh, Sammy ạ,” ông nói.",
+      "zh-Hans": "西德·怀斯不好意思地笑了。“你这个混球，萨米。”他说。"
+    },
+    {
+      "en": "Effie Perine was standing in the center of Spade’s outer office when he entered. She looked at him with worried brown eyes and asked: “What happened?”",
+      "vi": "Khi Spade bước vào, Effie Perine đang đứng giữa gian ngoài văn phòng anh. Cô nhìn anh bằng đôi mắt nâu đầy lo lắng, hỏi: “Có chuyện gì thế?”",
+      "zh-Hans": "斯佩德进门时，艾菲·佩琳正站在事务所外间中央。她用一双忧虑的棕眼睛望着他，问：“出什么事了？”"
+    },
+    {
+      "en": "Spade’s face grew stiff. “What happened where?” he demanded.",
+      "vi": "Mặt Spade cứng lại. “Chuyện gì ở đâu?” anh gặng.",
+      "zh-Hans": "斯佩德脸上一僵。“哪儿出什么事了？”他追问。"
+    },
+    {
+      "en": "“Why didn’t she come?”",
+      "vi": "“Sao cô ấy không đến?”",
+      "zh-Hans": "“她怎么没来？”"
+    },
+    {
+      "en": "Spade took two long steps and caught Effie Perine by the shoulders. “She didn’t get there?” he bawled into her frightened face.",
+      "vi": "Spade sải hai bước dài, chộp lấy vai Effie Perine. “Cô ấy không đến được đấy à?” anh quát vào gương mặt khiếp đảm của cô.",
+      "zh-Hans": "斯佩德两大步跨过去，一把抓住艾菲·佩琳的双肩。“她没到那儿？”他冲着她那张受惊的脸吼道。"
+    },
+    {
+      "en": "She shook her head violently from side to side. “I waited and waited and she didn’t come, and I couldn’t get you on the phone, so I came down.”",
+      "vi": "Cô lắc đầu quầy quậy. “Em đợi mãi đợi mãi chẳng thấy cô ấy đến, gọi điện cho anh không được nên em xuống đây.”",
+      "zh-Hans": "她使劲摇头。“我左等右等她就是不来，打电话又找不到你，我就下来了。”"
+    },
+    {
+      "en": "Spade jerked his hands away from her shoulders, thrust them far down in his trousers-pockets, said, “Another merry-go-round,” in a loud enraged voice, and strode into his private office. He came out again. “Phone your mother,” he commanded. “See if she’s come yet.”",
+      "vi": "Spade giật phắt hai tay khỏi vai cô, thọc sâu xuống túi quần, giận dữ nói oang oang: “Lại một vòng đèn cù nữa,” rồi sải bước vào phòng riêng. Anh lại bước ra. “Gọi điện cho mẹ em,” anh ra lệnh. “Hỏi xem cô ấy đến chưa.”",
+      "zh-Hans": "斯佩德猛地把双手从她肩上抽回来，深深地插进裤袋里，怒气冲冲地大声说了句“又一趟旋转木马”，便大步走进自己的办公室。他又走了出来。“给你妈打电话，”他命令道。“看看她到了没有。”"
+    },
+    {
+      "en": "He walked up and down the office while the girl used the telephone. “No,” she said when she had finished. “Did—did you send her out in a taxi?”",
+      "vi": "Anh đi đi lại lại trong văn phòng trong lúc cô gái gọi điện. “Chưa,” cô nói khi gọi xong. “Anh… anh cho cô ấy đi tắc xi đấy chứ?”",
+      "zh-Hans": "姑娘打电话时，他在事务所里踱来踱去。“没有，”她打完说。“你……你是叫她坐出租车去的吗？”"
+    },
+    {
+      "en": "His grunt probably meant yes.",
+      "vi": "Tiếng hừ của anh có lẽ nghĩa là phải.",
+      "zh-Hans": "他哼了一声，大概是说没错。"
+    },
+    {
+      "en": "“Are you sure she—Somebody must have followed her!”",
+      "vi": "“Anh có chắc cô ấy… Hẳn có người theo dõi cô ấy rồi!”",
+      "zh-Hans": "“你肯定她……一定有人跟踪她了！”"
+    },
+    {
+      "en": "Spade stopped pacing the floor. He put his hands on his hips and glared at the girl. He addressed her in a loud savage voice: “Nobody followed her. Do you think I’m a God-damned schoolboy? I made sure of it before I put her in the cab, I rode a dozen blocks with her to be more sure, and I checked her another half-dozen blocks after I got out.”",
+      "vi": "Spade đứng khựng lại. Anh chống hai tay lên hông trừng trừng nhìn cô gái. Anh lớn tiếng quát cô, giọng dữ tợn: “Chẳng có ai theo cô ấy hết. Em tưởng anh là thằng học trò chết tiệt à? Trước khi đưa cô ấy lên xe anh đã xem cho chắc rồi, muốn chắc hơn anh còn đi cùng cô ấy mười hai dãy phố, xuống xe rồi anh còn theo dõi cô ấy thêm sáu dãy nữa.”",
+      "zh-Hans": "斯佩德停住脚，双手叉腰瞪着姑娘。他凶狠地冲她大声嚷道：“没人跟踪她。你以为我是个他妈的小学生吗？我送她上车前就查清楚了，为了更保险还陪她坐了十二个街区，下车后又盯了她六个街区。”"
+    },
+    {
+      "en": "“Well, but—”",
+      "vi": "“Vâng, nhưng…”",
+      "zh-Hans": "“好吧，可是——”"
+    },
+    {
+      "en": "“But she didn’t get there. You’ve told me that. I believe it. Do you think I think she did get there?”",
+      "vi": "“Nhưng cô ấy không đến đấy. Em nói rồi. Anh tin. Em tưởng anh nghĩ cô ấy có đến đấy chắc?”",
+      "zh-Hans": "“可是她没到那儿。你说过了。我信。你以为我还当她到了那儿吗？”"
+    },
+    {
+      "en": "Effie Perine sniffed. “You certainly act like a God-damned schoolboy,” she said.",
+      "vi": "Effie Perine khịt mũi. “Anh cư xử đúng là một thằng học trò chết tiệt,” cô nói.",
+      "zh-Hans": "艾菲·佩琳哼了一声。“你这副德性倒真像个他妈的小学生。”她说。"
+    },
+    {
+      "en": "Spade made a harsh noise in his throat and went to the corridor-door. “I’m going out and find her if I have to dig up sewers,” he said. “Stay here till I’m back or you hear from me. For Christ’s sake let’s do something right.”",
+      "vi": "Spade phát ra một tiếng khục khằn trong cổ rồi bước đến cửa thông ra hành lang. “Anh đi tìm cô ấy đây, có phải đào cả cống lên cũng tìm,” anh nói. “Ở đây cho đến lúc anh về hoặc có tin anh. Vì Chúa, ta làm lấy một việc cho ra hồn đi.”",
+      "zh-Hans": "斯佩德喉咙里发出一声刺耳的响动，走到通往走廊的门口。“我出去找她，哪怕把下水道挖开也要找到，”他说。“待在这儿，等我回来或者给你来信儿。看在上帝的分上，咱们好歹办对一件事吧。”"
+    },
+    {
+      "en": "He went out, walked half the distance to the elevators, and retraced his steps. Effie Perine was sitting at her desk when he opened the door. He said: “You ought to know better than to pay any attention to me when I talk like that.”",
+      "vi": "Anh đi ra, được nửa đường đến thang máy thì quay trở lại. Lúc anh mở cửa, Effie Perine đang ngồi bên bàn làm việc. Anh nói: “Em phải biết thừa những lúc anh nói cái giọng ấy thì đừng có để bụng chứ.”",
+      "zh-Hans": "他走出去，走到通往电梯的半道，又原路折回。他推开门时，艾菲·佩琳正坐在办公桌前。他说：“你早该知道，我用那种口气说话的时候，别往心里去。”"
+    },
+    {
+      "en": "“If you think I pay any attention to you you’re crazy,” she replied, “only”—she crossed her arms and felt her shoulders, and her mouth twitched uncertainly—“I won’t be able to wear an evening gown for two weeks, you big brute.”",
+      "vi": "“Anh tưởng em thèm để bụng lời anh nói thì anh điên rồi,” cô đáp, “chỉ có điều…” cô bắt chéo hai tay sờ lên vai, miệng giật giật như chẳng biết nên cười hay không, “… hai tuần nữa em chẳng mặc được áo dạ hội đâu, đồ vũ phu khổng lồ ạ.”",
+      "zh-Hans": "“你要以为我会把你的话放在心上，那你就是疯了，”她答道，“只不过——”她交叉双臂摸摸肩膀，嘴角迟疑地抽了抽，“有两个礼拜我穿不了晚礼服了，你这大野兽。”"
+    },
+    {
+      "en": "He grinned humbly, said, “I’m no damned good, darling,” made an exaggerated bow, and went out again.",
+      "vi": "Anh nhe răng cười cầu hòa, bảo: “Anh đúng là thằng chẳng ra cái cóc khô gì, cưng ạ,” cúi chào thật điệu rồi lại đi ra.",
+      "zh-Hans": "他低声下气地咧嘴笑了笑，说：“我他妈的真不是个东西，亲爱的。”他夸张地鞠了一躬，又出去了。"
+    },
+    {
+      "en": "Two yellow taxicabs were at the corner-stand to which Spade went. Their chauffeurs were standing together talking. Spade asked: “Where’s the red-faced blond driver that was here at noon?”",
+      "vi": "Ở bến xe góc phố nơi Spade tìm đến có hai chiếc taxi vàng. Hai bác tài đang đứng tán chuyện với nhau. Spade hỏi: “Anh tài tóc vàng mặt đỏ đậu đây hồi trưa đâu rồi?”",
+      "zh-Hans": "斯佩德来到街角的出租车站，那儿停着两辆黄色出租车。两个司机正站在一块儿聊天。斯佩德问：“中午在这儿的那个红脸膛、金头发的司机呢？”"
+    },
+    {
+      "en": "“Got a load,” one of the chauffeurs said.",
+      "vi": "“Chở khách đi rồi,” một bác tài nói.",
+      "zh-Hans": "“拉客人去了。”一个司机说。"
+    },
+    {
+      "en": "“Will he be back here?”",
+      "vi": "“Anh ta có quay lại đây không?”",
+      "zh-Hans": "“他还回这儿来吗？”"
+    },
+    {
+      "en": "“I guess so.”",
+      "vi": "“Tôi đoán là có.”",
+      "zh-Hans": "“我看会吧。”"
+    },
+    {
+      "en": "The other chauffeur ducked his head to the east. “Here he comes now.”",
+      "vi": "Bác tài kia hất đầu về phía đông. “Đấy, đang về kia kìa.”",
+      "zh-Hans": "另一个司机朝东边一点头。“这不，回来了。”"
+    },
+    {
+      "en": "Spade walked down to the corner and stood by the curb until the red-faced blond chauffeur had parked his cab and got out. Then Spade went up to him and said: “I got into your cab with a lady at noontime. We went out Stockton Street and up Sacramento to Jones, where I got out.”",
+      "vi": "Spade đi xuống góc phố, đứng bên lề đường đợi anh tài tóc vàng mặt đỏ đỗ xe, bước xuống. Bấy giờ Spade mới lại gần, nói: “Hồi trưa tôi với một cô lên xe anh. Ta đi theo đường Stockton rồi rẽ lên Sacramento đến Jones thì tôi xuống.”",
+      "zh-Hans": "斯佩德走到街角，站在路沿等那红脸金发的司机停好车下来。这才上前说：“中午我跟一位小姐坐过你的车。咱们沿斯托克顿街走，拐上萨克拉门托街，到琼斯街我就下了车。”"
+    },
+    {
+      "en": "“Sure,” the red-faced man said, “I remember that.”",
+      "vi": "“Phải rồi,” anh chàng mặt đỏ nói, “tôi nhớ mà.”",
+      "zh-Hans": "“没错，”红脸汉子说，“我记得。”"
+    },
+    {
+      "en": "“I told you to take her to a Ninth-Avenue-number. You didn’t take her there. Where did you take her?”",
+      "vi": "“Tôi dặn anh đưa cô ấy đến một số nhà trên Đại lộ Chín. Anh chẳng đưa cô ấy đến đấy. Anh đưa đi đâu?”",
+      "zh-Hans": "“我叫你把她送到第九大道的一个门牌号去。你没送她去那儿。你把她送哪儿了？”"
+    },
+    {
+      "en": "The chauffeur rubbed his cheek with a grimy hand and looked doubtfully at Spade. “I don’t know about this.”",
+      "vi": "Anh tài lấy bàn tay cáu bẩn xoa má, ngờ vực nhìn Spade. “Chuyện này tôi chẳng biết có nên nói không.”",
+      "zh-Hans": "司机拿只脏手蹭了蹭脸颊，疑疑惑惑地瞧着斯佩德。“这事我可不知道该不该说。”"
+    },
+    {
+      "en": "“It’s all right,” Spade assured him, giving him one of his cards. “If you want to play safe, though, we can ride up to your office and get your superintendent’s O K.”",
+      "vi": "“Không sao đâu,” Spade trấn an, đưa anh ta một tấm danh thiếp. “Có điều nếu muốn chắc ăn, ta có thể đánh xe lên hãng anh xin phép ông quản lý.”",
+      "zh-Hans": "“没关系的，”斯佩德递给他一张自己的名片，叫他放心。“不过你要想保险点儿，咱们可以坐车到你们公司去，找你们主管点个头。”"
+    },
+    {
+      "en": "“I guess it’s all right. I took her to the Ferry Building.”",
+      "vi": "“Chắc không sao đâu. Tôi đưa cô ấy đến nhà ga bến phà.”",
+      "zh-Hans": "“我看也没什么。我把她送到渡轮大楼了。”"
+    },
+    {
+      "en": "“By herself?”",
+      "vi": "“Cô ấy đi một mình à?”",
+      "zh-Hans": "“她一个人？”"
+    },
+    {
+      "en": "“Yeah. Sure.”",
+      "vi": "“Ờ. Chứ sao.”",
+      "zh-Hans": "“嗯。那当然。”"
+    },
+    {
+      "en": "“Didn’t take her anywhere else first?”",
+      "vi": "“Trước đấy anh không đưa cô ấy đến chỗ nào khác chứ?”",
+      "zh-Hans": "“之前没送她上别处去吧？”"
+    },
+    {
+      "en": "“No. It was like this: after we dropped you I went on out Sacramento, and when we got to Polk she rapped on the glass and said she wanted to get a newspaper, so I stopped at the corner and whistled for a kid, and she got her paper.”",
+      "vi": "“Không. Đầu đuôi thế này. Anh xuống rồi, tôi cứ theo đường Sacramento chạy tiếp. Đến Polk thì cô ấy gõ lên kính bảo muốn mua tờ báo, thế là tôi dừng ở góc phố, huýt sáo gọi một thằng nhỏ lại, cô ấy mua được báo.”",
+      "zh-Hans": "“没有。是这么回事，放下你以后，我接着沿萨克拉门托街开，开到波尔克街，她敲敲玻璃说想买张报。我就在街角停下，打了个呼哨叫来一个小报童，她买了报。”"
+    },
+    {
+      "en": "“Which paper?”",
+      "vi": "“Báo gì?”",
+      "zh-Hans": "“什么报？”"
+    },
+    {
+      "en": "“The Call. Then I went on out Sacramento some more, and just after we’d crossed Van Ness she knocked on the glass again and said take her to the Ferry Building.”",
+      "vi": "“Tờ Call. Rồi tôi lại chạy thêm một quãng trên đường Sacramento, vừa qua Van Ness thì cô ấy lại gõ lên kính, bảo đưa cô ấy đến nhà ga bến phà.”",
+      "zh-Hans": "“《呼声报》。后来我又沿萨克拉门托街开了一段，刚过范内斯大道，她又敲玻璃，叫我送她去渡轮大楼。”"
+    },
+    {
+      "en": "“Was she excited or anything?”",
+      "vi": "“Cô ấy có kích động hay gì không?”",
+      "zh-Hans": "“她是不是有点激动什么的？”"
+    },
+    {
+      "en": "“Not so’s I noticed.”",
+      "vi": "“Tôi thì chẳng thấy.”",
+      "zh-Hans": "“反正我没瞧出来。”"
+    },
+    {
+      "en": "“And when you got to the Ferry Building?”",
+      "vi": "“Rồi đến nhà ga bến phà thì sao?”",
+      "zh-Hans": "“到了渡轮大楼呢？”"
+    },
+    {
+      "en": "“She paid me off, and that was all.”",
+      "vi": "“Cô ấy trả tiền xe. Hết chuyện.”",
+      "zh-Hans": "“她付了车钱，就这么回事。”"
+    },
+    {
+      "en": "“Anybody waiting for her there?”",
+      "vi": "“Có ai đợi cô ấy ở đó không?”",
+      "zh-Hans": "“那儿有人等她吗？”"
+    },
+    {
+      "en": "“I didn’t see them if they was.”",
+      "vi": "“Có thì tôi cũng chẳng thấy.”",
+      "zh-Hans": "“就算有，我也没看见。”"
+    },
+    {
+      "en": "“Which way did she go?”",
+      "vi": "“Cô ấy đi phía nào?”",
+      "zh-Hans": "“她往哪边走了？”"
+    },
+    {
+      "en": "“At the Ferry? I don’t know. Maybe upstairs, or towards the stairs.”",
+      "vi": "“Ở bến phà ấy à? Tôi không biết. Có lẽ lên lầu, hoặc đi về phía cầu thang.”",
+      "zh-Hans": "“在码头那儿？不知道。兴许上楼了，要不就是朝楼梯那边去了。”"
+    },
+    {
+      "en": "“Take the newspaper with her?”",
+      "vi": "“Có mang báo theo không?”",
+      "zh-Hans": "“报纸带走了吗？”"
+    },
+    {
+      "en": "“Yeah, she had it tucked under her arm when she paid me.”",
+      "vi": "“Có, lúc trả tiền xe cô ấy kẹp nó dưới nách.”",
+      "zh-Hans": "“带了，付钱的时候就夹在胳肢窝底下。”"
+    },
+    {
+      "en": "“With the pink sheet outside, or one of the white?”",
+      "vi": "“Tờ màu hồng ở ngoài hay một trong mấy tờ trắng?”",
+      "zh-Hans": "“折在外头的是粉红色那张，还是白的？”"
+    },
+    {
+      "en": "“Hell, Cap, I don’t remember that.”",
+      "vi": "“Trời đất, sếp ơi, thế thì tôi chịu, nhớ sao nổi.”",
+      "zh-Hans": "“老天，老兄，那我哪儿记得。”"
+    },
+    {
+      "en": "Spade thanked the chauffeur, said, “Get yourself a smoke,” and gave him a silver dollar.",
+      "vi": "Spade cảm ơn anh tài, nói: “Mua thuốc mà hút nhé,” rồi đưa anh ta một đồng đô la bạc.",
+      "zh-Hans": "斯佩德谢过司机，说了句“买点烟抽吧”，给了他一枚一美元的银币。"
+    },
+    {
+      "en": "Spade bought a copy of the Call and carried it into an office-building-vestibule to examine it out of the wind.",
+      "vi": "Spade mua một tờ Call, cầm vào tiền sảnh một tòa nhà văn phòng, khuất gió, để xem xét.",
+      "zh-Hans": "斯佩德买了份《呼声报》，拿到一座办公楼的前厅里，避着风细看。"
+    },
+    {
+      "en": "His eyes ran swiftly over the front-page-headlines and over those on the second and third pages. They paused for a moment under Suspect Arrested as Counterfeiter on the fourth page, and again on page five under Bay Youth Seeks Death with Bullet. Pages six and seven held nothing to interest him. On eight 3 Boys Arrested as S. F. Burglars after Shooting held his attention for a moment, and after that nothing until he reached the thirty-fifth page, which held news of the weather, shipping, produce, finance, divorce, births, marriages, and deaths. He read the list of dead, passed over pages thirty-six and thirty-seven—financial news—found nothing to stop his eyes on the thirty-eighth and last page, sighed, folded the newspaper, put it in his coat-pocket, and rolled a cigarette.",
+      "vi": "Mắt anh lướt nhanh qua các tít lớn trên trang nhất rồi sang trang hai, trang ba. Dừng một lát dưới hàng tít Bắt nghi can làm tiền giả ở trang bốn, rồi lại dừng ở trang năm dưới hàng tít Thanh niên vùng Vịnh nổ súng tự sát. Trang sáu và bảy chẳng có gì khiến anh bận tâm. Ở trang tám, hàng tít Sau vụ nổ súng, ba thiếu niên bị bắt vì tình nghi trộm đột nhập ở San Francisco níu mắt anh giây lát, rồi chẳng còn gì nữa cho tới trang ba mươi lăm, đăng tin thời tiết, tàu bè, nông sản, tài chính, ly dị, sinh, hôn, tử. Anh đọc danh sách người chết, lướt qua trang ba mươi sáu và ba mươi bảy đầy tin tài chính, không tìm thấy gì đáng dừng mắt trên trang ba mươi tám, trang cuối, bèn thở dài, gấp báo, bỏ vào túi áo rồi cuốn một điếu thuốc.",
+      "zh-Hans": "他的目光飞快地扫过头版的大标题，又扫过第二、第三版。在第四版《涉嫌伪造钞票者被捕》的标题下停了片刻，又在第五版《湾区青年开枪寻死》下面一停。第六、七版没什么叫他感兴趣的。第八版一条《枪响后三名少年涉嫌在旧金山入室行窃被捕》吸引了他一会儿，此后再没什么可看的，直到他翻到第三十五版，那上面登着天气、船运、农产品、金融、离婚、出生、结婚和死亡消息。他读了死者名单，略过第三十六和三十七版的金融新闻，第三十八版也是最后一版上没什么能留住他的目光。他叹了口气，把报纸折好，塞进上衣口袋，卷了支烟。"
+    },
+    {
+      "en": "For five minutes he stood there in the office-building-vestibule smoking and staring sulkily at nothing. Then he walked up to Stockton Street, hailed a taxicab, and had himself driven to the Coronet.",
+      "vi": "Anh đứng trong tiền sảnh tòa nhà ấy năm phút, hút thuốc, sầm mặt nhìn trân trân vào khoảng không. Rồi anh đi lên đường Stockton, vẫy một chiếc taxi, bảo chở đến khu căn hộ Coronet.",
+      "zh-Hans": "他在办公楼前厅里站了五分钟，抽着烟，闷闷不乐地瞪着眼睛发呆。随后他走上斯托克顿街，叫了辆出租车，坐车去了科罗内特公寓。"
+    },
+    {
+      "en": "He let himself into the building and into Brigid O’Shaughnessy’s apartment with the key she had given him. The blue gown she had worn the previous night was hanging across the foot of her bed. Her blue stockings and slippers were on the bedroom floor. The polychrome box that had held jewelry in her dressing-table-drawer now stood empty on the dressing-table-top. Spade frowned at it, ran his tongue across his lips, strolled through the rooms, looking around but not touching anything, then left the Coronet and went downtown again.",
+      "vi": "Anh dùng chìa khóa Brigid O’Shaughnessy đưa cho, tự mở cửa vào tòa nhà rồi vào căn hộ của cô. Chiếc váy dài màu xanh cô mặc đêm qua vắt ngang cuối giường. Tất và giày đi trong nhà màu xanh nằm trên sàn phòng ngủ. Chiếc hộp sặc sỡ trước đựng nữ trang trong ngăn kéo bàn trang điểm giờ nằm rỗng không trên mặt bàn. Spade cau mày nhìn nó, đưa lưỡi liếm môi, thong thả đi khắp mấy phòng, nhìn quanh nhưng chẳng đụng tới thứ gì, rồi rời Coronet, trở về trung tâm thành phố.",
+      "zh-Hans": "他用布里吉德·奥肖内西给他的钥匙开门进了大楼，又进了她的公寓。她昨晚穿的蓝色长裙搭在床尾。蓝丝袜和蓝拖鞋在卧室地板上。先前在梳妆台抽屉里装着首饰的彩色盒子如今空空地摆在梳妆台面上。斯佩德皱眉看看盒子，伸舌头舔过嘴唇，在几个房间里溜达了一圈，四下打量，什么也没碰，便离开科罗内特公寓，回市中心去了。"
+    },
+    {
+      "en": "In the doorway of Spade’s office-building he came face to face with the boy he had left at Gutman’s. The boy put himself in Spade’s path, blocking the entrance, and said: “Come on. He wants to see you.”",
+      "vi": "Ngay ngưỡng cửa tòa nhà đặt văn phòng anh, Spade chạm trán gã nhóc lúc nãy còn ở chỗ Gutman khi anh bỏ đi. Gã nhóc bước ra chắn lối Spade, chặn cửa vào, bảo: “Đi nào. Ông ấy muốn gặp mày.”",
+      "zh-Hans": "在自己办公楼的门口，斯佩德迎面撞见了他走时留在古特曼那儿的那个小子。那小子拦在斯佩德面前，堵住入口，说：“走吧。他要见你。”"
+    },
+    {
+      "en": "The boy’s hands were in his overcoat-pockets. His pockets bulged more than his hands need have made them bulge.",
+      "vi": "Gã nhóc thọc hai tay trong túi áo choàng. Hai túi áo phồng lên quá mức cần thiết để chứa hai bàn tay.",
+      "zh-Hans": "那小子两手插在大衣口袋里。口袋鼓起的分量远不止两只手。"
+    },
+    {
+      "en": "Spade grinned and said mockingly: “I didn’t expect you till five-twenty-five. I hope I haven’t kept you waiting.”",
+      "vi": "Spade nhe răng cười, giễu cợt: “Tao cứ tưởng năm giờ hai mươi lăm mày mới đến. Hy vọng không để mày phải đợi.”",
+      "zh-Hans": "斯佩德咧开嘴，嘲弄地说：“我还当你五点二十五分才来呢。但愿没让你久等。”"
+    },
+    {
+      "en": "The boy raised his eyes to Spade’s mouth and spoke in the strained voice of one in physical pain: “Keep on riding me and you’re going to be picking iron out of your navel.”",
+      "vi": "Gã nhóc ngước mắt lên nhìn miệng Spade, cất giọng căng ra như người đang chịu đau trên da thịt: “Cứ tiếp tục chọc tao đi rồi có ngày mày phải móc sắt trong rốn ra đấy.”",
+      "zh-Hans": "那小子抬眼盯住斯佩德的嘴，嗓音绷得紧紧的，像是肉体上正挨着痛。“你再挤兑我，就等着从肚脐眼里往外抠铁子儿吧。”"
+    },
+    {
+      "en": "Spade chuckled. “The cheaper the crook, the gaudier the patter,” he said cheerfully. “Well, let’s go.”",
+      "vi": "Spade cười khùng khục. “Hạng du côn càng rẻ tiền, lời lẽ càng hoa mỹ,” anh vui vẻ nói. “Thôi, đi nào.”",
+      "zh-Hans": "斯佩德低声笑了。“流氓越不值钱，黑话越花哨，”他快活地说。“好吧，走。”"
+    },
+    {
+      "en": "They walked up Sutter Street side by side. The boy kept his hands in his overcoat-pockets. They walked a little more than a block in silence. Then Spade asked pleasantly: “How long have you been off the goose-berry lay, son?”",
+      "vi": "Họ sánh vai đi lên đường Sutter. Gã nhóc vẫn đút tay trong túi áo choàng. Họ im lặng đi được hơn một dãy phố một chút. Rồi Spade thân mật hỏi: “Mày bỏ nghề chôm quần áo trên dây phơi được bao lâu rồi, con trai?”",
+      "zh-Hans": "两人并肩沿萨特街往上走。那小子双手一直插在大衣口袋里。他们默不作声地走过一个多街区。斯佩德这才和颜悦色地问：“小子，不偷晾衣绳上的衣裳有多久啦？”"
+    },
+    {
+      "en": "The boy did not show that he had heard the question.",
+      "vi": "Gã nhóc chẳng tỏ vẻ gì là đã nghe thấy câu hỏi.",
+      "zh-Hans": "那小子一点也没露出听见问话的样子。"
+    },
+    {
+      "en": "“Did you ever—?” Spade began, and stopped. A soft light began to glow in his yellowish eyes. He did not address the boy again.",
+      "vi": "“Có bao giờ mày…?” Spade vừa cất tiếng thì ngừng bặt. Một ánh sáng dịu bắt đầu nhen lên trong đôi mắt vàng vàng của anh. Anh không bắt chuyện với gã nhóc nữa.",
+      "zh-Hans": "“你有没有——？”斯佩德开了个头便住了口。他那双泛黄的眼睛里渐渐亮起一抹柔光。他没再跟那小子搭话。"
+    },
+    {
+      "en": "They went into the Alexandria, rode up to the twelfth floor, and walked down the corridor towards Gutman’s suite. Nobody else was in the corridor.",
+      "vi": "Họ vào khách sạn Alexandria, đi thang máy lên tầng mười hai, theo hành lang về phía dãy phòng của Gutman. Hành lang chẳng còn ai khác.",
+      "zh-Hans": "他们走进亚历山德里亚饭店，乘电梯上了十二楼，沿走廊向古特曼的套房走去。走廊里再没有别人。"
+    },
+    {
+      "en": "Spade lagged a little, so that, when they were within fifteen feet of Gutman’s door, he was perhaps a foot and a half behind the boy. He leaned sidewise suddenly and grasped the boy from behind by both arms, just beneath the boy’s elbows. He forced the boy’s arms forward so that the boy’s hands, in his overcoat-pockets, lifted the overcoat up before him. The boy struggled and squirmed, but he was impotent in the big man’s grip. The boy kicked back, but his feet went between Spade’s spread legs.",
+      "vi": "Spade đi chậm lại một chút, thành thử khi còn cách cửa phòng Gutman mười lăm bộ, anh đã tụt sau gã nhóc chừng một bộ rưỡi. Anh thình lình nghiêng người sang bên, từ phía sau chộp lấy hai cánh tay gã nhóc ngay dưới khuỷu. Anh đẩy mạnh hai tay gã về trước, khiến đôi bàn tay còn đút trong túi áo choàng nhấc bổng vạt áo lên phía trước. Gã nhóc vùng vẫy vặn vẹo, nhưng trong gọng kìm của người đàn ông to lớn, gã hoàn toàn bất lực. Gã đạp ngược ra sau, hai chân lọt thỏm giữa hai chân đang dang rộng của Spade.",
+      "zh-Hans": "斯佩德略略放慢脚步，等走到离古特曼房门十五英尺以内时，他已落在那小子身后约一英尺半。他猛然一侧身，从背后一把攥住那小子的两条胳膊，抓的地方就在肘弯下面。他把那小子的两臂使劲往前推，逼得插在大衣口袋里的双手把大衣从身前兜了起来。那小子又挣又扭，可给这大个子一把拿住，半点力气也使不上。他往后猛踢，双脚却都踢进了斯佩德叉开的两腿之间。"
+    },
+    {
+      "en": "Spade lifted the boy straight up from the floor and brought him down hard on his feet again. The impact made little noise on the thick carpet. At the moment of impact Spade’s hands slid down and got a fresh grip on the boy’s wrists. The boy, teeth set hard together, did not stop straining against the man’s big hands, but he could not tear himself loose, could not keep the man’s hands from crawling down over his own hands. The boy’s teeth ground together audibly, making a noise that mingled with the noise of Spade’s breathing as Spade crushed the boy’s hands.",
+      "vi": "Spade nhấc bổng gã nhóc thẳng lên khỏi sàn rồi dằn mạnh gã xuống cho hai chân chạm đất. Tấm thảm dày nuốt gần hết tiếng động. Đúng lúc gã chạm đất, hai tay Spade trượt xuống, chộp chặt lấy hai cổ tay gã. Gã nhóc nghiến chặt răng, không ngớt gồng tay cưỡng lại hai bàn tay to lớn kia, nhưng chẳng sao giằng ra được, cũng chẳng sao ngăn hai bàn tay ấy lấn dần xuống trùm lên tay mình. Răng gã nghiến vào nhau ken két nghe rõ mồn một, lẫn với tiếng thở của Spade khi anh bóp nghiến hai bàn tay gã.",
+      "zh-Hans": "斯佩德把那小子直直提离地面，又让他双脚重重地墩回地上。厚地毯上几乎听不到落地的响动。就在落地的一刹那，斯佩德的双手往下一滑，重新扣住了那小子的两腕。那小子咬紧牙关，始终使足劲跟那双大手较量，可他既挣脱不了，也挡不住那双手一点点往下爬，包住他自己的双手。斯佩德狠狠挤压那小子的手，男孩的牙齿磨得咯咯直响，和斯佩德的呼吸声混在一起。"
+    },
+    {
+      "en": "They were tense and motionless for a long moment. Then the boy’s arms became limp. Spade released the boy and stepped back. In each of Spade’s hands, when they came out of the boy’s overcoat-pockets, there was a heavy automatic pistol.",
+      "vi": "Hai người căng cứng, bất động hồi lâu. Rồi hai cánh tay gã nhóc mềm nhũn. Spade buông gã, lùi một bước. Khi rút tay khỏi túi áo choàng của gã, mỗi tay Spade cầm một khẩu súng lục tự động nặng trịch.",
+      "zh-Hans": "两个人绷紧了身子，一动不动地僵持了好一阵。随后那小子的双臂软了下来。斯佩德放开他，退后一步。双手从那小子的大衣口袋里抽出来时，斯佩德两手各握着一支沉甸甸的自动手枪。"
+    },
+    {
+      "en": "The boy turned and faced Spade. The boy’s face was a ghastly white blank. He kept his hands in his overcoat-pockets. He looked at Spade’s chest and did not say anything.",
+      "vi": "Gã nhóc quay lại đối mặt với Spade. Mặt gã trắng bệch đến rợn người, trống trơn vô cảm. Gã vẫn để tay trong túi áo choàng. Gã nhìn ngực Spade, không nói gì.",
+      "zh-Hans": "那小子转过身来面对斯佩德。一张脸白得吓人，毫无表情。双手依旧插在大衣口袋里。他瞧着斯佩德的胸口，一声不吭。"
+    },
+    {
+      "en": "Spade put the pistols in his own pockets and grinned derisively. “Come on,” he said. “This will put you in solid with your boss.”",
+      "vi": "Spade bỏ hai khẩu súng vào túi mình, nhe răng cười chế nhạo. “Đi nào,” anh nói. “Chuyến này thì mày được ông chủ quý lắm đây.”",
+      "zh-Hans": "斯佩德把两支枪揣进自己兜里，讥讽地咧嘴笑了。“走吧，”他说，“这下你老板可要器重你了。”"
+    },
+    {
+      "en": "They went to Gutman’s door and Spade knocked.",
+      "vi": "Họ đến trước cửa phòng Gutman và Spade gõ cửa.",
+      "zh-Hans": "两人走到古特曼门前，斯佩德敲了门。"
+    }
+  ]
+}

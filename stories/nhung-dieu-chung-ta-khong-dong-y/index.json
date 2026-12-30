@@ -1,0 +1,467 @@
+{
+  "story_id": "nhung-dieu-chung-ta-khong-dong-y",
+  "story_title": "Những Điều Chúng Ta Không Đồng Ý",
+  "volume": 1,
+  "volume_title": "Những chuyện tưởng như nhỏ",
+  "story_status": "ongoing",
+  "volume_draft_status": "completed",
+  "edition": "long",
+  "planned_volume_chapters": 20,
+  "planned_chapters": null,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "vi",
+    "zh-Hans",
+    "en"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "vi_words": 57730,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "May mắn",
+      "vi_words": 2880,
+      "file": "chapters/1.json",
+      "title_vi": "May mắn",
+      "title_zh-Hans": "好运",
+      "title_en": "Luck",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "May mắn",
+        "zh-Hans": "好运",
+        "en": "Luck"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Mái nhà của ai",
+      "vi_words": 2901,
+      "file": "chapters/2.json",
+      "title_vi": "Mái nhà của ai",
+      "title_zh-Hans": "谁的屋顶",
+      "title_en": "Whose Roof Is It?",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Mái nhà của ai",
+        "zh-Hans": "谁的屋顶",
+        "en": "Whose Roof Is It?"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Cái giá của tự do",
+      "vi_words": 2901,
+      "file": "chapters/3.json",
+      "title_vi": "Cái giá của tự do",
+      "title_zh-Hans": "自由的代价",
+      "title_en": "The Price of Freedom",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Cái giá của tự do",
+        "zh-Hans": "自由的代价",
+        "en": "The Price of Freedom"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Một người có ích",
+      "vi_words": 2970,
+      "file": "chapters/4.json",
+      "title_vi": "Một người có ích",
+      "title_zh-Hans": "一个有用的人",
+      "title_en": "A Useful Person",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một người có ích",
+        "zh-Hans": "一个有用的人",
+        "en": "A Useful Person"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Chuyện của người khác",
+      "vi_words": 2889,
+      "file": "chapters/5.json",
+      "title_vi": "Chuyện của người khác",
+      "title_zh-Hans": "别人的事",
+      "title_en": "Other People's Business",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chuyện của người khác",
+        "zh-Hans": "别人的事",
+        "en": "Other People's Business"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Một lời cầu nguyện",
+      "vi_words": 2912,
+      "file": "chapters/6.json",
+      "title_vi": "Một lời cầu nguyện",
+      "title_zh-Hans": "一次祈祷",
+      "title_en": "A Prayer",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một lời cầu nguyện",
+        "zh-Hans": "一次祈祷",
+        "en": "A Prayer"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Những đứa con ngoan",
+      "vi_words": 2883,
+      "file": "chapters/7.json",
+      "title_vi": "Những đứa con ngoan",
+      "title_zh-Hans": "懂事的孩子们",
+      "title_en": "Good Children",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Những đứa con ngoan",
+        "zh-Hans": "懂事的孩子们",
+        "en": "Good Children"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Đồng tiền sạch",
+      "vi_words": 2885,
+      "file": "chapters/8.json",
+      "title_vi": "Đồng tiền sạch",
+      "title_zh-Hans": "干净的钱",
+      "title_en": "Clean Money",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Đồng tiền sạch",
+        "zh-Hans": "干净的钱",
+        "en": "Clean Money"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Chia đều",
+      "vi_words": 2904,
+      "file": "chapters/9.json",
+      "title_vi": "Chia đều",
+      "title_zh-Hans": "平均分摊",
+      "title_en": "An Equal Share",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chia đều",
+        "zh-Hans": "平均分摊",
+        "en": "An Equal Share"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Người đến sau",
+      "vi_words": 2878,
+      "file": "chapters/10.json",
+      "title_vi": "Người đến sau",
+      "title_zh-Hans": "后来的人",
+      "title_en": "Those Who Came Later",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người đến sau",
+        "zh-Hans": "后来的人",
+        "en": "Those Who Came Later"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Món nợ không giấy",
+      "vi_words": 2889,
+      "file": "chapters/11.json",
+      "title_vi": "Món nợ không giấy",
+      "title_zh-Hans": "无凭无据的债",
+      "title_en": "An Unwritten Debt",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Món nợ không giấy",
+        "zh-Hans": "无凭无据的债",
+        "en": "An Unwritten Debt"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Người tốt",
+      "vi_words": 2847,
+      "file": "chapters/12.json",
+      "title_vi": "Người tốt",
+      "title_zh-Hans": "好人",
+      "title_en": "A Good Person",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người tốt",
+        "zh-Hans": "好人",
+        "en": "A Good Person"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Một lời nói dối",
+      "vi_words": 2827,
+      "file": "chapters/13.json",
+      "title_vi": "Một lời nói dối",
+      "title_zh-Hans": "一句谎话",
+      "title_en": "A Lie",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một lời nói dối",
+        "zh-Hans": "一句谎话",
+        "en": "A Lie"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Những người không có con",
+      "vi_words": 2949,
+      "file": "chapters/14.json",
+      "title_vi": "Những người không có con",
+      "title_zh-Hans": "没有孩子的人",
+      "title_en": "People Without Children",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Những người không có con",
+        "zh-Hans": "没有孩子的人",
+        "en": "People Without Children"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Chiếc ghế trống",
+      "vi_words": 2847,
+      "file": "chapters/15.json",
+      "title_vi": "Chiếc ghế trống",
+      "title_zh-Hans": "空椅子",
+      "title_en": "The Empty Chair",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chiếc ghế trống",
+        "zh-Hans": "空椅子",
+        "en": "The Empty Chair"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Ngày mai tốt đẹp hơn",
+      "vi_words": 2895,
+      "file": "chapters/16.json",
+      "title_vi": "Ngày mai tốt đẹp hơn",
+      "title_zh-Hans": "更美好的明天",
+      "title_en": "A Better Tomorrow",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ngày mai tốt đẹp hơn",
+        "zh-Hans": "更美好的明天",
+        "en": "A Better Tomorrow"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Người thua cuộc",
+      "vi_words": 2894,
+      "file": "chapters/17.json",
+      "title_vi": "Người thua cuộc",
+      "title_zh-Hans": "失败者",
+      "title_en": "The Loser",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người thua cuộc",
+        "zh-Hans": "失败者",
+        "en": "The Loser"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Quyền được tha thứ",
+      "vi_words": 2887,
+      "file": "chapters/18.json",
+      "title_vi": "Quyền được tha thứ",
+      "title_zh-Hans": "被原谅的权利",
+      "title_en": "The Right to Be Forgiven",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Quyền được tha thứ",
+        "zh-Hans": "被原谅的权利",
+        "en": "The Right to Be Forgiven"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Một đời ổn định",
+      "vi_words": 2856,
+      "file": "chapters/19.json",
+      "title_vi": "Một đời ổn định",
+      "title_zh-Hans": "安稳的一生",
+      "title_en": "A Stable Life",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một đời ổn định",
+        "zh-Hans": "安稳的一生",
+        "en": "A Stable Life"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Cùng một khoảng sân",
+      "vi_words": 2836,
+      "file": "chapters/20.json",
+      "title_vi": "Cùng một khoảng sân",
+      "title_zh-Hans": "同一个院子",
+      "title_en": "The Same Courtyard",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Cùng một khoảng sân",
+        "zh-Hans": "同一个院子",
+        "en": "The Same Courtyard"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:17:50Z"
+    }
+  ],
+  "completed_translation_chapters": 20,
+  "story_title_zh_Hans": "我们意见不一的事",
+  "story_title_en": "Things We Disagree On",
+  "volume_title_zh_Hans": "看似微不足道的小事",
+  "volume_title_en": "Seemingly Small Things"
+}

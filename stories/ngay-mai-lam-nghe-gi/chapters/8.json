@@ -1,0 +1,459 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 8,
+  "chapter_title": {
+    "vi": "Nộp lại hồ sơ",
+    "zh-Hans": "重新投递简历",
+    "en": "Applying Again"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trúc in hồ sơ ở cửa hàng ngay cạnh khu nhà trọ. Chủ cửa hàng là một phụ nữ trạc tuổi mẹ cô, đeo kính, vừa cắt giấy cho một khách khác vừa bảo Trúc đứng chờ. Trên máy tính tiền có dán một thông báo: khách cần chỉnh sửa hồ sơ cá nhân có thể chọn các mẫu có sẵn, kể cả mẫu tự động viết thư giới thiệu.",
+      "zh-Hans": "青竹在出租屋附近的店里打印求职资料。店主是个跟她母亲年纪相仿的女人，戴着眼镜，一边给另一位顾客裁纸，一边叫青竹等一等。收银机上贴了张通知：需要修改个人简历的顾客可以选择现成的模板，其中包括自动撰写介绍信的模板。",
+      "en": "Chloe printed her application materials at a shop beside her rented accommodation. The owner, a woman about her mother's age wearing glasses, was cutting paper for another customer while asking Chloe to wait. A notice on the cash register said customers who needed their résumés edited could choose from available templates, including automatically written cover letters."
+    },
+    {
+      "vi": "— Em chỉ in thôi à?",
+      "zh-Hans": "——你只要打印吗？",
+      "en": "“Just printing?”"
+    },
+    {
+      "vi": "— Vâng, hai bản giúp em.",
+      "zh-Hans": "——嗯，麻烦给我两份。",
+      "en": "“Yes, two copies, please.”"
+    },
+    {
+      "vi": "Người phụ nữ mở tệp Trúc vừa chuyển, hỏi cô có muốn điều chỉnh cho dòng kinh nghiệm nổi bật hơn không. Trúc đáp không cần. Chị ta bấm in, thu tiền, đưa cho cô hai tờ giấy còn ấm. Chữ đen rõ, lề cân đối, không có lỗi chính tả. Trúc nhìn thấy những dòng cuối của mục kinh nghiệm làm việc được đẩy gọn vào một trang, cảm thấy mình đã bỏ quá nhiều công sức để giấy trông có vẻ như thế này.",
+      "zh-Hans": "女人打开青竹刚传过去的文件，问她要不要调整一下，让工作经验那几行更显眼。青竹说不用。她按下打印键，收了钱，把两张还带着温度的纸递给青竹。黑字清晰，页边均衡，没有错别字。青竹看见工作经历一栏的最后几行整整齐齐地缩在一页里，觉得为了让这张纸看起来像现在这样，自己花了太多的工夫。",
+      "en": "The woman opened the file Chloe had just sent and asked whether she wanted to adjust it to make the lines about her experience stand out. Chloe said there was no need. The woman pressed print, took the money, and gave her two still-warm sheets. The black text was clear, the margins balanced, and there were no spelling mistakes. Seeing the last lines of her experience section fitted neatly onto one page, Chloe felt she had put far too much effort into making a piece of paper look like this."
+    },
+    {
+      "vi": "Mấy năm trước, khi mới xin vào Lam Trục, cô viết về một chương trình quản lý hàng hóa rất nhỏ do mình và hai người bạn thực hiện. Chương trình có nhiều lỗi, phần giao diện không đẹp. Nhưng khi người phỏng vấn hỏi cô tìm ra lỗi bằng cách nào, Trúc có thể giải thích ngay vì sao cô thêm một ngày vào trường thời gian rồi xóa đi hai lần. Họ quan tâm đến những thứ cô đã làm.",
+      "zh-Hans": "几年前刚申请蓝轴的工作时，她写的是自己和两个朋友做的一套很小的货物管理程序。程序里有不少错误，界面也不好看。但是面试官问她怎样找到错误时，青竹马上就能解释为什么她先在时间字段里加了一天，然后又删了两次。他们关心的是她做过的事。",
+      "en": "Several years earlier, when she first applied to Lam Trục, she had written about a very small inventory management program she and two friends had made. It had many bugs and an unattractive interface. But when the interviewer asked how she had found a bug, Chloe could immediately explain why she had added a day to a date field and then deleted it twice. They were interested in the things she had done."
+    },
+    {
+      "vi": "Lần này cô từng lo rằng mình không còn một sản phẩm của riêng mình để đưa cho người khác xem. Những ghi chú kiểm thử, các hình ảnh từ hệ thống cũ, dữ liệu và tài liệu triển khai đều không phải thứ cô được đem ra ngoài. Có vài thứ trên mạng do cô tự làm ở nhà từ lâu, nhưng chúng không đủ để chứng minh cô đã tiến bộ thế nào suốt những năm qua.",
+      "zh-Hans": "这次她曾经担心自己已经没有能拿给别人看的个人作品了。测试记录、旧系统的截图、数据和部署文档，都不是她可以带出去的东西。网上确实有几个在很久以前自己在家做的东西，但不足以证明这些年来她进步了多少。",
+      "en": "This time she had worried she no longer had a product of her own to show people. Testing notes, images from the old system, data, and deployment documentation were all things she was not allowed to take outside. There were a few things online she had made at home long ago, but they weren't enough to demonstrate how far she had come over the intervening years."
+    },
+    {
+      "vi": "Uyên hẹn gặp cô và Khải một buổi trước ngày hội tuyển dụng. Cả ba chọn một bàn ở quán nhỏ gần trạm xe. Uyên đến với một chiếc máy tính, một cục sạc và cuốn sổ. Vừa ngồi xuống, cô đã hỏi:",
+      "zh-Hans": "静姝约她和明凯在招聘会前见一次面。三人选了车站附近一家小店里的桌子。静姝带着一台电脑、一个充电器和一本笔记本来了。刚坐下就问：",
+      "en": "Olivia arranged to meet her and Alex before the job fair. The three chose a table at a small café near the transit stop. Olivia arrived with a laptop, a charger, and a notebook. As soon as she sat down, she asked:"
+    },
+    {
+      "vi": "— Hai người muốn tôi xem gì trước?",
+      "zh-Hans": "——你们两位先想让我看什么？",
+      "en": "“What would you two like me to look at first?”"
+    },
+    {
+      "vi": "Trúc đưa hồ sơ. Uyên đọc rất lâu chỗ liệt kê những công cụ Trúc biết dùng, lấy bút chỉ vào một dòng.",
+      "zh-Hans": "青竹递过简历。静姝花了很长时间读青竹列出的会使用的工具，然后拿笔指着其中一行。",
+      "en": "Chloe handed her the résumé. Olivia spent a long time reading the list of tools Chloe could use, then pointed at one line with her pen."
+    },
+    {
+      "vi": "— Em ghi thành thạo thì họ có thể hỏi bất kỳ việc gì với nó. Em đã dùng đến mức nào?",
+      "zh-Hans": "——你写熟练，对方就可能问任何跟它有关的问题了。你实际上用到什么程度？",
+      "en": "“If you write proficient, they can ask you to do anything with it. How far have you actually used it?”"
+    },
+    {
+      "vi": "— Em dùng để phân tích tình huống kiểm thử, tạo thêm một số trường hợp từ yêu cầu và dựng dữ liệu mẫu. Phần cấu hình sâu thì em chưa làm.",
+      "zh-Hans": "——我用它分析测试场景，根据需求生成一些额外测试用例，还会构造样本数据。深入配置的部分还没做过。",
+      "en": "“I use it to analyze test scenarios, generate some additional cases from requirements, and build sample data. I haven't done the more advanced configuration.”"
+    },
+    {
+      "vi": "— Thế ghi đúng như vậy dễ nói hơn. Còn đây, em ghi kiểm thử sản phẩm doanh nghiệp. Cụ thể em thường kiểm thử những việc gì?",
+      "zh-Hans": "——那就照这样写，容易解释些。还有这里，你写的是企业产品测试。具体经常测试什么？",
+      "en": "“Then write exactly that. It'll be easier to talk about. And here you've written enterprise product testing. What do you usually test, specifically?”"
+    },
+    {
+      "vi": "Trúc bắt đầu kể về lỗi thay đổi trạng thái hồ sơ, chuyện hai hệ thống nhìn thấy dữ liệu vào những lúc khác nhau, chuyện những lời giải thích của một công cụ tự động có thể nghe rất hợp lý dù nó không lấy đúng nguồn. Uyên ngắt lời ở đoạn Trúc sắp kể chi tiết một trường hợp của khách hàng.",
+      "zh-Hans": "青竹开始讲状态变更错误、两个系统在不同时间看到数据的情况，还有自动化工具所写的解释听起来很合理，却可能没取用正确来源的情况。等青竹快要讲到一名客户的具体案例时，静姝打断了她。",
+      "en": "Chloe began describing bugs involving changes in record status, occasions when two systems saw the data at different times, and how the explanations given by an automated tool could sound very plausible even when it had used the wrong source. Olivia interrupted just as Chloe was about to go into the details of a client's particular case."
+    },
+    {
+      "vi": "— Phạm vi công việc ấy là đủ. Không cần tên khách hoặc nội dung hồ sơ thật. Em có thể làm một ví dụ giả lập để minh họa.",
+      "zh-Hans": "——说明工作范围就够了。不需要客户姓名或真实档案的内容。你可以做个模拟的例子来说明。",
+      "en": "“That's enough to describe the scope of your work. You don't need the client's name or the contents of any real record. You can make a simulated example to illustrate it.”"
+    },
+    {
+      "vi": "— Nhưng nếu em tự tạo dữ liệu thì họ bảo dễ quá cũng nên.",
+      "zh-Hans": "——但如果是我自己造的数据，他们没准会说太简单。",
+      "en": "“But if I create the data myself, they might say it's too easy.”"
+    },
+    {
+      "vi": "— Thì cứ bảo dữ liệu giả. Khó hay dễ nằm ở thứ em cần kiểm tra chứ không phải ở việc dữ liệu ấy từng thuộc về một khách hàng nào.",
+      "zh-Hans": "——那就说明是假数据。难不难取决于你要检查的东西，不在于数据过去是不是属于某个客户。",
+      "en": "“Then say it's dummy data. The difficulty lies in what you're testing, not in whether the data once belonged to a particular client.”"
+    },
+    {
+      "vi": "Trúc ghi lại. Uyên chuyển sang hồ sơ của Khải.",
+      "zh-Hans": "青竹记了下来。静姝接着看明凯的简历。",
+      "en": "Chloe made a note. Olivia moved on to Alex's résumé."
+    },
+    {
+      "vi": "Anh đã mang theo một bản khá dài. Có phần quản lý triển khai, ngân sách, tiến độ, phối hợp các đội và danh sách nhiều dự án. Uyên đọc, hỏi vị trí anh sắp nộp yêu cầu điều gì.",
+      "zh-Hans": "明凯带来的一份相当长。有部署管理、预算、进度、团队协调的部分，还列出了许多项目。静姝读完，问他准备申请的职位需要什么。",
+      "en": "He had brought a fairly long one. There were sections on managing deployment, budgets, timelines, and coordinating teams, along with a list of many projects. Olivia read it and asked what the position he was about to apply for required."
+    },
+    {
+      "vi": "Khải đưa cô xem đường dẫn do Lộc gửi. Đó là vị trí kết hợp chuyên viên dự án với một phần công việc vận hành kỹ thuật. Đơn vị này sẽ có quầy tiếp nhận hồ sơ tại ngày hội.",
+      "zh-Hans": "明凯给她看家禄发给自己的链接。那是一个将项目专员和部分技术运营工作结合起来的职位。招聘单位会在招聘会上设摊接受申请。",
+      "en": "Alex showed her a link Felix had sent him. It was a position combining a project specialist role with some technical operations work. The employer would have an application booth at the fair."
+    },
+    {
+      "vi": "— Anh muốn làm vai trò đó thật hay gửi trước xem người ta trả lời thế nào? — Uyên hỏi.",
+      "zh-Hans": "——你是真的想做那个角色，还是先投出去看看他们怎么回？——静姝问。",
+      "en": "“Do you actually want that role, or are you sending it in to see how they respond?” Olivia asked."
+    },
+    {
+      "vi": "— Gửi trước. Nếu có cơ hội thì xem.",
+      "zh-Hans": "——先投。有机会再看。",
+      "en": "“Send it first. If there's an opportunity, I'll see.”"
+    },
+    {
+      "vi": "— Thế phải chuẩn bị cho câu hỏi phần kỹ thuật. Có công việc anh từng trực tiếp làm cách đây nhiều năm không?",
+      "zh-Hans": "——那技术部分的问题得准备一下。你很多年前直接做过哪些工作吗？",
+      "en": "“Then prepare for questions about the technical side. Was there any work you did directly yourself years ago?”"
+    },
+    {
+      "vi": "Khải mở thêm một trang mô tả cũ. Anh đã từng tham gia đối chiếu hồ sơ triển khai, tổ chức chuyển đổi dữ liệu, kiểm tra các điều kiện trước khi phát hành. Về sau trách nhiệm của anh thay đổi; anh chủ yếu phân công người phụ trách, theo dõi kết quả và giải quyết những phần chưa thống nhất.",
+      "zh-Hans": "明凯又打开一页旧的职位说明。他曾参与核对部署资料、组织数据迁移、检查发布前的条件。后来他的职责改变了，主要是分派负责人、跟踪结果，以及处理各方意见尚未达成一致的部分。",
+      "en": "Alex opened another page of an old description. He had taken part in reconciling deployment records, organizing data migration, and checking conditions before releases. Later his responsibilities had changed; his work had mainly been assigning people to take charge, monitoring results, and settling matters on which agreement had not yet been reached."
+    },
+    {
+      "vi": "Uyên nói:",
+      "zh-Hans": "静姝说：",
+      "en": "Olivia said:"
+    },
+    {
+      "vi": "— Anh kể việc đã làm thế là đủ. Đừng ghi rằng anh trực tiếp xây dựng một quy trình tự động hóa nếu người khác xây dựng, anh chỉ kiểm tra và điều phối.",
+      "zh-Hans": "——你讲自己实际做过的这些就够了。如果是别人构建自动化流程，而你只负责检查和协调，就不要写成你直接构建的。",
+      "en": "“It's enough to describe the work you've actually done. Don't write that you directly built an automation process if someone else built it and you only reviewed and coordinated it.”"
+    },
+    {
+      "vi": "— Tất nhiên anh không định ghi thế.",
+      "zh-Hans": "——我当然没打算这样写。",
+      "en": "“Of course I wasn't going to write that.”"
+    },
+    {
+      "vi": "— Em nhắc vì có những mẫu viết hồ sơ tự động cứ thêm động từ kiểu xây dựng, thiết kế, phát triển. Mình nhập vài ý, nó làm cho câu nghe tốt hơn, lúc đọc nhanh không để ý đã thành việc của người khác.",
+      "zh-Hans": "——我提醒一下，是因为有些自动写简历的模板总喜欢加上构建、设计、开发之类的动词。自己输入几点内容，它把句子改得好听些，匆匆看过去不留意，就变成别人做的事了。",
+      "en": "“I'm reminding you because some automatic résumé templates keep adding verbs like built, designed, and developed. You enter a few points and it makes the sentences sound better, and if you're not careful when you skim them, you've claimed somebody else's work.”"
+    },
+    {
+      "vi": "Khải gật đầu nhưng vẻ mặt không vui. Anh đã dùng một công cụ như thế để chỉnh lại vài mục. Trước đây những câu trong bản hồ sơ của anh chỉ cần ghi tên công việc, bởi chính người tuyển anh thường đã biết anh từng phụ trách những gì.",
+      "zh-Hans": "明凯点头，可表情并不高兴。他确实用过这样一种工具来修改几个项目。以前他简历中的句子只需写出工作名称，因为招他的人本来就知道他曾负责过些什么。",
+      "en": "Alex nodded but did not look pleased. He had used a tool of that kind to adjust a few sections. In the past, the entries in his résumé had only needed to name the work, because the people who hired him usually already knew what he had been responsible for."
+    },
+    {
+      "vi": "Trúc lấy bút gạch bỏ một cụm từ trên giấy của mình.",
+      "zh-Hans": "青竹拿起笔，把自己纸上的一个词组划掉。",
+      "en": "Chloe picked up her pen and crossed out a phrase on her own sheet."
+    },
+    {
+      "vi": "— Thế này có khi hồ sơ em ngắn hẳn.",
+      "zh-Hans": "——这样下去，我的简历可能一下子就短了不少。",
+      "en": "“At this rate my résumé might get a lot shorter.”"
+    },
+    {
+      "vi": "Uyên cười.",
+      "zh-Hans": "静姝笑了。",
+      "en": "Olivia laughed."
+    },
+    {
+      "vi": "— Ngắn một chút mà nói được là tốt. Hai người nhớ, em chỉ xem giúp giấy tờ thôi. Em đâu biết bên kia đang cần đúng người thế nào.",
+      "zh-Hans": "——短一点只要说得明白就好。记住，我只是帮你们看文件。我怎么知道对方到底需要什么样的人呢。",
+      "en": "“Shorter is fine if you can talk about it clearly. Remember, I'm only helping you with the paperwork. I don’t know exactly what kind of person they’re looking for.”"
+    },
+    {
+      "vi": "Trúc hỏi cô đã nộp hồ sơ cho mình chưa. Uyên đáp đang xem một số chỗ, kể cả nơi tuyển người hỗ trợ chuyển nghề. Cô không nói thêm. Họ còn sửa vài dòng rồi đứng dậy. Trúc đề nghị chia phần tiền nước của Uyên, cô từ chối, bảo lần sau nhờ việc gì phức tạp hơn hẵng tính.",
+      "zh-Hans": "青竹问她自己投了简历没有。静姝回答说在看几家，其中包括招人帮助职业转换的机构。她没再多说。三人又改了几行才起身。青竹提议替静姝分担饮料钱，她拒绝了，说下次有更复杂的事情要请她帮忙再算。",
+      "en": "Chloe asked whether she had applied anywhere herself. Olivia said she was looking at a few places, including organizations hiring people to support career transitions. She said nothing further. They edited a few more lines before getting up. Chloe offered to cover part of Olivia's drink bill. She refused, saying they could settle up the next time they needed help with something more complicated."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Ngày hội tuyển dụng tổ chức ở một khu triển lãm gần trạm trung chuyển. Trúc đến sớm, Khải đã đứng dưới mái hiên đợi cô. Trời hơi oi. Một nhóm người trẻ mặc đồng phục của trường đào tạo đi vào, tay cầm những túi hồ sơ giống hệt nhau. Phía trên cổng là màn hình hiện sơ đồ các gian hàng; người đến có thể đăng ký giờ gặp qua điện thoại hoặc lấy số thứ tự tại quầy.",
+      "zh-Hans": "招聘会在换乘站附近的展览馆举办。青竹到得早，明凯已经站在屋檐下等她。天气有点闷热。一群穿着培训学校制服的年轻人走了进去，手里拎着一模一样的资料袋。入口上方的屏幕显示各摊位布局图；来的人可以用手机预约会面时间，也能在柜台领取号码。",
+      "en": "The job fair was held in an exhibition area near the interchange. Chloe arrived early to find Alex already standing beneath the awning waiting for her. It was rather humid. A group of young people in training-school uniforms went inside, carrying identical application bags. A screen above the entrance displayed a map of the booths; visitors could book meeting times on their phones or collect queue numbers at a counter."
+    },
+    {
+      "vi": "Khải nhìn các hàng người, bảo:",
+      "zh-Hans": "明凯望着一排排的人，说：",
+      "en": "Alex looked at the lines of people and said:"
+    },
+    {
+      "vi": "— Đông hơn anh tưởng.",
+      "zh-Hans": "——比我想的还多。",
+      "en": "“More people than I'd expected.”"
+    },
+    {
+      "vi": "Trúc đã chọn trước hai nơi muốn gặp. Một nơi tuyển người phụ trách thử nghiệm nghiệp vụ cho khách hàng, nơi còn lại là đơn vị phần mềm nhỏ có tên Cầu Mây. Họ cần người đánh giá trợ lý AI đưa vào công việc nội bộ ở các doanh nghiệp bán lẻ. Hợp đồng có thời hạn, công việc có thể thực hiện một phần từ xa.",
+      "zh-Hans": "青竹事先选好了两家想见的单位。一家招聘为客户负责业务测试的人，另一家是名叫云桥的小型软件公司。他们需要人评估零售企业内部工作中引入的AI助手。合同有固定期限，部分工作可以远程完成。",
+      "en": "Chloe had selected two organizations she wanted to meet beforehand. One was hiring someone to handle business-process testing for clients, and the other was a small software company called Cầu Mây. They needed people to evaluate AI assistants being introduced into internal workflows at retail businesses. The contract was fixed-term and some work could be done remotely."
+    },
+    {
+      "vi": "Hai người chia nhau đi. Khải đến quầy có vị trí Lộc giới thiệu. Người tiếp đón hỏi anh đã đăng ký ứng tuyển chưa, anh đưa hồ sơ và nói tên người từng gửi thông tin.",
+      "zh-Hans": "两人分头走。明凯去了家禄介绍的职位所在摊位。接待人员问他是否已经注册申请，他递出简历，说出之前给他发过信息的那个人的名字。",
+      "en": "The two separated. Alex went to the booth offering the position Felix had recommended. The receptionist asked whether he had registered to apply. He handed over his résumé and mentioned the name of the person who had sent him the information."
+    },
+    {
+      "vi": "— Vâng, em có thể tìm được vị trí rồi. Anh chờ tới lượt nhé.",
+      "zh-Hans": "——好的，我找到那个职位了。请您等候叫号。",
+      "en": "“Yes, I've found the position. Please wait for your turn.”"
+    },
+    {
+      "vi": "Khải ngồi xuống một dãy ghế. Bên cạnh anh là một người đàn ông tự giới thiệu đã từng làm kho vận, cũng muốn tìm việc điều phối. Họ nói chuyện về đường đi từ khu dân cư đến văn phòng của đơn vị tuyển dụng. Người nọ bảo mình không có nhiều kiến thức lập trình nhưng đã học qua công cụ phân tích số liệu. Khải kể rằng trước đây anh phụ trách một nhóm triển khai khá đông.",
+      "zh-Hans": "明凯在一排椅子上坐下来。坐在身旁的男子自我介绍说以前做物流仓储，也想找协调方面的工作。两人谈到从住宅区去招聘单位办公室的路线。对方说自己编程知识不多，但学过数据分析工具。明凯说自己以前负责过一个人数颇多的部署团队。",
+      "en": "Alex sat down in a row of chairs. Beside him was a man who introduced himself as someone who had worked in logistics and was also looking for a coordination job. They talked about the journey from the residential district to the employer’s office. The man said he didn't know much about programming but had learned to use a data analysis tool. Alex explained that he used to be in charge of a fairly large implementation team."
+    },
+    {
+      "vi": "— Chỗ này có phải dùng máy nhiều không anh? — người kia hỏi.",
+      "zh-Hans": "——这地方是不是要经常用电脑？——对方问。",
+      "en": "“Does this place involve using a computer a lot?” the man asked."
+    },
+    {
+      "vi": "— Chắc vậy.",
+      "zh-Hans": "——大概吧。",
+      "en": "“Probably.”"
+    },
+    {
+      "vi": "— Tôi biết theo dõi việc ngoài hiện trường, còn cái phần làm biểu mẫu hôm nọ họ cho thử thì hơi chậm.",
+      "zh-Hans": "——我懂得跟踪现场的工作，不过他们前几天让我试的制作表单那部分，我做得有点慢。",
+      "en": "“I know how to keep track of work in the field, but I was a bit slow creating the forms they asked me to try the other day.”"
+    },
+    {
+      "vi": "Khải bảo ai mới dùng cũng mất thời gian. Đến khi được gọi, anh chúc người đó may mắn, đứng dậy chỉnh lại áo.",
+      "zh-Hans": "明凯说新手都得花些时间。轮到自己时，他祝那人好运，站起身整理了一下衣服。",
+      "en": "Alex told him that everyone needed time when they were new to something. When his number was called, he wished the man luck, stood up, and straightened his shirt."
+    },
+    {
+      "vi": "Trong cuộc trao đổi, người phỏng vấn dành ít phút để hỏi về những dự án anh đã phụ trách. Khải kể một trường hợp đội của anh từng phối hợp nhiều bộ phận để đưa sản phẩm vào hoạt động, nhấn mạnh rằng khách hàng cần xác nhận từng mốc. Người phỏng vấn hỏi tiếp:",
+      "zh-Hans": "会面中，面试官花了几分钟问他负责过的项目。明凯讲了一个自己的团队曾协调多个部门使产品投入运行的案例，强调客户需要确认每一个里程碑。面试官接着问：",
+      "en": "During the conversation, the interviewer spent a few minutes asking about the projects he had led. Alex described a case in which his team had coordinated several departments to bring a product into operation, emphasizing that clients needed to confirm each milestone. The interviewer asked:"
+    },
+    {
+      "vi": "— Giả sử hiện giờ có một báo cáo lỗi được tóm tắt bằng agent, anh sẽ tự kiểm tra những thông tin cần thiết thế nào trước khi chuyển sang bên khác?",
+      "zh-Hans": "——假设现在有一份故障报告是由AI智能体总结的，在转交给另一个部门之前，您会怎么自行核实必要信息？",
+      "en": "“Suppose you have a bug report summarized by an AI agent. How would you check the necessary information yourself before sending it to another team?”"
+    },
+    {
+      "vi": "Khải mô tả cách liên hệ người phụ trách, xác định đơn vị bị ảnh hưởng, đối chiếu thời điểm và trạng thái cuối cùng.",
+      "zh-Hans": "明凯说明了怎样联系负责人、确定受影响的单位、核对时间和最终状态。",
+      "en": "Alex described how he would contact the person in charge, identify the units affected, and reconcile the times and final status."
+    },
+    {
+      "vi": "— Nếu không có một người chuyên tổng hợp dữ liệu cho anh, anh có tự lấy dữ liệu được không?",
+      "zh-Hans": "——如果没有专人替您汇总数据，您能自己提取数据吗？",
+      "en": "“If you had nobody dedicated to compiling the data for you, could you extract it yourself?”"
+    },
+    {
+      "vi": "— Tùy hệ thống. Nếu có quyền truy cập và biết cách hệ thống ghi nhận thì tôi làm được một phần. Trước đây phần truy vấn phức tạp có người phụ trách riêng.",
+      "zh-Hans": "——取决于系统。如果有访问权限并且知道系统怎样记录信息，我可以做一部分。以前复杂的查询有专人负责。",
+      "en": "“It depends on the system. With access and knowledge of how the system records things, I can do some of it. Previously there was someone specifically responsible for complex queries.”"
+    },
+    {
+      "vi": "— Bên em hiện tại người điều phối phải đảm nhiệm trực tiếp một số việc đó. Các thao tác cơ bản sẽ được đào tạo thêm, nhưng nếu ứng viên đã quen tự thực hiện thì dễ bắt đầu hơn.",
+      "zh-Hans": "——我们现在的协调人员必须直接承担其中一部分工作。基本操作还会提供额外培训，但如果候选人已经习惯自己做，上手就更容易。",
+      "en": "“Here our coordinators currently have to handle some of that work directly. We'll provide additional training on the basic operations, but it’s easier to start if the applicant is already used to performing them.”"
+    },
+    {
+      "vi": "Khải hỏi đến phần quản lý khách hàng, các trường hợp cần thương lượng tiến độ, điều phối nhiều đội. Người kia nói đó cũng là kinh nghiệm có ích, nhưng trước mắt đơn vị cần người trực tiếp vận hành một phạm vi hẹp, không phải trưởng nhóm phụ trách nhiều dự án.",
+      "zh-Hans": "明凯问起客户管理、需要协商进度的情形以及协调多个团队的工作。对方说这些经历也有价值，不过眼下单位需要的是直接在较窄的范围内执行运营的人，而不是负责多个项目的团队主管。",
+      "en": "Alex asked about client management, cases requiring negotiation over timelines, and coordination across teams. The interviewer said that was useful experience too, but right now the organization needed someone directly operating within a narrow scope, not a team leader responsible for several projects."
+    },
+    {
+      "vi": "Họ trao đổi thêm. Khải không trả lời sai một câu nào đến mức phải dừng cuộc gặp, song anh có thể cảm nhận rằng phần kinh nghiệm mình tự tin nhất không trùng với phần họ hỏi nhiều nhất.",
+      "zh-Hans": "他们又交谈了一会儿。明凯没有哪一道问题答得错到必须结束会面，却能感觉到自己最有信心的经验与对方问得最多的部分并不吻合。",
+      "en": "They talked some more. Alex hadn't answered any question so badly that the interview had to be stopped, but he could feel that the experience he was most confident in did not match the area they were asking about most."
+    },
+    {
+      "vi": "Người phỏng vấn nhận hồ sơ, bảo sẽ phản hồi theo địa chỉ đăng ký. Anh bước ra ngoài, nhìn các gian hàng khác, rồi mở điện thoại tìm tin nhắn của Lộc. Định kể cuộc gặp cho người quen nghe, anh lại thôi.",
+      "zh-Hans": "面试官收下简历，说会通过登记的地址回复。他走出去，看了看其他摊位，又打开手机找到家禄的消息。本想把会面的情况告诉熟人，最后还是作罢。",
+      "en": "The interviewer took his résumé and said they would respond using his registered address. Alex walked out, looked at the other booths, then opened his phone to find Felix's message. He thought about telling his acquaintance how the interview went, but then decided against it."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Ở gian hàng Cầu Mây, Trúc phải đợi khá lâu mới đến lượt. Một phụ nữ tên Mai phụ trách trao đổi với ứng viên. Chị ta ngồi cạnh một chiếc màn hình lớn đang hiển thị giao diện thử nghiệm của trợ lý nội bộ. Trên màn hình chỉ có những hồ sơ mẫu. Mai hỏi Trúc có thể đọc tình huống rồi nói mình sẽ kiểm tra điều gì không.",
+      "zh-Hans": "在云桥摊位前，青竹等了很久才轮到她。负责与候选人交流的是个叫梅琳的女人。她坐在一台大屏幕旁，上面显示内部助手的测试界面。屏幕上只有样本档案。梅琳问青竹能否读一下场景，然后说出自己会检查什么。",
+      "en": "At the Cầu Mây booth, Chloe had to wait quite a long time for her turn. A woman named May was in charge of talking with candidates. She sat beside a large monitor displaying a test interface for an internal assistant. Only sample records appeared on the screen. May asked whether Chloe could read the scenario and tell her what she would test."
+    },
+    {
+      "vi": "Tình huống mô tả một khách đã gửi yêu cầu đổi một mặt hàng. Trong dữ liệu mẫu có trạng thái đơn và một dòng ghi chú. Khi người dùng hỏi phải thực hiện bước tiếp theo thế nào, trợ lý đưa ra một câu trả lời trôi chảy.",
+      "zh-Hans": "该场景描述一位已经提出换货申请的客户。样本数据中有订单状态和一条备注。当用户询问下一步该怎么做时，助手给出一个流畅的回答。",
+      "en": "The scenario described a customer who had submitted a request to exchange an item. The sample data contained an order status and a note. When the user asked how to proceed, the assistant provided a fluent answer."
+    },
+    {
+      "vi": "Trúc đọc đi đọc lại, hỏi:",
+      "zh-Hans": "青竹反复读了几遍，问道：",
+      "en": "Chloe read it over several times and asked:"
+    },
+    {
+      "vi": "— Dòng ghi chú ở đây thuộc thời điểm trước hay sau khi trạng thái thay đổi?",
+      "zh-Hans": "——这里的备注是在状态改变之前还是之后写的？",
+      "en": "“Was this note recorded before or after the status changed?”"
+    },
+    {
+      "vi": "Mai mỉm cười.",
+      "zh-Hans": "梅琳微微一笑。",
+      "en": "May smiled."
+    },
+    {
+      "vi": "— Chúng tôi chưa ghi rõ trên màn hình này.",
+      "zh-Hans": "——我们在这个屏幕上还没有明确写出来。",
+      "en": "“We haven't specified that on this screen.”"
+    },
+    {
+      "vi": "— Vậy em chưa biết câu trả lời của trợ lý có đúng trường hợp hiện tại không. Có thể nó đang giải thích quy trình chung, nhưng hồ sơ đã có thay đổi rồi.",
+      "zh-Hans": "——那我还不知道助手的回答是否适用于当前情况。它可能是在解释一般流程，但档案已经发生变化了。",
+      "en": "“Then I don't yet know if the assistant's answer is correct for the current case. It may be explaining the general process, but the record has already changed.”"
+    },
+    {
+      "vi": "— Em sẽ yêu cầu bổ sung gì?",
+      "zh-Hans": "——你会要求添加什么？",
+      "en": "“What would you ask to have added?”"
+    },
+    {
+      "vi": "— Thông tin về phiên bản hồ sơ, nguồn trạng thái được phép dùng, thời điểm đồng bộ. Với chuyện đổi trả, cần phân biệt trường hợp đã được người có quyền xác nhận với trường hợp mới có ghi chú. Sau đó em dựng vài tình huống khác nhau, chẳng hạn cho trạng thái thay đổi giữa hai lần hỏi để xem hệ thống có đọc dữ liệu mới không.",
+      "zh-Hans": "——档案的版本信息、获准使用的状态来源、同步时间。对于退换货，需要区分已经由有权人员确认的情况与仅添加了备注的情况。之后我会构造几个不同的场景，比如两次询问之间改变状态，看看系统有没有读取新数据。",
+      "en": "“Information about the record version, the authorized source of the status, and the time of synchronization. For returns and exchanges, we need to distinguish cases already approved by someone with authority from cases with only a note. Then I'd construct different scenarios, such as changing the status between two queries, to see if the system reads the updated data.”"
+    },
+    {
+      "vi": "Mai ghi lại. Chị hỏi Trúc có sử dụng AI để tạo kiểm thử bao giờ chưa. Cô nói có, kể đúng những việc trong bản hồ sơ đã sửa. Một số đề xuất từ agent giúp cô phát hiện tình huống chưa nghĩ đến. Những đề xuất khác trùng nhau hoặc không có căn cứ nghiệp vụ. Cô thường phải xem lại dữ liệu mẫu và yêu cầu.",
+      "zh-Hans": "梅琳记了下来。她问青竹有没有用过AI生成测试。青竹说有，把自己修改过的简历里的实际工作一一列出。智能体的有些建议帮她发现了此前没想到的场景；其他建议则重复或没有业务依据。她往往需要重新检查样本数据和需求。",
+      "en": "May noted that down. She asked if Chloe had ever used AI to create tests. Chloe said she had and accurately described the work listed in her revised résumé. Some of the agent's suggestions had helped her find scenarios she hadn't considered. Others were duplicates or lacked a basis in the business requirements. She usually had to revisit the sample data and the requirements."
+    },
+    {
+      "vi": "— Bên chị có người kiểm tra phần mô hình và người kiểm tra kết nối rồi — Mai nói. — Chúng tôi cần người đi từ một tình huống sử dụng cụ thể, xem khi đặt công cụ vào công việc thì có những trường hợp nào bị bỏ sót.",
+      "zh-Hans": "——我们这边已经有人负责模型测试，还有人负责连接测试，——梅琳说，——我们需要从具体的使用场景出发，看看工具放进实际工作后有哪些情况被漏掉。",
+      "en": "“We already have someone testing the model and someone testing the integration,” May said. “We need somebody who starts with a concrete use case and sees what situations are missed when the tool is put into a workflow.”"
+    },
+    {
+      "vi": "— Em có thể thử.",
+      "zh-Hans": "——我可以试试。",
+      "en": "“I can try that.”"
+    },
+    {
+      "vi": "— Dự án này mới bắt đầu, chưa biết sau đợt thử nghiệm khách có tiếp tục không. Chị gửi một bài đánh giá ngắn có thù lao, dùng dữ liệu dựng sẵn. Làm xong, hai bên mới quyết định có ký hợp đồng hay không.",
+      "zh-Hans": "——这个项目才开始，还不知道试用结束后客户会不会继续。我会发一个简短的有偿评估任务，用预先准备的数据。做完以后，双方才决定要不要签合同。",
+      "en": "“The project's only just started, and we don't know if the client will continue after the pilot. I'll send a short paid assessment using prepared data. After that's done, both sides can decide whether to sign a contract.”"
+    },
+    {
+      "vi": "Trúc hỏi thời gian thực hiện, tiêu chí đánh giá và việc nhận thanh toán. Mai mở bản thông tin, chỉ những mục đã ghi. Chị nói kết quả bài đánh giá chỉ dùng để xét khả năng làm việc; nếu muốn sử dụng thành phần nào vào dự án, phải thỏa thuận riêng. Trúc xin được nhận bản đó qua địa chỉ thư điện tử của mình.",
+      "zh-Hans": "青竹问完成时间、评分标准和报酬支付的情况。梅琳打开说明文件，指给她看已写明的几项。她说评估结果只用于判断工作能力，如果希望其中某一部分用于项目，就要另行约定。青竹请她把那份材料发到自己的电子邮箱。",
+      "en": "Chloe asked about the time allotted, the assessment criteria, and how payment would be received. May opened an information sheet and pointed to the items already listed. She said the assessment results would only be used to evaluate working ability; if they wanted to use any component in the project, they would agree to that separately. Chloe asked to receive the document at her email address."
+    },
+    {
+      "vi": "Khi bước ra, cô thấy trên tay vẫn còn một bản hồ sơ in. Mai đã lấy thông tin điện tử từ mã đăng ký nên không cần bản giấy. Trúc gấp cẩn thận, nhét vào túi.",
+      "zh-Hans": "走出去时，她发现自己手里还有一份打印好的简历。梅琳已经通过登记码取得电子资料，不需要纸质版。青竹仔细把它折好，塞进包里。",
+      "en": "When she stepped outside, she found she still had a printed copy of her résumé in her hand. May had retrieved the electronic information using the registration code and didn't need the paper version. Chloe folded it carefully and tucked it into her bag."
+    },
+    {
+      "vi": "Khải gọi hỏi cô đang ở đâu. Hai người gặp nhau ở khu bán đồ ăn phía cuối nhà triển lãm. Hàng ghế đã gần kín. Trúc mua một chai nước, Khải chọn một cốc nước không đường.",
+      "zh-Hans": "明凯打电话问她在哪里。两人在展览馆尽头的餐饮区碰面。座椅已经快坐满了。青竹买了一瓶水，明凯选了一杯无糖饮料。",
+      "en": "Alex called to ask where she was. They met in the food area at the far end of the exhibition hall. The rows of chairs were nearly full. Chloe bought a bottle of water and Alex chose an unsweetened drink."
+    },
+    {
+      "vi": "— Em có bài để làm rồi — cô nói.",
+      "zh-Hans": "——我有个任务可以做了，——她说。",
+      "en": "“I've got something to work on,” she said."
+    },
+    {
+      "vi": "— Nhận rồi à?",
+      "zh-Hans": "——被录用了？",
+      "en": "“Did you get the job?”"
+    },
+    {
+      "vi": "— Chưa. Bài đánh giá trước. Họ trả thù lao cho bài ấy.",
+      "zh-Hans": "——还没。先做评估。有评估报酬。",
+      "en": "“Not yet. An assessment first. They pay for the assessment.”"
+    },
+    {
+      "vi": "Khải gật đầu. Anh kể ngắn gọn cuộc phỏng vấn của mình, nói còn phải đợi. Trúc định hỏi liệu người quen có giúp được gì không, nhưng thấy anh đã không muốn đề cập đến nữa.",
+      "zh-Hans": "明凯点头。他简单讲了自己的面试，说还要等结果。青竹本想问他的熟人能不能帮到什么，却见他不愿再提这件事了。",
+      "en": "Alex nodded. He gave a brief account of his interview and said he still had to wait. Chloe was going to ask whether his acquaintance could help, but saw that he no longer wanted to mention it."
+    },
+    {
+      "vi": "— Em đi quanh thêm một lát. Anh còn muốn xem chỗ nào không?",
+      "zh-Hans": "——我再逛一会儿。你还想去哪儿看看？",
+      "en": "“I'll walk around a little longer. Anywhere else you want to look?”"
+    },
+    {
+      "vi": "— Anh xem khu đào tạo nghề bên kia.",
+      "zh-Hans": "——我去看看那边的职业培训区。",
+      "en": "“I'll look at the vocational training area over there.”"
+    },
+    {
+      "vi": "Trúc bảo sẽ gọi khi ra. Khải đi về phía dãy quầy có những cái tên trước đây hiếm khi nằm trong danh sách đơn vị anh quan tâm. Một nơi đào tạo kỹ thuật vận hành cơ bản đặt những tấm ảnh chụp học viên làm việc tại xưởng. Anh đứng đọc bảng giới thiệu, lấy một tờ thông tin, chưa đăng ký.",
+      "zh-Hans": "青竹说出去时会给他打电话。明凯走向那一排摊位，以前那些名字很少出现在他关注的单位名单上。一家提供基础技术运营培训的机构摆出了学员在车间工作的照片。他站着读了宣传板，拿了份资料，还没有报名。",
+      "en": "Chloe said she would call him when she was leaving. Alex headed toward a row of booths whose names would rarely have appeared on his list of organizations of interest in the past. A provider of basic technical operations training had displayed photographs of trainees working in a workshop. He stood reading its information board and took a leaflet, without registering yet."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Vài hôm sau, khi Trúc đang dựng tình huống thử cho bài đánh giá, Khải nhận thư phản hồi. Hồ sơ của anh chưa được chọn vào vòng tiếp theo. Thư cảm ơn anh đã dành thời gian, nói sẽ lưu thông tin ứng viên nếu được phép.",
+      "zh-Hans": "几天后，青竹正在为评估构造测试场景时，明凯收到了回信。他的简历没有入选下一轮。信中感谢他付出时间，并表示如果得到允许，会保留候选人资料。",
+      "en": "A few days later, while Chloe was constructing test scenarios for her assessment, Alex received a reply. His application hadn't been selected for the next round. The email thanked him for his time and said they would keep his applicant information on file if he gave permission."
+    },
+    {
+      "vi": "Anh mở bản hồ sơ của mình, nhìn lại những dòng Uyên đã xem. Có lẽ anh vẫn có thể tìm một vị trí khác phù hợp với quá trình làm việc. Có lẽ những người đồng cấp ngày trước sẽ giới thiệu được một đầu mối tốt hơn. Anh không biết mình có đủ thời gian để đợi cơ hội ấy xuất hiện hay không.",
+      "zh-Hans": "他打开自己的简历，重新看了看静姝审阅过的几行。也许他还是能够找到一个与工作经历相符的其他职位。也许以前和自己同级的人可以介绍一个更好的机会。他不知道自己是否有足够的时间等这样的机会出现。",
+      "en": "He opened his résumé and looked again at the lines Olivia had reviewed. Perhaps he could still find another position suited to his work history. Perhaps someone who had once been his peer could introduce him to a better lead. He didn't know if he had enough time to wait for that opportunity to arise."
+    },
+    {
+      "vi": "Khải chuyển bản thông tin khóa đào tạo đã lấy sang thư mục việc làm. Sau đó anh nhắn vào nhóm hỏi Trúc bài đánh giá tiến triển ra sao.",
+      "zh-Hans": "明凯把拿来的培训课程资料移到求职文件夹。然后他在群里发消息，问青竹的评估进展怎样。",
+      "en": "Alex moved the information about the training course he had collected to his job-search folder. Then he messaged the group to ask how Chloe was getting along with the assessment."
+    },
+    {
+      "vi": "Trúc gửi lại một câu:",
+      "zh-Hans": "青竹回了一句：",
+      "en": "Chloe sent a reply:"
+    },
+    {
+      "vi": "— Em đang làm. Có một tình huống chưa rõ nên em hỏi họ trước.",
+      "zh-Hans": "——正在做。有一个场景还不清楚，我先问他们了。",
+      "en": "“I'm working on it. One scenario isn't clear, so I've asked them about it first.”"
+    },
+    {
+      "vi": "Anh trả lời:",
+      "zh-Hans": "他回答：",
+      "en": "He replied:"
+    },
+    {
+      "vi": "— Ừ, hỏi cho rõ hẵng làm.",
+      "zh-Hans": "——嗯，问清楚了再做。",
+      "en": "“Yes, get it clarified before you go on.”"
+    },
+    {
+      "vi": "Trúc đặt điện thoại xuống. Trên màn hình máy tính của cô, trợ lý đang đưa ra một câu trả lời dài. Cô tách riêng một lời khẳng định mà người sử dụng chưa cung cấp thông tin để xác minh. Ngày xưa, khi làm việc ở Lam Trục, cũng có lúc cô phải yêu cầu một người viết mã mở lại hồ sơ lỗi sau khi anh ta đã đánh dấu hoàn tất.",
+      "zh-Hans": "青竹放下手机。电脑屏幕上的助手正在生成一段长回答。她把一条用户还没有提供信息可供核实的断言单独挑了出来。从前在蓝轴工作时，有些时候她也得叫程序员重新打开故障档案，尽管对方已经将它标记为完成。",
+      "en": "Chloe put her phone down. On her computer screen, the assistant was giving a long answer. She isolated an assertion for which the user had not provided any information that would allow it to be verified. In the past, working at Lam Trục, there had also been times when she had to ask a programmer to reopen a bug record after he had marked it complete."
+    },
+    {
+      "vi": "Cảm giác quen thuộc ấy khiến cô bớt căng thẳng. Cô chưa có công việc mới, chưa biết cuối tháng mình sẽ nhận được bao nhiêu. Nhưng cô đã tìm thấy một việc trước mắt mà mình biết nên bắt đầu từ đâu.",
+      "zh-Hans": "那种熟悉的感觉让她没那么紧张了。她还没有新工作，还不知道月底能拿到多少钱。但她眼下找到了一件事，知道该从哪里开始做。",
+      "en": "The familiar feeling eased her anxiety. She did not yet have a new job and didn't know how much she would receive at the end of the month. But she had found something to work on for the moment, something she knew where to start."
+    }
+  ]
+}

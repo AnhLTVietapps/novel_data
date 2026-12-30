@@ -1,0 +1,349 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 4,
+  "chapter_title": {
+    "vi": "Giá của một bản thiết kế",
+    "zh-Hans": "一份设计的价格",
+    "en": "The Price of a Design"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Cha Việt đã tháo tay vịn của một chiếc ghế gỗ từ chiều hôm trước. Đến sáng, mấy con vít vẫn được để trên chiếc đĩa nhỏ cạnh cửa sổ. Việt đi qua, thấy ông đang cúi nhìn chỗ gỗ đã rạn, lấy ngón tay sờ vào một đường nứt.",
+      "zh-Hans": "卓越的父亲前一天傍晚就拆下了一把木椅的扶手。到了早晨，那几颗螺丝还放在窗边的小碟子里。卓越经过时，看见父亲正弯腰观察开裂的木头，用手指摸着一道裂缝。",
+      "en": "Evan's father had taken the armrest off a wooden chair the previous afternoon. By morning, the screws were still on a little saucer by the window. As Evan passed, he saw his father bending to inspect the cracked wood, running a finger along a split."
+    },
+    {
+      "vi": "— Bố chờ con về rồi làm. Đừng ngồi xuống cái ghế ấy nữa.",
+      "zh-Hans": "“爸，等我回来再弄。别再坐那把椅子了。”",
+      "en": "“Wait until I get home to fix it, Dad. Don't sit in that chair again.”"
+    },
+    {
+      "vi": "— Bố có ngồi đâu. Bố muốn xem chỗ này dày bao nhiêu thì lắp được cái khác.",
+      "zh-Hans": "“我又没坐。我想看看这里需要多厚的木头，才能安个新的上去。”",
+      "en": "“I'm not sitting in it. I just want to see how thick this part has to be before we can fit a replacement.”"
+    },
+    {
+      "vi": "— Tối con xem.",
+      "zh-Hans": "“晚上我看看。”",
+      "en": "“I'll take a look tonight.”"
+    },
+    {
+      "vi": "Ông nghe con nói, đặt chiếc tay vịn xuống. Mấy tháng nay, Việt phải thu xếp giờ làm và giờ ở nhà sao cho có thời gian đưa cha đi lấy thuốc hoặc mua cho ông những thứ nặng. Ông vẫn tự làm được nhiều việc, chỉ hay cố làm một việc mà con trai nghĩ là ông không cần phải làm nữa. Cái ghế đã theo hai cha con từ hồi Việt còn đi học. Mặt ngồi bị lõm, có một nan gỗ hơi lung lay. Cha anh không muốn bỏ.",
+      "zh-Hans": "父亲听了儿子的话，把扶手放了下来。这几个月，卓越不得不安排好自己的工作时间和在家时间，以便有空带父亲去取药，或者替他买些重的东西。老人仍能自己做很多事情，只是经常坚持做儿子觉得他已经没必要做的事。这把椅子从卓越还在上学时就一直陪着父子俩。座面凹陷，有一根木条也有点松动。父亲舍不得扔。",
+      "en": "His father listened and put down the armrest. For the past few months, Evan had had to arrange his time at work and at home so he could take his father to collect medication or buy heavy things for him. His father could still manage a great many tasks himself, but tended to insist on doing the things his son thought he no longer needed to do. The chair had been with them since Evan was still at school. Its seat was sunken and one of the wooden slats was a little loose. His father was reluctant to throw it away."
+    },
+    {
+      "vi": "Trước khi ra ngoài, Việt kiểm tra lại bếp. Trong nồi có phần cháo đã nấu, chỉ cần làm nóng khi ăn. Anh hỏi cha trưa nay có cần mua thêm gì không. Ông bảo ngoài cửa có cái bảng thông báo sửa đường nước, đi qua nhớ đọc giúp. Việt chụp phần thông báo, gửi vào điện thoại của cha rồi đi làm.",
+      "zh-Hans": "出门前，卓越又检查了一遍厨房。锅里有煮好的粥，吃的时候热一下就行。他问父亲中午还需不需要买点什么。父亲说门外有一张修水管的通知，让他路过时帮忙看看。卓越拍下通知，发到父亲的手机上，然后去上班。",
+      "en": "Before leaving, Evan checked the kitchen again. There was cooked porridge in the pot that only needed heating before his father ate it. He asked if his father needed anything else bought for lunch. The old man said there was a notice outside about repairs to the water pipes and asked him to read it on his way past. Evan photographed the notice, sent it to his father's phone and left for work."
+    },
+    {
+      "vi": "Anh đến Lam Trục Systems sớm hơn thường lệ vì hôm ấy phải chuẩn bị một bản trình diễn cho khách hàng. Đội của anh đang nghiên cứu cách cải tiến màn hình tiếp nhận đơn của một doanh nghiệp phân phối đồ dùng gia đình. Bản thử mới chỉ cần cho thấy cách người quản lý nhìn toàn bộ công việc đang chờ; chưa có kết nối thật, chưa được đưa vào sản phẩm.",
+      "zh-Hans": "那天卓越比平时早些到达蓝轴系统公司，因为他需要为客户准备一个演示。团队正在研究如何改进一家家居用品分销企业的订单接收界面。现阶段的原型只需要展示管理人员如何浏览全部待处理的工作，尚无真实的数据连接，也没有部署到产品中。",
+      "en": "Evan arrived at Lam Trục Systems earlier than usual that day because he had to prepare a demonstration for a customer. His team was studying ways to improve the order intake interface for a household goods distributor. The prototype only had to show how managers could view all their pending work; it had no live connections and had not been incorporated into the product."
+    },
+    {
+      "vi": "Việt đã tham gia ba cuộc trao đổi về công việc này. Có một người quản lý muốn thấy mọi trạng thái trên cùng một màn hình. Nhân viên trực quầy lại nói họ chỉ quan tâm đến những hồ sơ mới phát sinh. Người phụ trách giao hàng thì thường mở phần mềm trên điện thoại ở ngoài kho. Ba nhóm này có điểm chung nhưng không dùng cùng một cách. Hồi trước, Việt thường phải tự phác sơ bộ trên giấy rồi dựng mẫu trên máy, làm vài phương án để gửi nhóm xem. Đôi khi việc chọn màu và cân khoảng cách cũng mất quá nhiều thời gian trước khi mọi người bắt đầu trao đổi về câu hỏi quan trọng hơn: người dùng sẽ làm gì.",
+      "zh-Hans": "卓越已经参加过三次关于这项工作的讨论。有位经理想在同一个界面上看到全部状态，值台员工却说他们只关心刚出现的记录。负责配送的人则经常在仓库外用手机打开软件。这三组人有共同需求，但使用方式各不相同。过去，卓越通常要先在纸上勾画，再用电脑制作样稿，做出几种方案发给团队。有时还没开始讨论更重要的问题——用户究竟要做什么——选颜色和调整间距就耗去了太多时间。",
+      "en": "Evan had been to three discussions about the work. One manager wanted to see every status on a single screen, whereas the employees at the counter said they only cared about newly arriving records. The person responsible for deliveries generally opened the software on a phone outside the warehouse. The three groups had things in common but didn't use the software in the same way. Previously Evan had usually sketched the basics on paper, then built mock-ups on his computer and prepared several options for the team to review. Sometimes selecting colours and balancing spacing consumed too much time even before they began discussing the more important question: what the user would do."
+    },
+    {
+      "vi": "Sáng nay, anh mở công cụ thiết kế có hỗ trợ tạo mẫu bằng AI đã được công ty phê duyệt. Anh mô tả luồng sử dụng, ghi các trạng thái dựa trên tài liệu chung của sản phẩm, tạo dữ liệu giả và yêu cầu một bản không có những tính năng chưa xác nhận. Công cụ dựng một màn hình thử trong vài phút. Những bảng biểu nằm ngay hàng lối, các trạng thái có màu khác nhau, mỗi góc đều có những con số mẫu.",
+      "zh-Hans": "今天早晨，他打开公司批准使用、支持AI生成原型的设计工具。他描述使用流程，根据产品的共有文档列出各种状态，生成模拟数据，并要求不要添加尚未确认的功能。工具几分钟内就生成了一个示例界面。表格排列得整整齐齐，各状态用不同颜色表示，界面的各个角落也填有示例数字。",
+      "en": "This morning he opened a company-approved design tool with AI-assisted prototyping. He described the user flow, specified statuses from the shared product documentation, created synthetic data and requested a version without any unconfirmed features. The tool produced a prototype screen in a few minutes. The tables lined up neatly, the statuses were colour-coded, and there were sample figures in every corner."
+    },
+    {
+      "vi": "Việt nhìn nó một lúc, chỉnh chiều rộng. Anh thấy phần danh sách chưa dành đủ chỗ cho các tên dài. Khi anh yêu cầu làm thêm phương án dạng bảng và dạng thẻ, công cụ trả kết quả ngay trong cùng tệp làm việc. Anh so sánh, bỏ bớt những biểu tượng chỉ để trang trí. Sau một giờ, anh đã có cái mà trước đây có thể phải làm tới cuối ngày.",
+      "zh-Hans": "卓越看了一会儿，调整了宽度。他发现列表没有为较长的名称留足空间。他要求再生成表格和卡片两种方案时，工具直接把结果放到了同一个工作文件里。他比较了一遍，去掉了几个仅用于装饰的图标。一小时后，他已经拿到了过去可能要做到下班才能完成的东西。",
+      "en": "Evan looked at it for a while and adjusted the width. He noticed that the list did not leave enough room for longer names. When he requested additional table and card layouts, the tool returned them within the same working file. He compared them and removed some purely decorative icons. After an hour, he had something that previously might have taken him until the end of the day."
+    },
+    {
+      "vi": "Nhi ghé qua hỏi có thể xem phần luồng chuyển hỗ trợ mà hôm trước hai người trao đổi không. Việt mở một tệp khác, chỉ cho cô xem phương án hiển thị nút. Cô đọc, nhắc anh đừng giấu phần lịch sử trò chuyện ở phía dưới màn hình vì người sử dụng có khi muốn kiểm tra lại nội dung trước đó. Anh ghi vào sổ rồi quay về màn hình đang dựng.",
+      "zh-Hans": "可儿经过时，问能不能看看前几天两人讨论的转接支持流程。卓越打开另一个文件，给她看按钮的显示方案。她看完提醒他，别把聊天历史藏到界面底部，因为用户有时会想查阅以前谈过的内容。他记到本子上，然后回到正在制作的界面。",
+      "en": "Mia stopped by to ask if she could see the support handover flow they had discussed the other day. Evan opened another file and showed her the proposed button placement. She read it and reminded him not to conceal the conversation history at the bottom of the screen, since users sometimes wanted to check earlier messages. He made a note and returned to the screen he was building."
+    },
+    {
+      "vi": "— Nhanh chưa từng thấy — anh bảo, chỉ cho Nhi các bản mẫu.",
+      "zh-Hans": "“以前可从没这么快过。”他指着那些样稿对可儿说。",
+      "en": "“I've never seen anything this fast,” he told Mia, pointing at the mock-ups."
+    },
+    {
+      "vi": "— Cái nào mình định đưa khách xem?",
+      "zh-Hans": "“我们打算给客户看哪一个？”",
+      "en": "“Which one are we showing the customer?”"
+    },
+    {
+      "vi": "— Cái thứ hai. Cái thứ nhất trông đẹp nhưng người dùng ở quầy sẽ phải bấm nhiều. Em định hỏi họ về mấy dữ liệu chính trước.",
+      "zh-Hans": "“第二个。第一个好看，但柜台的用户得点好几次。我打算先问问他们几项主要数据的需求。”",
+      "en": "“The second. The first looks good, but counter staff would have to do a lot of clicking. I'm planning to ask them about the key data first.”"
+    },
+    {
+      "vi": "Cô nhìn phương án thứ hai, nói màu cam ở trạng thái chờ hơi giống cảnh báo lỗi. Việt chỉnh lại ngay. Anh không thấy khó chịu khi phải đổi. Trước đây, anh có thể tiếc cả buổi mình đã bỏ ra để dựng phương án đó. Bây giờ phần dựng mới gần như không tốn công, điều hiếm nhất là phải hiểu người ta muốn gì.",
+      "zh-Hans": "她看着第二个方案，说用橙色表示等待状态有点像故障警告。卓越立刻改了颜色。他并不觉得必须调整有什么令人不快。过去他可能会心疼自己花费大半天才做出的那套方案。而现在重新生成几乎不费力，最难得的反而是弄清楚人家想要什么。",
+      "en": "She examined the second option and said the orange used for the pending status looked rather like an error warning. Evan changed it at once. He didn't mind making the alteration. Before, he might have regretted the hours he'd spent building that option. Now generating a replacement took almost no effort; the scarce resource was understanding what people actually wanted."
+    },
+    {
+      "vi": "Khoảng mười giờ, Mẫn ngồi xuống cạnh Việt. Chị được giao xem các từ sẽ xuất hiện trong bản trình diễn. Chị đã làm công việc tài liệu và bản địa hóa sản phẩm từ khi một tính năng còn có thể được giới thiệu qua một tập hướng dẫn dày, phát hành theo từng quý. Bây giờ thay đổi một nút, cả hướng dẫn trực tuyến lẫn cửa sổ trợ giúp đều phải đổi theo nhiều phiên bản.",
+      "zh-Hans": "大约十点钟，思敏在卓越身边坐下。她被安排审核演示里要出现的文字。她从产品的一项功能还能用一本按季度发布的厚厚的说明手册来介绍的年代起，就在做文档和产品本地化的工作。现在只要改一个按钮，在线说明和帮助窗口就都得跟着不同的版本一起调整。",
+      "en": "At about ten, Alice sat down beside Evan. She had been assigned to review the wording that would appear in the demonstration. She had worked in documentation and product localisation since the days when a feature could still be introduced in a thick user manual released every quarter. Now one change to a button meant updating both the online instructions and the help windows across multiple versions."
+    },
+    {
+      "vi": "— Cái chữ này của em là gì đây?",
+      "zh-Hans": "“你这里写的是什么？”",
+      "en": "“What's this wording here?”"
+    },
+    {
+      "vi": "Việt nhìn chỗ chị chỉ. Trên bản mới có một nút ghi \"Tự động xác nhận toàn bộ\". Công cụ sinh giao diện đã tự thêm vào theo cách nó thấy hợp lý, trong khi sản phẩm của họ chỉ cho phép chọn những mục đủ điều kiện rồi xác nhận theo quyền. Việt nhớ tới yêu cầu tránh những tính năng chưa có.",
+      "zh-Hans": "卓越看向她指出的地方。新样稿上有一个按钮，写着“自动确认全部”。界面生成工具自作主张添加了它，因为认为这样合乎逻辑，可他们的产品只能按权限选择符合条件的项目再进行确认。卓越想起了自己曾要求不要添加尚不存在的功能。",
+      "en": "Evan looked where she was pointing. The new version had a button labelled “Automatically confirm all”. The interface generation tool had added it because it seemed logical, whereas their product only allowed eligible items to be selected and confirmed according to permissions. Evan remembered his instruction to avoid including unavailable features."
+    },
+    {
+      "vi": "— Em sửa. Nó không nên ghi toàn bộ.",
+      "zh-Hans": "“我改一下。不应该写全部。”",
+      "en": "“I'll fix that. It shouldn't say ‘all’.”"
+    },
+    {
+      "vi": "Mẫn còn phát hiện trong phần mô tả có chỗ gọi \"phiếu\" là đơn, chỗ khác gọi \"hồ sơ\" là hàng. Một đoạn hướng dẫn ghi rằng sản phẩm sẽ không để xảy ra trùng lặp, trong khi tài liệu hiện hành chỉ khẳng định hệ thống có thể phát hiện một số trường hợp cần kiểm tra.",
+      "zh-Hans": "思敏还发现说明文字里有一处把“单据”称为订单，另一处又把“记录”称为货物。一段操作说明保证产品不会出现重复，而现行文档只声称系统可以发现一些需要检查的情况。",
+      "en": "Alice also found that one part of the description referred to a “ticket” as an order, and another called a “record” goods. One passage promised that the product would prevent duplication, although current documentation only stated that the system could detect certain cases that needed checking."
+    },
+    {
+      "vi": "— Hôm trước chị Nhi vừa nhận một vụ như thế — Việt nói.",
+      "zh-Hans": "“前几天可儿姐刚接到过一起这样的事。”卓越说。",
+      "en": "“Mia handled a case just like that the other day,” Evan said."
+    },
+    {
+      "vi": "— Thì đấy. Mình có thấy một vài trường hợp, người dùng lại tưởng họ được bảo đảm không trùng bao giờ. Nếu chưa biết rõ thì đừng viết.",
+      "zh-Hans": "“就是啊。我们只看见过几种情况，用户却会以为自己永远不会遇到重复。没弄清楚就不要写。”",
+      "en": "“Exactly. We've seen a few cases, but the users will think they're guaranteed never to have any duplicates. If we don't know for sure, don't write it.”"
+    },
+    {
+      "vi": "Họ sửa từng dòng ngay trên bản thử. Mẫn đề nghị Việt đưa cho chị các câu do AI sinh tách riêng, để kiểm tra trước khi ghép vào những màn hình tiếp theo. Phần công cụ làm nhanh, phần chị kiểm tra cũng có thể được trợ lý hỗ trợ tìm các từ không thống nhất. Mẫn bảo muốn thử, nhưng bảo Việt đừng đề nghị máy tự sửa cả tệp. Có những trường hợp cách gọi cũ đã được khách quen sử dụng, muốn thay phải báo với nhóm phụ trách.",
+      "zh-Hans": "他们在样稿上逐行修改。思敏建议卓越把AI生成的文字单独提交给她，在放入后续界面之前先检查。工具生成得快，她的检查工作也可以用助手来查找不一致的术语。思敏说她想试一试，不过让卓越别要求机器直接修改整份文件。有些老的叫法已经被熟悉产品的客户使用了，如果想改，得先通知负责的团队。",
+      "en": "They corrected the lines one by one in the prototype. Alice asked Evan to give her the AI-generated sentences separately for review before merging them into subsequent screens. The tool worked quickly, and an assistant could help her review by identifying inconsistent terms too. Alice said she wanted to try, but told Evan not to ask the machine to rewrite the entire file. Some older terms were already familiar to customers and could not be changed without informing the team responsible."
+    },
+    {
+      "vi": "Mẫn mở tài liệu cũ trên màn hình thứ hai, so sánh với phần chữ trong bản mẫu. Chị không làm việc này bằng cách nhớ tất cả những gì đã viết. Có một bảng thuật ngữ dùng chung mà mỗi lần thay đổi đều có người xem và ghi ngày cập nhật. Chị tìm tên một chức năng, chỉ cho Việt xem ba chỗ cần giữ giống nhau.",
+      "zh-Hans": "思敏在另一块屏幕上打开以前的文档，与样稿里的文字逐一比较。她并不是靠记忆所有写过的内容来完成这项工作。团队有一份共享术语表，每次变更都有人审核，记录更新日期。她搜到某项功能的名称，给卓越指出三个必须保持一致的地方。",
+      "en": "Alice opened the earlier documentation on her second screen and compared it to the text in the mock-up. She did not do this by remembering everything she'd ever written. There was a shared terminology list, with each change reviewed and dated. She found the name of a feature and pointed out three places to Evan where it had to remain consistent."
+    },
+    {
+      "vi": "— Mấy chữ ấy mà để nó viết lại tùy màn hình thì tới lúc khách tìm hướng dẫn, khách tìm không ra đâu em.",
+      "zh-Hans": "“要是让它按不同界面随便改这些字，到了客户找操作说明的时候，他们就找不到了。”",
+      "en": "“If you let it rewrite those terms differently on every screen, customers won't be able to find the instructions when they need them.”"
+    },
+    {
+      "vi": "Việt đọc rồi sửa tên nút. Anh tự hỏi liệu có thể thêm bảng thuật ngữ vào phần thiết lập công cụ để giảm việc sửa tay không. Mẫn nói có thể dùng bản được cấp phép, nhưng còn phải giữ đúng phiên bản. Họ ghi một việc nhỏ cho những ngày tới: tìm cách giúp bộ tạo mẫu lấy tên từ danh sách đã được duyệt, rồi kiểm tra phần ngoại lệ trước khi dùng rộng.",
+      "zh-Hans": "卓越看过之后，改了按钮名称。他想能不能把术语表加到工具的设置里，以减少手工修改。思敏说可以使用经过授权的版本，不过还要保证版本正确。他们记下一项接下来几天要处理的小任务：设法让原型生成工具从审核过的清单里获取名称，再检查异常情况后推广使用。",
+      "en": "Evan read it and corrected the button name. He wondered if they could add the terminology list to the tool's configuration and reduce the manual corrections. Alice said that they could use the authorised list, but would also have to keep the version current. They noted a small task for the coming days: find a way for the prototype generator to retrieve names from the approved list, then verify the exceptions before using it more widely."
+    },
+    {
+      "vi": "Đến lúc gặp khách, Việt đã có ba màn hình nối với nhau và một vài trạng thái thử. Anh trình bày trên máy công ty trong phòng họp, nói rõ đây là dữ liệu tạo cho việc minh họa. Đầu bên kia có ông phụ trách dự án phía khách và hai người làm tại cửa hàng. Ông phụ trách nhìn hình một lúc, nói.",
+      "zh-Hans": "到了与客户会面时，卓越已经有三个相互连接的界面和几个测试状态。他在会议室里用公司电脑讲解，明确说明这些数据是为了演示而生成的。对面有客户方的项目负责人和两名门店员工。负责人看了界面一会儿，说道：",
+      "en": "By the time he met the customer, Evan had three linked screens and several test statuses. He presented them on the company computer in the meeting room, making clear that the data was generated for demonstration. On the other end were the customer's project lead and two people working in stores. The project lead examined the image for a moment and said,"
+    },
+    {
+      "vi": "— Thường cái này mất bao lâu bên em nhỉ?",
+      "zh-Hans": "“你们通常要花多久做这个？”",
+      "en": "“How long does something like this normally take you?”"
+    },
+    {
+      "vi": "Việt giải thích còn phải nhận góp ý, kiểm tra tính phù hợp và làm rõ phạm vi. Ông cười.",
+      "zh-Hans": "卓越解释说，还要收集意见、检验是否合适以及弄清楚工作范围。对方笑了笑。",
+      "en": "Evan explained that they still had to collect feedback, check suitability and clarify the scope. The man smiled."
+    },
+    {
+      "vi": "— Anh hỏi vì hôm qua chị bên anh cũng làm bằng một công cụ trên mạng. Gõ vài dòng là ra cả một trang. Trang của chị ấy trông cũng được lắm.",
+      "zh-Hans": "“我问是因为昨天我们这边有位同事也用网上的工具做过。敲几行字就出来一整页。她做的那页看着也不错。”",
+      "en": "“I'm asking because one of our colleagues made something with an online tool yesterday too. A few lines of text and a whole page appeared. Hers looked pretty good as well.”"
+    },
+    {
+      "vi": "— Vâng. Giờ dựng mẫu nhanh hơn nhiều rồi anh.",
+      "zh-Hans": "“是的。现在生成原型确实快多了。”",
+      "en": "“Yes. Prototyping is a lot faster now.”"
+    },
+    {
+      "vi": "— Thế bên em làm thêm vài phương án nữa cho anh xem được không? Thêm một cái giống như trang quản lý ở kho, một cái riêng cho điện thoại. Hồi đầu anh ngại hỏi nhiều vì bên em báo mất thời gian. Giờ nó làm nhanh thế chắc thêm hai, ba kiểu cũng không có vấn đề gì.",
+      "zh-Hans": "“那你们能不能再做几种方案给我看看？再来一个像仓库管理页面的，一个专门用于手机的。刚开始我不好意思问太多，因为你们说费时间。现在做起来这么快，再多两三个样式应该没什么问题吧。”",
+      "en": "“Could you make a few more options for me to see, then? One like the warehouse management page and one specifically for phones. At first I didn't want to ask for too much because you said it would take time. Now that it's so fast, another two or three variations shouldn't be a problem.”"
+    },
+    {
+      "vi": "Việt chưa trả lời ngay. Một người làm ở cửa hàng đang ngồi bên ông phụ trách. Chị muốn nói gì đó, nhưng phải đợi cuộc trao đổi về các phương án kết thúc. Việt quay sang hỏi chị khi mở hệ thống vào đầu ca, chị cần nhìn thấy gì.",
+      "zh-Hans": "卓越没有马上回答。坐在项目负责人旁边的一位门店员工似乎想说什么，却不得不等方案的讨论结束。卓越转而问她，在一个班次开始时打开系统，希望看到什么。",
+      "en": "Evan did not answer right away. A store employee was sitting beside the project lead. She looked as though she wanted to say something, but had to wait for the discussion of the alternatives to finish. Evan turned and asked her what she needed to see when opening the system at the start of her shift."
+    },
+    {
+      "vi": "— Em muốn biết có cái nào tới muộn để báo ngay — chị nói. — Còn những cái đã xong nhìn làm gì.",
+      "zh-Hans": "“我想知道有没有哪一单迟到了，好马上通报。”她说，“已经完成的那些还有什么好看的。”",
+      "en": "“I need to know if anything's late so I can report it straightaway,” she said. “What's the use in looking at what has already been done?”"
+    },
+    {
+      "vi": "Anh chỉ vào lựa chọn lọc danh sách. Chị thử thao tác trên bản được chia sẻ. Sau mấy lần nhấn, chị tìm thấy biểu tượng yêu cầu.",
+      "zh-Hans": "他指给她看列表筛选选项。她试着在共享的原型里操作，点了几次才找到需要的图标。",
+      "en": "He directed her to the option for filtering the list. She tried it on the shared prototype and found the icon she needed after several clicks."
+    },
+    {
+      "vi": "— Nếu em ra kho thì sao? Cái này chữ bé quá. Với lại tay đang cầm giỏ hàng, em đâu giữ được điện thoại bằng hai tay.",
+      "zh-Hans": "“那要是我去仓库呢？这里的字太小了。再说手里提着货篮，我也不能两只手都拿着手机。”",
+      "en": "“What if I go out to the warehouse? The lettering here is too small. And if I've got a stock basket in one hand, I can't hold my phone in both hands.”"
+    },
+    {
+      "vi": "Việt ghi vào sổ. Chị mô tả lúc nhân viên dùng điện thoại họ thường chỉ xem vài trạng thái và đánh dấu đã nhận. Có lúc thiết bị đang cầm nằm trong một cái bao nhựa chống bụi, khó dùng những nút quá sát nhau. Người phụ trách giao hàng nói nếu có một phần lựa chọn nhanh cho trường hợp ấy thì tốt. Còn bảng đầy đủ nên để người quản lý nhìn ở màn hình máy tính.",
+      "zh-Hans": "卓越把这些记到本子上。她描述说，员工使用手机时通常只看几种状态，并标记已收到的货物。有时手里的设备装在一个防尘塑料套里，很难点击距离太近的按钮。负责配送的人说，如果能给这种情况提供一个快捷选项就好。完整的表格则应该留给管理员在电脑屏幕上看。",
+      "en": "Evan wrote it down. She described how staff using their phones usually checked only a few statuses and marked items as received. Sometimes the device they held was inside a plastic dust cover, making closely spaced buttons difficult to use. The delivery supervisor said a quick-selection feature for that situation would be good. The full table ought to remain available for managers on a computer screen."
+    },
+    {
+      "vi": "Việt đề nghị làm thử một luồng cho công việc của chị, thay vì thêm nhiều hình ảnh chỉ khác màu sắc và bố cục. Người phụ trách công ty khách hỏi.",
+      "zh-Hans": "卓越提议针对她实际的工作试做一个流程，而不是再增加几张仅在颜色和布局上有所区别的图片。客户方的负责人问道：",
+      "en": "Evan suggested prototyping a flow for the work she performed, instead of adding several images that only differed in layout and colour. The client company's project lead asked,"
+    },
+    {
+      "vi": "— Luồng mới thì vẫn cần báo chi phí riêng à?",
+      "zh-Hans": "“新流程仍然需要单独报价吗？”",
+      "en": "“Would a new flow still need a separate cost estimate?”"
+    },
+    {
+      "vi": "— Bên em cần xem hiện sản phẩm hỗ trợ tới đâu. Dựng hình thì dễ, nhưng để thiết bị ở kho dùng được như chị nói thì còn phải kiểm tra thao tác và dữ liệu nào thực sự có sẵn.",
+      "zh-Hans": "“我们得确认现有产品能够支持到什么程度。生成图片很容易，但要让仓库里的设备按这位同事刚才说的那样使用，还得检查操作方式，以及究竟有什么数据可供调用。”",
+      "en": "“We need to see how far the current product supports it. Building a picture is easy, but to make it work on warehouse devices in the way she's described, we still need to check the interactions and which data is actually available.”"
+    },
+    {
+      "vi": "— Anh chỉ muốn xem ý tưởng. Các em cứ làm trước một cái cho anh.",
+      "zh-Hans": "“我只想看一下构想。你们就先给我做一个吧。”",
+      "en": "“I just want to see the idea. Make me one to start with.”"
+    },
+    {
+      "vi": "— Vâng, phần thử trong phạm vi thì được. Còn mấy trường hợp ngoài yêu cầu hôm nay, em sẽ trao đổi lại nhóm để khỏi làm cái mình không dùng đến.",
+      "zh-Hans": "“没问题，在范围内的尝试可以做。至于超出今天要求的情况，我会回去和团队讨论，以免做出用不到的东西。”",
+      "en": "“Certainly, we can prototype within scope. For the cases outside today's requirements, I'll go back to the team so we don't build things we won't use.”"
+    },
+    {
+      "vi": "Người kia gật đầu. Ông còn gửi một ví dụ hình ảnh được tạo bởi công cụ bên mình. Việt xem qua, thấy có một phần giao diện khá đẹp, nhưng các biểu tượng không có tên, những con số bên dưới đồ thị cũng không có mối quan hệ với dữ liệu đã nêu. Anh nói có một vài chi tiết bố cục có thể đưa vào thảo luận, không nên lấy toàn bộ làm hình của chức năng thật.",
+      "zh-Hans": "对方点了点头，又发来一张他们自己的工具生成的图。卓越看了一遍，发现其中有一部分界面挺漂亮，但图标没有名称，图表下面的数字也与已经说明的数据毫无关系。他说有些布局细节可以拿来讨论，却不建议直接把整张图用作实际功能的设计。",
+      "en": "The man nodded and sent another example generated by his team's tool. Evan looked it over and found an attractive section of interface, but the icons had no labels, and the numbers beneath the graph bore no relationship to the data that had been specified. He said several layout details might be worth discussing, but the entire image should not be taken as a design for the actual feature."
+    },
+    {
+      "vi": "Cuối buổi, hai bên thống nhất ghi lại nhu cầu về điện thoại và các trạng thái cần ưu tiên. Khải sẽ xác nhận phạm vi thử tiếp theo rồi mới thống nhất lịch. Mẫn bổ sung lời ghi chú rằng tất cả con số trong bản trình diễn chỉ là dữ liệu minh họa. Một công việc tưởng đã hoàn tất trong buổi sáng bỗng có thêm những việc tiếp theo, nhưng Việt thấy đấy là những việc đáng làm. Anh không cần ngồi đổi màu vài màn hình để biết người cầm giỏ hàng gặp khó khăn gì.",
+      "zh-Hans": "会议结束时，双方同意记录手机使用的需求与应优先显示的状态。明凯会先确认下一阶段试做的范围，再商定日程。思敏补上注释，说明演示中的所有数字都只是示例数据。一项原本以为上午已经完成的工作突然多了后续事项，但卓越觉得这些事值得做。他不需要坐在那里给几张界面改配色，才能了解提着货篮的人究竟遇到了什么困难。",
+      "en": "At the end of the meeting, both sides agreed to record the requirements for phone use and the statuses needing priority. Alex would confirm the scope of the next prototype before agreeing on the schedule. Alice added a note explaining that all numbers shown in the demo were illustrative data. Work that had seemed complete in the morning had suddenly generated further tasks, but Evan felt these were worth doing. He did not have to sit changing colours on several screens to find out what difficulties someone carrying a stock basket had."
+    },
+    {
+      "vi": "Trong giờ nghỉ, Việt mua một hộp cơm ở dưới phố. Anh vừa mở nắp thì nhận tin nhắn của một người bạn cũ hỏi có muốn làm thêm thiết kế một trang giới thiệu hay không. Khách của người bạn đã dùng công cụ tạo được một mẫu, chỉ cần một người làm lại cho đúng để giao. Giá thấp hơn khá nhiều so với những lần trước.",
+      "zh-Hans": "休息时间，卓越在楼下街上买了一盒饭。他刚打开盒盖，就收到一个老朋友的消息，问他愿不愿意接一份额外工作，设计一个介绍页面。朋友的客户已经用工具生成了一份样稿，只需要找个人重新做对，再交付。价钱比以往低了不少。",
+      "en": "During his break, Evan bought a box of rice down the street. He had just opened the lid when an old friend messaged him to ask whether he wanted to take on some extra work designing a landing page. The friend's customer had already created a mock-up with a tool and only needed somebody to remake it properly before delivery. The price was considerably lower than for previous jobs."
+    },
+    {
+      "vi": "Việt hỏi cụ thể họ cần sửa những gì. Người bạn trả lời là chưa biết, cứ nhìn mẫu rồi làm đẹp hơn thì được. Anh gửi lại câu hỏi về đối tượng xem, kích thước cần dùng và chữ phải giữ nguyên. Người bạn nói sẽ hỏi. Việt không nhận ngay.",
+      "zh-Hans": "卓越询问具体需要修改哪些部分。朋友回答说还不知道，看着样稿做得更好看就行了。他又问浏览对象是谁、需要用什么尺寸、哪些文字必须保留原样。朋友说会帮他问。卓越没有当即接单。",
+      "en": "Evan asked what specifically needed fixing. The friend replied that he didn't know yet and that Evan only needed to look at the mock-up and make it prettier. He sent back questions about the intended audience, the required dimensions and the text that had to be preserved. The friend said he would ask. Evan did not accept the job immediately."
+    },
+    {
+      "vi": "Nhi tới ngồi ở đầu bàn, cô vừa ăn vừa đọc một tin nhắn của Mi. Con bé gửi ảnh bài tập vẽ một khu chợ, hỏi mẹ cái mái trong hình nên tô màu nào. Nhi trả lời rằng con cứ chọn màu con thích rồi cất điện thoại.",
+      "zh-Hans": "可儿来到桌子一头坐下，边吃饭边看蜜发来的消息。女儿发来一张画集市的作业照片，问妈妈画上的屋顶该涂成什么颜色。可儿回复让她选自己喜欢的颜色，又把手机收了起来。",
+      "en": "Mia came to sit at the end of the table, reading a message from Millie as she ate. The little girl had sent a picture of her drawing assignment, a market, and was asking what colour the roof in the picture should be. Mia answered that she could choose whatever colour she liked and put her phone away."
+    },
+    {
+      "vi": "— Buổi họp lúc sáng được không?",
+      "zh-Hans": "“上午的会议顺利吗？”",
+      "en": "“Did the morning meeting go well?”"
+    },
+    {
+      "vi": "— Cũng được. Khách bảo giờ có máy tạo ảnh đẹp nên làm thêm phương án không tốn công.",
+      "zh-Hans": "“还行。客户说现在机器可以生成好看的图，做更多方案不费力。”",
+      "en": "“Not bad. The customer says that now machines can generate good-looking images, making extra alternatives costs no effort.”"
+    },
+    {
+      "vi": "— Thật ra em làm nhanh hơn nhiều đúng không?",
+      "zh-Hans": "“但你的确快多了，对吧？”",
+      "en": "“You really are a lot faster, though, aren't you?”"
+    },
+    {
+      "vi": "— Đúng. Nhưng phần người ta không nhìn thấy thì vẫn phải làm. Hôm nay nếu không hỏi cái chị ở kho, em có làm thêm năm cái đẹp cũng chưa chắc cái nào dùng được.",
+      "zh-Hans": "“对。不过别人看不见的部分还是要做。如果今天没问仓库那位同事，我再做五个漂亮的方案，也未必有一个能用。”",
+      "en": "“Yes. But the part people don't see still has to be done. If I hadn't asked the woman from the warehouse today, I could have made five more attractive options and still might not have had a single usable one.”"
+    },
+    {
+      "vi": "Nhi bảo cô gặp điều tương tự với cuộc gọi hỗ trợ. Những cuộc đơn giản giờ máy trả lời, nhưng khách khó tính hoặc không hiểu thì vẫn cần giải quyết những việc mà một dòng thời gian xử lý khó thể hiện. Việt không biết nói gì. Anh chợt nhớ mình từng tính tiền một công việc ngoài giờ bằng số màn hình cần dựng. Nếu một cái màn hình bây giờ có thể sinh ra nhanh, người ta sẽ hỏi tại sao một thiết kế vẫn có giá như cũ.",
+      "zh-Hans": "可儿说她处理支持电话时也遇到过类似的事。简单的电话现在由机器接听，但挑剔的客户或者不理解情况的客户仍然需要解决那些很难用一行处理时长来体现的事情。卓越不知道该说什么。他忽然想起自己曾按要设计的界面数量为一份兼职工作报价。如果现在一个界面能够很快生成，人们就会问，为什么设计还值原来的价钱。",
+      "en": "Mia said the support calls she dealt with were much the same. Machines now answered simple calls, but demanding customers or those who did not understand still needed problems resolved that could hardly be reflected in a line showing handling time. Evan did not know what to say. He suddenly remembered charging for an after-hours project according to the number of screens he had to make. If a screen could now be generated quickly, people would ask why a design still cost what it used to."
+    },
+    {
+      "vi": "— Em chỉ sợ đến lúc không giải thích được mình làm những gì ngoài cái ảnh ấy — anh nói.",
+      "zh-Hans": "“我只怕有一天，没办法解释除了那张图片，我究竟做了什么。”他说。",
+      "en": "“I'm just afraid there'll come a time when I can't explain what I do beyond making that image,” he said."
+    },
+    {
+      "vi": "— Thì lúc đi gặp khách, cho họ thử luôn đi.",
+      "zh-Hans": "“那去见客户的时候，就直接让他们试用呗。”",
+      "en": "“Then let customers try it out when you meet them.”"
+    },
+    {
+      "vi": "— Không phải khách nào cũng có thời gian thử. Có khi thứ họ cần chính là cái ảnh đẹp đem đi họp.",
+      "zh-Hans": "“不是每个客户都有时间试用。有时候他们要的恰恰就是一张好看的图，可以拿去开会。”",
+      "en": "“Not every customer has time to try it. Sometimes the thing they want is precisely a pretty image to take to a meeting.”"
+    },
+    {
+      "vi": "Nhi gật đầu. Chỗ ấy cô không có lời khuyên. Họ ăn nốt phần còn lại, mỗi người tự mang hộp đi bỏ.",
+      "zh-Hans": "可儿点了点头。这一点她没有什么建议。两人把剩下的饭吃完，各自拿着盒子去扔掉。",
+      "en": "Mia nodded. She had no advice on that point. They finished their food and each took their own box to the bin."
+    },
+    {
+      "vi": "Buổi chiều, Việt chỉnh bản thử theo những gì được phép. Anh lưu bản nguyên, tạo thêm một luồng riêng chỉ dùng dữ liệu giả, đánh dấu những yêu cầu chưa được xác định tính khả thi. Khi chuẩn bị về, anh đồng bộ tệp vào kho làm việc của công ty, không sao chép bản có thông tin cuộc họp khách hàng sang máy cá nhân. Phần việc của ngày hôm ấy vẫn gọn hơn nhiều so với cách làm cũ. Anh về đến căn hộ lúc trời chưa tối hẳn, không mang tài liệu nào của khách về nhà.",
+      "zh-Hans": "下午，卓越在授权范围内调整了原型。他保存原版本，又制作了一条只使用模拟数据的独立流程，并给尚未确认可行性的要求加上标记。准备回家时，他把文件同步到公司的工作库，没有把包含客户会议信息的版本复制到个人电脑。比起以往的工作方式，这一天的任务依旧完成得利落得多。天还没有完全黑，他就到了家，没有把任何客户资料带回来。",
+      "en": "In the afternoon, Evan adjusted the prototype within the permitted limits. He kept the original, created a separate flow using synthetic data only and marked the requests whose feasibility had not been confirmed. Before leaving, he synced the file to the company's working repository rather than copying any version containing information from the customer meeting onto his personal computer. The day's work was still much more streamlined than it would have been under the old approach. He arrived at his apartment before it was entirely dark and brought no customer documents home."
+    },
+    {
+      "vi": "Cha Việt đang ngồi ở bàn ăn. Cái ghế đã được dời ra sát cửa sổ, phía trước có mấy con vít đặt đúng vị trí cũ. Việt ăn tối với ông, kể rằng hôm nay phần mềm dựng được rất nhiều hình trong một lúc. Cha anh nghe, hỏi thế có dùng nó để vẽ lại cái tay ghế được không.",
+      "zh-Hans": "卓越的父亲正坐在餐桌边。那把椅子已经搬到窗边，前面几颗螺丝还放在原来的位置。卓越陪父亲吃晚饭，说起今天软件一会儿就能生成很多张图。父亲听了，问能不能用它重新画一个椅子的扶手。",
+      "en": "Evan's father was sitting at the dining table. The chair had been moved by the window, with the screws still arranged in their former spot in front of it. Evan had dinner with him and told him how the software had generated a great many images in a short time. His father listened and asked whether it could be used to draw a new armrest for the chair."
+    },
+    {
+      "vi": "— Được chứ.",
+      "zh-Hans": "“可以呀。”",
+      "en": "“Of course.”"
+    },
+    {
+      "vi": "— Thế thử xem.",
+      "zh-Hans": "“那试试看。”",
+      "en": "“Let's give it a try, then.”"
+    },
+    {
+      "vi": "Việt lấy một tờ giấy nháp, chụp hình chiếc ghế của gia đình bằng điện thoại riêng. Anh dùng công cụ tạo ảnh mà mình vẫn sử dụng ở nhà, thử cho hiện ra một tay vịn có dáng gần giống. Hai cha con nhìn cái ghế trên màn hình. Nó có một thanh uốn đẹp mắt, màu gỗ sáng hơn cả cái thật.",
+      "zh-Hans": "卓越拿了一张草稿纸，用个人手机拍下家里的木椅。他打开平日在家使用的图像生成工具，让它试着显示一个形状差不多的扶手。父子俩一起望着屏幕上的椅子。上面有一根优美的弧形木条，颜色比真正的椅子还亮。",
+      "en": "Evan took a piece of scrap paper and photographed the family's chair with his own phone. He used the image generation tool he normally used at home to produce an armrest of a similar shape. Father and son looked at the chair on the screen. It had an elegantly curved bar, the wood lighter in colour than the actual chair."
+    },
+    {
+      "vi": "Cha đặt kính lên mũi, hỏi.",
+      "zh-Hans": "父亲把眼镜架在鼻梁上，问道：",
+      "en": "His father put his glasses on his nose and asked,"
+    },
+    {
+      "vi": "— Thế lắp vào đâu?",
+      "zh-Hans": "“那装到哪儿？”",
+      "en": "“Where would you attach it?”"
+    },
+    {
+      "vi": "Việt phóng to. Trên hình, chỗ nối bị che bởi một phần gỗ liền mạch không tồn tại ở chiếc ghế nhà anh. Thanh gỗ trên hình còn rộng hơn khoảng trống ở cạnh ghế. Anh cười, lấy cái thước trong ngăn kéo. Cha giữ chiếc tay vịn cũ cho anh đo.",
+      "zh-Hans": "卓越放大图片。图里的连接点被一块连成整体的木头挡住，可他家里的椅子根本没有那块木头。图片中的木条还比椅边的空隙更宽。他笑了，拿出抽屉里的尺子。父亲拿稳旧扶手，让他测量。",
+      "en": "Evan zoomed in. In the image the join was concealed by a continuous piece of wood that didn't exist on their chair. The bar in the image was also wider than the gap at the side of the seat. He smiled and fetched a ruler from the drawer. His father held the old armrest steady for him to measure."
+    },
+    {
+      "vi": "— Thôi cứ mang ra hàng người ta hỏi xem mua được miếng nào vừa — ông nói. — Đừng cố làm giống cái hình.",
+      "zh-Hans": "“还是拿去店里，问人家有什么合适的木料可以买吧，”父亲说，“别非要做成图片里的样子。”",
+      "en": "“Just take it to a shop and ask what piece they can sell us that will fit,” his father said. “Don't insist on making it look like the picture.”"
+    },
+    {
+      "vi": "Việt ghi kích thước lên tờ giấy, ngày mai định đem cả tay vịn cũ qua hỏi một cửa hàng sửa đồ gỗ. Cha anh đưa cho anh một chiếc túi để đựng nó. Anh buộc quai túi, đặt cạnh giày, rồi dùng một chiếc ghế khác kéo tới cho cha ngồi. Trước khi dọn tờ giấy nháp, anh nhìn lại bức ảnh trên điện thoại. Anh vẫn thấy nó đẹp.",
+      "zh-Hans": "卓越把尺寸记在纸上，打算明天带着旧扶手一起去家具修理店问问。父亲给他一个袋子装扶手。他扎好袋口放在鞋旁，又搬来另一把椅子让父亲坐。收起草稿纸之前，他又看了看手机上的那张图。他依然觉得很好看。",
+      "en": "Evan noted the measurements on the paper and decided to take the old armrest to a furniture repair shop the following day to ask about it. His father gave him a bag to put it in. He tied the handles, placed the bag by his shoes and pulled up another chair for his father to sit on. Before clearing away the scrap paper, he looked again at the picture on his phone. He still thought it beautiful."
+    }
+  ]
+}

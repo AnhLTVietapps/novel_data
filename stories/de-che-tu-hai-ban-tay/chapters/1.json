@@ -1,0 +1,530 @@
+{
+  "story_id": "de-che-tu-hai-ban-tay",
+  "story_title": {
+    "vi": "Đế Chế Từ Hai Bàn Tay",
+    "zh-Hans": "白手起家的帝国",
+    "en": "An Empire Built from Nothing"
+  },
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "volume": 1,
+  "chapter": 1,
+  "hui": 1,
+  "chapter_title": {
+    "zh-Hans": "第一章　空桌子",
+    "en": "Chapter 1 — The Empty Desk",
+    "vi": "Chương 1 – Chiếc bàn trống"
+  },
+  "segments": [
+    {
+      "vi": "Sáng hôm ấy, Đặng Minh đợi cái máy pha cà phê nhả nốt mấy giọt nước màu nâu xuống cốc mới mở thư của phòng nhân sự. Anh đã thấy tên người gửi hiện trên điện thoại từ lúc còn đứng trên xe buýt. Chỗ anh đứng nằm ngay cạnh cửa, cứ mỗi lần xe dừng lại phải ép cả hai vai vào thành ghế để người khác đi qua. Anh nghĩ thư có lẽ báo lịch bàn giao phần mềm. Suốt tháng vừa rồi, những thứ có thể thay đổi ở Đại Lộ gần như đã thay đổi hết, từ mẫu bảng kê chi phí đến tên của người có quyền duyệt một chuyến xe chở hàng.",
+      "zh-Hans": "那天早晨，邓明等咖啡机把最后几滴褐色液体滴进杯里，才打开人事部发来的邮件。早在公交车上，他就看见了手机屏幕上的发件人姓名。他站在车门旁，每次车一停，都得把双肩紧贴座椅，好让别人过去。他猜邮件大概是通知软件交接的时间。这一个月，大道公司里能改的东西差不多都改了，从费用明细表的样式，到有权批准一趟货运的人。",
+      "en": "That morning, Alex Turner waited until the coffee machine had dripped the last few drops of brown liquid into his cup before opening the email from human resources. He had seen the sender's name on his phone while he was still standing on the bus, beside the door, where every stop meant pressing both shoulders against a seat to let people pass. He assumed the message was about the software handover. Over the past month, nearly everything at Avenue that could be changed had been changed, from the expense report template to the name of the person authorized to approve a delivery truck."
+    },
+    {
+      "vi": "Thư chỉ có bốn dòng. Người gửi mời anh tới phòng họp nhỏ ở đầu hành lang vào lúc chín giờ, nói rằng buổi trao đổi liên quan đến phương án tổ chức lại bộ phận. Anh đọc xong, lấy một chiếc thìa nhựa khuấy cà phê dù chẳng bỏ đường.",
+      "zh-Hans": "邮件只有四行。发件人请他九点到走廊尽头的小会议室，称这次谈话与部门重组有关。读完后，他拿了把塑料勺搅咖啡，尽管并没有加糖。",
+      "en": "The email was only four lines long. It asked him to come to the small meeting room at the end of the corridor at nine and said the discussion concerned a departmental reorganization. When he finished reading, he stirred his coffee with a plastic spoon, though he had added no sugar."
+    },
+    {
+      "vi": "— Anh Minh, xe sáng nay bên kho Cửa Bắc đi chưa?",
+      "zh-Hans": "“邓明哥，北门仓库今天早上的车出发了吗？”",
+      "en": "“Alex, has the morning truck from the North Gate warehouse left yet?”"
+    },
+    {
+      "vi": "Người hỏi là cậu nhân viên mới ngồi phía đối diện. Minh bảo cậu mở bảng điều phối, tìm dòng có hình tam giác vàng, gọi cho người trực kho xác nhận giờ xe ra. Anh đã chỉ việc ấy hai lần. Hôm nay cậu lại hỏi bởi hôm qua có người chuyển chỗ cột giờ dự kiến, trên màn hình những hàng màu vàng chạy xuống tận cuối.",
+      "zh-Hans": "说话的是坐在对面的新员工。邓明让他打开调度表，找到黄色三角形的那一行，打电话给仓库值班人员，确认车什么时候出去。他已经教过两遍。今天那小伙子又问，是因为昨天有人移动了预计时间这一列，屏幕上的黄色行一直排到底。",
+      "en": "The question came from the new employee sitting across from him. Alex told him to open the dispatch sheet, find the row with the yellow triangle, and call the warehouse attendant to confirm when the truck had left. He had shown him twice already. The young man was asking again because someone had moved the estimated-time column yesterday, and yellow rows now ran all the way down the screen."
+    },
+    {
+      "vi": "— Em lưu số người trực cả hai ca vào đi. Có hôm anh nghỉ, em còn phải tìm người khác mà hỏi.",
+      "zh-Hans": "“把两个班次的值班人电话都存下来吧。哪天我休息，你还得找别人问。”",
+      "en": "“Save the numbers for the attendants on both shifts. If I'm off one day, you'll need someone else to ask.”"
+    },
+    {
+      "vi": "Cậu nhân viên gật đầu, hỏi anh có định xin nghỉ phép không. Minh nói chưa biết.",
+      "zh-Hans": "新员工点点头，问他是不是准备请假。邓明说还不知道。",
+      "en": "The new employee nodded and asked if he was planning to take leave. Alex said he didn't know yet."
+    },
+    {
+      "vi": "Chín giờ kém năm, anh mang theo một cuốn sổ mỏng vào phòng họp. Trên bàn có hai chai nước chưa mở và một hộp khăn giấy. Chị phụ trách nhân sự ngồi cạnh một người từ ban vận hành mới chuyển xuống. Minh đã gặp người này trong hai buổi giới thiệu về việc sáp nhập, lần đầu nghe ông nói rằng không nên để hai người ngồi ở hai đầu thành phố làm đúng một công việc.",
+      "zh-Hans": "八点五十五分，他带着一本薄笔记本走进会议室。桌上有两瓶没开的水和一盒纸巾。人事部负责人旁边坐着一位刚从新运营部门调下来的人。邓明在两次合并说明会上见过他。第一次，他听那人说，没必要让两个人坐在城市的两头做完全相同的工作。",
+      "en": "At five to nine, he took a slim notebook into the meeting room. Two unopened bottles of water and a box of tissues stood on the table. The HR representative sat beside a man recently transferred from the new operations division. Alex had met him at two merger briefings. At the first, the man had said there was no point having two people at opposite ends of the city doing exactly the same job."
+    },
+    {
+      "vi": "Ông bắt đầu bằng việc ghi nhận những năm Minh làm tại chuỗi. Chị nhân sự mở tập giấy ra, quay về phía anh. Bộ phận điều phối hàng ở Gia Lâm sẽ chuyển phần lớn công việc về một trung tâm chung. Một vài vị trí trực tiếp ở kho được giữ lại. Vị trí của Minh không nằm trong số đó.",
+      "zh-Hans": "那人先肯定了邓明在连锁公司工作的那些年。人事部的女士打开文件夹，转向他。嘉林的货运调度部门将把大部分工作转到统一中心，保留几个在仓库现场的岗位。邓明的岗位不在其中。",
+      "en": "He began by acknowledging Alex's years with the chain. The HR representative opened a folder and turned it towards him. Most of the work of the Gia Lam logistics team would be transferred to a central hub. A few on-site warehouse positions would remain. Alex's position was not among them."
+    },
+    {
+      "vi": "— Hôm nay là ngày làm việc cuối của tôi à?",
+      "zh-Hans": "“今天是我最后一天上班吗？”",
+      "en": "“Is today my last working day?”"
+    },
+    {
+      "vi": "— Ngày cuối đến văn phòng. Anh vẫn có phần thời gian còn lại theo thỏa thuận. Đây là bảng các khoản công ty thanh toán và cách bàn giao. Anh đọc kỹ rồi có điều gì không rõ cứ hỏi.",
+      "zh-Hans": "“是最后一天到办公室。按协议，您仍有剩余的一段期限。这是公司应付的款项和交接方式。您仔细看看，有不清楚的地方尽管问。”",
+      "en": "“Your last day in the office. You still have the remaining period provided for in the agreement. Here's the breakdown of the company's payments and the handover arrangements. Read it carefully, and ask if anything is unclear.”"
+    },
+    {
+      "vi": "Minh lật từng trang. Có những khoản ghi theo số ngày, có những khoản anh đã quen nhìn trên phiếu lương, có khoản cần đợi đến kỳ quyết toán cuối tháng. Anh dùng bút đánh dấu phần ngày chốt tiền, hỏi những ngày nghỉ chưa sử dụng sẽ được xử lý thế nào. Chị nhân sự giải thích, còn người đàn ông bên cạnh tiếp tục ngồi im, thỉnh thoảng nhìn đồng hồ.",
+      "zh-Hans": "邓明一页页翻过去。有的款项按天数计算，有的是他在工资单上看惯了的项目，还有的得等月底结算。他用笔标出付款截止日，问未休完的假期怎么处理。人事部的女士作了解释，旁边的男人继续坐着不出声，偶尔看一眼手表。",
+      "en": "Alex turned the pages one by one. Some amounts were calculated by days, some were familiar from his payslips, and others would have to wait for the end-of-month settlement. He marked the payment cutoff date with his pen and asked what would happen to his unused leave. The HR representative explained while the man next to her sat silently, glancing at his watch now and then."
+    },
+    {
+      "vi": "— Có chỗ nào trong trung tâm mới đang tuyển người không anh?",
+      "zh-Hans": "“新中心还有什么岗位招人吗？”",
+      "en": "“Are there any vacancies at the new hub?”"
+    },
+    {
+      "vi": "Người đàn ông bảo hiện tại danh sách đã tương đối ổn định, sau này có nhu cầu sẽ đăng thông tin. Anh có thể nộp hồ sơ như ứng viên khác. Họ không hứa ưu tiên.",
+      "zh-Hans": "那人说目前人员名单已经基本确定，以后有需要会发布招聘信息。邓明可以像其他申请者一样提交简历，他们并不保证优先考虑。",
+      "en": "The man said the staffing list was fairly settled for now. If they needed anyone later, vacancies would be advertised. Alex could apply like any other candidate. They promised no preference."
+    },
+    {
+      "vi": "Minh đóng tập giấy. Anh đã định nói mình biết những chuyến xe nào thường bị chặn ở đường ven sông, cửa hàng nào có kho nhỏ đến mức giao quá sớm thì không có chỗ để, biết cả người quản lý nào chỉ trả lời điện thoại sau mười giờ. Nhưng đó không phải những điều người ta đang cần nghe. Anh hỏi thời gian được phép truy cập để hoàn tất bàn giao, rồi đứng dậy.",
+      "zh-Hans": "邓明合上文件。本想说哪些车经常在沿江路上被拦，哪些店的仓库小得送早了没处放货，甚至哪位经理十点以后才接电话，他都知道。可这些并不是人家现在想听的事。他问清还能访问系统多久以便交接，然后起身。",
+      "en": "Alex closed the folder. He had meant to say that he knew which trucks were often held up on the riverside road, which stores had warehouses so small that early deliveries left them nowhere to put the goods, and even which manager only answered calls after ten. But that was not what they needed to hear. He asked how long he would retain access to complete the handover, then stood up."
+    },
+    {
+      "vi": "Ra đến chỗ ngồi, cốc cà phê của anh vẫn còn một nửa. Cậu nhân viên mới đã thay chỗ tam giác vàng bằng một dấu tích. Minh cúi xuống xem, bảo cậu đừng sửa màu trước khi xe thực sự ra khỏi kho.",
+      "zh-Hans": "回到座位，他的咖啡还剩半杯。新员工已经把黄色三角形改成一个勾。邓明俯身看了一眼，叫他在车真正离开仓库之前不要改颜色。",
+      "en": "Back at his desk, half his coffee remained. The new employee had replaced the yellow triangle with a check mark. Alex bent over to look and told him not to change the color until the truck had actually left the warehouse."
+    },
+    {
+      "vi": "— Em tưởng cứ gọi được người ta là xong.",
+      "zh-Hans": "“我以为联系上人就行了。”",
+      "en": "“I thought getting hold of them was enough.”"
+    },
+    {
+      "vi": "— Gọi được là gọi được. Xe ra chưa là chuyện khác.",
+      "zh-Hans": "“联系上是联系上。车走没走是另一回事。”",
+      "en": "“Getting hold of them is one thing. Whether the truck has left is another.”"
+    },
+    {
+      "vi": "Anh cùng cậu kiểm tra lại một lượt các công việc trong ngày. Sau đó anh viết danh sách những việc còn mở, đưa người quản lý ký nhận, xóa tài khoản cá nhân khỏi chiếc máy tính của công ty nhưng không đụng đến dữ liệu chung. Bộ phận kỹ thuật đã hẹn đến thu máy lúc bốn giờ.",
+      "zh-Hans": "他跟小伙子一起把当天的工作重新检查了一遍，然后列出尚未完成的事项，请经理签收。他从公司的电脑上退出个人账户，没有碰公共数据。技术部门约好四点来收电脑。",
+      "en": "He went through the day's work with the young man once more. Then he listed the outstanding items, had his manager sign for them, and removed his personal accounts from the company computer without touching any shared data. The technical department was due to collect the machine at four."
+    },
+    {
+      "vi": "Trước giờ ăn trưa, một người ở phòng mua hàng mang sang một gói bánh. Chị biết chuyện qua nhóm quản lý, ngập ngừng hỏi anh đã tìm được nơi nào chưa. Minh đáp chưa. Chị bảo nếu có nghe ở đâu đang cần người sẽ nhắn, rồi đứng đó một lát, có vẻ muốn nói thêm điều gì. Cuối cùng chị chỉ nhắc anh dưới ngăn bàn còn một chiếc ô.",
+      "zh-Hans": "午饭前，采购部的一位同事送来一包点心。她从管理团队那里听说了他的事，迟疑着问他找到新地方没有。邓明说还没有。她说如果听说哪里招人，就发消息给他。她站了一会儿，似乎还想说点什么，最后只提醒他抽屉下面还有一把伞。",
+      "en": "Before lunch, a woman from purchasing brought him a packet of cakes. She had heard the news through the management group and hesitantly asked whether he'd found somewhere else. Alex said no. She promised to message him if she heard of anyone hiring, then stood there for a moment, apparently wanting to say something more. In the end she only reminded him that there was an umbrella under his desk drawer."
+    },
+    {
+      "vi": "Anh rút chiếc ô ra. Lần trước mượn của mẹ đi làm về gặp mưa, một cái nan bị gãy, anh để vào ngăn bàn với ý định hôm nào mang xuống chỗ sửa. Đã gần ba tháng.",
+      "zh-Hans": "他抽出伞。上回借了母亲的伞，下班时遇雨，一根伞骨折了，他把它塞进抽屉，想着哪天带下楼去修。已经快三个月了。",
+      "en": "He pulled out the umbrella. He had borrowed it from his mother the last time it rained on his way home, broken a rib, and left it in the drawer intending to take it down to be fixed one day. Nearly three months had passed."
+    },
+    {
+      "vi": "— Cảm ơn chị. Em suýt quên.",
+      "zh-Hans": "“谢谢你。我差点忘了。”",
+      "en": "“Thanks. I'd almost forgotten.”"
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Bà Lan đang ngồi sửa một cái khóa quần khi Minh mở cửa. Máy may đặt cạnh cửa sổ, kẹp giữa một chồng quần áo đã lấy dấu và một cái thùng giấy đựng chỉ. Bà đẩy kính lên, nhìn con trai cầm một túi vải to.",
+      "zh-Hans": "邓明开门时，秀兰姨正坐着修一条裤子的拉链。缝纫机放在窗边，夹在一摞已经做了标记的衣服和一只装线的纸箱中间。她推了推眼镜，看见儿子提着一个大布袋。",
+      "en": "Mrs. Linda was sitting at her sewing machine repairing a trouser zipper when Alex opened the door. The machine stood beside the window, squeezed between a stack of marked-up garments and a cardboard box of thread. She pushed up her glasses and looked at her son carrying a large cloth bag."
+    },
+    {
+      "vi": "— Sao hôm nay về sớm thế?",
+      "zh-Hans": "“今天怎么回来这么早？”",
+      "en": "“Why are you home so early today?”"
+    },
+    {
+      "vi": "— Con nghỉ việc rồi.",
+      "zh-Hans": "“我不干了。”",
+      "en": "“I've left my job.”"
+    },
+    {
+      "vi": "Bà dừng chân trên bàn đạp. Chiếc kim cắm xuyên qua một đoạn vải màu xám.",
+      "zh-Hans": "她停下踏板上的脚。针扎在一截灰色布料里。",
+      "en": "She took her foot off the pedal. The needle remained embedded in a piece of gray cloth."
+    },
+    {
+      "vi": "— Con nghỉ hay người ta cho nghỉ?",
+      "zh-Hans": "“你自己辞的，还是人家让你走的？”",
+      "en": "“Did you quit, or did they let you go?”"
+    },
+    {
+      "vi": "— Người ta cho nghỉ. Công ty nhập bộ phận của con sang chỗ khác.",
+      "zh-Hans": "“人家让我走的。公司把我那个部门并到别处了。”",
+      "en": "“They let me go. The company merged my department into another one.”"
+    },
+    {
+      "vi": "— Họ bảo con ngày mai không phải đến nữa à?",
+      "zh-Hans": "“他们说明天不用去了？”",
+      "en": "“They said you don't have to go in tomorrow?”"
+    },
+    {
+      "vi": "— Vâng. Con bàn giao xong rồi.",
+      "zh-Hans": "“嗯。已经交接完了。”",
+      "en": "“Yes. I've finished the handover.”"
+    },
+    {
+      "vi": "Bà rút chiếc quần ra khỏi máy, cắt chỉ bằng một cái kéo nhỏ. Minh tưởng bà sẽ hỏi công ty trả bao nhiêu tiền. Bà đứng dậy mở nắp nồi cơm, xem trong đó còn đủ hai bát không, rồi bảo anh lấy thức ăn trong tủ lạnh ra hâm.",
+      "zh-Hans": "她把裤子从机器里抽出来，用小剪刀剪断线。邓明以为她会问公司给了多少钱。她起身打开电饭锅，看看还够不够两碗饭，然后叫他把冰箱里的菜拿出来热热。",
+      "en": "She pulled the trousers out of the machine and snipped the thread with small scissors. Alex thought she would ask how much the company had paid him. Instead she got up, opened the rice cooker to see if there was enough for two bowls, and told him to take the food out of the fridge and warm it."
+    },
+    {
+      "vi": "— Ăn trước đi. Mười một giờ mẹ nhận của người ta năm cái quần, làm hết ba cái rồi, tí nữa còn giao.",
+      "zh-Hans": "“先吃吧。十一点人家送来五条裤子，我做完三条了，待会儿还得交货。”",
+      "en": "“Eat first. Someone brought me five pairs of trousers at eleven. I've done three, and I have to deliver them later.”"
+    },
+    {
+      "vi": "Anh bỏ túi đồ lên bàn, rửa tay. Trong tủ có một đĩa rau luộc, nửa bát nước chấm và hai khúc cá bà mua hôm qua. Anh nhặt khúc bé hơn cho mình, nhớ ra mẹ không thích ăn cá đã để qua đêm thì đổi lại.",
+      "zh-Hans": "他把东西放上桌，洗了手。冰箱里有一盘煮蔬菜、半碗蘸汁和母亲昨天买的两块鱼。他先给自己挑了小的那块，又想起母亲不爱吃隔夜鱼，便换了过来。",
+      "en": "He set his bag on the table and washed his hands. In the fridge were a plate of boiled greens, half a bowl of dipping sauce, and two pieces of fish his mother had bought yesterday. He chose the smaller piece for himself, then remembered his mother did not like day-old fish and swapped them."
+    },
+    {
+      "vi": "Hai mẹ con ăn cơm lúc trời còn sáng rõ. Bà Lan hỏi công ty có nợ lương không. Minh bảo tiền lương không nợ, còn khoản thanh toán cuối anh chưa tính vào tiền mình có. Bà nói thế thì đỡ, ăn xong bà sẽ ra lấy tiền của mấy người đã gửi quần áo từ tuần trước.",
+      "zh-Hans": "母子俩吃饭时天还很亮。秀兰姨问公司欠不欠工资。邓明说工资不欠，最后那笔结算款他还没有算进现有的钱里。她说那就好一些，吃完饭她就去收上周送衣服来的几个人的工钱。",
+      "en": "Mother and son ate while it was still bright outside. Mrs. Linda asked whether the company owed him any wages. Alex said it didn't, though he hadn't counted the final settlement as money he already had. That was some relief, she said; after lunch she would go collect payment from a few people who had left clothes with her the previous week."
+    },
+    {
+      "vi": "— Mẹ đừng tính cho con tiền của mẹ. Con còn tiền riêng.",
+      "zh-Hans": "“妈，你的钱别算给我。我还有自己的钱。”",
+      "en": "“Don't count your money towards mine, Mum. I still have my own.”"
+    },
+    {
+      "vi": "— Mẹ đi lấy tiền công của mẹ chứ đưa con đâu.",
+      "zh-Hans": "“妈去收自己的工钱，又不是拿来给你。”",
+      "en": "“I'm going to collect my wages, not give them to you.”"
+    },
+    {
+      "vi": "Minh cười. Bà cũng cười, lấy đũa gắp nốt miếng cá.",
+      "zh-Hans": "邓明笑了。她也笑着用筷子夹完最后一块鱼。",
+      "en": "Alex smiled. She smiled too and finished her piece of fish."
+    },
+    {
+      "vi": "— Con có định làm tiếp cái việc ấy không?",
+      "zh-Hans": "“你还打算做原来的工作吗？”",
+      "en": "“Are you going to do the same kind of work?”"
+    },
+    {
+      "vi": "— Chắc con tìm trước. Cũng có khi thử làm cái khác.",
+      "zh-Hans": "“先找找吧。也可能试试别的。”",
+      "en": "“I'll look around first. Maybe I'll try something different.”"
+    },
+    {
+      "vi": "— Thử khác là khác cái gì?",
+      "zh-Hans": "“别的是什么？”",
+      "en": "“Different how?”"
+    },
+    {
+      "vi": "Anh chưa trả lời được. Anh hỏi bà gần đây công việc sửa quần áo có bận hơn không.",
+      "zh-Hans": "他还答不上来。他问母亲最近改衣服的活儿是不是多了些。",
+      "en": "He didn't have an answer yet. He asked whether her alteration work had been any busier lately."
+    },
+    {
+      "vi": "— Cũng thế. Có người mang tới bảo mẹ cắt quần rồi hẹn qua lấy, hai tháng chẳng thấy quay lại. Cái túi đằng kia toàn của người ta chưa lấy. Mẹ không dám vứt.",
+      "zh-Hans": "“差不多。有人把裤子拿来让我剪短，说过来取，两个月还不见人。那边一袋都是没取走的。我也不敢扔。”",
+      "en": "“About the same. People bring trousers to be shortened and say they'll collect them, then disappear for two months. Everything in that bag over there is waiting to be picked up. I don't dare throw any of it out.”"
+    },
+    {
+      "vi": "Minh nhìn cái túi treo ở cạnh tủ. Đầy đến mức miệng túi không khép lại được. Trên mấy chiếc quần nhô ra có ghim những mẩu giấy viết tên và số điện thoại.",
+      "zh-Hans": "邓明看着柜子旁挂的袋子，装得满到袋口都合不上。露在外面的几条裤子上别着写有姓名和电话号码的小纸条。",
+      "en": "Alex looked at the bag hanging beside the cupboard. It was so full its mouth wouldn't close. Slips bearing names and telephone numbers were pinned to the trousers protruding from it."
+    },
+    {
+      "vi": "— Mẹ ghi hết tiền công chưa?",
+      "zh-Hans": "“妈，工钱都记下来了吗？”",
+      "en": "“Have you recorded all the charges?”"
+    },
+    {
+      "vi": "— Ghi trong sổ. Con đừng có mở máy ra làm cho mẹ cái phần mềm gì. Mẹ còn phải nhớ mật khẩu.",
+      "zh-Hans": "“在本子上呢。你可别打开电脑给妈弄什么软件。妈还得记密码。”",
+      "en": "“In my notebook. Don't go opening your computer to make me some software. I'll have to remember a password.”"
+    },
+    {
+      "vi": "Anh bật cười lần nữa. Bà Lan ăn hết cơm, đứng lên rửa bát. Minh giành lấy hai cái bát, bảo bà quay lại máy may đi. Lúc mở vòi nước, anh nhìn thấy trên thành bồn một cái vệt trắng do vòi bị rỉ từ lâu. Anh đã định gọi thợ sửa từ tháng trước. Hôm nay anh có thể tự qua cửa hàng bán đồ thay cái gioăng, không cần nhắn bà chờ đến cuối tuần.",
+      "zh-Hans": "他又笑了。秀兰姨吃完饭起来洗碗。邓明抢过两个碗，叫她回缝纫机那儿去。打开水龙头时，他看见水槽壁上有一道因龙头长久漏水而留下的白痕。上个月他就想着叫人来修。今天他可以自己去配件店换个垫圈，不用再叫母亲等到周末。",
+      "en": "He laughed again. Mrs. Linda finished her rice and stood up to wash the dishes. Alex took the two bowls first and told her to go back to the sewing machine. When he turned on the tap, he noticed a white streak on the sink from a long-standing leak. He had been meaning to call a repairman since last month. Today he could go to the hardware shop for a replacement washer himself instead of asking her to wait until the weekend."
+    },
+    {
+      "vi": "Một buổi chiều đột nhiên dài hơn anh tưởng.",
+      "zh-Hans": "一个下午忽然比他想象的长得多。",
+      "en": "An afternoon had suddenly become much longer than he had imagined."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Minh mở máy tính cá nhân ở chiếc bàn kê sát giường. Anh không mở ngay trang tuyển dụng. Anh mở bảng ghi tiền của mình, đọc số dư rồi cộng lại. Hai tài khoản và số tiền mặt trong ngăn kéo là ba mươi hai nghìn đơn vị. Khoản thuê nhà tháng này đã nộp. Tiền sinh hoạt, phần anh góp trong nhà, tiền đi lại, bảo hiểm tự đóng nếu cần và những thứ không thể đoán trước, anh muốn giữ riêng hai mươi nghìn cho năm tháng tới. Con số ấy khiến anh không thoải mái, nhưng ít nhất là con số đã có tiền đằng sau.",
+      "zh-Hans": "邓明在床边的桌上打开自己的电脑，并没有马上打开招聘网站。他打开记账表，看了看余额，再加起来。两个账户和抽屉里的现金共三万二千个货币单位。本月房租已经付了。他希望留出两万，作为未来五个月的生活费、自己承担的家用、交通费、必要时自行缴的保险以及各种意外开销。这个数字让他不安，但至少是有真金白银作支撑的数字。",
+      "en": "Alex opened his personal computer on the desk squeezed beside his bed. He did not open a job site straight away. He opened his money spreadsheet, checked the balances, and added them up. His two accounts and the cash in the drawer came to thirty-two thousand units. This month's rent was paid. For living expenses, his contribution to the household, transport, insurance if he needed to pay it himself, and unforeseen expenses, he wanted to set aside twenty thousand for the next five months. The number unsettled him, but at least it was backed by money he actually possessed."
+    },
+    {
+      "vi": "Anh tạo thêm một cột: có thể thử. Mười hai nghìn.",
+      "zh-Hans": "他加了一列：可以试一试。一万二。",
+      "en": "He added another column: Available to Experiment. Twelve thousand."
+    },
+    {
+      "vi": "Rồi anh tách cột thành hai dòng. Chưa dùng. Đã dùng. Anh lưu bảng, không tự coi khoản tiền có thể thử là vốn đã bỏ ra.",
+      "zh-Hans": "又把那一列分成两行：未用、已用。他保存表格，没有把可以尝试的钱当成已经投入的资本。",
+      "en": "Then he split the column into two rows: unspent and spent. He saved the spreadsheet without treating the money available for experimentation as capital already invested."
+    },
+    {
+      "vi": "Anh gọi cho Tạ Hưng, bạn cùng lớp cũ. Hưng đang làm ở một xưởng in, tiếng máy lọt qua điện thoại đều đều. Anh nói mới nghỉ việc, hỏi Hưng có rảnh uống nước không. Hưng bảo tối nay phải đưa con đi khám răng, mai sau ca thì được.",
+      "zh-Hans": "他打电话给老同学谢兴。谢兴在一家印刷厂上班，机器声隔着电话均匀地传过来。他说自己刚丢了工作，问谢兴有没有空喝点东西。谢兴说今晚得带孩子去看牙，明天下班后可以。",
+      "en": "He called James Walker, an old classmate. James worked at a printing shop, and the steady sound of machinery came through the phone. Alex said he had just lost his job and asked whether James was free for a drink. James had to take his child to the dentist that evening, but tomorrow after his shift would work."
+    },
+    {
+      "vi": "— Lâu nay ông có biết cái gì ngoài giao hàng không? — Hưng hỏi.",
+      "zh-Hans": "“这么多年，你除了送货还会什么？”谢兴问。",
+      "en": "“After all these years, do you know how to do anything besides deliveries?” James asked."
+    },
+    {
+      "vi": "— Có. Tôi biết làm bảng theo dõi, gọi điện, đợi người khác gọi điện.",
+      "zh-Hans": "“会啊。会做跟踪表、打电话、等人回电话。”",
+      "en": "“Sure. I can make tracking sheets, make calls, and wait for people to call back.”"
+    },
+    {
+      "vi": "— Thế giỏi quá. Làm giám đốc ngồi chờ đi.",
+      "zh-Hans": "“真厉害。干脆当个经理坐着等吧。”",
+      "en": "“Impressive. You should be a director and sit around waiting.”"
+    },
+    {
+      "vi": "Hai người cười. Minh hỏi xưởng chỗ Hưng thường nhận in số lượng ít không. Hưng nói phải tùy vật liệu, mỗi lần đổi mẫu đều mất công chuẩn bị. Nếu anh đang tính bán đồ thì đừng mua hàng tới bắt Hưng in trước khi biết thứ đó chịu được kiểu mực gì.",
+      "zh-Hans": "两人都笑了。邓明问谢兴的工厂平时接不接小批量印刷。谢兴说得看材料，每换一种图样都要重新准备。如果他打算卖东西，别买了货就拿来让谢兴印，先要知道那东西能用什么油墨。",
+      "en": "Both men laughed. Alex asked whether James's workshop usually took small print runs. James said it depended on the material, and every design change required setup. If Alex was thinking of selling something, he should not buy stock and expect James to print it before knowing which kind of ink it could take."
+    },
+    {
+      "vi": "— Ông cứ hỏi. Tôi biết thì bảo. Còn việc ngoài phải trao đổi với chủ xưởng, đừng có nghĩ bạn bè là tôi mang máy ra chạy cho ông được.",
+      "zh-Hans": "“你尽管问，知道的我告诉你。外面的活儿得跟老板谈，别以为是朋友，我就能把机器搬出来给你开工。”",
+      "en": "“Ask whatever you want. I'll tell you what I know. But outside jobs have to go through the owner. Don't think I can just wheel the machines out for you because we're friends.”"
+    },
+    {
+      "vi": "— Biết rồi.",
+      "zh-Hans": "“知道了。”",
+      "en": "“I know.”"
+    },
+    {
+      "vi": "Cúp máy, Minh đi lấy chiếc ô gãy nan, xách theo một cái túi mua hàng xuống đường. Anh muốn mua trứng, nước rửa bát, và cái gioăng nếu tiệm gần chợ có bán.",
+      "zh-Hans": "挂掉电话，邓明拿上断了伞骨的雨伞，提着购物袋下楼。他想买鸡蛋、洗洁精，要是市场附近的店有卖，再买个水龙头垫圈。",
+      "en": "He hung up, collected the umbrella with the broken rib, and went downstairs with a shopping bag. He wanted eggs, dishwashing liquid, and a washer if the shop near the market sold them."
+    },
+    {
+      "vi": "Trên đường Thanh Gạo có một cửa hàng thực phẩm tên Bếp Ngõ. Mặt tiền không rộng nhưng phía ngoài có một dãy kệ thấp đặt những mặt hàng bán theo mùa. Minh đã vào đây vài lần, nhớ người thường đứng ở quầy tên Vy do một lần nghe chủ gọi. Hôm nay ở cửa có một người kéo xe chở hai thùng giấy, bên trong một cô gái đang dùng bút đen viết số lên mấy túi thực phẩm.",
+      "zh-Hans": "青米街上有一家叫巷口厨房的食品店。门面不宽，外头却摆着一排矮架，放着应季商品。邓明来过几次，记得经常站在柜台的姑娘叫小薇，因为有一次听老板喊过她。今天门口有人推着两箱货，店里一个姑娘正在用黑笔往几袋食品上写数字。",
+      "en": "On Thanh Gao Street there was a grocery shop called Alley Kitchen. Its frontage was narrow, but a low shelf outside displayed seasonal items. Alex had been in several times and remembered the woman who usually stood at the counter was called Chloe, because he had once heard the owner call her. Today someone was pulling a trolley carrying two boxes at the entrance, and inside a young woman was marking numbers on bags of food with a black pen."
+    },
+    {
+      "vi": "Anh lấy một vỉ trứng, đi tìm nước rửa bát, ngang qua chỗ đóng hàng thì dừng lại. Trên bàn có hai chiếc túi vải màu kem. Một chiếc được nhét đầy các gói bánh đã có bao riêng; chiếc còn lại bị lật trái, ở mép có một đoạn chỉ bung.",
+      "zh-Hans": "他拿了一盒鸡蛋，去找洗洁精，经过打包台时停下脚步。桌上放着两个奶油色布袋，一个塞满了各自单独包装的糕点，另一个翻过来，边缘有一截线脱开了。",
+      "en": "He picked up a tray of eggs and went looking for dishwashing liquid, stopping at the packing station. Two cream-colored cloth bags lay on the table. One was stuffed with individually wrapped pastries; the other was turned inside out, with a section of loose stitching along the edge."
+    },
+    {
+      "vi": "— Cái túi này em bỏ à?",
+      "zh-Hans": "“这个袋子要扔吗？”",
+      "en": "“Are you throwing this bag away?”"
+    },
+    {
+      "vi": "Vy ngước lên. Cô nhận ra anh là khách đã từng mua một hũ mật ong bị quên tính tiền, hôm sau quay lại thanh toán.",
+      "zh-Hans": "小薇抬起头。她认出他是那个有次买蜂蜜没算钱、第二天回来付账的顾客。",
+      "en": "Chloe looked up. She recognized the customer whose jar of honey had once been missed at checkout and who had returned the next day to pay."
+    },
+    {
+      "vi": "— Không bỏ, để đổi. Khách đặt làm quà, ngày mai đến lấy. Bên giao túi hẹn hôm kia mà hôm nay mới tới. Em đang xem có cái nào còn dùng được.",
+      "zh-Hans": "“不扔，要换货。客人订了做礼物，明天来拿。供袋子的说前天送，今天才到。我正在看还有哪些能用。”",
+      "en": "“No, we're exchanging it. A customer ordered gifts and is coming tomorrow. The bag supplier promised delivery the day before yesterday, but they only arrived today. I'm checking which ones are still usable.”"
+    },
+    {
+      "vi": "— Họ giao bao nhiêu?",
+      "zh-Hans": "“他们送了多少？”",
+      "en": "“How many did they deliver?”"
+    },
+    {
+      "vi": "— Ba mươi cái. Chắc có bốn cái lỗi. Anh mua gì cứ để ngoài quầy nhé.",
+      "zh-Hans": "“三十个。大概四个有毛病。您买的东西放到柜台外边就好。”",
+      "en": "“Thirty. I think four are defective. Just leave your shopping by the counter.”"
+    },
+    {
+      "vi": "Một người khách hỏi giá một hộp trà, Vy đứng lên, đi sang kệ hàng. Minh nhìn hai túi đã lật trái, thấy cái bị bung chỉ cũng không phải đồ quá tệ. Vấn đề là cửa hàng đã biết có lỗi ngay trước ngày khách lấy. Anh không đụng vào, đứng đợi cô quay lại.",
+      "zh-Hans": "有位客人问一盒茶的价钱，小薇起身去了货架。邓明看着两个翻过来的袋子，觉得脱线的那个也不是什么特别差的货。问题是，店里在客人取货前一天才发现有毛病。他没有碰，只等她回来。",
+      "en": "A customer asked the price of a box of tea, so Chloe got up and went to the shelves. Alex looked at the two inside-out bags. The one with the loose stitching was not particularly poor merchandise. The problem was that the shop had discovered a defect the day before collection. He did not touch it and waited for her to return."
+    },
+    {
+      "vi": "— Em mua túi ở đâu?",
+      "zh-Hans": "“你们在哪儿买袋子？”",
+      "en": "“Where do you buy the bags?”"
+    },
+    {
+      "vi": "— Chỗ chuyên bao bì trên đường lớn. Họ có kho, mua túi trơn thì lấy ngay. In chữ riêng phải đợi, mà bên em mỗi lần cần một ít, họ không thích làm.",
+      "zh-Hans": "“大路上那家专门卖包装的。他们有仓库，素袋可以马上拿。印自己的字就得等，我们每次只要一点，他们不爱接。”",
+      "en": "“The packaging supplier on the main road. They have a warehouse, so plain bags are available immediately. For custom printing you have to wait, and we only need a few at a time, which they don't like doing.”"
+    },
+    {
+      "vi": "— Em cần túi thế này thường xuyên à?",
+      "zh-Hans": "“你们经常需要这种袋子吗？”",
+      "en": "“Do you need bags like these often?”"
+    },
+    {
+      "vi": "Vy cầm cái túi lên, mở miệng ra.",
+      "zh-Hans": "小薇拿起袋子，把袋口撑开。",
+      "en": "Chloe picked up the bag and opened its mouth."
+    },
+    {
+      "vi": "— Có lúc cần, có lúc không. Chẳng hạn khách mua mấy món khô làm quà, họ muốn đựng chung vào một cái. Chủ bên em muốn có chữ cửa hàng, nhưng đặt nhiều thì để hết chỗ. Còn túi giấy cũng có, hôm nào trời mưa khách ngại.",
+      "zh-Hans": "“有时需要，有时不用。比如客人买几样干货送人，想装在一个袋子里。老板想印上店名，可订多了就没地方放。纸袋也有，下雨天客人又不愿意用。”",
+      "en": "“Sometimes we do, sometimes we don't. If someone's buying a few dry goods as a gift, they want to put them in one bag. Our owner wants the shop's name on it, but if we order too many we run out of space. We have paper bags, but customers don't like them when it rains.”"
+    },
+    {
+      "vi": "Minh hỏi cô thường phải chuẩn bị việc này bao lâu. Vy nhìn anh, hơi cảnh giác.",
+      "zh-Hans": "邓明问她平常要花多少时间准备这些。小薇看着他，有点警惕。",
+      "en": "Alex asked how much time she usually had to spend getting them ready. Chloe looked at him a little warily."
+    },
+    {
+      "vi": "— Anh bán túi à?",
+      "zh-Hans": "“您是卖袋子的？”",
+      "en": "“Do you sell bags?”"
+    },
+    {
+      "vi": "— Chưa. Anh vừa nghỉ công việc điều phối hàng. Đang tìm hiểu xem có việc gì ngoài kia làm được. Nếu em không tiện thì thôi.",
+      "zh-Hans": "“还不是。我刚不做货运调度了。想了解一下外面有什么活儿能做。要是不方便就算了。”",
+      "en": "“Not yet. I've just left a delivery coordination job. I'm trying to find out what else I could do. If it's inconvenient, don't worry about it.”"
+    },
+    {
+      "vi": "Cô cười.",
+      "zh-Hans": "她笑了。",
+      "en": "She smiled."
+    },
+    {
+      "vi": "— Em tưởng anh đến kiểm tra gì. Bên em không có nhu cầu đổi ngay đâu. Hôm nay chỉ phải tìm bốn cái cho đủ thôi.",
+      "zh-Hans": "“我还以为您来检查什么呢。我们暂时不打算换供应商。今天只要想办法凑齐那四个袋子。”",
+      "en": "“I thought you were here to inspect something. We aren't looking to switch suppliers right now. Today I just need to make up those four bags.”"
+    },
+    {
+      "vi": "— Em có mẫu nào hỏng mà không phải gửi trả không?",
+      "zh-Hans": "“有没有坏了又不用退回去的样品？”",
+      "en": "“Do you have any defective samples you don't have to return?”"
+    },
+    {
+      "vi": "— Cái này vẫn phải đổi. Còn cái cũ kia là túi của cửa hàng, mang đi đựng đồ được mấy tháng rồi.",
+      "zh-Hans": "“这个还得换。那边那个旧的是店里的，装东西用了好几个月。”",
+      "en": "“This one still has to be exchanged. That old one over there belongs to the shop. We've used it to carry things for months.”"
+    },
+    {
+      "vi": "Cô chỉ lên một cái móc cạnh bàn. Một chiếc túi cũ màu xanh đã bạc, có vệt đen gần đáy. Minh không xin mang đi. Anh lấy điện thoại, hỏi có được chụp lại kích thước và thử nhìn đường may không. Vy bảo đợi cô làm xong phần đóng hàng, lát nữa có thể cho anh xem.",
+      "zh-Hans": "她指着桌旁的挂钩。上面挂着一个褪色的绿色旧袋，底部附近有道黑印。邓明没开口借走。他拿出手机，问能不能拍下尺寸，看看缝线。小薇叫他等她打包完，过会儿可以给他看。",
+      "en": "She pointed to a hook beside the table. A faded green bag hung there, with a dark mark near its base. Alex did not ask to take it away. He took out his phone and asked if he could photograph the dimensions and look at the stitching. Chloe told him to wait until she had finished packing, and she would show him."
+    },
+    {
+      "vi": "Anh thanh toán trước. Trong lúc chờ Vy trả lời điện thoại, anh để ý mỗi lần cô chuyển sang bàn đóng hàng lại phải có người khác đứng thay quầy.",
+      "zh-Hans": "他先结了账。等小薇接完电话时，他留意到每次她去打包台，就得有人来替她看柜台。",
+      "en": "He paid for his shopping first. While waiting for Chloe to finish a phone call, he noticed that every time she went over to the packing table, someone else had to mind the counter for her."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Khi Minh trở về, bà Lan đã sửa xong năm cái quần. Anh đặt túi hàng lên bàn, kể về những chiếc túi vải ở Bếp Ngõ. Bà đang cắt phần chỉ thừa, nghe chuyện tới đoạn bung đường may thì hỏi anh có xem vải dày đến mức nào không.",
+      "zh-Hans": "邓明回来时，秀兰姨已经改完五条裤子。他把购物袋放上桌，讲起巷口厨房的布袋。她正在剪多余的线头，听到开线那里，问他有没有看布料有多厚。",
+      "en": "By the time Alex returned, Mrs. Linda had finished all five pairs of trousers. He put the shopping bag on the table and told her about Alley Kitchen's cloth bags. She was trimming loose threads; when he mentioned the seam coming undone, she asked whether he had checked how thick the fabric was."
+    },
+    {
+      "vi": "— Con chỉ chụp cái mẫu cũ. Mẹ xem này.",
+      "zh-Hans": "“我只拍了那个旧样。妈，你看看。”",
+      "en": "“I only photographed the old sample. Look, Mum.”"
+    },
+    {
+      "vi": "Bà đeo kính, kéo ảnh ra lớn hơn.",
+      "zh-Hans": "她戴上眼镜，把照片放大。",
+      "en": "She put on her glasses and enlarged the picture."
+    },
+    {
+      "vi": "— Cái này nhìn thế sao biết vải gì. Con phải sờ mới biết. Bên trong may kiểu nào cũng không thấy rõ.",
+      "zh-Hans": "“这么看怎么知道是什么布？得摸才知道。里面怎么缝的也看不清。”",
+      "en": "“How am I supposed to tell the fabric from that? You have to feel it. I can't see how the inside is sewn either.”"
+    },
+    {
+      "vi": "— Nếu làm như thế này thì một cái mẹ làm hết bao lâu?",
+      "zh-Hans": "“如果做成这样的，妈做一个要多久？”",
+      "en": "“If you made something like this, how long would one take?”"
+    },
+    {
+      "vi": "— Mẹ sửa quần, đâu có may túi hàng loạt. Còn phải có người cắt vải, làm quai, may, lộn, là, xem cái nào lỗi. Con đừng lấy giờ mẹ ngồi ở máy rồi nhân lên.",
+      "zh-Hans": "“妈是改裤子的，不是成批做袋子的。还得有人裁布、做提手、缝、翻面、熨烫、检查次品。别把妈坐在机器前的时间乘个数就算完了。”",
+      "en": "“I alter trousers; I don't manufacture bags in batches. Someone has to cut the fabric, make the handles, stitch it, turn it inside out, press it, and check for defects. Don't simply multiply the time I spend at my machine.”"
+    },
+    {
+      "vi": "Minh ngồi xuống bên bàn. Anh lấy một tờ giấy, vẽ hình một cái túi, đánh dấu chiều cao, chiều rộng, chỗ nối quai. Bà Lan bảo kiểu đáy ảnh cô Vy cho xem có một nếp gấp, chưa chắc cắt thành hai mảnh là được. Anh vẽ thêm đường chấm.",
+      "zh-Hans": "邓明坐到桌边，拿张纸画了一个袋子，标上高、宽和提手连接的位置。秀兰姨说小薇给他看的照片里袋底有一道褶，未必裁成两块布就能做。于是他又画了一条虚线。",
+      "en": "Alex sat down at the table, took a sheet of paper, and drew a bag, marking the height, width, and handle attachments. Mrs. Linda said the bottom in Chloe's photograph had a fold; simply cutting two pieces might not work. He added a dotted line."
+    },
+    {
+      "vi": "— Mẹ quen ai làm hàng này không?",
+      "zh-Hans": "“妈认识做这种东西的人吗？”",
+      "en": "“Do you know anyone who makes these?”"
+    },
+    {
+      "vi": "Bà suy nghĩ. Có một ông tên Hòa trước đây làm hàng may với bà. Ông có xưởng nhỏ phía sau chợ đầu mối, chuyên nhận các lô hàng mà bên lớn không muốn làm. Bà không biết hiện giờ ông có còn làm túi không. Minh nhờ bà cho số điện thoại.",
+      "zh-Hans": "她想了想。以前有个叫和的人跟她一起做过缝纫活儿。他在批发市场后面有一家小作坊，专接大厂不愿接的小批订单。她不知道他现在还做不做袋子。邓明请她给个电话号码。",
+      "en": "She thought about it. There was a man named George who used to do sewing work with her. He had a small workshop behind the wholesale market, specializing in batches the larger factories did not want. She did not know whether he still made bags. Alex asked for his telephone number."
+    },
+    {
+      "vi": "— Con nói mẹ giới thiệu được. Nhưng đừng bảo ông phải làm rẻ cho con.",
+      "zh-Hans": "“你说是妈介绍的就行。别让他因为是我的熟人就给你便宜。”",
+      "en": "“You can say I referred you. But don't ask him to give you a discount because he knows me.”"
+    },
+    {
+      "vi": "— Con chỉ hỏi thôi.",
+      "zh-Hans": "“我就是问问。”",
+      "en": "“I'm only asking.”"
+    },
+    {
+      "vi": "Bà Lan đọc số. Anh lưu lại, chưa gọi vì đã muộn. Sau đó anh lấy cái gioăng vừa mua ra thay, bàn tay dính nước, phải tháo ra lắp lại hai lần mới thấy vòi không còn nhỏ giọt. Bà rửa thử một cái cốc, ngó xuống thành bồn, khen thế là khỏi tốn tiền thợ.",
+      "zh-Hans": "秀兰姨念了号码。他存好，天晚了就没打。随后他拿出刚买的垫圈换上，弄得满手是水，拆了装、装了拆，两遍以后才不见水龙头滴水。母亲试着洗了个杯子，低头瞧瞧水槽壁，夸他这样省了请工人的钱。",
+      "en": "Mrs. Linda read out the number. He saved it but did not call because it was late. Then he installed the washer he had bought, soaking his hands and taking it off and putting it back twice before the tap stopped dripping. His mother washed a cup to test it, glanced at the sink, and praised him for saving the cost of a repairman."
+    },
+    {
+      "vi": "Anh mở bảng ghi chi phí. Tiền trứng, nước rửa bát và gioăng vòi đều là chi sinh hoạt.",
+      "zh-Hans": "他打开费用表。鸡蛋、洗洁精和水龙头垫圈都算生活开支。",
+      "en": "He opened his expense spreadsheet. The eggs, dishwashing liquid, and tap washer were all household expenditure."
+    },
+    {
+      "vi": "Người quản lý cũ nhắn hỏi một lô hàng chiều mai đã bàn giao cho ai. Minh gửi lại tên người chịu trách nhiệm.",
+      "zh-Hans": "原来的经理发消息问明天下午那批货交接给谁了。邓明把负责人的姓名发过去。",
+      "en": "His former manager messaged him to ask who had taken over a shipment for the following afternoon. Alex sent back the name of the person responsible."
+    },
+    {
+      "vi": "Tối hôm đó, Vy gửi ảnh chiếc túi cũ và một tin nhắn ngắn. Cửa hàng có thể nói chuyện thêm vào sáng thứ năm nếu anh muốn tìm hiểu, nhưng chưa đặt hàng gì cả.",
+      "zh-Hans": "那天晚上，小薇发来旧袋子的照片和一条简短消息。要是他想了解，周四上午店里可以再谈谈，不过还没有下任何订单。",
+      "en": "That evening, Chloe sent photographs of the old bag and a short message. The store could talk further on Thursday morning if he wanted to learn more, but it was not placing an order yet."
+    },
+    {
+      "vi": "Minh trả lời rằng anh hiểu. Sáng thứ năm anh cần biết người sử dụng muốn cái túi làm được những gì trước khi hỏi giá.",
+      "zh-Hans": "邓明回复说他明白。周四上午他得先弄清使用者希望袋子有什么功能，才能问价钱。",
+      "en": "Alex replied that he understood. On Thursday morning he needed to find out what the user wanted the bag to do before he could ask what it cost."
+    },
+    {
+      "vi": "Anh lấy một quyển vở trắng từ ngăn kéo. Trang đầu ghi ba dòng: Bếp Ngõ, ông Hòa, Hưng. Dưới những dòng ấy, anh để khoảng trống. Anh chưa biết đây có phải việc mình sẽ làm lâu dài không. Ngày mai anh vẫn cần mở bảng tuyển dụng và đọc tin tìm người.",
+      "zh-Hans": "他从抽屉里拿出一本空白笔记本。第一页写了三行：巷口厨房、永和叔、谢兴。下面留了一片空白。他还不知道这会不会成为自己长期做的事。明天仍得打开招聘网站，看有哪些岗位。",
+      "en": "He took a blank notebook from the drawer. On the first page he wrote three lines: Alley Kitchen, Mr. George, James. He left space underneath. He did not yet know whether this would be his long-term occupation. Tomorrow he would still have to open the job listings and see who was hiring."
+    },
+    {
+      "vi": "Bà Lan gọi tìm cái kéo. Anh mang ra trả, rồi dẹp chiếc túi đựng đồ văn phòng xuống dưới bàn.",
+      "zh-Hans": "秀兰姨叫他找剪刀。他拿去还给她，然后把装办公室用品的布袋推到桌下。",
+      "en": "Mrs. Linda called for her scissors. He took them back to her, then moved the bag of office supplies under the desk."
+    },
+    {
+      "vi": "Chiếc bàn vừa đủ chỗ đặt máy tính và quyển vở. Không có một đơn hàng nào trên ấy. Anh bật đèn, bắt đầu ghi những câu cần hỏi.",
+      "zh-Hans": "桌子刚好能放下电脑和笔记本。上面还没有一份订单。他打开台灯，开始写下需要问的问题。",
+      "en": "The desk was just big enough for a computer and a notebook. There was not a single order on it. He switched on the light and began writing down the questions he needed to ask."
+    }
+  ]
+}

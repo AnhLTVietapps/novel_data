@@ -1,0 +1,957 @@
+{
+  "story_id": "korean-folk-tales",
+  "chapters": [
+    {
+      "chapter": 1,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "CHARAN",
+        "vi": "Charan",
+        "zh-Hans": "Charan"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/1.json"
+    },
+    {
+      "chapter": 2,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE STORY OF CHANG TO-RYONG",
+        "vi": "Chuyện Chang To-ryong",
+        "zh-Hans": "张道令的故事"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/2.json"
+    },
+    {
+      "chapter": 3,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "A STORY OF THE FOX",
+        "vi": "Chuyện hồ ly",
+        "zh-Hans": "狐狸的故事"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/3.json"
+    },
+    {
+      "chapter": 4,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "CHEUNG PUK-CHANG, THE SEER",
+        "vi": "Nhà tiên tri Cheung Puk-chang",
+        "zh-Hans": "先知郑北窗"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/4.json"
+    },
+    {
+      "chapter": 5,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "YUN SE-PYONG, THE WIZARD",
+        "vi": "Pháp sư Yun Se-pyong",
+        "zh-Hans": "术士尹世平"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/5.json"
+    },
+    {
+      "chapter": 6,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE WILD-CAT WOMAN",
+        "vi": "Người đàn bà mèo rừng",
+        "zh-Hans": "野猫女"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/6.json"
+    },
+    {
+      "chapter": 7,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE ILL-FATED PRIEST",
+        "vi": "Nhà sư bạc mệnh",
+        "zh-Hans": "薄命僧"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/7.json"
+    },
+    {
+      "chapter": 8,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE VISION OF THE HOLY MAN",
+        "vi": "Điều vị thánh nhân trông thấy",
+        "zh-Hans": "圣人所见"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/8.json"
+    },
+    {
+      "chapter": 9,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE VISIT OF THE MAN OF GOD",
+        "vi": "Thiên tướng ghé thăm",
+        "zh-Hans": "天将来访"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/9.json"
+    },
+    {
+      "chapter": 10,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE LITERARY MAN OF IMSIL",
+        "vi": "Nho sinh xứ Imsil",
+        "zh-Hans": "任实的书生"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/10.json"
+    },
+    {
+      "chapter": 11,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE SOLDIER OF KANG-WHA",
+        "vi": "Người lính xứ Kang-wha",
+        "zh-Hans": "江华的士兵"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/11.json"
+    },
+    {
+      "chapter": 12,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "CURSED BY THE SNAKE",
+        "vi": "Lời nguyền của rắn",
+        "zh-Hans": "蛇咒"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/12.json"
+    },
+    {
+      "chapter": 13,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE MAN ON THE ROAD",
+        "vi": "Người trên đường",
+        "zh-Hans": "路上的人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/13.json"
+    },
+    {
+      "chapter": 14,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE OLD MAN WHO BECAME A FISH",
+        "vi": "Ông lão hóa cá",
+        "zh-Hans": "化鱼的老人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/14.json"
+    },
+    {
+      "chapter": 15,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE GEOMANCER",
+        "vi": "Thầy địa lý",
+        "zh-Hans": "风水先生"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/15.json"
+    },
+    {
+      "chapter": 16,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE MAN WHO BECAME A PIG",
+        "vi": "Người hóa lợn",
+        "zh-Hans": "化猪的人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/16.json"
+    },
+    {
+      "chapter": 17,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE OLD WOMAN WHO BECAME A GOBLIN",
+        "vi": "Bà lão hóa yêu",
+        "zh-Hans": "化妖的老妇"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/17.json"
+    },
+    {
+      "chapter": 18,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE GRATEFUL GHOST",
+        "vi": "Hồn ma báo ân",
+        "zh-Hans": "报恩的鬼"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/18.json"
+    },
+    {
+      "chapter": 19,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE PLUCKY MAIDEN",
+        "vi": "Cô gái gan dạ",
+        "zh-Hans": "胆识过人的少女"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/19.json"
+    },
+    {
+      "chapter": 20,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE RESOURCEFUL WIFE",
+        "vi": "Người vợ tháo vát",
+        "zh-Hans": "机智的妻子"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/20.json"
+    },
+    {
+      "chapter": 21,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE BOXED-UP GOVERNOR",
+        "vi": "Quan giám ty trong hòm",
+        "zh-Hans": "箱中的监司"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/21.json"
+    },
+    {
+      "chapter": 22,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE MAN WHO LOST HIS LEGS",
+        "vi": "Người mất đôi chân",
+        "zh-Hans": "失去双腿的人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/22.json"
+    },
+    {
+      "chapter": 23,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "TEN THOUSAND DEVILS",
+        "vi": "Muôn quỷ",
+        "zh-Hans": "万鬼"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/23.json"
+    },
+    {
+      "chapter": 24,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE HOME OF THE FAIRIES",
+        "vi": "Chốn tiên cảnh",
+        "zh-Hans": "仙家洞府"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/24.json"
+    },
+    {
+      "chapter": 25,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE HONEST WITCH",
+        "vi": "Bà đồng chân chính",
+        "zh-Hans": "真正的巫女"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/25.json"
+    },
+    {
+      "chapter": 26,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "WHOM THE KING HONOURS",
+        "vi": "Người được vua trọng",
+        "zh-Hans": "君王所敬之人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/26.json"
+    },
+    {
+      "chapter": 27,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE FORTUNES OF YOO",
+        "vi": "Vận số của họ Yoo",
+        "zh-Hans": "Yoo氏的际遇"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/27.json"
+    },
+    {
+      "chapter": 28,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "AN ENCOUNTER WITH A HOBGOBLIN",
+        "vi": "Gặp yêu quái",
+        "zh-Hans": "遇妖"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/28.json"
+    },
+    {
+      "chapter": 29,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE SNAKE’S REVENGE",
+        "vi": "Rắn báo thù",
+        "zh-Hans": "蛇报仇"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/29.json"
+    },
+    {
+      "chapter": 30,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE BRAVE MAGISTRATE",
+        "vi": "Vị quan can đảm",
+        "zh-Hans": "勇敢的地方官"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/30.json"
+    },
+    {
+      "chapter": 31,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE TEMPLE TO THE GOD OF WAR",
+        "vi": "Đền thờ thần võ",
+        "zh-Hans": "武神庙"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/31.json"
+    },
+    {
+      "chapter": 32,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "A VISIT FROM THE SHADES",
+        "vi": "Khách từ cõi âm",
+        "zh-Hans": "阴间来客"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/32.json"
+    },
+    {
+      "chapter": 33,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE FEARLESS CAPTAIN",
+        "vi": "Viên đội trưởng không biết sợ",
+        "zh-Hans": "无所畏惧的队长"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/33.json"
+    },
+    {
+      "chapter": 34,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE KING OF YOM-NA (HELL)",
+        "vi": "Diêm Vương, vua cõi địa ngục",
+        "zh-Hans": "地狱之王阎罗"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/34.json"
+    },
+    {
+      "chapter": 35,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "HONG’S EXPERIENCES IN HADES",
+        "vi": "Những chuyện họ Hong trải qua dưới âm phủ",
+        "zh-Hans": "洪氏冥府见闻"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/35.json"
+    },
+    {
+      "chapter": 36,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "HAUNTED HOUSES",
+        "vi": "Những ngôi nhà có ma",
+        "zh-Hans": "鬼宅"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/36.json"
+    },
+    {
+      "chapter": 37,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "IM, THE HUNTER",
+        "vi": "Thợ săn Im",
+        "zh-Hans": "猎人林某"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/37.json"
+    },
+    {
+      "chapter": 38,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE MAGIC INVASION OF SEOUL",
+        "vi": "Cuộc xâm lăng Seoul bằng phép thuật",
+        "zh-Hans": "妖术袭汉城"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/38.json"
+    },
+    {
+      "chapter": 39,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE AWFUL LITTLE GOBLIN",
+        "vi": "Tiểu yêu đáng sợ",
+        "zh-Hans": "可怕的小妖"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/39.json"
+    },
+    {
+      "chapter": 40,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "GOD’S WAY",
+        "vi": "Lẽ Trời",
+        "zh-Hans": "天道"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/40.json"
+    },
+    {
+      "chapter": 41,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE OLD MAN IN THE DREAM",
+        "vi": "Ông lão trong mộng",
+        "zh-Hans": "梦中老人"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/41.json"
+    },
+    {
+      "chapter": 42,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE PERFECT PRIEST",
+        "vi": "Nhà sư đắc đạo",
+        "zh-Hans": "得道高僧"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/42.json"
+    },
+    {
+      "chapter": 43,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE PROPITIOUS MAGPIE",
+        "vi": "Chim khách báo điềm lành",
+        "zh-Hans": "喜鹊报喜"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/43.json"
+    },
+    {
+      "chapter": 44,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE “OLD BUDDHA”",
+        "vi": "“Phật già”",
+        "zh-Hans": "“老佛”"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/44.json"
+    },
+    {
+      "chapter": 45,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "A WONDERFUL MEDICINE",
+        "vi": "Một phương thuốc kỳ diệu",
+        "zh-Hans": "奇药"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/45.json"
+    },
+    {
+      "chapter": 46,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "FAITHFUL MO",
+        "vi": "Nàng Mo chung thủy",
+        "zh-Hans": "贞女Mo"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/46.json"
+    },
+    {
+      "chapter": 47,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE RENOWNED MAING",
+        "vi": "Danh thần Maing",
+        "zh-Hans": "名臣孟公"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/47.json"
+    },
+    {
+      "chapter": 48,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE SENSES",
+        "vi": "Các giác quan",
+        "zh-Hans": "五官"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/48.json"
+    },
+    {
+      "chapter": 49,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "WHO DECIDES, GOD OR THE KING?",
+        "vi": "Trời định hay vua định?",
+        "zh-Hans": "天定还是君定？"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/49.json"
+    },
+    {
+      "chapter": 50,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THREE THINGS MASTERED",
+        "vi": "Ba môn luyện thành tài",
+        "zh-Hans": "三艺皆精"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/50.json"
+    },
+    {
+      "chapter": 51,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "STRANGELY STRICKEN DEAD",
+        "vi": "Cái chết kỳ lạ",
+        "zh-Hans": "离奇暴毙"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/51.json"
+    },
+    {
+      "chapter": 52,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE MYSTERIOUS HOI TREE",
+        "vi": "Cây hòe bí ẩn",
+        "zh-Hans": "神秘的槐树"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/52.json"
+    },
+    {
+      "chapter": 53,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "TA-HONG",
+        "vi": "Ta-hong",
+        "zh-Hans": "Ta-hong"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/53.json"
+    },
+    {
+      "chapter": 54,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "DEDICATION",
+        "vi": "Lời đề tặng",
+        "zh-Hans": "题献"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/54.json"
+    },
+    {
+      "chapter": 55,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "PREFACE",
+        "vi": "Lời tựa",
+        "zh-Hans": "序言"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/55.json"
+    },
+    {
+      "chapter": 56,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "BIOGRAPHICAL",
+        "vi": "Tiểu sử tác giả",
+        "zh-Hans": "作者小传"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-18T05:56:57Z",
+      "file": "chapters/56.json"
+    }
+  ]
+}

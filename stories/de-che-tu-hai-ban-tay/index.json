@@ -1,0 +1,125 @@
+{
+  "story_id": "de-che-tu-hai-ban-tay",
+  "story_title": {
+    "vi": "Đế Chế Từ Hai Bàn Tay",
+    "zh-Hans": "白手起家的帝国",
+    "en": "An Empire Built from Nothing"
+  },
+  "cover_image": null,
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "planned_chapters": null,
+  "opening_batch_target": 5,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第一章　空桌子",
+        "en": "Chapter 1 — The Empty Desk",
+        "vi": "Chương 1 – Chiếc bàn trống"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2984,
+      "en_words": 2922,
+      "zh_hans_characters": 3665,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:10Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第二章　一个袋子多少钱",
+        "en": "Chapter 2 — How Much Does a Bag Cost?",
+        "vi": "Chương 2 – Một cái túi giá bao nhiêu"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2860,
+      "en_words": 2972,
+      "zh_hans_characters": 3554,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:10Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第三章　第一份订单",
+        "en": "Chapter 3 — The First Order",
+        "vi": "Chương 3 – Đơn hàng đầu tiên"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2853,
+      "en_words": 2798,
+      "zh_hans_characters": 3549,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:10Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第四章　退回的十七只袋子",
+        "en": "Chapter 4 — Seventeen Bags Returned",
+        "vi": "Chương 4 – Mười bảy chiếc bị trả lại"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2830,
+      "en_words": 2832,
+      "zh_hans_characters": 3561,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:10Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第五章　对手送来了价目表",
+        "en": "Chapter 5 — A Competitor Sends a Price List",
+        "vi": "Chương 5 – Đối thủ gửi bảng giá"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2873,
+      "en_words": 2870,
+      "zh_hans_characters": 3666,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:10Z"
+    }
+  ],
+  "completed_draft_chapters": 5,
+  "opening_batch_status": "completed",
+  "vi_words": 14400,
+  "source_draft_chapters": 5,
+  "translated_chapters": 5
+}

@@ -1,0 +1,559 @@
+{
+  "chapter": 11,
+  "volume": null,
+  "hui": null,
+  "chapter_title": {
+    "en": "THE FAT MAN",
+    "vi": "Lão béo",
+    "zh-Hans": "胖子"
+  },
+  "translation_style": "Hard-boiled detective fiction",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "en": "The telephone-bell was ringing when Spade returned to his office after sending Brigid O’Shaughnessy off to Effie Perine’s house. He went to the telephone.",
+      "vi": "Chuông điện thoại đang reo khi Spade trở về văn phòng sau khi cho Brigid O’Shaughnessy đến nhà Effie Perine. Anh đến bên máy.",
+      "zh-Hans": "斯佩德打发布里吉德·奥肖内西去艾菲·佩琳家后，回到事务所时电话铃正响。他走到电话机旁。"
+    },
+    {
+      "en": "“Hello. . . . Yes, this is Spade. . . . Yes, I got it. I’ve been waiting to hear from you. . . . Who? . . . Mr. Gutman? Oh, yes, sure! . . . Now—the sooner the better. . . . Twelve C. . . . Right. Say fifteen minutes. . . . Right.”",
+      "vi": "“A lô… Vâng, Spade đây… Vâng, tôi nhận được rồi. Tôi vẫn chờ ông gọi… Ai cơ?… Ông Gutman? Ồ vâng, tất nhiên!… Ngay bây giờ, càng sớm càng tốt… Mười hai C… Được. Khoảng mười lăm phút nhé… Được.”",
+      "zh-Hans": "“喂……对，我是斯佩德……对，收到了。我一直等您的信儿呢……哪位？……古特曼先生？哦，对，当然！……现在，越快越好……十二楼C套房……行。就说十五分钟吧……行。”"
+    },
+    {
+      "en": "Spade sat on the corner of his desk beside the telephone and rolled a cigarette. His mouth was a hard complacent v. His eyes, watching his fingers make the cigarette, smoldered over lower lids drawn up straight.",
+      "vi": "Spade ngồi lên góc bàn viết cạnh điện thoại, cuốn một điếu thuốc. Miệng anh là một chữ V đanh lại đầy tự mãn. Mắt dõi theo mấy ngón tay cuốn thuốc, ánh nhìn âm ỉ trên đôi mi dưới kéo căng thành hai đường thẳng.",
+      "zh-Hans": "斯佩德坐在电话机旁的桌角上卷烟。他的嘴抿成一个生硬而自得的V字。他瞧着手指卷烟，下眼睑提成了两条直线，上面一双眼睛燃着暗火。"
+    },
+    {
+      "en": "The door opened and Iva Archer came in.",
+      "vi": "Cửa mở, Iva Archer bước vào.",
+      "zh-Hans": "门开了，伊娃·阿彻走了进来。"
+    },
+    {
+      "en": "Spade said, “Hello, honey,” in a voice as lightly amiable as his face had suddenly become.",
+      "vi": "“Chào em yêu,” Spade nói, giọng bỗng nhẹ nhàng thân mật hệt như nét mặt anh lúc ấy.",
+      "zh-Hans": "“你好，亲爱的。”斯佩德说，口气轻松和蔼，跟他突然换上的神情一样。"
+    },
+    {
+      "en": "“Oh, Sam, forgive me! forgive me!” she cried in a choked voice. She stood just inside the door, wadding a black-bordered handkerchief in her small gloved hands, peering into his face with frightened red and swollen eyes.",
+      "vi": "“Ôi Sam, tha lỗi cho em! Tha lỗi cho em!” cô kêu lên nghẹn ngào. Cô đứng ngay bên trong cửa, đôi tay nhỏ đeo găng vò nhàu chiếc khăn mùi soa viền đen, đôi mắt đỏ mọng sưng húp sợ sệt dò xét mặt anh.",
+      "zh-Hans": "“哦，萨姆，原谅我！原谅我！”她哽咽着叫道。她刚进门就站住了，两只戴手套的小手把一块黑边手绢揉成一团，红肿的眼睛惊恐地端详着他的脸。"
+    },
+    {
+      "en": "He did not get up from his seat on the desk-corner. He said: “Sure. That’s all right. Forget it.”",
+      "vi": "Anh vẫn ngồi trên góc bàn, không đứng dậy. Anh nói: “Ừ. Chẳng sao đâu. Quên đi.”",
+      "zh-Hans": "他依旧坐在桌角上，没有起身。他说：“当然。没关系。忘了它吧。”"
+    },
+    {
+      "en": "“But, Sam,” she wailed, “I sent those policemen there. I was mad, crazy with jealousy, and I phoned them that if they’d go there they’d learn something about Miles’s murder.”",
+      "vi": "“Nhưng Sam ơi,” cô rên rỉ, “chính em đã phái đám cảnh sát ấy đến đấy. Em tức quá, ghen đến phát điên, em gọi điện bảo họ cứ đến đấy sẽ biết được đôi điều về vụ giết Miles.”",
+      "zh-Hans": "“可是，萨姆，”她哀声说，“是我叫那些警察去的。我气疯了，嫉妒得发狂，打电话告诉他们，只要去那儿就能打听到迈尔斯被杀的事。”"
+    },
+    {
+      "en": "“What made you think that?”",
+      "vi": "“Sao em lại nghĩ thế?”",
+      "zh-Hans": "“你怎么会这么想？”"
+    },
+    {
+      "en": "“Oh, I didn’t! But I was mad, Sam, and I wanted to hurt you.”",
+      "vi": "“Ôi, em có nghĩ thế đâu! Nhưng em điên tiết lên, Sam ạ, em muốn làm anh đau.”",
+      "zh-Hans": "“哦，我没这么想！可我气坏了，萨姆，我想叫你吃苦头。”"
+    },
+    {
+      "en": "“It made things damned awkward.” He put his arm around her and drew her nearer. “But it’s all right now, only don’t get any more crazy notions like that.”",
+      "vi": "“Báo hại anh khó xử chết mẹ.” Anh vòng tay ôm cô kéo lại gần. “Nhưng giờ ổn rồi, có điều đừng có nghĩ ra trò điên rồ nào như thế nữa.”",
+      "zh-Hans": "“这下可他妈的叫我为难透了。”他伸臂搂住她，把她拉近了些。“不过现在没事了，只是别再动这种疯念头了。”"
+    },
+    {
+      "en": "“I won’t,” she promised, “ever. But you weren’t nice to me last night. You were cold and distant and wanted to get rid of me, when I had come down there and waited so long to warn you, and you—”",
+      "vi": "“Em không thế nữa đâu,” cô hứa, “không bao giờ. Nhưng tối qua anh đối với em tệ lắm. Anh lạnh lùng xa cách, cứ muốn tống em đi, trong khi em đã lặn lội xuống tận đấy chờ mãi để báo cho anh đề phòng, thế mà anh…”",
+      "zh-Hans": "“不会了，”她保证道，“再也不会了。不过昨晚你对我可不好。你冷冰冰的，跟我那么生分，一心想撵我走。我特地跑到那儿，等了那么久，就为了给你报个信叫你当心，可你——”"
+    },
+    {
+      "en": "“Warn me about what?”",
+      "vi": "“Đề phòng chuyện gì?”",
+      "zh-Hans": "“当心什么？”"
+    },
+    {
+      "en": "“About Phil. He’s found out about—about you being in love with me, and Miles had told him about my wanting a divorce, though of course he never knew what for, and now Phil thinks we—you killed his brother because he wouldn’t give me the divorce so we could get married. He told me he believed that, and yesterday he went and told the police.”",
+      "vi": "“Chuyện Phil. Anh ấy biết chuyện… chuyện anh yêu em rồi, mà Miles từng kể với anh ấy chuyện em muốn ly dị, dĩ nhiên Miles chẳng hề biết vì sao, và bây giờ Phil nghĩ chúng mình… anh giết em trai anh ấy vì Miles không chịu cho em ly dị để hai đứa lấy nhau. Phil bảo em anh ấy tin là thế, và hôm qua đi báo cảnh sát rồi.”",
+      "zh-Hans": "“菲尔的事。他知道了……知道你爱上我的事，迈尔斯也跟他说过我想离婚，当然迈尔斯一直不知道是为什么。现在菲尔认为咱们……你杀了他弟弟，因为迈尔斯不肯跟我离婚，好让咱俩结婚。他跟我说他认定是这么回事，昨天他还去告诉了警察。”"
+    },
+    {
+      "en": "“That’s nice,” Spade said softly. “And you came to warn me, and because I was busy you got up on your ear and helped this damned Phil Archer stir things up.”",
+      "vi": "“Hay nhỉ,” Spade khẽ nói. “Thế là em đến báo cho anh đề phòng, rồi vì anh đang bận nên em nổi đóa lên, giúp cái thằng Phil Archer chết tiệt ấy làm rùm beng cả lên.”",
+      "zh-Hans": "“真不错，”斯佩德轻声说。“你来叫我当心，就因为我正忙，你火了，倒去帮那个该死的菲尔·阿彻把事情闹大。”"
+    },
+    {
+      "en": "“I’m sorry,” she whimpered, “I know you won’t forgive me. I—I’m sorry, sorry, sorry.”",
+      "vi": "“Em xin lỗi,” cô thút thít, “em biết anh chẳng tha cho em đâu. Em… em xin lỗi, xin lỗi, xin lỗi.”",
+      "zh-Hans": "“我错了，”她抽泣着说，“我知道你不会原谅我。我……我对不起你，对不起，对不起。”"
+    },
+    {
+      "en": "“You ought to be,” he agreed, “on your own account as well as mine. Has Dundy been to see you since Phil did his talking? Or anybody from the bureau?”",
+      "vi": "“Em nên thấy có lỗi lắm,” anh tán thành, “với cả em lẫn anh. Từ hôm Phil đi mách đến giờ, Dundy đã đến gặp em chưa? Hay có ai bên ban điều tra đến không?”",
+      "zh-Hans": "“你是该后悔，”他赞同道，“为你自己，也为我。菲尔去说了以后，邓迪找过你吗？侦探科有谁找过你吗？”"
+    },
+    {
+      "en": "“No.” Alarm opened her eyes and mouth.",
+      "vi": "“Chưa.” Cô hốt hoảng trợn mắt há miệng.",
+      "zh-Hans": "“没有。”惊慌使她瞪大了眼睛，张开了嘴。"
+    },
+    {
+      "en": "“They will,” he said, “and it’d be just as well to not let them find you here. Did you tell them who you were when you phoned?”",
+      "vi": "“Họ sẽ đến,” anh nói, “và tốt hơn cả là đừng để họ bắt gặp em ở đây. Lúc gọi điện em có xưng tên không?”",
+      "zh-Hans": "“他们会来的，”他说，“最好别让他们撞见你在这儿。你打电话时说自己是谁了吗？”"
+    },
+    {
+      "en": "“Oh, no! I simply told them that if they’d go to your apartment right away they’d learn something about the murder and hung up.”",
+      "vi": "“Ôi không! Em chỉ bảo cứ đến căn hộ của anh ngay thì sẽ biết đôi điều về vụ án mạng, rồi gác máy.”",
+      "zh-Hans": "“哦，没有！我只说他们马上到你公寓去就能打听到命案的线索，说完就挂了。”"
+    },
+    {
+      "en": "“Where’d you phone from?”",
+      "vi": "“Em gọi từ đâu?”",
+      "zh-Hans": "“在哪儿打的？”"
+    },
+    {
+      "en": "“The drug-store up above your place. Oh, Sam, dearest, I—”",
+      "vi": "“Hiệu thuốc phía trên nhà anh một quãng. Ôi Sam, anh yêu, em…”",
+      "zh-Hans": "“你住处往上走那家药房。哦，萨姆，亲爱的，我——”"
+    },
+    {
+      "en": "He patted her shoulder and said pleasantly: “It was a dumb trick, all right, but it’s done now. You’d better run along home and think up things to tell the police. You’ll be hearing from them. Maybe it’d be best to say ‘no’ right across the board.” He frowned at something distant. “Or maybe you’d better see Sid Wise first.” He removed his arm from around her, took a card out of his pocket, scribbled three lines on its back, and gave it to her. “You can tell Sid everything.” He frowned. “Or almost everything. Where were you the night Miles was shot?”",
+      "vi": "Anh vỗ vai cô, vui vẻ bảo: “Đúng là một trò ngu ngốc, nhưng làm thì cũng làm rồi. Tốt hơn em về nhà đi, nghĩ xem nên nói gì với cảnh sát. Họ sẽ tìm em đấy. Có khi cứ hỏi gì cũng trả lời ‘không’ là hơn.” Anh cau mày nhìn đâu đâu xa xăm. “Hay có lẽ em nên gặp Sid Wise trước.” Anh buông tay khỏi người cô, rút trong túi ra một tấm danh thiếp, viết ngoáy ba dòng lên mặt sau rồi đưa cô. “Với Sid thì em cứ kể hết.” Anh cau mày. “Hay gần hết. Đêm Miles bị bắn em ở đâu?”",
+      "zh-Hans": "他拍拍她的肩，和颜悦色地说：“这招是够蠢的，不过做都做了。你最好赶快回家，想想怎么跟警察说。他们会来找你的。也许不管问什么一概回答‘不’最稳妥。”他对着远处什么东西皱起眉。“要不，也许你最好先去见见西德·怀斯。”他松开搂着她的胳膊，从口袋里掏出一张名片，匆匆在背面写了三行字，递给她。“你什么都可以跟西德说。”他皱皱眉。“或者差不多什么都说。迈尔斯挨枪子儿那晚你在哪儿？”"
+    },
+    {
+      "en": "“Home,” she replied without hesitating.",
+      "vi": "“Ở nhà,” cô đáp không chút đắn đo.",
+      "zh-Hans": "“在家。”她毫不迟疑地回答。"
+    },
+    {
+      "en": "He shook his head, grinning at her.",
+      "vi": "Anh lắc đầu, nhe răng cười với cô.",
+      "zh-Hans": "他朝她咧嘴一笑，摇了摇头。"
+    },
+    {
+      "en": "“I was,” she insisted.",
+      "vi": "“Em ở nhà thật mà,” cô khăng khăng.",
+      "zh-Hans": "“我是在家嘛。”她坚持说。"
+    },
+    {
+      "en": "“No,” he said, “but if that’s your story it’s all right with me. Go see Sid. It’s up on the next corner, the pinkish building, room eight-twenty-seven.”",
+      "vi": "“Không,” anh nói, “nhưng em đã định khai thế thì anh chẳng có ý kiến gì. Đi gặp Sid đi. Ngay góc phố kế trên kia, tòa nhà hồng hồng, phòng tám hai bảy.”",
+      "zh-Hans": "“没有，”他说，“不过你要这么说，我没意见。去找西德吧。就在上面下一个街角，那幢粉红色的楼，八二七室。”"
+    },
+    {
+      "en": "Her blue eyes tried to probe his yellow-grey ones. “What makes you think I wasn’t home?” she asked slowly.",
+      "vi": "Đôi mắt xanh của cô cố dò sâu vào đôi mắt xám vàng của anh. “Sao anh lại nghĩ em không ở nhà?” cô chậm rãi hỏi.",
+      "zh-Hans": "她那双蓝眼睛想看透他那双灰黄色的眼睛。“你凭什么认为我没在家？”她慢慢地问。"
+    },
+    {
+      "en": "“Nothing except that I know you weren’t.”",
+      "vi": "“Chẳng vì sao cả, chỉ vì anh biết em không ở nhà.”",
+      "zh-Hans": "“不凭什么，我就是知道你没在家。”"
+    },
+    {
+      "en": "“But I was, I was.” Her lips twisted and anger darkened her eyes. “Effie Perine told you that,” she said indignantly. “I saw her looking at my clothes and snooping around. You know she doesn’t like me, Sam. Why do you believe things she tells you when you know she’d do anything to make trouble for me?”",
+      "vi": "“Nhưng em ở nhà, em ở nhà mà.” Môi cô vặn vẹo, mắt sầm lại vì giận. “Effie Perine mách anh chứ gì,” cô phẫn uất nói. “Em trông thấy cô ta ngó nghiêng quần áo em, sục sạo khắp nơi. Anh thừa biết cô ta ghét em, Sam. Đã biết cô ta chẳng từ việc gì miễn là gây chuyện được cho em thì sao anh còn tin những điều cô ta nói?”",
+      "zh-Hans": "“可我在家，我在家呀。”她的嘴唇扭歪了，怒气使她的眼睛暗了下来。“是艾菲·佩琳跟你说的，”她愤愤地说。“我看见她打量我的衣服，到处窥探。萨姆，你知道她不喜欢我。你明知道只要能给我找麻烦，她什么事都干得出，干吗还信她的话？”"
+    },
+    {
+      "en": "“Jesus, you women,” Spade said mildly. He looked at the watch on his wrist. “You’ll have to trot along, precious. I’m late for an appointment now. You do what you want, but if I were you I’d tell Sid the truth or nothing. I mean leave out the parts you don’t want to tell him, but don’t make up anything to take its place.”",
+      "vi": "“Giời ạ, đàn bà các em,” Spade nói giọng ôn tồn. Anh xem đồng hồ đeo tay. “Em phải đi thôi, cưng ạ. Anh trễ hẹn rồi. Em muốn làm gì thì làm, chứ phải anh thì với Sid, hoặc anh nói thật, hoặc chẳng nói gì. Ý anh là đoạn nào em không muốn kể thì cứ bỏ qua, nhưng đừng bịa chuyện khác trám vào.”",
+      "zh-Hans": "“老天，你们这些女人哪，”斯佩德温和地说。他看了看腕上的表。“你得快走了，宝贝。我约了人，已经迟到了。随你怎么办，换了我，跟西德要么说实话，要么什么也不说。我的意思是，不愿意告诉他的事可以略过去，可别编瞎话来填空。”"
+    },
+    {
+      "en": "“I’m not lying to you, Sam,” she protested.",
+      "vi": "“Em có nói dối anh đâu, Sam,” cô phản đối.",
+      "zh-Hans": "“我没骗你呀，萨姆。”她抗议道。"
+    },
+    {
+      "en": "“Like hell you’re not,” he said and stood up.",
+      "vi": "“Có mà quỷ tin,” anh nói rồi đứng dậy.",
+      "zh-Hans": "“没骗才怪。”他说着站起身来。"
+    },
+    {
+      "en": "She strained on tiptoe to hold her face nearer his. “You don’t believe me?” she whispered.",
+      "vi": "Cô cố kiễng chân cho mặt mình sát mặt anh hơn. “Anh không tin em à?” cô thì thào.",
+      "zh-Hans": "她使劲踮起脚尖，把脸凑近他。“你不信我？”她低声问。"
+    },
+    {
+      "en": "“I don’t believe you.”",
+      "vi": "“Anh không tin em.”",
+      "zh-Hans": "“我不信你。”"
+    },
+    {
+      "en": "“And you won’t forgive me for—for what I did?”",
+      "vi": "“Và anh không chịu tha lỗi cho em vì… vì việc em đã làm?”",
+      "zh-Hans": "“你也不肯原谅我……原谅我干的事？”"
+    },
+    {
+      "en": "“Sure I do.” He bent his head and kissed her mouth. “That’s all right. Now run along.”",
+      "vi": "“Tha chứ.” Anh cúi đầu hôn môi cô. “Chẳng sao đâu. Giờ thì đi đi.”",
+      "zh-Hans": "“当然原谅。”他低头吻了吻她的嘴。“没事了。现在走吧。”"
+    },
+    {
+      "en": "She put her arms around him. “Won’t you go with me to see Mr. Wise?”",
+      "vi": "Cô vòng tay ôm anh. “Anh đi cùng em đến gặp ông Wise được không?”",
+      "zh-Hans": "她伸出双臂搂住他。“你就不能陪我去见怀斯先生吗？”"
+    },
+    {
+      "en": "“I can’t, and I’d only be in the way.” He patted her arms, took them from around his body, and kissed her left wrist between glove and sleeve. He put his hands on her shoulders, turned her to face the door, and released her with a little push. “Beat it,” he ordered.",
+      "vi": "“Anh không đi được, với lại có anh chỉ thêm vướng.” Anh vỗ nhẹ hai cánh tay cô, gỡ ra khỏi người mình, hôn cổ tay trái của cô vào quãng giữa găng tay và tay áo. Anh đặt tay lên vai cô, xoay cô ra phía cửa, đẩy nhẹ rồi buông tay. “Biến đi,” anh ra lệnh.",
+      "zh-Hans": "“我去不了，去了也只会碍事。”他拍了拍她的双臂，把它们从身上解下来，吻了吻她左腕上手套和袖口之间那截皮肤。他双手搭在她肩上，把她转过去面对着门，轻轻一推，松开了手。“走人。”他命令道。"
+    },
+    {
+      "en": "The mahogany door of suite 12-C at the Alexandria Hotel was opened by the boy Spade had talked to in the Belvedere lobby. Spade said, “Hello,” good-naturedly. The boy did not say anything. He stood aside holding the door open.",
+      "vi": "Cánh cửa gỗ gụ phòng hạng sang 12-C khách sạn Alexandria mở ra. Người mở cửa là gã nhóc Spade từng nói chuyện ở tiền sảnh khách sạn Belvedere. Spade vui vẻ nói: “Chào.” Gã nhóc chẳng nói gì. Gã né sang bên giữ cửa mở.",
+      "zh-Hans": "亚历山德里亚饭店十二楼C套房的红木门开了。开门的是斯佩德在贝尔维德尔饭店大堂搭过话的那个小子。斯佩德和气地说了声“你好”。那小子一声没吭，扶着门让到一边。"
+    },
+    {
+      "en": "Spade went in. A fat man came to meet him.",
+      "vi": "Spade vào. Một lão béo ra đón anh.",
+      "zh-Hans": "斯佩德走进去。一个胖子迎了上来。"
+    },
+    {
+      "en": "The fat man was flabbily fat with bulbous pink cheeks and lips and chins and neck, with a great soft egg of a belly that was all his torso, and pendant cones for arms and legs. As he advanced to meet Spade all his bulbs rose and shook and fell separately with each step, in the manner of clustered soap-bubbles not yet released from the pipe through which they had been blown. His eyes, made small by fat puffs around them, were dark and sleek. Dark ringlets thinly covered his broad scalp. He wore a black cutaway coat, black vest, black satin Ascot tie holding a pinkish pearl, striped grey worsted trousers, and patent-leather shoes.",
+      "vi": "Lão béo phì nộn, nhão nhoét, đôi má, đôi môi, mấy ngấn cằm và cổ đều phồng tròn hồng hào, cả thân mình chỉ là một cái bụng mềm oặt hình quả trứng khổng lồ, tay chân là những khối hình nón lòng thòng. Lão tiến tới đón Spade, mỗi bước đi từng bầu thịt lại nhô lên, rung rinh rồi hạ xuống chẳng cái nào ăn nhịp với cái nào, như một chùm bong bóng xà phòng còn chưa rời khỏi đầu ống thổi. Đôi mắt bị những bọng mỡ chung quanh ép cho bé tí, đen và bóng mượt. Mấy lọn tóc sẫm màu quăn tít phủ thưa thớt trên cái sọ rộng. Lão mặc áo đuôi tôm vạt trước xẻ cong màu đen, gi lê đen, cà vạt Ascot sa tanh đen cài một viên ngọc trai phơn phớt hồng, quần len chải kỹ màu xám kẻ sọc, chân đi giày da láng.",
+      "zh-Hans": "胖子胖得松松垮垮，脸颊、嘴唇、层层下巴和脖子全是一团团鼓起的粉红肉泡，一个软塌塌的巨蛋似的肚子就是他的整个躯干，四肢像垂下来的圆锥。他迎着斯佩德走来，每迈一步，那些肉泡便各自升起、颤动、落下，活像一簇吹出来还没离开吹管的肥皂泡。四周的肥肉把一双眼睛挤得小小的，又黑又亮。宽阔的头皮上稀稀拉拉地覆着一圈圈深色卷发。他穿着黑色晨礼服、黑背心，黑缎阿斯科特领巾上别着一颗淡粉色珍珠，下身是灰条纹精纺毛料裤，脚蹬漆皮鞋。"
+    },
+    {
+      "en": "His voice was a throaty purr. “Ah, Mr. Spade,” he said with enthusiasm and held out a hand like a fat pink star.",
+      "vi": "Giọng lão rền rĩ như tiếng mèo gừ trong cổ. “À, ông Spade,” lão hồ hởi nói, chìa ra một bàn tay như ngôi sao hồng mập ú.",
+      "zh-Hans": "他说话时喉咙里发出猫似的咕噜声。“啊，斯佩德先生，”他热情地说，伸出一只肥嘟嘟的粉红海星般的手。"
+    },
+    {
+      "en": "Spade took the hand and smiled and said: “How do you do, Mr. Gutman?”",
+      "vi": "Spade bắt tay lão, mỉm cười nói: “Ông mạnh giỏi chứ, ông Gutman?”",
+      "zh-Hans": "斯佩德握住那只手，微笑着说：“您好，古特曼先生。”"
+    },
+    {
+      "en": "Holding Spade’s hand, the fat man turned beside him, put his other hand to Spade’s elbow, and guided him across a green rug to a green plush chair beside a table that held a siphon, some glasses, and a bottle of Johnnie Walker whiskey on a tray, a box of cigars—Coronas del Ritz—two newspapers, and a small and plain yellow soapstone box.",
+      "vi": "Vẫn nắm tay Spade, lão béo xoay người đi cạnh anh, tay kia đỡ khuỷu tay anh, dẫn qua tấm thảm xanh lục đến một chiếc ghế bành bọc nhung lông cùng màu kê cạnh bàn. Trên bàn có một cái khay đựng bình xịt nước xô đa, mấy cái ly và một chai whisky Johnnie Walker, một hộp xì gà Coronas del Ritz, hai tờ báo và một cái hộp nhỏ bằng đá xà phòng màu vàng trơn.",
+      "zh-Hans": "胖子握着斯佩德的手，转身跟他并肩，另一只手托住他的胳膊肘，领他穿过一块绿地毯，来到桌旁的一张绿色长毛绒扶手椅前。桌上的托盘里放着一个苏打水喷瓶、几只玻璃杯和一瓶尊尼获加威士忌，此外还有一盒丽兹皇冠雪茄、两份报纸和一个朴素的黄色皂石小盒。"
+    },
+    {
+      "en": "Spade sat in the green chair. The fat man began to fill two glasses from bottle and siphon. The boy had disappeared. Doors set in three of the room’s walls were shut. The fourth wall, behind Spade, was pierced by two windows looking out over Geary Street.",
+      "vi": "Spade ngồi xuống ghế xanh. Lão béo bắt đầu rót rượu và xịt xô đa vào hai ly. Gã nhóc đã biến mất. Trên ba bức tường của căn phòng có cửa ra vào đều đóng kín. Bức thứ tư sau lưng Spade trổ hai cửa sổ trông xuống phố Geary.",
+      "zh-Hans": "斯佩德在绿椅子里坐下。胖子开始往两个杯子里倒酒，兑苏打水。那小子已不见了。房间三面墙上都有门，全关着。斯佩德背后第四面墙开了两扇窗，俯瞰吉里街。"
+    },
+    {
+      "en": "“We begin well, sir,” the fat man purred, turning with a proffered glass in his hand. “I distrust a man that says when. If he’s got to be careful not to drink too much it’s because he’s not to be trusted when he does.”",
+      "vi": "“Khởi đầu tốt đẹp đấy, thưa ông,” lão béo gừ gừ, quay lại chìa một ly mời anh. “Tôi không tin hạng người rót rượu cho mà lại bảo thôi đủ rồi. Đã phải cẩn thận giữ mình đừng uống quá chén thì ấy là vì hễ quá chén là anh ta chẳng còn đáng tin nữa.”",
+      "zh-Hans": "“咱们开了个好头，先生，”胖子咕噜着转过身，递来一杯酒。“给人斟酒时，谁要是叫停，我就信不过他。一个人要是得小心提防自己喝多，那是因为他喝多了就靠不住。”"
+    },
+    {
+      "en": "Spade took the glass and, smiling, made the beginning of a bow over it.",
+      "vi": "Spade đón ly, mỉm cười, hơi cúi mình trên miệng ly làm bộ chào.",
+      "zh-Hans": "斯佩德接过杯子，笑着朝杯子上方微微欠了欠身。"
+    },
+    {
+      "en": "The fat man raised his glass and held it against a window’s light. He nodded approvingly at the bubbles running up in it. He said: “Well, sir, here’s to plain speaking and clear understanding.”",
+      "vi": "Lão béo nâng ly lên soi ngược ánh sáng cửa sổ. Lão hài lòng gật gù nhìn những bọt khí chạy lên trong ly. Lão nói: “Nào, thưa ông, cạn ly mừng ta ăn nói thẳng thắn, hiểu nhau tường tận.”",
+      "zh-Hans": "胖子举杯对着窗口的光亮照了照，看着里面上升的气泡，满意地点点头。他说：“来，先生，为了有话直说，彼此心里明白，干杯。”"
+    },
+    {
+      "en": "They drank and lowered their glasses.",
+      "vi": "Hai người uống rồi hạ ly xuống.",
+      "zh-Hans": "两人喝了酒，放下杯子。"
+    },
+    {
+      "en": "The fat man looked shrewdly at Spade and asked: “You’re a close-mouthed man?”",
+      "vi": "Lão béo nhìn Spade tinh quái, hỏi: “Ông là người kín miệng đấy chứ?”",
+      "zh-Hans": "胖子精明地打量着斯佩德，问道：“您是个嘴严的人吧？”"
+    },
+    {
+      "en": "Spade shook his head. “I like to talk.”",
+      "vi": "Spade lắc đầu. “Tôi thích nói chuyện.”",
+      "zh-Hans": "斯佩德摇摇头。“我喜欢说话。”"
+    },
+    {
+      "en": "“Better and better!” the fat man exclaimed. “I distrust a close-mouthed man. He generally picks the wrong time to talk and says the wrong things. Talking’s something you can’t do judiciously unless you keep in practice.” He beamed over his glass. “We’ll get along, sir, that we will.” He set his glass on the table and held the box of Coronas del Ritz out to Spade. “A cigar, sir.”",
+      "vi": "“Càng lúc càng hay!” lão béo reo lên. “Tôi không tin người kín miệng. Hạng ấy thường lựa sai lúc để nói mà nói cũng sai nốt. Nói năng là cái món không luyện thường xuyên thì chẳng thể nào biết nói sao cho phải.” Lão cười rạng rỡ qua miệng ly. “Ta sẽ hợp nhau đấy, thưa ông, nhất định thế.” Lão đặt ly lên bàn, chìa hộp Coronas del Ritz mời Spade. “Mời ông một điếu xì gà.”",
+      "zh-Hans": "“越来越妙了！”胖子叫道。“我信不过嘴严的人。他们往往偏挑不该说话的时候开口，说的又是不该说的话。说话这门本事，不常练就拿捏不好分寸。”他隔着杯沿眉开眼笑。“咱们会合得来，先生，准合得来。”他把杯子搁在桌上，把那盒丽兹皇冠递到斯佩德面前。“请抽支雪茄，先生。”"
+    },
+    {
+      "en": "Spade took a cigar, trimmed the end of it, and lighted it. Meanwhile the fat man pulled another green plush chair around to face Spade’s within convenient distance and placed a smoking-stand within reach of both chairs. Then he took his glass from the table, took a cigar from the box, and lowered himself into his chair. His bulbs stopped jouncing and settled into flabby rest. He sighed comfortably and said: “Now, sir, we’ll talk if you like. And I’ll tell you right out that I’m a man who likes talking to a man that likes to talk.”",
+      "vi": "Spade lấy một điếu, cắt đầu rồi châm lửa. Trong lúc ấy lão béo kéo một chiếc ghế bành bọc nhung lông xanh khác lại đối diện ghế Spade, cách vừa tầm trò chuyện, đặt một giá gạt tàn trong tầm tay cả hai ghế. Rồi lão cầm ly trên bàn, lấy một điếu xì gà trong hộp, từ từ hạ mình xuống ghế. Những bầu thịt thôi nẩy tưng tưng, yên vị nhão nhoét. Lão khoan khoái thở dài, nói: “Giờ thì thưa ông, ta nói chuyện nhé, nếu ông thích. Tôi xin nói thẳng với ông rằng tôi là người thích nói chuyện với người thích nói chuyện.”",
+      "zh-Hans": "斯佩德拿了支雪茄，剪去一头，点上火。趁这工夫胖子把另一张绿色长毛绒扶手椅拖过来，正对着斯佩德的椅子，隔开一段便于交谈的距离，又把一个烟具架放到两人都够得着的地方。接着他从桌上端起酒杯，从盒里拿了支雪茄，慢慢坐进椅子里。那一团团肉泡不再颠动，松松垮垮地安顿下来。他舒服地叹了口气，说：“现在，先生，您要是乐意，咱们就谈谈吧。我可以直截了当地告诉您，我这个人喜欢跟喜欢说话的人说话。”"
+    },
+    {
+      "en": "“Swell. Will we talk about the black bird?”",
+      "vi": "“Tuyệt. Ta nói chuyện con chim đen nhé?”",
+      "zh-Hans": "“好极了。咱们谈谈那只黑鸟怎么样？”"
+    },
+    {
+      "en": "The fat man laughed and his bulbs rode up and down on his laughter. “Will we?” he asked and, “We will,” he replied. His pink face was shiny with delight. “You’re the man for me, sir, a man cut along my own lines. No beating about the bush, but right to the point. ‘Will we talk about the black bird?’ We will. I like that, sir. I like that way of doing business. Let us talk about the black bird by all means, but first, sir, answer me a question, please, though maybe it’s an unnecessary one, so we’ll understand each other from the beginning. You’re here as Miss O’Shaughnessy’s representative?”",
+      "vi": "Lão béo cười, những bầu thịt nhấp nhô theo tiếng cười. “Nói chứ?” lão hỏi rồi tự đáp: “Nói chứ.” Mặt lão hồng hào bóng lên vì thích thú. “Ông đúng là người hợp ý tôi, thưa ông, một người cùng khuôn với tôi. Chẳng quanh co gì hết, đi thẳng vào đề. ‘Ta nói chuyện con chim đen nhé?’ Nói chứ. Tôi thích thế đấy, thưa ông. Tôi thích lối làm ăn ấy. Nhất định ta phải nói chuyện con chim đen, nhưng trước hết, thưa ông, để ta hiểu nhau ngay từ đầu, xin ông trả lời cho một câu, dù có lẽ cũng là hỏi thừa. Ông đến đây với tư cách đại diện cho cô O’Shaughnessy?”",
+      "zh-Hans": "胖子笑了，一团团肥肉随着笑声上下起伏。“谈不谈？”他自问自答，“当然谈。”他那张粉红脸高兴得直发亮。“您正合我的胃口，先生，咱们是一个模子里出来的。不兜圈子，开门见山。‘咱们谈谈那只黑鸟怎么样？’当然谈。我喜欢这样，先生。我喜欢这么做生意。黑鸟咱们当然要谈，不过，先生，为了打一开始彼此就有个了解，请先回答我一个问题，虽说这话也许问得多余。您是代表奥肖内西小姐来的？”"
+    },
+    {
+      "en": "Spade blew smoke above the fat man’s head in a long slanting plume. He frowned thoughtfully at the ash-tipped end of his cigar. He replied deliberately: “I can’t say yes or no. There’s nothing certain about it either way, yet.” He looked up at the fat man and stopped frowning. “It depends.”",
+      "vi": "Spade nhả một dải khói dài xiên lên quá đầu lão béo. Anh tư lự cau mày nhìn đầu xì gà phủ tàn. Anh thong thả đáp: “Tôi chẳng nói phải hay không được. Đằng nào cũng chưa có gì chắc chắn, ít ra là lúc này.” Anh ngước nhìn lão béo, thôi cau mày. “Còn tùy.”",
+      "zh-Hans": "斯佩德吐出一道长长的烟羽，斜斜地飘过胖子头顶。他若有所思地皱眉看着缀着烟灰的雪茄头，慢条斯理地回答：“我说不上是还是不是。两头都没个准，眼下还没有。”他抬眼望着胖子，眉头舒展开来。“得看情况。”"
+    },
+    {
+      "en": "“It depends on—?”",
+      "vi": "“Tùy ở…?”",
+      "zh-Hans": "“看什么……？”"
+    },
+    {
+      "en": "Spade shook his head. “If I knew what it depends on I could say yes or no.”",
+      "vi": "Spade lắc đầu. “Biết tùy ở cái gì thì tôi đã nói phải hay không được rồi.”",
+      "zh-Hans": "斯佩德摇头。“要是知道得看什么，我就能说是还是不是了。”"
+    },
+    {
+      "en": "The fat man took a mouthful from his glass, swallowed it, and suggested: “Maybe it depends on Joel Cairo?”",
+      "vi": "Lão béo hớp một ngụm rượu, nuốt xuống, ướm lời: “Có lẽ tùy ở Joel Cairo?”",
+      "zh-Hans": "胖子抿了一大口酒，咽下去，试探道：“也许得看乔尔·开罗？”"
+    },
+    {
+      "en": "Spade’s prompt “Maybe” was noncommittal. He drank.",
+      "vi": "“Có lẽ,” Spade đáp ngay, nước đôi. Anh uống rượu.",
+      "zh-Hans": "“也许。”斯佩德答得干脆，却不置可否。他喝了口酒。"
+    },
+    {
+      "en": "The fat man leaned forward until his belly stopped him. His smile was ingratiating and so was his purring voice. “You could say, then, that the question is which one of them you’ll represent?”",
+      "vi": "Lão béo rướn người tới trước đến khi cái bụng chặn lại. Nụ cười lão ngọt lịm, giọng gừ gừ cũng ngọt lịm. “Thế thì ta có thể nói vấn đề là ông sẽ đại diện cho người nào trong hai người đó?”",
+      "zh-Hans": "胖子往前倾身，直到肚子碍了事才停住。他的笑容讨人喜欢，那咕噜咕噜的嗓音也一样。“这么说，问题就在于您要代表他们两个中的哪一个了？”"
+    },
+    {
+      "en": "“You could put it that way.”",
+      "vi": "“Ông nói thế cũng được.”",
+      "zh-Hans": "“这么说也行。”"
+    },
+    {
+      "en": "“It will be one or the other?”",
+      "vi": "“Thế nào cũng một trong hai người ấy?”",
+      "zh-Hans": "“总归是这两个人中的一个？”"
+    },
+    {
+      "en": "“I didn’t say that.”",
+      "vi": "“Tôi có nói thế đâu.”",
+      "zh-Hans": "“我可没这么说。”"
+    },
+    {
+      "en": "The fat man’s eyes glistened. His voice sank to a throaty whisper asking: “Who else is there?”",
+      "vi": "Mắt lão béo sáng lên. Giọng lão hạ xuống thành tiếng thì thào khàn đục: “Còn ai nữa?”",
+      "zh-Hans": "胖子眼睛一亮，压低嗓门，喉咙里发出沙哑的耳语：“还有谁？”"
+    },
+    {
+      "en": "Spade pointed his cigar at his own chest. “There’s me,” he said.",
+      "vi": "Spade chĩa điếu xì gà vào ngực mình. “Còn tôi,” anh nói.",
+      "zh-Hans": "斯佩德拿雪茄指着自己的胸口。“还有我。”他说。"
+    },
+    {
+      "en": "The fat man sank back in his chair and let his body go flaccid. He blew his breath out in a long contented gust. “That’s wonderful, sir,” he purred. “That’s wonderful. I do like a man that tells you right out he’s looking out for himself. Don’t we all? I don’t trust a man that says he’s not. And the man that’s telling the truth when he says he’s not I distrust most of all, because he’s an ass and an ass that’s going contrary to the laws of nature.”",
+      "vi": "Lão béo ngả lưng vào ghế, thả lỏng cả thân hình nhũn ra. Lão hài lòng trút một hơi dài ào ạt. “Tuyệt diệu, thưa ông,” lão gừ gừ. “Tuyệt diệu. Tôi thích lắm hạng người nói toạc ra với anh là mình lo cho mình. Ai mà chẳng thế? Tôi không tin kẻ nào bảo mình không thế. Mà hạng tôi ngờ nhất lại là kẻ bảo mình không thế và quả tình không thế thật, bởi hắn là thằng đần, lại là thằng đần đi ngược quy luật tự nhiên.”",
+      "zh-Hans": "胖子往椅背上一靠，浑身松弛下来，心满意足地长长呼出一大口气。“妙极了，先生，”他咕噜道。“妙极了。我就是喜欢那种直说自己在替自己打算的人。咱们谁不是呢？谁说他不是，我就信不过他。最叫我信不过的，是说他不替自己打算，说的还真是实话的人，因为他是个蠢驴，还是头违背自然规律的蠢驴。”"
+    },
+    {
+      "en": "Spade exhaled smoke. His face was politely attentive. He said: “Uh-huh. Now let’s talk about the black bird.”",
+      "vi": "Spade nhả khói. Mặt anh chăm chú lắng nghe một cách lịch sự. Anh nói: “Ừ hử. Giờ ta nói chuyện con chim đen đi.”",
+      "zh-Hans": "斯佩德吐出烟来，脸上是一副彬彬有礼、专心听讲的神情。他说：“嗯哼。现在谈谈黑鸟吧。”"
+    },
+    {
+      "en": "The fat man smiled benevolently. “Let’s,” he said. He squinted so that fat puffs crowding together left nothing of his eyes but a dark gleam visible. “Mr. Spade, have you any conception of how much money can be made out of that black bird?”",
+      "vi": "Lão béo cười hiền từ. “Ta nói đi,” lão bảo. Lão nheo mắt khiến những bọng mỡ chen chúc nhau, chỉ còn trông thấy một tia sáng đen. “Ông Spade, ông có hình dung nổi có thể kiếm được bao nhiêu tiền từ con chim đen ấy không?”",
+      "zh-Hans": "胖子慈祥地笑了。“谈吧。”他说。他眯起眼睛，几团肥肉挤在一处，两只眼只剩下一线幽光。“斯佩德先生，您可想象得出，那只黑鸟能让人赚多少钱？”"
+    },
+    {
+      "en": "“No.”",
+      "vi": "“Không.”",
+      "zh-Hans": "“不能。”"
+    },
+    {
+      "en": "The fat man leaned forward again and put a bloated pink hand on the arm of Spade’s chair. “Well, sir, if I told you—by Gad, if I told you half!—you’d call me a liar.”",
+      "vi": "Lão béo lại rướn tới, đặt bàn tay hồng sưng phồng lên tay ghế Spade. “Này nhé, thưa ông, nếu tôi nói cho ông biết… lạy Chúa, chỉ nói một nửa thôi!… ông sẽ bảo tôi nói láo.”",
+      "zh-Hans": "胖子又俯身向前，把一只肿胀的粉红大手放在斯佩德的椅子扶手上。“这么说吧，先生，我要是告诉您——老天，哪怕只告诉您一半！——您都会说我是个骗子。”"
+    },
+    {
+      "en": "Spade smiled. “No,” he said, “not even if I thought it. But if you won’t take the risk just tell me what it is and I’ll figure out the profits.”",
+      "vi": "Spade cười. “Không,” anh nói, “dù có nghĩ thế tôi cũng chẳng nói. Nhưng nếu ông ngại liều thì cứ bảo tôi nó là cái gì, tiền lãi để tôi tự tính.”",
+      "zh-Hans": "斯佩德笑了。“不会，”他说，“就算心里这么想，我也不会说。不过您要是不肯冒这个险，就告诉我它是什么，利润我自己来算。”"
+    },
+    {
+      "en": "The fat man laughed. “You couldn’t do it, sir. Nobody could do it that hadn’t had a world of experience with things of that sort, and”—he paused impressively—“there aren’t any other things of that sort.” His bulbs jostled one another as he laughed again. He stopped laughing, abruptly. His fleshy lips hung open as laughter had left them. He stared at Spade with an intentness that suggested myopia. He asked: “You mean you don’t know what it is?” Amazement took the throatiness out of his voice.",
+      "vi": "Lão béo cười. “Ông tính không nổi đâu, thưa ông. Muốn tính được phải từng trải cả đời với những thứ đại loại như thế, mà…” lão ngừng lấy thế, “… trên đời chẳng có thứ nào khác đại loại như thế cả.” Lão lại cười, những bầu thịt chen huých nhau. Lão bỗng nín bặt. Cặp môi nần nẫn vẫn há ra như lúc cười. Lão nhìn Spade đăm đăm tưởng chừng lão cận thị. Lão hỏi: “Ý ông là ông không biết nó là cái gì ư?” Kinh ngạc làm giọng lão mất hẳn tiếng rền trong cổ.",
+      "zh-Hans": "胖子笑道：“您算不出来，先生。没跟这类东西打过无数次交道，谁也算不出来，而——”他故意一顿，吊足了胃口，“世上压根儿没有第二件这类东西。”他又笑起来，肉泡互相推挤。笑声戛然而止。他那对肥厚的嘴唇还保持着笑时张开的样子。他死盯着斯佩德，专注得活像个近视眼。他问：“您的意思是，您不知道那是什么？”惊讶使他嗓音里那股喉音消失了。"
+    },
+    {
+      "en": "Spade made a careless gesture with his cigar. “Oh, hell,” he said lightly, “I know what it’s supposed to look like. I know the value in life you people put on it. I don’t know what it is.”",
+      "vi": "Spade hờ hững khoát điếu xì gà. “Ôi, quỷ thật,” anh nhẹ tênh nói, “tôi biết người ta tả hình thù nó thế nào. Tôi biết các ông định giá nó bằng mấy mạng người. Tôi không biết nó là cái gì.”",
+      "zh-Hans": "斯佩德漫不经心地挥了挥雪茄。“嗨，见鬼，”他轻松地说，“我知道按说它长什么样。我知道在你们眼里它值几条人命。我不知道它是什么。”"
+    },
+    {
+      "en": "“She didn’t tell you?”",
+      "vi": "“Cô ấy không nói cho ông biết à?”",
+      "zh-Hans": "“她没告诉您？”"
+    },
+    {
+      "en": "“Miss O’Shaughnessy?”",
+      "vi": "“Cô O’Shaughnessy ấy à?”",
+      "zh-Hans": "“奥肖内西小姐？”"
+    },
+    {
+      "en": "“Yes. A lovely girl, sir.”",
+      "vi": "“Vâng. Một cô gái đáng yêu, thưa ông.”",
+      "zh-Hans": "“对。好个可爱的姑娘，先生。”"
+    },
+    {
+      "en": "“Uh-huh. No.”",
+      "vi": "“Ừ hử. Không.”",
+      "zh-Hans": "“嗯哼。没有。”"
+    },
+    {
+      "en": "The fat man’s eyes were dark gleams in ambush behind pink puffs of flesh. He said indistinctly, “She must know,” and then, “And Cairo didn’t either?”",
+      "vi": "Đôi mắt lão béo là hai tia sáng đen mai phục sau những bọng thịt hồng. Lão lẩm bẩm không rõ tiếng: “Cô ta hẳn phải biết,” rồi hỏi: “Cả Cairo cũng không à?”",
+      "zh-Hans": "胖子的眼睛像两点幽光，埋伏在几团粉红的肥肉后面。他含含糊糊地说了句“她一定知道”，接着又问：“开罗也没说？”"
+    },
+    {
+      "en": "“Cairo is cagey. He’s willing to buy it, but he won’t risk telling me anything I don’t know already.”",
+      "vi": "“Cairo kín kẽ lắm. Hắn sẵn lòng mua, nhưng chẳng chịu mạo hiểm hé cho tôi biết điều gì mà tôi chưa biết.”",
+      "zh-Hans": "“开罗滑头得很。他肯买，却不肯冒险告诉我任何我还不知道的事。”"
+    },
+    {
+      "en": "The fat man moistened his lips with his tongue. “How much is he willing to buy it for?” he asked.",
+      "vi": "Lão béo liếm ướt môi. “Hắn chịu mua giá bao nhiêu?” lão hỏi.",
+      "zh-Hans": "胖子伸舌头润了润嘴唇。“他肯出多少钱买？”他问。"
+    },
+    {
+      "en": "“Ten thousand dollars.”",
+      "vi": "“Mười nghìn đô la.”",
+      "zh-Hans": "“一万美元。”"
+    },
+    {
+      "en": "The fat man laughed scornfully. “Ten thousand, and dollars, mind you, not even pounds. That’s the Greek for you. Humph! And what did you say to that?”",
+      "vi": "Lão béo cười khinh khỉnh. “Mười nghìn, mà đô la nhé, đến bảng Anh cũng chẳng được. Đúng là tay Hy Lạp ấy. Hừ! Thế ông nói sao?”",
+      "zh-Hans": "胖子轻蔑地笑了。“一万，还得听清楚，是美元，连英镑都不是。那希腊佬就这德性。哼！那您怎么说？”"
+    },
+    {
+      "en": "“I said if I turned it over to him I’d expect the ten thousand.”",
+      "vi": "“Tôi bảo nếu tôi giao nó cho hắn thì tôi sẽ đòi đủ mười nghìn.”",
+      "zh-Hans": "“我说要是我把东西交给他，那一万我可得照收。”"
+    },
+    {
+      "en": "“Ah, yes, if! Nicely put, sir.” The fat man’s forehead squirmed in a flesh-blurred frown. “They must know,” he said only partly aloud, then: “Do they? Do they know what the bird is, sir? What was your impression?”",
+      "vi": "“À phải, nếu! Nói khéo lắm, thưa ông.” Trán lão béo ngọ nguậy cau lại, nếp nhăn nhòa trong mỡ. “Chúng nó hẳn phải biết,” lão nói nửa ra tiếng rồi hỏi: “Chúng có biết không? Chúng có biết con chim ấy là gì không, thưa ông? Ông có cảm tưởng thế nào?”",
+      "zh-Hans": "“啊，对，要是！说得真妙，先生。”胖子皱起眉，额头蠕动着，皱纹都让肥肉模糊了。“他们一定知道。”他半是自言自语，随后又问：“他们知道吗？先生，他们知道那只鸟是什么吗？您的印象如何？”"
+    },
+    {
+      "en": "“I can’t help you there,” Spade confessed. “There’s not much to go by. Cairo didn’t say he did and he didn’t say he didn’t. She said she didn’t, but I took it for granted that she was lying.”",
+      "vi": "“Chuyện ấy tôi không giúp ông được,” Spade thú nhận. “Chẳng có mấy căn cứ. Cairo không bảo hắn biết, cũng chẳng bảo hắn không biết. Cô ấy bảo không biết, nhưng tôi cứ đinh ninh là cô ấy nói dối.”",
+      "zh-Hans": "“这我可帮不上忙，”斯佩德承认。“没多少根据。开罗没说知道，也没说不知道。她说不知道，可我想当然地认定她在撒谎。”"
+    },
+    {
+      "en": "“That was not an injudicious thing to do,” the fat man said, but his mind was obviously not on his words. He scratched his head. He frowned until his forehead was marked by raw red creases. He fidgeted in his chair as much as his size and the size of the chair permitted fidgeting. He shut his eyes, opened them suddenly—wide—and said to Spade: “Maybe they don’t.” His bulbous pink face slowly lost its worried frown and then, more quickly, took on an expression of ineffable happiness. “If they don’t,” he cried, and again: “If they don’t I’m the only one in the whole wide sweet world who does!”",
+      "vi": "“Nghĩ thế cũng chẳng phải thiếu suy xét,” lão béo nói, nhưng hiển nhiên tâm trí lão chẳng đặt vào lời mình nói. Lão gãi đầu. Lão cau mày đến nỗi trán hằn những nếp đỏ như trầy da. Lão cựa quậy trên ghế hết mức mà khổ người lão và khổ ghế cho phép. Lão nhắm mắt, rồi thình lình mở trừng trừng, bảo Spade: “Có khi chúng không biết thật.” Nét cau có lo âu từ từ tan khỏi gương mặt hồng hào phồng múp của lão, rồi nhanh hơn thế, một vẻ sung sướng khôn tả hiện lên. “Nếu chúng không biết,” lão kêu, rồi lại kêu: “Nếu chúng không biết thì khắp cái thế giới bao la tươi đẹp này chỉ có độc mình tôi biết!”",
+      "zh-Hans": "“这么想也不算欠考虑。”胖子说，可他的心思显然不在嘴上说的话上。他挠挠头，眉头越皱越紧，额头挤出一道道鲜红的沟。他在椅子里坐立不安地扭动，身子和椅子的尺寸容许他怎么动，他就怎么动。他闭上眼睛，忽然睁开，睁得老大，对斯佩德说：“也许他们不知道。”那张鼓鼓的粉红脸上忧虑的皱纹慢慢消失，随后又以更快的速度浮现出一种说不出的幸福神情。“要是他们不知道，”他叫道，接着又叫，“要是他们不知道，那这整个辽阔美好的世界上，就只有我一个人知道了！”"
+    },
+    {
+      "en": "Spade drew his lips back in a tight smile. “I’m glad I came to the right place,” he said.",
+      "vi": "Spade kéo môi thành một nụ cười mím chặt. “Mừng là tôi đã đến đúng chỗ,” anh nói.",
+      "zh-Hans": "斯佩德把嘴唇往后一扯，紧绷绷地笑了笑。“真高兴我找对地方了。”他说。"
+    },
+    {
+      "en": "The fat man smiled too, but somewhat vaguely. Happiness had gone out of his face, though he continued to smile, and caution had come into his eyes. His face was a watchful-eyed smiling mask held up between his thoughts and Spade. His eyes, avoiding Spade’s, shifted to the glass at Spade’s elbow. His face brightened. “By Gad, sir,” he said, “your glass is empty.” He got up and went to the table and clattered glasses and siphon and bottle mixing two drinks.",
+      "vi": "Lão béo cũng cười, song nụ cười có phần lơ đãng. Dù lão vẫn cười, niềm sung sướng đã biến khỏi mặt lão, và vẻ dè chừng đã hiện trong mắt. Mặt lão là một chiếc mặt nạ tươi cười với đôi mắt canh chừng, giơ lên ngăn giữa ý nghĩ của lão và Spade. Đôi mắt lão tránh mắt Spade, chuyển sang chiếc ly bên khuỷu tay anh. Mặt lão sáng lên. “Lạy Chúa, thưa ông,” lão nói, “ly ông cạn rồi.” Lão đứng lên đến bên bàn, khua ly, bình xô đa và chai rượu lách cách, pha hai ly.",
+      "zh-Hans": "胖子也笑了，只是笑得有点恍惚。尽管他还在笑，脸上的幸福已消失，眼里起了戒心。他的脸成了一副带笑的面具，双眼警觉，挡在他的心思和斯佩德之间。他避开斯佩德的目光，视线移到斯佩德肘边的杯子上。他脸上一亮。“老天，先生，”他说，“您的杯子空了。”他起身走到桌边，把杯子、苏打水喷瓶和酒瓶碰得叮当响，调了两杯酒。"
+    },
+    {
+      "en": "Spade was immobile in his chair until the fat man, with a flourish and a bow and a jocular “Ah, sir, this kind of medicine will never hurt you!” had handed him his refilled glass. Then Spade rose and stood close to the fat man, looking down at him, and Spade’s eyes were hard and bright. He raised his glass. His voice was deliberate, challenging: “Here’s to plain speaking and clear understanding.”",
+      "vi": "Spade ngồi bất động trong ghế cho đến khi lão béo điệu bộ vung tay, cúi chào, bông đùa một câu: “À thưa ông, thứ thuốc này uống vào chẳng bao giờ có hại!” rồi trao lại cho anh chiếc ly đầy. Bấy giờ Spade mới đứng lên, đứng sát lão béo, cúi nhìn lão, mắt anh rắn và sáng quắc. Anh nâng ly. Giọng anh chậm rãi, thách thức: “Cạn ly mừng ta ăn nói thẳng thắn, hiểu nhau tường tận.”",
+      "zh-Hans": "斯佩德坐在椅子里一动不动，直到胖子潇洒地一挥手，鞠了一躬，打趣地说了句“啊，先生，这种药喝下去绝不会伤身的！”把重新斟满的杯子递给他。斯佩德这才站起来，紧挨着胖子，低头望着他，目光又硬又亮。他举起酒杯，语调从容，带着挑战意味：“为了有话直说，彼此心里明白，干杯。”"
+    },
+    {
+      "en": "The fat man chuckled and they drank. The fat man sat down. He held his glass against his belly with both hands and smiled up at Spade. He said: “Well, sir, it’s surprising, but it well may be a fact that neither of them does know exactly what that bird is, and that nobody in all this whole wide sweet world knows what it is, saving and excepting only your humble servant, Casper Gutman, Esquire.”",
+      "vi": "Lão béo cười khục khục rồi cả hai cùng uống. Lão béo ngồi xuống. Lão ôm ly bằng cả hai tay tì lên bụng, ngước lên cười với Spade. Lão nói: “Này, thưa ông, kể cũng lạ, nhưng rất có thể cả hai đứa đều không biết đích xác con chim ấy là gì, và khắp cả cái thế giới bao la tươi đẹp này chẳng một ai biết nó là gì, trừ duy nhất kẻ tôi tớ hèn mọn của ông là ngài Casper Gutman đây.”",
+      "zh-Hans": "胖子呵呵一笑，两人喝了酒。胖子坐下，双手捧着杯子抵在肚皮上，抬头对斯佩德微笑。他说：“这个嘛，先生，说来奇怪，不过很可能他们俩谁也不确切知道那只鸟是什么，而这整个辽阔美好的世界上，除了您卑微的仆人卡斯珀·古特曼阁下，再没有第二个人知道那是什么。”"
+    },
+    {
+      "en": "“Swell.” Spade stood with legs apart, one hand in his trousers-pocket, the other holding his glass. “When you’ve told me there’ll only be two of us who know.”",
+      "vi": "“Tuyệt.” Spade đứng dang chân, một tay thọc túi quần, tay kia cầm ly. “Ông cho tôi biết xong thì sẽ chỉ có hai ta biết.”",
+      "zh-Hans": "“好极了。”斯佩德两腿分开站着，一手插在裤袋里，一手端着杯子。“等您告诉我，就只有咱俩知道了。”"
+    },
+    {
+      "en": "“Mathematically correct, sir”—the fat man’s eyes twinkled—“but”—his smile spread—“I don’t know for certain that I’m going to tell you.”",
+      "vi": "“Xét về số học thì đúng, thưa ông…” mắt lão béo lấp lánh, “… nhưng…” nụ cười lão rộng ra, “… tôi chưa chắc sẽ nói cho ông biết đâu.”",
+      "zh-Hans": "“从算术上讲，一点没错，先生——”胖子眼睛闪着光，“不过——”他笑得更开了，“我还拿不准要不要告诉您呢。”"
+    },
+    {
+      "en": "“Don’t be a damned fool,” Spade said patiently. “You know what it is. I know where it is. That’s why we’re here.”",
+      "vi": "“Đừng có ngu thế, mẹ kiếp,” Spade kiên nhẫn nói. “Ông biết nó là gì. Tôi biết nó ở đâu. Bởi thế ta mới ở đây.”",
+      "zh-Hans": "“别他妈犯傻了，”斯佩德耐心地说。“您知道它是什么。我知道它在哪儿。所以咱们才坐到一块儿。”"
+    },
+    {
+      "en": "“Well, sir, where is it?”",
+      "vi": "“Vậy thưa ông, nó ở đâu?”",
+      "zh-Hans": "“那么，先生，它在哪儿？”"
+    },
+    {
+      "en": "Spade ignored the question.",
+      "vi": "Spade lờ câu hỏi đi.",
+      "zh-Hans": "斯佩德没理这话。"
+    },
+    {
+      "en": "The fat man bunched his lips, raised his eyebrows, and cocked his head a little to the left. “You see,” he said blandly, “I must tell you what I know, but you will not tell me what you know. That is hardly equitable, sir. No, no, I do not think we can do business along those lines.”",
+      "vi": "Lão béo chúm môi, nhướng mày, đầu hơi nghiêng sang trái. “Ông thấy đấy,” lão điềm nhiên nói, “tôi thì phải nói cho ông biết điều tôi biết, còn ông lại chẳng chịu nói cho tôi biết điều ông biết. Như thế khó mà gọi là sòng phẳng, thưa ông. Không, không, tôi không nghĩ ta có thể làm ăn với nhau theo kiểu ấy.”",
+      "zh-Hans": "胖子噘起嘴，扬起眉毛，脑袋微微向左一歪。“您瞧，”他和颜悦色地说，“我就得把我知道的告诉您，您却不肯把您知道的告诉我。这可算不上公平，先生。不，不，我看照这个路数，咱们的买卖做不成。”"
+    },
+    {
+      "en": "Spade’s face became pale and hard. He spoke rapidly in a low furious voice: “Think again and think fast. I told that punk of yours that you’d have to talk to me before you got through. I’ll tell you now that you’ll do your talking today or you are through. What are you wasting my time for? You and your lousy secret! Christ! I know exactly what that stuff is that they keep in the sub-treasury vaults, but what good does that do me? I can get along without you. God damn you! Maybe you could have got along without me if you’d kept clear of me. You can’t now. Not in San Francisco. You’ll come in or you’ll get out—and you’ll do it today.”",
+      "vi": "Mặt Spade tái đi, đanh lại. Anh nói nhanh, giọng thấp và giận dữ: “Nghĩ lại đi, mà nghĩ cho mau. Tôi đã bảo thằng oắt của ông là đằng nào trước khi xong việc ông cũng phải nói chuyện với tôi. Giờ tôi bảo ông, nội hôm nay ông phải nói, bằng không ông đi đời. Ông phí thì giờ của tôi làm quái gì? Ông với cái bí mật khốn kiếp của ông! Lạy Chúa! Tôi biết rõ mồn một người ta giữ thứ gì trong hầm kho bạc chi nhánh, nhưng như thế thì ích cóc gì cho tôi? Không có ông tôi vẫn xoay xở được. Mẹ kiếp ông! Có lẽ ông cũng chẳng cần đến tôi nếu ông chịu tránh xa tôi ra từ đầu. Giờ thì hết rồi. Ở San Francisco này thì hết. Hoặc ông nhập bọn, hoặc ông cút xéo, mà phải nội hôm nay.”",
+      "zh-Hans": "斯佩德的脸发白发硬。他压低声音，怒气冲冲，语速飞快：“再想想，给我快点想。我跟你手下那小混蛋说过，事情了结之前你总得找我谈。现在我告诉你，今天你就得开口，不然你就完了。你干吗浪费我的时间？去你的，连你那狗屁秘密一块儿滚！天哪！我清清楚楚知道国库分库的金库里存的是什么，可那对我有个屁用？没你我照样干。他妈的！要是当初你离我远点，也许你没我也能干。现在你不行了。在旧金山就不行。你要么入伙，要么滚蛋，今天就得办。”"
+    },
+    {
+      "en": "He turned and with angry heedlessness tossed his glass at the table. The glass struck the wood, burst apart, and splashed its contents and glittering fragments over table and floor. Spade, deaf and blind to the crash, wheeled to confront the fat man again.",
+      "vi": "Anh quay lại, giận dữ quăng bừa chiếc ly về phía bàn. Ly đập vào mặt gỗ vỡ tung, rượu và những mảnh thủy tinh lấp lánh bắn khắp bàn khắp sàn. Như chẳng nghe chẳng thấy gì vụ đổ vỡ, Spade xoay phắt lại đối mặt lão béo.",
+      "zh-Hans": "他转身，怒气冲冲地随手把杯子朝桌上扔去。杯子撞在木头上炸裂开来，酒水和闪亮的碎片溅得满桌满地都是。斯佩德对这声巨响和满地狼藉不闻不见，猛地转身，又对着胖子。"
+    },
+    {
+      "en": "The fat man paid no more attention to the glass’s fate than Spade did: lips pursed, eyebrows raised, head cocked a little to the left, he had maintained his pink-faced blandness throughout Spade’s angry speech, and he maintained it now.",
+      "vi": "Lão béo cũng chẳng màng đến số phận chiếc ly hơn gì Spade. Môi chúm, mày nhướng, đầu hơi nghiêng sang trái, lão đã giữ nguyên vẻ điềm nhiên trên gương mặt hồng hào suốt tràng thịnh nộ của Spade và giờ vẫn giữ nguyên như thế.",
+      "zh-Hans": "胖子对杯子的下场也跟斯佩德一样漠不关心。嘴噘着，眉毛扬着，脑袋微微向左歪着，斯佩德大发雷霆的整段工夫里，那张粉红脸始终一派和气，现在依然如此。"
+    },
+    {
+      "en": "Spade, still furious, said: “And another thing, I don’t want—”",
+      "vi": "Spade vẫn giận sôi, nói: “Còn một điều nữa, tôi không muốn…”",
+      "zh-Hans": "斯佩德怒气未消，说：“还有一件事，我不想——”"
+    },
+    {
+      "en": "The door to Spade’s left opened. The boy who had admitted Spade came in. He shut the door, stood in front of it with his hands flat against his flanks, and looked at Spade. The boy’s eyes were wide open and dark with wide pupils. Their gaze ran over Spade’s body from shoulders to knees, and up again to settle on the handkerchief whose maroon border peeped from the breast-pocket of Spade’s brown coat.",
+      "vi": "Cánh cửa bên trái Spade mở ra. Gã nhóc lúc nãy mở cửa cho Spade bước vào phòng. Gã đóng cửa, đứng chắn trước cửa, hai bàn tay áp phẳng hai bên sườn, nhìn Spade. Mắt gã mở to, đen sẫm vì đồng tử giãn rộng. Ánh mắt ấy lướt dọc người Spade từ vai xuống gối, rồi ngược lên, đậu lại trên chiếc khăn mùi soa thò mép viền đỏ nâu ra khỏi túi ngực áo vét nâu của Spade.",
+      "zh-Hans": "斯佩德左边的门开了。刚才给斯佩德开门的那小子走了进来。他关上门，站在门前，双手平贴在身体两侧，望着斯佩德。那小子眼睛睁得大大的，瞳孔放大，显得漆黑。他的目光从斯佩德肩头扫到膝盖，又往上移，停在斯佩德棕色上衣胸袋里露出一道栗红色滚边的手绢上。"
+    },
+    {
+      "en": "“Another thing,” Spade repeated, glaring at the boy: “Keep that gunsel away from me while you’re making up your mind. I’ll kill him. I don’t like him. He makes me nervous. I’ll kill him the first time he gets in my way. I won’t give him an even break. I won’t give him a chance. I’ll kill him.”",
+      "vi": "“Còn một điều nữa,” Spade nhắc lại, trừng mắt nhìn gã nhóc, “trong lúc ông còn đang cân nhắc, giữ cái thằng ranh vác súng ấy tránh xa tôi ra. Tôi sẽ giết nó đấy. Tôi ghét nó. Nó làm tôi ngứa ngáy. Hễ nó ngáng đường tôi một lần là tôi giết. Tôi chẳng chơi đẹp với nó đâu. Tôi chẳng cho nó một cơ may nào đâu. Tôi sẽ giết nó.”",
+      "zh-Hans": "“还有一件事，”斯佩德瞪着那小子，重复道，“你拿主意这当儿，叫那个带枪的小兔崽子离我远点。我会宰了他的。我讨厌他。他叫我心烦。他头一回挡我的道，我就宰了他。我可不跟他公平较量。我一点机会也不给他。我会宰了他。”"
+    },
+    {
+      "en": "The boy’s lips twitched in a shadowy smile. He neither raised his eyes nor spoke.",
+      "vi": "Môi gã nhóc giật giật thành một thoáng cười lờ mờ. Gã chẳng ngước mắt cũng chẳng nói gì.",
+      "zh-Hans": "那小子嘴唇一抽，隐隐露出一丝笑意。他既没抬眼，也没开口。"
+    },
+    {
+      "en": "The fat man said tolerantly: “Well, sir, I must say you have a most violent temper.”",
+      "vi": "Lão béo khoan dung bảo: “Chà, thưa ông, phải nói ông nóng tính dữ dội thật.”",
+      "zh-Hans": "胖子宽容地说：“哎呀，先生，我可得说，您这脾气真够火暴的。”"
+    },
+    {
+      "en": "“Temper?” Spade laughed crazily. He crossed to the chair on which he had dropped his hat, picked up the hat, and set it on his head. He held out a long arm that ended in a thick forefinger pointing at the fat man’s belly. His angry voice filled the room. “Think it over and think like hell. You’ve got till five-thirty to do it in. Then you’re either in or out, for keeps.” He let his arm drop, scowled at the bland fat man for a moment, scowled at the boy, and went to the door through which he had entered. When he opened the door he turned and said harshly: “Five-thirty—then the curtain.”",
+      "vi": "“Nóng tính?” Spade cười như điên. Anh bước đến chiếc ghế lúc nãy vứt mũ, nhặt mũ đội lên đầu. Anh duỗi dài một cánh tay, tận đầu cánh tay là ngón trỏ to bè chĩa vào bụng lão béo. Giọng anh giận dữ vang rền cả phòng. “Nghĩ cho kỹ, vắt óc ra mà nghĩ. Ông có từ giờ đến năm rưỡi. Lúc ấy hoặc nhập bọn hoặc rút hẳn, dứt khoát.” Anh buông thõng tay, cau có nhìn lão béo điềm nhiên một lát, quắc mắt nhìn gã nhóc rồi đi ra cánh cửa anh đã vào. Mở cửa xong, anh quay lại gằn giọng: “Năm rưỡi… rồi hạ màn.”",
+      "zh-Hans": "“脾气？”斯佩德疯了似的大笑。他走到先前扔帽子的椅子前，捡起帽子戴上。他伸出一条长胳膊，末端一根粗壮的食指直指胖子的肚子。他愤怒的声音响彻房间。“好好想，给我往死里想。你有时间想到五点半。到时候要么入伙，要么出局，一锤定音。”他垂下胳膊，怒视着一脸和气的胖子，又瞪了那小子一眼，朝进来的那扇门走去。他打开门，回头厉声说：“五点半——到点落幕。”"
+    },
+    {
+      "en": "The boy, staring at Spade’s chest, repeated the two words he had twice spoken in the Belvedere lobby. His voice was not loud. It was bitter.",
+      "vi": "Gã nhóc nhìn chằm chằm vào ngực Spade, lặp lại hai tiếng gã đã nói hai lần ở tiền sảnh Belvedere. Giọng gã không lớn. Cay độc.",
+      "zh-Hans": "那小子盯着斯佩德的胸膛，又说了一遍他在贝尔维德尔大堂说过两次的那两个字。声音不高。透着怨毒。"
+    },
+    {
+      "en": "Spade went out and slammed the door.",
+      "vi": "Spade đi ra, đóng sầm cửa.",
+      "zh-Hans": "斯佩德走出去，砰地摔上了门。"
+    }
+  ]
+}

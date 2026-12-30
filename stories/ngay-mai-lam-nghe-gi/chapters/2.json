@@ -1,0 +1,454 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 2,
+  "chapter_title": {
+    "vi": "Bảng năng suất",
+    "zh-Hans": "生产率表",
+    "en": "The Productivity Table"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Chiếc bàn ăn ở nhà Thịnh có hai quyển vở, một đĩa đựng vỏ quýt và một cái tua vít. Anh trai cậu thường sửa những đồ lặt vặt ở trong nhà vào buổi tối. Thịnh đã nhắc mấy lần rằng đừng để đồ kim loại gần máy tính, nhưng hôm nay chính cậu cũng đặt máy trên bàn mà không nhìn xem mặt bàn có gì. Cậu mở tệp báo cáo lúc anh trai đang lúi húi ngoài ban công.",
+      "zh-Hans": "昌盛家的餐桌上放着两个笔记本、一碟橘子皮和一把螺丝刀。他哥哥晚上常修理家里零零碎碎的东西。昌盛提醒过几次，别把金属物品放在电脑旁，但今天连他自己也没看桌上有什么，就把电脑搁了上去。他打开报告文件时，哥哥还在阳台上埋头忙着。",
+      "en": "On the dining table at Marcus's home lay two notebooks, a plate of mandarin peels and a screwdriver. His older brother often fixed odds and ends around the house in the evenings. Marcus had reminded him several times not to put metal objects near the computer, but today he himself set his laptop down without looking at what was on the table. He opened the report file while his brother was still tinkering with something on the balcony."
+    },
+    {
+      "vi": "— Em ăn cơm chưa?",
+      "zh-Hans": "——你吃饭了没？",
+      "en": "\"Have you eaten yet?\""
+    },
+    {
+      "vi": "— Để em làm nốt cái này.",
+      "zh-Hans": "——让我先把这个做完。",
+      "en": "\"Let me finish this first.\""
+    },
+    {
+      "vi": "— Cơm để trong nồi. Đừng đợi anh nhắc.",
+      "zh-Hans": "——饭在锅里，别等我催。",
+      "en": "\"The rice is in the cooker. Don't wait for me to remind you.\""
+    },
+    {
+      "vi": "Thịnh đáp một tiếng rồi kéo tai nghe xuống. Màn hình hiển thị hàng trăm dòng dữ liệu do các nhóm ở Lam Trục Systems gửi về sau mấy tuần thử nghiệm trợ lý AI. Một số dòng đưa ra đơn vị tính theo phút, một số theo giờ. Có người ghi đúng thời gian dùng công cụ, có người ghi thời gian toàn bộ từ lúc nhận việc tới lúc đóng yêu cầu. Có cả những dòng mà cậu phải mở thêm hai tệp mới biết người nhập muốn nói gì.",
+      "zh-Hans": "昌盛应了一声，拉下耳机。屏幕显示着蓝轴系统公司各组试用了几个星期AI助手后上报的数百行数据。有的按分钟计，有的按小时计。有人记的是使用工具的确切时间，有人记的是从接到工作到关闭请求的总时间。还有些行，他得再打开两个文件，才能明白填写者究竟想表达什么。",
+      "en": "Marcus answered and pulled his headphones into place. His screen displayed hundreds of rows of data submitted by teams at Lam Trục Systems after several weeks of piloting an AI assistant. Some rows gave times in minutes, others in hours. Some people had recorded the time they spent using the tool; others, the entire time from receiving a task to closing the request. There were even rows for which he had to open two more files to understand what the person entering the data had meant."
+    },
+    {
+      "vi": "Thịnh được giao tổng hợp và tìm những chỗ có thể so sánh. Đó là việc cậu làm tương đối tốt. Cậu không quen với những bản thuyết trình nhiều chữ và thường tìm một cách trình bày để người xem chỉ cần nhìn ba hàng đầu là hiểu được tệp ấy nói về điều gì. Anh Khải đánh giá cao điều đó, thường nhờ cậu làm lại các báo cáo trước khi gửi cho những cấp quản lý khác.",
+      "zh-Hans": "昌盛负责汇总并找出可以比较的部分。这是他比较擅长的工作。他不习惯满是文字的演示文稿，常常想办法把内容整理得让读者只看前三行，就能明白整个文件在说什么。明凯很看重这一点，经常请他在把报告送交其他管理层之前重新整理一遍。",
+      "en": "Marcus was responsible for consolidating the data and identifying comparable cases. He was fairly good at it. He didn't favour presentations crowded with text, and usually looked for ways to make a file's purpose clear in its first three rows. Alex appreciated that, often asking him to rework reports before sending them on to other levels of management."
+    },
+    {
+      "vi": "Lần này dữ liệu dài hơn dự kiến. Không phải tất cả các việc đều đưa được vào cùng một thước đo. Cậu dùng công cụ AI được cấp để chuẩn hóa tên các nhóm, tìm bản ghi trùng và lập danh sách các dòng thiếu trường thông tin. Nó làm rất nhanh. Khi kiểm tra kết quả, Thịnh phát hiện một số tên gần giống nhau đã bị gộp dù thuộc những khách hàng khác. Cậu sửa lại quy tắc gộp, bảo công cụ chỉ gợi ý mà không thay dữ liệu gốc.",
+      "zh-Hans": "这次数据比预期的多，所有工作并不能用同一种标准衡量。他使用公司配备的AI工具统一个组名、查找重复记录，并列出缺少字段的行。工具做得很快。在检查结果时，昌盛发现有些名字相似的记录虽然属于不同客户，却被合并了。他修改合并规则，要求工具只提出建议，不许改动原始数据。",
+      "en": "This time there was more data than anticipated. Not every task could be measured against the same yardstick. He used the AI tool he'd been given to standardise team names, find duplicate records and list the rows with missing fields. It did this very quickly. While checking the output, Marcus noticed that several similar names had been grouped together despite belonging to different clients. He revised the merging rules, instructing the tool to offer suggestions without changing the original data."
+    },
+    {
+      "vi": "Anh trai rửa tay ngoài vòi nước, đi vào.",
+      "zh-Hans": "哥哥在水龙头下洗了手，走了进来。",
+      "en": "His brother washed his hands at the tap and came inside."
+    },
+    {
+      "vi": "— Mấy tháng nay hôm nào mày cũng trông cái máy nó chạy.",
+      "zh-Hans": "——这几个月，天天都看你守着那台机器让它跑。",
+      "en": "\"For months now, I've seen you watching that machine run every evening.\""
+    },
+    {
+      "vi": "— Hôm nay phải so lại thôi. Nó nhanh lắm mà có cái nó gọi tên giống nhau là cho vào một nhóm.",
+      "zh-Hans": "——今天只是核对一下。它可快了，可是有些东西名字相似，它就归到同一组去。",
+      "en": "\"Today I'm just checking. It's really fast, but sometimes it puts things in the same group because their names are similar.\""
+    },
+    {
+      "vi": "— Thế làm bằng tay đi.",
+      "zh-Hans": "——那就手工做呗。",
+      "en": "\"Do it by hand, then.\""
+    },
+    {
+      "vi": "— Làm bằng tay thì em chưa chắc được ăn cơm trước mười một giờ.",
+      "zh-Hans": "——手工做的话，我不一定能在十一点以前吃上饭。",
+      "en": "\"If I did it by hand, I might not get dinner before eleven.\""
+    },
+    {
+      "vi": "Anh trai cười rồi nhặt mấy miếng vỏ quýt bỏ vào thùng rác. Hai anh em sống ở một căn hộ nhỏ gần tuyến xe buýt đi vào trung tâm. Cả hai đi làm, góp chi phí theo thỏa thuận, không có nhiều đồ đạc. Thịnh tiết kiệm được một ít từ khi có việc ở Lam Trục, đang định thay chiếc điện thoại vì pin đã yếu. Cậu chưa phải tính khoản trả nợ mua nhà hay tiền học cho con như nhiều người trong văn phòng. Nếu hôm nào mệt quá không muốn nấu cơm, cậu có thể ghé ăn một bát mì ngoài đường mà không phải nhắn cho ai.",
+      "zh-Hans": "哥哥笑了起来，把几块橘子皮捡到垃圾桶里。兄弟俩住在一套小公寓里，附近有一条通往市中心的公交线路。两人都有工作，按约定分担费用，家当不多。从进蓝轴工作以来，昌盛存了一点钱，打算换个手机，因为电池已经不耐用了。他还不像办公室里的许多人那样，需要考虑房贷或孩子的学费。如果哪天累得不想做饭，可以在街上吃一碗面，不用发消息告诉任何人。",
+      "en": "His brother laughed and picked up the pieces of mandarin peel to throw them into the bin. The brothers shared a small apartment near a bus route into the centre. Both worked, split expenses according to an arrangement and didn't have much furniture. Marcus had saved a little since joining Lam Trục and was planning to replace his phone because its battery had grown weak. He didn't yet have mortgage payments or children's school fees to consider, unlike many people in the office. If he was too tired to cook one day, he could stop for a bowl of noodles on the street without needing to message anyone."
+    },
+    {
+      "vi": "Cậu quệt ngón tay lên bảng tính, nhìn những số liệu có vẻ rất đẹp của một nhóm làm chức năng xuất báo cáo. Thời gian từ yêu cầu đến bản thử giảm đáng kể. Những lần chỉnh sửa nhỏ được thực hiện trong ngày thay vì phải chờ vài buổi. Cậu chuyển sang bảng của nhóm khác, thấy tốc độ gần như không đổi. Có đến một nửa số người trong nhóm chưa ghi việc nào dùng công cụ.",
+      "zh-Hans": "他用手指滑动电子表格，看到一个开发报表导出功能的小组的数据看上去十分漂亮。从提出需求到做出试用版的时间明显缩短了。小改动当天就能完成，而不是再等上几个工作时段。他切换到另一个小组的表格，发现速度几乎没有变化。组里竟有一半人还没有记录过使用工具的工作。",
+      "en": "He slid his finger across the spreadsheet, looking at the impressive figures from one team working on a report export function. The time from request to prototype had fallen considerably. Minor changes were made on the same day instead of having to wait several sessions. He switched to another team's sheet and found that its speed had barely changed. As many as half its members hadn't logged any task using the tool."
+    },
+    {
+      "vi": "Thịnh định gọi cho người phụ trách, nhưng đã muộn. Cậu ghi lại câu hỏi, đóng máy và đứng dậy đi ăn cơm. Lần này cơm vẫn còn nóng.",
+      "zh-Hans": "昌盛本想给负责人打电话，但已经太晚了。他记下问题，合上电脑，起身吃饭。这一次，饭还是热的。",
+      "en": "Marcus thought of calling the person in charge, but it was already late. He noted down his question, closed the laptop and got up to eat. This time the rice was still hot."
+    },
+    {
+      "vi": "Sáng hôm sau, tại văn phòng, cậu tìm đến bàn chị Liên, một người phụ trách xử lý các hồ sơ có trường dữ liệu nhạy cảm. Chị không thuộc nhóm tám người của anh Khải, ngồi ở dãy bàn sát phòng máy in. Lúc Thịnh tới nơi, chị đang dùng bút đánh dấu từng dòng trên một bản in thử.",
+      "zh-Hans": "第二天早上，在办公室里，他来到雪莲的办公桌前。她负责处理包含敏感数据字段的档案，不属于明凯的八人小组，而是坐在打印室旁边那一排桌子上。昌盛走过来时，她正用笔在一份试印的文件上逐行做标记。",
+      "en": "The next morning at the office, he went to the desk of Lena, who was responsible for records containing sensitive data fields. She wasn't part of Alex's eight-person team; her desk was in the row beside the printer room. When Marcus arrived, she was marking rows one by one on a test printout."
+    },
+    {
+      "vi": "— Em hỏi chút. Bên chị triển khai công cụ mới tới đâu rồi?",
+      "zh-Hans": "——我想问问，你们那边新工具用到什么程度了？",
+      "en": "\"Quick question. How far have you got with the new tool?\""
+    },
+    {
+      "vi": "— Tới đoạn đọc hướng dẫn thôi.",
+      "zh-Hans": "——到阅读说明的阶段。",
+      "en": "\"As far as reading the instructions.\""
+    },
+    {
+      "vi": "— Sao thế chị?",
+      "zh-Hans": "——怎么回事啊？",
+      "en": "\"How come?\""
+    },
+    {
+      "vi": "— Em nhìn màn hình này xem.",
+      "zh-Hans": "——你看看这个屏幕。",
+      "en": "\"Have a look at this.\""
+    },
+    {
+      "vi": "Liên mở bảng phân quyền, chỉ cho cậu thấy phần công cụ trợ lý chưa được mở với các tài liệu chị đang xử lý. Trong quy trình của nhóm chị, có những hồ sơ tổng hợp mà việc bỏ tên vẫn chưa đủ để tránh lộ thông tin. Đội bảo mật yêu cầu phải làm rõ thì mới cho đưa vào hệ thống được cấp phép. Liên đã gửi một số mẫu giả, nhờ công cụ hướng dẫn cách chuẩn hóa các biểu mẫu nhưng không thể chạy trên công việc thực tế.",
+      "zh-Hans": "雪莲打开权限表，让他看针对自己所处理的文件，助手工具的权限还没有开放。在她所在小组的流程中，有些汇总档案即便删去姓名，也不足以防止信息泄露。安全团队要求先澄清问题，才允许把档案送入获准使用的系统。雪莲已经提交过一些模拟样本，请工具指导怎样统一表格，却无法在实际工作中运行它。",
+      "en": "Lena opened the permissions table and showed him that access to the assistant hadn't yet been enabled for the documents she was handling. In her team's workflow, some compiled records couldn't be protected against information disclosure merely by removing the names. The security team wanted the issues clarified before allowing those records into the authorised system. Lena had submitted some dummy samples, asking the tool for guidance on standardising templates, but couldn't run it on real work."
+    },
+    {
+      "vi": "— Thế tuần rồi chị có làm bằng tay được bao nhiêu?",
+      "zh-Hans": "——那上周你手工做了多少？",
+      "en": "\"How much did you manage manually last week, then?\""
+    },
+    {
+      "vi": "— Bằng mọi tuần. Mấy cái khó hơn thì chậm. Em ghi vào báo cáo thế nào?",
+      "zh-Hans": "——和平时一样。难度大一点的就慢一点。你要在报告里怎么写？",
+      "en": "\"Same as every week. The more difficult ones took longer. How are you recording that in the report?\""
+    },
+    {
+      "vi": "— Em phải ghi là chưa áp dụng được, không phải áp dụng mà không hiệu quả.",
+      "zh-Hans": "——我得写是还无法采用工具，而不是采用工具后没有效果。",
+      "en": "\"I'll have to record that you haven't been able to apply it yet, not that you've applied it without any benefit.\""
+    },
+    {
+      "vi": "Liên cười.",
+      "zh-Hans": "雪莲笑了。",
+      "en": "Lena smiled."
+    },
+    {
+      "vi": "— Ghi thì tốt. Lần trước anh bên trên hỏi sao nhóm chị không dùng chung mẫu với nhóm khác. Bảo là không cùng quyền truy cập, giải thích một hồi mới hiểu.",
+      "zh-Hans": "——能写清楚就好。上次上面的领导问，为什么我们组不能和其他组共用一个模板。说是访问权限不同，解释了半天人家才明白。",
+      "en": "\"Good if you can make that clear. Last time a guy higher up asked why my team couldn't use the same templates as another team. I explained we didn't have the same access rights, and it took a while for him to understand.\""
+    },
+    {
+      "vi": "Thịnh ngồi lại một lát, hỏi thêm thời gian cần để tạo mẫu giả và những việc nhóm mong công cụ làm được nếu được cấp quyền. Liên lấy cho cậu một bản hướng dẫn thử không chứa thông tin khách hàng. Khi nhìn các biểu mẫu phức tạp, cậu thấy có những trường nếu bị sửa nhầm một chút thì về sau cả bên kiểm tra và bên tiếp nhận đều phải mất công dò lại. Dù công cụ có làm được tám mươi trường giống nhau trong phút chốc, việc quyết định trường thứ tám mươi mốt có bị bỏ hay không vẫn là một công việc đáng kể.",
+      "zh-Hans": "昌盛在那儿又坐了一会儿，继续问制作模拟样本所需的时间，以及获得权限以后，小组希望工具能做哪些工作。雪莲给了他一份不含客户信息的试用说明。看到那些复杂的表格，他意识到有些字段只要稍微改错一点，以后检查方和接收方的人都得费神核查。即使工具转眼间就处理完八十个相同的字段，决定第八十一个字段能不能省略，仍是一项相当重要的工作。",
+      "en": "Marcus stayed a little longer, asking how much time was needed to create dummy samples and what tasks the team hoped the tool could do once they got permission. Lena gave him a trial instruction document with no customer information. Looking at the complex forms, he saw that if certain fields were changed incorrectly even a little, the people checking and receiving them later would have to spend time chasing them down. Even if the tool could process eighty identical fields in an instant, deciding whether the eighty-first could be omitted was still a substantial task."
+    },
+    {
+      "vi": "Sau khi trở về, cậu chia các dòng dữ liệu thành những nhóm có điều kiện sử dụng tương đồng. Không đủ mẫu thì để riêng. Cậu nhận ra bản tổng hợp tối qua đã hơi vội. Các trường hợp nhanh nhất tập trung ở mấy việc có thể chạy lại bài kiểm tra tự động, hoặc có sẵn lịch sử những lần làm tương tự. Những công việc phải chờ người từ bộ phận khác xác nhận hầu như vẫn giữ nguyên thời gian trên lịch.",
+      "zh-Hans": "回到自己座位后，他把各行数据按类似的使用条件分组。样本不足的单独放置。他意识到昨晚的汇总有些仓促。速度最快的几种情况主要集中在可以重新运行自动测试，或已有类似工作历史记录的任务上。那些需要其他部门的人确认的工作，日历上的耗时几乎没有变化。",
+      "en": "Back at his desk, he grouped the rows of data according to similar conditions of use, separating those with insufficient samples. He realised his summary from the previous evening had been a little hasty. The fastest cases were concentrated among tasks that allowed automated tests to be rerun or had a history of similar work available. Tasks that depended on confirmation from another department had almost unchanged calendar times."
+    },
+    {
+      "vi": "Anh Khải tới bàn cậu vào khoảng mười giờ.",
+      "zh-Hans": "十点左右，明凯来到他的桌前。",
+      "en": "Alex came to his desk at around ten."
+    },
+    {
+      "vi": "— Em có bản sơ bộ chưa?",
+      "zh-Hans": "——有初步版本了吗？",
+      "en": "\"Have you got a preliminary version?\""
+    },
+    {
+      "vi": "— Có rồi. Nhưng em đang làm thêm phần nhóm chưa được quyền. Cái này mà gộp với phần không sử dụng hiệu quả là sai anh ạ.",
+      "zh-Hans": "——有了。不过我在补没有权限的小组那部分。这个跟用了工具却没效果的合在一起，就错了。",
+      "en": "\"Yes. But I'm adding the section about teams without permission. It would be incorrect to group them with teams who've used the tool ineffectively.\""
+    },
+    {
+      "vi": "— Ừ, để anh xem.",
+      "zh-Hans": "——嗯，给我看看。",
+      "en": "\"Right, let me see.\""
+    },
+    {
+      "vi": "Thịnh mở một trang bảng tính. Khải nhìn các cột, lướt xuống rồi dừng ở một hàng màu vàng.",
+      "zh-Hans": "昌盛打开电子表格的一页。明凯看着各列，往下滑动，然后停在一行黄色标记的地方。",
+      "en": "Marcus opened a worksheet. Alex examined the columns, scrolled down and stopped at a yellow row."
+    },
+    {
+      "vi": "— Mấy cái này ghi thiếu giờ công của người duyệt là thế nào?",
+      "zh-Hans": "——这些缺少审核人员工时的记录具体是什么情况？",
+      "en": "\"What does it mean here, where the reviewer's hours are missing?\""
+    },
+    {
+      "vi": "— Hình như người gửi chỉ ghi từ lúc mở trợ lý tới khi có bản đầu. Em hỏi lại rồi. Chị ấy bảo có người khác đọc và sửa sau đó, nhưng chưa ghi giờ.",
+      "zh-Hans": "——好像是上报的人只记录了从打开助手到拿到初稿的那段时间。我问过了。她说之后还有其他人阅读和修改，却没记下工时。",
+      "en": "\"It looks like the person only recorded the time from opening the assistant to getting the first draft. I've asked her. She said someone read and edited it afterwards, but hadn't logged those hours.\""
+    },
+    {
+      "vi": "— Thế cho vào chỗ chưa đủ.",
+      "zh-Hans": "——那就放到数据不完整的部分吧。",
+      "en": "\"Put that under incomplete data, then.\""
+    },
+    {
+      "vi": "— Em đưa sang riêng rồi. Có cái nếu chỉ thấy thời gian thì mình cũng chưa biết sản lượng đã tăng chưa anh ạ. Ví dụ làm một việc bình thường trong nửa giờ, sau đó nhận thêm ba việc khác, nó là một chuyện khác với làm một việc nửa giờ rồi chờ tới hôm sau bên kia mới trả lời.",
+      "zh-Hans": "——我已经分出去了。还有些情况，只看时间也不知道产出是否增加。比如以前做一件事要半个小时，现在做完又接了另外三件事，和做一件事用了半个小时、接着等对方到第二天才回复，就是两码事。",
+      "en": "\"I've separated it already. And with some things, just looking at time doesn't tell us if output has increased. For instance, doing a task in half an hour and taking on three more is different from doing a task in half an hour and then waiting until the next day for someone to respond.\""
+    },
+    {
+      "vi": "Khải gật đầu. Anh nhìn lịch họp trên điện thoại, nói buổi chiều phải gửi vài trang trình bày. Người nhận muốn so giữa các đơn vị trong khối, nếu mỗi đơn vị tự đo một cách thì không dùng được. Anh đề nghị Thịnh chọn những trường hợp đủ dữ liệu, làm một bảng gọn và thêm phần chú thích.",
+      "zh-Hans": "明凯点点头。他看了一眼手机上的会议日程，说下午要发送几页演示文稿。接收方想对比事业部各单位的数据，如果每个单位都自行决定不同的衡量方法，就没法用了。他请昌盛挑出数据齐全的情况，做一份简洁的表格，再加上说明。",
+      "en": "Alex nodded. He checked the meeting schedule on his phone and said he needed to send several presentation slides in the afternoon. The recipient wanted to compare units in the division; it would be useless if each unit measured things its own way. He asked Marcus to select the cases with sufficient data, make a compact table and add explanatory notes."
+    },
+    {
+      "vi": "— Có phần chi phí công cụ nữa — Thịnh nói.",
+      "zh-Hans": "——还有工具的成本。——昌盛说。",
+      "en": "\"There's also the cost of the tools,\" Marcus said."
+    },
+    {
+      "vi": "— Bên mua sắm đang tổng hợp. Mình chưa có giá đầy đủ đâu.",
+      "zh-Hans": "——采购部门正在汇总。我们还没有完整的价格信息。",
+      "en": "\"Procurement is compiling it. We don't have the full prices yet.\""
+    },
+    {
+      "vi": "— Vậy không thể kết luận tiết kiệm bao nhiêu tiền được.",
+      "zh-Hans": "——那就不能得出节省了多少钱的结论。",
+      "en": "\"Then we can't conclude how much money has been saved.\""
+    },
+    {
+      "vi": "— Anh biết. Nói trước mắt là năng suất thôi.",
+      "zh-Hans": "——我知道。目前先只谈生产率。",
+      "en": "\"I know. Just productivity for now.\""
+    },
+    {
+      "vi": "— Nhưng năng suất của phần việc nào mới được chứ.",
+      "zh-Hans": "——可得说清楚是哪一部分工作的生产率啊。",
+      "en": "\"But which tasks' productivity, exactly?\""
+    },
+    {
+      "vi": "Khải im một lát rồi bật cười.",
+      "zh-Hans": "明凯沉默了一下，随即笑起来。",
+      "en": "Alex was silent briefly, then laughed."
+    },
+    {
+      "vi": "— Em nói đúng. Cái gì chưa đo thì để chưa đo. Nhưng bản chính ít chữ giúp anh nhé.",
+      "zh-Hans": "——你说得对。没有衡量的，就写没衡量。但正文帮我少放点字吧。",
+      "en": "\"You're right. Mark whatever hasn't been measured as unmeasured. But keep the main version light on text for me, please.\""
+    },
+    {
+      "vi": "Anh đi rồi, Thịnh bỏ hai chiếc tai nghe lên bàn, đứng dậy lấy nước. Cậu nghĩ nếu bảng này chỉ là một công cụ để tìm cơ hội làm nhanh hơn, không có gì phải ngại. Cậu thích nhìn một hàng trong báo cáo trở nên gọn gàng. Hồi trước, một báo cáo sáng thứ hai mà có thứ ba mới sửa xong thì tới lúc người quản lý đọc, tình hình đã thay đổi. Bây giờ ít nhất cậu cũng có thể dành thời gian hỏi tại sao con số lại khác, thay vì chỉ lo gom con số cho kịp.",
+      "zh-Hans": "他离开后，昌盛把耳机放到桌上，起身去拿水。他想，如果这张表仅仅是用来找出可以提高速度的机会，便没有什么可担心的。他喜欢看到报告里的一行数据变得清清楚楚。从前星期一早上的报告要到星期二才修改完，等经理阅读的时候，情况已经变了。如今他至少可以抽出时间追问数字不同的原因，而不是只怕来不及收集完数据。",
+      "en": "After Alex left, Marcus set his headphones on his desk and stood up to get some water. He thought that if the table was merely a tool for identifying opportunities to work faster, there was nothing to fear. He liked seeing a line in a report become orderly and clear. In the past, if a Monday morning report wasn't corrected until Tuesday, the situation had changed by the time a manager read it. Now at least he could spend time asking why the figures differed, instead of just worrying about collecting them in time."
+    },
+    {
+      "vi": "Trúc đi ngang qua, trên tay cầm một tập giấy. Cô đặt xuống bàn cậu bản ghi của những việc Sơn đã làm.",
+      "zh-Hans": "青竹经过，手里拿着一叠纸。她把远山做过的工作的记录放到他桌上。",
+      "en": "Chloe walked by with a stack of papers and laid the records of the tasks Adam had done on his desk."
+    },
+    {
+      "vi": "— Cái lần phản hồi cũ của đơn hàng ấy, em xem chỗ này. Hai bài kiểm tra mới anh Sơn làm thêm sau khi sửa. Còn phần em chạy liên tiếp trong môi trường thử, anh ấy không có hết thời gian của em đâu.",
+      "zh-Hans": "——订单那个旧的响应问题，你看看这里。这两个新测试是远山哥修复以后额外做的。还有我在测试环境里连续运行的部分，他也没有我全部的时间记录。",
+      "en": "\"That old order response issue—look at this part. These two new tests were added by Adam after the fix. And for my consecutive runs in the test environment, he doesn't have the complete record of my time.\""
+    },
+    {
+      "vi": "— Chị có ghi lúc bắt đầu, lúc dừng không?",
+      "zh-Hans": "——你记录了开始和停止的时间吗？",
+      "en": "\"Did you record when you started and stopped?\""
+    },
+    {
+      "vi": "— Có ghi gần đúng, chứ lúc nó chạy thì chị làm cả việc khác.",
+      "zh-Hans": "——记了大概的时间，工具在运行时我也做了其他事。",
+      "en": "\"Approximately. I was doing other things while it ran.\""
+    },
+    {
+      "vi": "Thịnh nói ghi thời gian thực thao tác và thời gian chờ, đừng tính trùng. Trúc kéo chiếc ghế ra ngồi. Hai người mất khoảng hai mươi phút mở lại ghi chú và trao đổi, cuối cùng chỉ xác định được một khoảng thời gian hợp lý chứ không phải một con số chính xác đến từng phút.",
+      "zh-Hans": "昌盛说要记录实际操作时间和等待时间，别重复计算。青竹拉了把椅子坐下。两人花了约二十分钟重新翻看记录、讨论，最后只确定了一个合理的时间范围，并非精确到分钟的数字。",
+      "en": "Marcus told her to record hands-on time separately from waiting time so they wouldn't double-count. Chloe pulled up a chair. They spent around twenty minutes reopening the notes and discussing them, ultimately managing to establish only a reasonable time range rather than a figure precise to the minute."
+    },
+    {
+      "vi": "Trúc hỏi.",
+      "zh-Hans": "青竹问道：",
+      "en": "Chloe asked:"
+    },
+    {
+      "vi": "— Thế so với lúc trước sửa lỗi mất ba ngày, giờ chắc được một ngày rồi nhỉ?",
+      "zh-Hans": "——那么和以前修复这个缺陷要三天相比，现在应该一天就可以了吧？",
+      "en": "\"So compared to spending three days fixing the bug before, it must be down to a day now, right?\""
+    },
+    {
+      "vi": "— Dự toán ba ngày thôi chị, việc làm theo cách cũ đâu đã diễn ra.",
+      "zh-Hans": "——三天只是估算啊，旧方法并没有实际执行。",
+      "en": "\"Three days was only an estimate. The work wasn't actually done using the old method.\""
+    },
+    {
+      "vi": "— Vậy cũng đúng. Nhưng rõ ràng nhanh hơn.",
+      "zh-Hans": "——这也对。但确实快了。",
+      "en": "\"That's true too. But it's clearly faster.\""
+    },
+    {
+      "vi": "— Em có ghi vậy. Chỉ là không dám ghi tiết kiệm chắc chắn đúng hai ngày.",
+      "zh-Hans": "——我写了这一点。只是不敢写确定节约了两整天。",
+      "en": "\"I've recorded that. I just wouldn't claim that exactly two days were definitely saved.\""
+    },
+    {
+      "vi": "Trúc nhìn cậu, gật đầu.",
+      "zh-Hans": "青竹望着他，点了点头。",
+      "en": "Chloe looked at him and nodded."
+    },
+    {
+      "vi": "— Được, thế thì chị thấy yên tâm.",
+      "zh-Hans": "——行，这我就放心了。",
+      "en": "\"All right. That puts my mind at ease.\""
+    },
+    {
+      "vi": "Bản báo cáo cuối cùng có một trang tổng hợp, vài trang ví dụ và một phụ lục nhiều hàng. Thịnh giữ những cột chi tiết trong kho dùng chung của đơn vị, đề nghị người đọc không chuyển riêng một con số hiệu quả sang dự trù nhân sự mà chưa xem phạm vi. Cậu viết một câu cảnh báo rồi sửa lại cho ngắn hơn. Các số liệu còn quá ít để suy ra bao nhiêu người không còn cần thiết. Hơn nữa, số yêu cầu từ khách và kế hoạch sản phẩm sắp tới chưa được cập nhật trong tập dữ liệu này.",
+      "zh-Hans": "最终的报告包括一页汇总、几页案例和一个有许多行的附录。昌盛把详细的数据列保留在单位的共享资料库里，建议读者在还没查看适用范围之前，不要把单独一个效率数字直接拿去做人员预算。他写了一句警告，又把它改得更简短。眼下的数据还远远不足以推断有多少人不再被需要。另外，这份数据集中并没有更新客户请求的数量和接下来的产品计划。",
+      "en": "The final report had a summary page, several example slides and an appendix with many rows. Marcus kept the detailed columns in the unit's shared repository and advised readers not to transfer an isolated efficiency figure into staffing projections without considering its scope. He wrote one sentence of warning and then made it shorter. There was still far too little data to infer how many people were no longer necessary. Furthermore, the dataset didn't include updates to the volume of customer requests or upcoming product plans."
+    },
+    {
+      "vi": "Buổi chiều, Khải đem báo cáo vào cuộc họp trực tuyến với đại diện khối. Thịnh cũng được mời dự để giải thích khi cần. Phía bên kia, một giọng nói vang lên qua loa, lịch sự và có vẻ hơi vội. Người điều hành cuộc họp hỏi nhóm nào thu được lợi ích lớn nhất, bao lâu nữa các nhóm khác có thể đạt mức tương tự và có vướng mắc gì với quyền truy cập.",
+      "zh-Hans": "下午，明凯带着报告参加了与事业部代表的线上会议。昌盛也受到邀请，以便有需要时做解释。另一端通过扬声器传来一个声音，礼貌而似乎有些着急。主持会议的人询问哪个小组获得的收益最多，其他组还要多久能达到类似水平，以及访问权限方面是否存在障碍。",
+      "en": "In the afternoon, Alex brought the report into an online meeting with representatives from the division. Marcus was invited too, to explain anything as needed. On the other end, a voice came through the speaker, polite and sounding rather hurried. The meeting chair asked which teams had benefited most, how long it would take other teams to reach similar levels and whether there were any access issues."
+    },
+    {
+      "vi": "Các trưởng nhóm trả lời lần lượt. Có người nói công cụ đã rất hữu ích. Có người nhắc rằng các quy trình của họ vẫn phải qua xác nhận độc lập. Khi tới Lam Trục Vọng Thành, Khải đưa lên trang tổng hợp những công việc đủ thông tin và trình bày hai trường hợp tốt nhất. Anh nhắc tới nhóm chưa được cấp quyền truy cập và phần dữ liệu không đầy đủ. Thịnh chuẩn bị mở trang giải thích, nhưng cuộc họp đã chuyển sang một câu hỏi về lộ trình áp dụng.",
+      "zh-Hans": "各组负责人依次作答。有人说工具已经非常有用，也有人提醒，他们的工作流程依然需要独立确认。轮到蓝轴系统公司望城单位时，明凯展示那页汇总信息齐全的工作的图表，并介绍了表现最好的两个案例。他提到了尚未获准访问的小组和数据不完整的问题。昌盛正准备打开解释页，会议却已经转到一个有关采用路线图的问题上。",
+      "en": "The team leaders answered in turn. Some said the tool had been extremely useful. Others noted that their processes still required independent verification. When it was Lam Trục Vọng Thành's turn, Alex displayed the summary page for tasks with sufficient information and presented the two strongest cases. He mentioned the teams without access and the incomplete data. Marcus was about to open the explanatory page, but the meeting had already moved to a question about the rollout roadmap."
+    },
+    {
+      "vi": "— Những vấn đề đó ghi trong tài liệu đính kèm rồi phải không? — người điều hành hỏi.",
+      "zh-Hans": "——那些问题都已记录在随附文件里了，对吧？——会议主持人问。",
+      "en": "\"Those issues are all noted in the attached documentation, right?\" the chair asked."
+    },
+    {
+      "vi": "— Vâng.",
+      "zh-Hans": "——是的。",
+      "en": "\"Yes.\""
+    },
+    {
+      "vi": "— Được, chúng tôi sẽ xem cùng bên mua sắm và bảo mật. Giờ cần phần tóm tắt để chuẩn bị kế hoạch quý.",
+      "zh-Hans": "——好。我们会和采购、安全部门一起看。现在需要汇总，以便准备季度计划。",
+      "en": "\"Good. We'll review that with procurement and security. Right now we need the summary for preparing the quarterly plan.\""
+    },
+    {
+      "vi": "Thịnh nhìn vào bản chia sẻ. Các dòng giải thích trên trang ấy nằm dưới phần biểu đồ và nhỏ hơn. Không phải chúng bị xóa. Ai nhận đầy đủ tài liệu cũng có thể tìm thấy. Chỉ có điều mắt người mới nhìn sẽ dừng ở hai cột cao nhất trước.",
+      "zh-Hans": "昌盛看着共享画面。那一页上的说明放在图表下面，字体更小。它们并没有被删除，拿到完整文件的人都能找到。只是刚看到这一页的人，目光会先停留在最高的两根柱子上。",
+      "en": "Marcus looked at the shared screen. The explanatory lines were below the chart and in smaller type. They hadn't been deleted; anyone receiving the complete document could find them. It was simply that someone's eye would go first to the two tallest bars."
+    },
+    {
+      "vi": "Sau cuộc họp, Khải đưa tay lên xoa gáy.",
+      "zh-Hans": "会议结束后，明凯抬起手揉了揉后颈。",
+      "en": "After the meeting, Alex raised a hand to rub the back of his neck."
+    },
+    {
+      "vi": "— Mệt thật. Anh tưởng mình còn phải họp thêm về kế hoạch ra mắt.",
+      "zh-Hans": "——真累。我还以为我们还得开一个产品发布计划的会。",
+      "en": "\"Exhausting. I thought we'd still have another meeting about the launch plan.\""
+    },
+    {
+      "vi": "— Họ có hỏi được giảm người không đâu nhỉ? — Thịnh hỏi.",
+      "zh-Hans": "——他们好像没问可以裁掉多少人吧？——昌盛问。",
+      "en": "\"They didn't ask how much headcount could be cut, did they?\" Marcus asked."
+    },
+    {
+      "vi": "— Họ chưa nói thế.",
+      "zh-Hans": "——他们还没那么说。",
+      "en": "\"They haven't said that.\""
+    },
+    {
+      "vi": "Khải cất máy tính, dặn cậu gửi lại bản đầy đủ cho bộ phận lưu hồ sơ. Thịnh làm ngay, kèm lời giải thích các mục cần thu thêm số liệu. Cậu thấy công việc của mình vẫn chưa hoàn tất, nhưng đồng hồ đã gần năm giờ. Hôm đó cậu còn hẹn qua chỗ bán đồ điện với anh trai. Hai người muốn mua một cái quạt mới trước mùa nóng.",
+      "zh-Hans": "明凯收起电脑，叮嘱他把完整的报告再发给档案部门。昌盛立刻照做，附上说明，列出哪些项目还需补充统计数据。他觉得自己的工作仍然没有完成，可已经快五点了。那天他还约好了和哥哥去电器商店，两人想在热季到来之前买台新风扇。",
+      "en": "Alex packed up his computer and told him to send the complete report to records management. Marcus did it immediately, attaching notes about the items for which more data needed to be collected. He felt his work still wasn't finished, but it was almost five o'clock. He had arranged to stop at an appliance shop with his brother that day. They wanted to buy a new fan before the hot season."
+    },
+    {
+      "vi": "Khi đi qua khu bàn tuyển dụng, Thịnh gặp Uyên đang nói chuyện với một bạn thực tập đã đến hỏi về đợt tuyển mới. Cô mở trang thông tin nội bộ, xem kỹ một lượt rồi nói bạn ấy cứ đợi thư chính thức. Có một số vị trí đang được tạm dừng do công ty rà soát kế hoạch của khối. Cô chưa biết ngày mở lại.",
+      "zh-Hans": "经过招聘部门的办公区时，昌盛碰见静姝正在和一位前来询问新一轮招聘的实习生谈话。她打开内部信息页面，认真看了一遍，说让对方等正式邮件。有些岗位由于公司正在审查事业部计划而暂时冻结，她还不知道什么时候重新开放。",
+      "en": "Passing the recruitment desks, Marcus saw Olivia speaking to an intern who had come to ask about the next recruitment round. She opened the internal information page, went over it carefully and told the intern to wait for the official email. Several positions were on hold while the company reviewed the division's plans. She did not yet know when they would reopen."
+    },
+    {
+      "vi": "Bạn thực tập hỏi.",
+      "zh-Hans": "那位实习生问道：",
+      "en": "The intern asked:"
+    },
+    {
+      "vi": "— Thế vị trí em định đăng ký có còn không chị?",
+      "zh-Hans": "——那我原本想申请的那个岗位还有吗？",
+      "en": "\"Is the position I was planning to apply for still there, then?\""
+    },
+    {
+      "vi": "— Chị xem thì đang tạm dừng. Hồ sơ cũ mình chưa gửi đi, khi có đợt mới em theo dõi nhé.",
+      "zh-Hans": "——我这里看起来是暂时冻结的。你之前的申请还没送出去，下一轮招聘开始的时候注意看看吧。",
+      "en": "\"From what I can see, it's on hold. We haven't sent off your old application. Keep an eye out when there's another round.\""
+    },
+    {
+      "vi": "Bạn ấy cảm ơn, đi ra. Uyên nhỏ giọng than rằng mấy hôm nay cô nhận nhiều câu hỏi tương tự. Không ai muốn để những người đã chuẩn bị hồ sơ chờ mãi, nhưng cô không thể tự quyết lịch tuyển.",
+      "zh-Hans": "实习生说过谢谢就离开了。静姝低声叹道，这几天她已经收到许多类似的询问了。谁也不愿让已准备好申请材料的人一直等下去，可她没有权力自己决定招聘时间。",
+      "en": "The intern thanked her and left. Olivia complained softly that she had been receiving many similar questions over the last few days. Nobody wanted to keep people who had already prepared their applications waiting indefinitely, but she couldn't decide the recruitment schedule herself."
+    },
+    {
+      "vi": "Lúc Thịnh về tới bàn, Trúc đang nhắn với ai đó. Cô quay sang hỏi cậu có nghe gì về việc tạm dừng tuyển không. Một người quen vừa học xong khóa kiểm thử muốn đăng ký làm thực tập sinh, đã nhờ cô xem hộ hồ sơ. Hôm qua trang tuyển vẫn có chỗ ấy, hôm nay nút gửi hồ sơ không còn.",
+      "zh-Hans": "昌盛回到座位时，青竹正在给什么人发消息。她转过头问他有没有听说招聘暂缓的事。她一个认识的人刚学完软件测试课程，想申请实习，之前请她帮忙看过申请材料。昨天招聘网站上那个岗位还在，今天提交申请的按钮已经没了。",
+      "en": "When Marcus reached his desk, Chloe was messaging someone. She turned to ask whether he'd heard anything about recruitment being placed on hold. An acquaintance who'd just completed a testing course wanted to apply for an internship and had asked her to look over their application. The listing had still been on the recruitment page yesterday; today, the submit button was gone."
+    },
+    {
+      "vi": "— Em vừa đi qua chị Uyên, chị ấy bảo đang rà soát.",
+      "zh-Hans": "——我刚经过静姝姐那儿，她说在审查计划。",
+      "en": "\"I just passed Olivia. She said they're reviewing things.\""
+    },
+    {
+      "vi": "— Tạm thôi à?",
+      "zh-Hans": "——只是暂时吗？",
+      "en": "\"Just temporarily?\""
+    },
+    {
+      "vi": "— Chị ấy cũng chưa biết.",
+      "zh-Hans": "——她也还不知道。",
+      "en": "\"She doesn't know yet either.\""
+    },
+    {
+      "vi": "Trúc nói cô đã hứa với người quen rằng sẽ gửi đường dẫn mới nếu có. Cô mở trang, nhìn lại cái ô nơi thông báo tuyển từng nằm. Sau đó cô nhắn cho người kia tìm thêm chỗ khác, đừng đợi một mình Lam Trục.",
+      "zh-Hans": "青竹说已经答应那位熟人，如果有新链接就发过去。她打开网页，又看了一眼原来放招聘通知的那个框。随后她给对方发消息，让对方也找找其他地方，不要只等蓝轴一家。",
+      "en": "Chloe said she'd promised the acquaintance she would forward a new link if there was one. She opened the page and looked again at the box where the job listing had been. Then she messaged the person, telling them to look elsewhere too and not wait for Lam Trục alone."
+    },
+    {
+      "vi": "Thịnh cất máy và đi về. Tại cửa hàng đồ điện, anh trai đứng trước hai cái quạt, đọc những thông số dán trên hộp. Cậu giúp so công suất, giá và thời hạn bảo hành. Hai người mua cái không đắt nhất nhưng có thể thay linh kiện dễ hơn. Khi về nhà, chiếc quạt cũ vẫn đứng ở góc phòng, chạy được nếu bị giữ ở một hướng cố định.",
+      "zh-Hans": "昌盛收起电脑，回家去了。在电器商店里，哥哥站在两台风扇面前，正在读盒子上贴的参数。昌盛帮他比较功率、价格和保修期。两人买了一台不是最贵、却更容易更换零件的。到了家，旧风扇依然立在房间角落里，只要固定在一个方向就还可以转。",
+      "en": "Marcus packed up his computer and went home. At the appliance shop, his brother was standing in front of two fans, reading the specifications on their boxes. Marcus helped him compare power, price and warranty length. They bought one that wasn't the most expensive but whose parts would be easier to replace. Back home, the old fan was still standing in a corner, able to run if fixed in a single direction."
+    },
+    {
+      "vi": "Anh trai dọn bàn, hỏi công việc tối qua thế nào.",
+      "zh-Hans": "哥哥收拾了桌子，问昨天晚上的工作干得怎样。",
+      "en": "His brother cleared the table and asked how the previous evening's work had gone."
+    },
+    {
+      "vi": "— Gửi rồi.",
+      "zh-Hans": "——发过去了。",
+      "en": "\"Sent it off.\""
+    },
+    {
+      "vi": "— Mày làm được nhanh hơn thật không?",
+      "zh-Hans": "——你真的做得比以前快了吗？",
+      "en": "\"Did you actually do it faster?\""
+    },
+    {
+      "vi": "Thịnh nói thật, nhiều chỗ nhanh hơn nhiều. Anh trai bảo thế thì tốt, tối nay đừng mở máy nữa. Họ lắp quạt rồi ăn cơm.",
+      "zh-Hans": "昌盛实话实说，很多部分快了许多。哥哥说那就好，今天晚上别再开电脑了。他们把风扇组装起来，然后吃饭。",
+      "en": "Marcus told him honestly that many parts of the work were much faster. His brother said that was good and told him not to open the computer again that evening. They assembled the fan and then ate dinner."
+    },
+    {
+      "vi": "Trước khi ngủ, Thịnh kiểm tra thư công ty lần cuối. Một thông báo ngắn về kế hoạch tuyển dụng đã được gửi tới các đơn vị liên quan. Cậu đọc đến câu \"xem xét nhu cầu nhân lực trên cơ sở kế hoạch sản phẩm và quy trình mới\", thấy nó không khác mấy những từ mà công ty vẫn dùng trong các thông báo trước đây. Cậu nhớ tới vị trí thực tập Trúc vừa hỏi, định chuyển thư cho cô nhưng rồi thôi, vì thư không chứa lời giải thích nào rõ hơn thông tin cô đã biết.",
+      "zh-Hans": "睡觉前，昌盛最后查看了一次公司邮件。一封有关招聘计划的简短通知已经发给各相关单位。他读到“根据产品计划及新流程审查人力需求”这句话，觉得与公司过去的通知用词没多大区别。他想起青竹刚问过的那个实习岗位，本想把邮件转给她，后来作罢，因为邮件里并没有比她已知的信息更明白的解释。",
+      "en": "Before bed, Marcus checked his company email one last time. A short notice about recruitment plans had been sent to the relevant units. Reading the line \"review staffing requirements on the basis of product plans and new workflows,\" he found it little different from the wording the company had used in previous notices. Remembering the internship Chloe had asked about, he thought of forwarding the email to her but didn't, as it contained no clearer explanation than the information she already had."
+    },
+    {
+      "vi": "Cậu đặt điện thoại xuống. Trong bản báo cáo, các ô chưa đủ dữ liệu vẫn còn nguyên màu vàng. Cậu thấy nhẹ nhõm vì mình đã không thay chúng bằng những con số tự đoán.",
+      "zh-Hans": "他放下手机。报告中，数据不足的格子仍保留着原来的黄色。他庆幸自己没有拿猜出来的数字替换它们。",
+      "en": "He set down his phone. In the report, the cells with insufficient data were still yellow. He was relieved that he hadn't replaced them with figures he'd guessed himself."
+    }
+  ]
+}

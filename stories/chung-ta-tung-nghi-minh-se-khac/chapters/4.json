@@ -1,0 +1,404 @@
+{
+  "story_title": "Chúng Ta Từng Nghĩ Mình Sẽ Khác",
+  "story_title_zh-Hans": "我们曾以为自己会不一样",
+  "story_title_en": "We Once Thought We Would Be Different",
+  "volume": 1,
+  "volume_title": "Những cuộc đời đáng mơ ước",
+  "volume_title_zh-Hans": "令人向往的人生",
+  "volume_title_en": "Lives Worth Dreaming Of",
+  "chapter": 4,
+  "chapter_title": {
+    "vi": "Điện thoại đặt úp",
+    "zh-Hans": "扣在桌上的手机",
+    "en": "The Phone Face Down"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trần Minh Viễn có ba báo thức buổi sáng, nhưng phần lớn đều chưa kêu anh đã dậy.",
+      "zh-Hans": "陈明远早上定了三个闹钟，不过大多数时候还没响，他就已经起床了。",
+      "en": "Nathaniel Gray set three alarms for the morning, but most days he was already up before they rang."
+    },
+    {
+      "vi": "Sáng thứ tư, anh thức lúc sáu giờ mười, mở điện thoại trong khi vẫn nằm trên giường. Có tin nhắn từ nhóm kho hàng báo đêm qua một lô đơn bị chuyển sai trạng thái. Người phụ trách đã ghi rõ lỗi ở khâu nào, tạm thời chờ bộ phận hệ thống kiểm tra. Viễn đọc hết, nhắn rằng khi có kết quả thì gửi lại trước tám giờ. Anh không biết người báo tin có vừa ngủ hay không, chỉ đặt máy xuống, đi rửa mặt.",
+      "zh-Hans": "星期三早上，他六点十分醒来，还躺在床上就打开了手机。仓储组发来消息，说昨晚有一批订单的状态被转错了。负责人已经写明问题出在哪个环节，暂时等待系统部门检查。明远仔细读完，回复说有了结果就在八点前发过来。他不知道发消息的人是不是才睡下，只是放下手机，去洗脸。",
+      "en": "On Wednesday morning, he woke at six ten and opened his phone while still lying in bed. A message from the warehouse team reported that a batch of orders had been moved to the wrong status the night before. The person in charge had specified which stage the error was in and was waiting for the systems department to investigate. Nate read everything and replied that they should send him the results before eight when they had them. He didn't know whether the person who'd sent the message had only just gone to sleep. He simply put the phone down and went to wash his face."
+    },
+    {
+      "vi": "Căn hộ của anh ở gần đường tàu, thuê được hơn hai năm. Khi mới chuyển vào, anh mua một bộ ghế có thể kéo chân dài ra để xem phim, đặt đối diện ti vi. Từ lúc được bổ nhiệm làm quản lý nhóm vận hành, chiếc ghế chủ yếu dùng để treo áo khoác và đặt túi máy tính. Trên bàn ăn còn một hộp thức ăn chưa bỏ đi, tối qua anh về muộn, ăn chưa hết.",
+      "zh-Hans": "他的公寓在铁路线附近，已经租了两年多。刚搬进来时，他买了一套可以伸展脚托、躺着看电影的椅子，摆在电视对面。自从被任命为运营组经理后，那套椅子主要用来挂外套和放电脑包。餐桌上还有一个没扔掉的餐盒，昨晚他回来得晚，没吃完。",
+      "en": "His apartment was near the railway line; he'd been renting it for over two years. When he first moved in, he'd bought a set of reclining chairs with extendable footrests for watching movies, placing them opposite the television. Since his appointment as operations team manager, the chairs had mostly been used for hanging jackets and putting down his laptop bag. There was still a takeaway container on the dining table; he'd come home late the previous evening and hadn't finished his food."
+    },
+    {
+      "vi": "Anh lấy một cái bánh còn trong tủ, uống nước, đi làm.",
+      "zh-Hans": "他从柜子里拿了一个剩下的点心，喝了点水，就去上班。",
+      "en": "He took a pastry left in the cupboard, drank some water, and went to work."
+    },
+    {
+      "vi": "Ở công ty, người đầu tiên anh gặp là Đào Khánh, nhân viên phụ trách tổng hợp dữ liệu. Cậu mới cưới được vài tháng, hôm nay mang hai túi bánh vào, nói vợ làm ở nhà, muốn chia cho mọi người. Viễn nhận một cái, cảm ơn, hỏi chuyện lô đơn vừa rồi.",
+      "zh-Hans": "到了公司，他遇见的第一个人是负责汇总数据的员工陶庆。陶庆刚结婚没几个月，今天拎来两袋点心，说是妻子在家做的，想让大家尝尝。明远接过一块，道了谢，又问起刚才那批订单的事。",
+      "en": "The first person he encountered at the office was Felix Grant, the employee responsible for compiling data. Felix had only been married a few months and had brought in two bags of pastries today, saying his wife had made them at home to share with everyone. Nate accepted one, thanked him, and asked about the batch of orders."
+    },
+    {
+      "vi": "Khánh nói bên kho đã sửa xong một phần, đang chờ xác nhận số còn lại. Viễn gật đầu, bảo lát nữa họp nói kỹ.",
+      "zh-Hans": "陶庆说仓库那边已经处理好了一部分，剩余的正等确认。明远点了头，说待会儿开会再细谈。",
+      "en": "Felix said the warehouse had fixed part of the problem and was waiting for confirmation on the rest. Nate nodded and said they could discuss it in detail at the meeting later."
+    },
+    {
+      "vi": "Anh đặt bánh lên bàn, đi tới phòng cấp trên.",
+      "zh-Hans": "他把点心放在桌上，去了上级的办公室。",
+      "en": "He set the pastry on his desk and went to his superior's office."
+    },
+    {
+      "vi": "Giám đốc bộ phận, ông Tào, đã ngồi ở đó, trước mặt là hai màn hình. Ông vừa xem một bản dự báo đơn hàng cho chương trình khuyến mại tháng tới. Khi Viễn bước vào, ông chỉ ghế, hỏi hiện nhóm của cậu có bao nhiêu người thực sự có thể xử lý việc độc lập.",
+      "zh-Hans": "部门总监曹先生已经坐在那里，面前摆着两块显示屏。他刚看完下个月促销活动的一份订单预测报告。明远进屋时，他指了指椅子，问明远现在组里真正能独立处理事务的人有几个。",
+      "en": "The department director, Mr. Mason, was already seated there in front of two monitors. He'd just been looking at an order forecast for the next month's promotion. When Nate entered, Mason indicated a chair and asked how many people on his team were genuinely capable of handling tasks independently."
+    },
+    {
+      "vi": "\"Mười một. Hai người mới vẫn cần người hướng dẫn.\"",
+      "zh-Hans": "“十一个。两名新人还需要指导。”",
+      "en": "\"Eleven. The two new hires still need supervision.\""
+    },
+    {
+      "vi": "\"Tháng sau có thể thêm một chương trình của bên đối tác, cậu xem được không?\"",
+      "zh-Hans": "“下个月可能还要增加一个合作方的活动，你看看能不能做？”",
+      "en": "\"There may be an additional program from a partner next month. Do you think you could handle it?\""
+    },
+    {
+      "vi": "Viễn hỏi quy mô. Ông Tào nói chưa chốt hết, nhưng có khả năng đối tác muốn chạy cùng lúc với chương trình sẵn có. Họ cần một người giữ đầu mối, tránh hai bên đẩy việc qua lại. Ông không trực tiếp nói cần Viễn nhận, chỉ hỏi cậu đánh giá thế nào.",
+      "zh-Hans": "明远问了活动规模。曹说还没全部确定，但合作方可能希望跟现有活动同时开展。他们需要一个人负责协调，免得两边互相推诿。他没有直接说要让明远接下这个工作，只问他怎么评估这件事。",
+      "en": "Nate asked about the scale. Mason said it hadn't all been settled, but the partner was likely to want the program running alongside the existing one. They needed someone to act as the main point of contact, so the two sides wouldn't keep pushing work back and forth. He didn't explicitly tell Nate to take it on, only asked for his assessment."
+    },
+    {
+      "vi": "Viễn mở lịch trên máy. Nhóm anh gần đây đã xin thêm người, bộ phận nhân sự nói phải chờ phê duyệt. Một nhân viên có kỳ nghỉ đã đăng ký, hai người khác đang luân phiên xử lý việc tồn. Anh biết nếu nhận thêm dự án thì phải bỏ một số thứ, hoặc tìm người phối hợp.",
+      "zh-Hans": "明远打开电脑里的日程。最近他的组已经申请增员，人事部门说还要等批准。一名员工有已经登记的休假，另外两人正在轮流处理积压的工作。他明白要是再接一个项目，就得放弃一些事情，或者找人配合。",
+      "en": "Nate opened the schedule on his computer. His team had recently requested more staff, and HR said they'd have to wait for approval. One employee had registered for leave, and two others were taking turns dealing with the backlog. He knew that if he took on another project, some things would have to be dropped, or he'd have to find people to coordinate with."
+    },
+    {
+      "vi": "\"Em xem được,\" anh nói. \"Nhưng cần biết đầu mối bên đối tác.\"",
+      "zh-Hans": "“我可以看看，”他说，“不过得知道合作方那边由谁负责对接。”",
+      "en": "\"I can look into it,\" he said. \"But I'll need to know who our contact is on the partner's side.\""
+    },
+    {
+      "vi": "Ông Tào nhìn anh, có vẻ hài lòng.",
+      "zh-Hans": "曹看着他，似乎很满意。",
+      "en": "Mason looked at him, seemingly pleased."
+    },
+    {
+      "vi": "\"Cậu thử lập kế hoạch. Chưa giao chính thức đâu, trước hết xem điều kiện.\"",
+      "zh-Hans": "“你试着做个计划。还没正式交给你，先看看有哪些条件。”",
+      "en": "\"Try putting together a plan. It hasn't been assigned officially yet. Look at the conditions first.\""
+    },
+    {
+      "vi": "Viễn rời phòng, thấy trong lòng hơi vui. Những việc như thế, vài năm trước người ta không hỏi anh. Hồi mới vào công ty anh còn ghi trước mấy câu muốn nói khi tới lượt mình trong cuộc họp, sợ người khác hỏi mà không biết đáp. Bây giờ ông Tào tự gọi anh lên, để anh đánh giá một chương trình lớn.",
+      "zh-Hans": "明远离开办公室，心里有一点儿高兴。这样的事情，几年前人家还不会来问他。刚进公司时，他甚至会提前写好轮到自己发言时要说的几句话，生怕别人提问而答不上来。现在曹主动叫他过去，让他评估一个大型活动。",
+      "en": "Nate left the office feeling a little pleased. A few years ago, no one would have asked him about things like this. When he'd first joined the company, he used to write a few sentences ahead of time for his turn to speak at meetings, afraid someone might ask a question he couldn't answer. Now Mason had summoned him personally to assess a major program."
+    },
+    {
+      "vi": "Anh ngồi xuống, mở bảng công việc của nhóm. Hàng đầu đã kín. Anh kéo xuống phần cuối, thêm một dòng chuẩn bị phương án dự án mới.",
+      "zh-Hans": "他坐下来，打开小组的任务表。前几行已经排满了。他往下拉到末尾，加上一行“准备新项目方案”。",
+      "en": "He sat down and opened the team's task sheet. The top rows were already full. He scrolled to the bottom and added a line for preparing a proposal for the new project."
+    },
+    {
+      "vi": "Đào Khánh đi ngang, chỉ cái bánh.",
+      "zh-Hans": "陶庆经过时，指了指点心。",
+      "en": "Felix Grant came past and pointed at the pastry."
+    },
+    {
+      "vi": "\"Anh chưa ăn à? Lát nguội mất.\"",
+      "zh-Hans": "“哥，你还没吃呀？待会儿要凉了。”",
+      "en": "\"You haven't eaten it yet? It'll get cold.\""
+    },
+    {
+      "vi": "Viễn nhìn đồng hồ, nói ăn ngay. Cậu hỏi có cần gọi mọi người họp không. Anh bảo có, cho họ mười phút chuẩn bị.",
+      "zh-Hans": "明远看了一眼钟，说马上就吃。陶庆问要不要叫大家来开会。他说要，让他们先准备十分钟。",
+      "en": "Nate looked at the clock and said he'd eat it now. Felix asked if he should call everyone to the meeting. Nate said yes and to give them ten minutes to prepare."
+    },
+    {
+      "vi": "Trong cuộc họp, Khánh trình bày việc xảy ra đêm qua. Trạng thái đơn đã sửa, không còn bị gửi sai sang bước sau. Viễn hỏi có thể ngăn lỗi lặp lại không. Cậu nói bên hệ thống đang xem, trước mắt có thể bổ sung một bước kiểm tra. Viễn đề nghị Khánh ghi lại phương án, phân công người theo dõi.",
+      "zh-Hans": "开会时，陶庆汇报了昨晚发生的问题。订单状态已经更正，不会再被错误地发到下一流程。明远问能不能防止故障再度发生。陶庆说系统部门正在查看，目前可以先增加一个检查步骤。明远建议陶庆记录这个方案，并指定人员跟进。",
+      "en": "At the meeting, Felix outlined what had happened the previous night. The order statuses had been corrected and were no longer being sent incorrectly to the next step. Nate asked if they could prevent the error from recurring. Felix said the systems department was looking into it, and for the time being they could add an extra verification step. Nate asked Felix to document the proposal and assign someone to monitor it."
+    },
+    {
+      "vi": "Đến lượt từng người báo việc. Một nhân viên nữ tên Mạnh Lệ nói phần đối soát tuần này còn nhiều, chị có thể làm xong trước chiều thứ sáu nếu không thêm việc. Viễn xem lại lịch, nói được.",
+      "zh-Hans": "接着轮到每个人汇报工作。一个名叫孟丽的女员工说，本周需要核对的账目还有不少，如果不加新的工作，她能在星期五下午之前做完。明远重新看了日程，说可以。",
+      "en": "They then reported on their work in turn. An employee named Lydia Scott said there was still quite a lot of reconciliation to be done this week, which she could finish by Friday afternoon provided she didn't get any additional work. Nate checked the schedule and said that would be fine."
+    },
+    {
+      "vi": "Anh giới thiệu việc mới mà cấp trên đang cân nhắc. Chưa nhận chính thức, anh muốn nhóm xem trước khả năng. Căn phòng im xuống đôi chút. Có người nhìn máy, có người kéo lại ghế.",
+      "zh-Hans": "他介绍了上级正在考虑的新任务。虽然还没正式接下，他希望团队先看看有没有能力承接。屋里安静了一些。有人低头看电脑，有人拉了拉椅子。",
+      "en": "He introduced the new piece of work management was considering. It hadn't been formally accepted yet; he wanted the team to assess its capacity first. The room grew a little quieter. Some looked at their computers; others shifted their chairs."
+    },
+    {
+      "vi": "Khánh lên tiếng hỏi nếu chạy cùng lúc thì chương trình cũ có thay người không.",
+      "zh-Hans": "陶庆开口问如果两个活动同时运行，旧活动会不会重新安排人员。",
+      "en": "Felix spoke up and asked if the existing program would be restaffed should both run at once."
+    },
+    {
+      "vi": "\"Có thể điều chỉnh,\" Viễn đáp, \"trước hết mỗi người liệt kê phần mình có thể chuyển cho người khác.\"",
+      "zh-Hans": "“有可能调整，”明远回答，“先请每个人列出自己手上哪些工作可以交给别人做。”",
+      "en": "\"Some adjustments are possible,\" Nate replied. \"First, everyone please list the parts of your work that could be transferred to someone else.\""
+    },
+    {
+      "vi": "Mạnh Lệ hỏi có thêm nhân viên từ bộ phận khác hỗ trợ không. Anh nói sẽ đề nghị. Chị gật đầu, bảo nếu có người hỗ trợ thực sự thì làm được, còn nếu chỉ chia lại trong nhóm thì cần lùi việc. Viễn đồng ý ghi điều kiện ấy.",
+      "zh-Hans": "孟丽问其他部门会不会有人过来支持。他说会提出申请。她点了头，说要是真有人支援，那就能做，但如果只是在组里重新分配，就得推迟一些工作。明远同意把这个条件记下来。",
+      "en": "Lydia Scott asked if employees from other departments would come to support them. He said he'd request it. She nodded. If they got genuine support, they could manage, she said, but if all they did was redistribute work within the team, tasks would have to be put back. Nate agreed to note that condition."
+    },
+    {
+      "vi": "Sau cuộc họp, anh về bàn, ăn chiếc bánh đã nguội. Nhân khá ngon. Anh nhắn riêng Khánh cảm ơn, cậu gửi một hình cười. Anh định hỏi cậu vợ làm bánh bằng cách nào, chưa kịp hỏi thì ông Tào gửi thêm một tài liệu.",
+      "zh-Hans": "散会后，他回到座位上，吃了那块已经凉了的点心。馅儿相当好吃。他给陶庆单独发消息道谢，陶庆回了一个笑脸。他本想问问陶庆的妻子那点心是怎么做的，还没问，曹就发来了另一份资料。",
+      "en": "After the meeting, he returned to his desk and ate the now-cold pastry. The filling was quite good. He sent Felix a private message to thank him, and Felix sent a smiley face. He was about to ask how his wife had made the pastries when Mason sent him another document."
+    },
+    {
+      "vi": "Buổi trưa nhóm hẹn đi ăn ở quán mới phía ngoài khu văn phòng. Hai người mới chưa tới quán đó, Khánh muốn dẫn họ đi. Viễn nói được, anh mời, lâu rồi nhóm chưa có buổi ăn chung ngoài công ty. Mọi người vui vẻ, Mạnh Lệ hỏi liệu khách hàng có gọi giữa chừng không. Anh cười, nói một bữa cơm thôi, đâu phải đi cả ngày.",
+      "zh-Hans": "中午，小组约好去办公区外新开的一家餐馆吃饭。两个新人没去过那家店，陶庆想带他们去。明远说好，他请客，大家很久没在公司外聚餐了。大家都挺高兴，孟丽问会不会吃到一半就有客户打电话来。他笑着说不过是一顿饭，又不是要出去一整天。",
+      "en": "At lunchtime the team arranged to eat at a new restaurant outside the office complex. The two new people hadn't been there, and Felix wanted to take them. Nate agreed and said it was his treat, since the group hadn't shared a meal outside the company in ages. Everyone was cheerful. Lydia Scott asked whether a client might call halfway through. He laughed and said it was just one meal, not a whole day away."
+    },
+    {
+      "vi": "Lúc ngồi xuống, anh đặt điện thoại úp trên bàn.",
+      "zh-Hans": "坐下时，他把手机扣在桌上。",
+      "en": "When he sat down, he placed his phone face down on the table."
+    },
+    {
+      "vi": "Khánh gọi một đĩa cá, Mạnh Lệ muốn đĩa đậu phụ. Hai người mới hỏi giá, Viễn bảo cứ gọi món, ăn không hết thì thôi. Họ nói chuyện một quán đồ nướng vừa tăng giá, một tuyến tàu đang sửa, chuyện nhà trọ của một người mới bị thu thêm phí dọn vệ sinh. Viễn nghe, chợt nhớ ngày trước mình cũng hay nói về chủ nhà và tiền thuê. Anh hỏi nếu phí không có trong hợp đồng thì đã nói lại với chủ chưa. Cậu nhân viên bảo đang ngại, sợ sau này chủ kiếm lý do không cho thuê nữa.",
+      "zh-Hans": "陶庆点了一盘鱼，孟丽想要一盘豆腐。两名新人询问价格，明远说尽管点就是，吃不完就算了。他们聊起一家刚涨价的烤肉店、一条正在修缮的铁路线，还有一个新人租的房子新收了清洁费。明远听着，忽然想起从前自己也常讲起房东和房租的事。他问如果合同没有写这项收费，有没有再跟房东说过。那名员工说正为难呢，怕以后房东找个理由不租给他了。",
+      "en": "Felix ordered a plate of fish, and Lydia Scott wanted tofu. The two newcomers asked about prices, but Nate told them to order whatever they liked and not worry if they couldn't finish it. They talked about a grill restaurant that had just raised its prices, a railway line under repair, and one newcomer's rented room, for which an extra cleaning fee had been charged. Listening, Nate suddenly remembered how he used to talk about landlords and rent himself. He asked whether the employee had raised it with his landlord if the fee wasn't in the contract. The young man said he was reluctant, afraid the landlord might find some excuse not to rent to him later."
+    },
+    {
+      "vi": "Viễn nói có thể hỏi trước, không cần cãi nhau. Anh định kể hồi mình chuyển nhà từng gặp chuyện gần giống thì điện thoại rung.",
+      "zh-Hans": "明远说可以先问问，没必要吵架。他想讲讲自己搬家时也遇到过差不多的事，这时手机震动了。",
+      "en": "Nate said he could ask about it first, without getting into an argument. He was about to describe a similar thing that had happened when he moved when his phone vibrated."
+    },
+    {
+      "vi": "Anh lật máy.",
+      "zh-Hans": "他把手机翻了过来。",
+      "en": "He turned it over."
+    },
+    {
+      "vi": "Là bộ phận kinh doanh muốn biết tiến độ đối tác. Anh trả lời vài câu, gửi tên người đang phụ trách, sau đó lại đặt máy úp. Khi quay về cuộc trò chuyện, Khánh đang kể vợ cậu muốn đổi cái tủ lạnh vì cái hiện tại nhỏ quá. Mạnh Lệ nói nhà có hai người mua vừa đủ là được, đừng mua vì thấy giảm giá.",
+      "zh-Hans": "原来是商务部门想了解合作方的进度。他回了几句，把现在负责联络的人的名字发过去，又把手机扣在桌上。重新加入谈话时，陶庆正在说妻子想换个冰箱，因为现在的那个太小了。孟丽说两个人住，买个够用的就行，别因为看见打折就买。",
+      "en": "It was the business department wanting an update on the partner's progress. He replied with a few lines, sent the name of the person currently in charge, then put his phone face down again. By the time he returned to the conversation, Felix was saying his wife wanted a new refrigerator because their present one was too small. Lydia Scott said for two people, all they needed was a fridge big enough for their needs, not something bought just because it was on sale."
+    },
+    {
+      "vi": "Viễn cười, nói tủ lạnh của anh vẫn còn một nửa ngăn không dùng. Khánh hỏi anh có thường nấu ăn ở nhà không. Anh nghĩ một lát.",
+      "zh-Hans": "明远笑着说自己的冰箱还有一半地方没用上。陶庆问他平常在家里做饭吗。他想了一会儿。",
+      "en": "Nate laughed and said half his fridge still went unused. Felix asked if he often cooked at home. He thought for a moment."
+    },
+    {
+      "vi": "\"Thỉnh thoảng.\"",
+      "zh-Hans": "“偶尔。”",
+      "en": "\"Sometimes.\""
+    },
+    {
+      "vi": "\"Thế mua nhỏ thôi.\"",
+      "zh-Hans": "“那买个小的就行。”",
+      "en": "\"Then just get a small one.\""
+    },
+    {
+      "vi": "Anh gắp một miếng cá. Điện thoại lại rung, lần này giấy tờ cần anh duyệt. Anh xem nội dung, thấy có một chỗ cần hỏi, nhắn người lập bảng. Mấy giây sau người đó chuyển thêm tài liệu. Anh đọc qua, yêu cầu chỉnh lại một số. Đến lúc tắt máy, chỗ cá trước mặt chỉ còn xương ở đĩa.",
+      "zh-Hans": "他夹了一块鱼。手机又震了起来，这次是有文件需要他审批。他看了内容，发现有一个地方需要问清楚，就给制表人发消息。几秒钟后，对方又发来补充材料。他扫了一遍，让对方调整一个数字。等他关掉手机，面前的鱼盘只剩鱼骨了。",
+      "en": "He picked up a piece of fish. His phone vibrated again, this time with paperwork that needed his approval. He read it, spotted an item he needed to ask about, and messaged the person who'd prepared the spreadsheet. A few seconds later they sent him more documents. He looked them over and requested that one number be adjusted. By the time he switched off his phone, all that remained on the fish plate in front of him were the bones."
+    },
+    {
+      "vi": "Khánh gắp giúp anh một miếng.",
+      "zh-Hans": "陶庆帮他夹了一块。",
+      "en": "Felix picked out a piece for him."
+    },
+    {
+      "vi": "\"Ăn đi anh.\"",
+      "zh-Hans": "“哥，吃吧。”",
+      "en": "\"Eat, Nate.\""
+    },
+    {
+      "vi": "\"Ừ.\"",
+      "zh-Hans": "“嗯。”",
+      "en": "\"Yeah.\""
+    },
+    {
+      "vi": "Anh úp điện thoại xuống.",
+      "zh-Hans": "他又把手机扣了下去。",
+      "en": "He set his phone face down."
+    },
+    {
+      "vi": "Hai người mới bắt đầu kể về một bộ phim đang chiếu, một người muốn xem tối nay. Viễn chưa nghe tên, hỏi hay không. Họ nói nghe bạn bè giới thiệu. Khánh nhìn anh.",
+      "zh-Hans": "两个新人开始聊一部正在上映的电影，其中一人想今晚去看。明远没听过片名，问好不好看。他们说听朋友推荐的。陶庆望着他。",
+      "en": "The two newcomers began talking about a movie currently showing, which one of them wanted to see that evening. Nate hadn't heard the title before and asked if it was any good. They said friends had recommended it. Felix looked at him."
+    },
+    {
+      "vi": "\"Anh còn đi xem phim à?\"",
+      "zh-Hans": "“哥，你现在还去看电影呀？”",
+      "en": "\"You still go to the movies?\""
+    },
+    {
+      "vi": "\"Chứ sao?\"",
+      "zh-Hans": "“当然啊，怎么了？”",
+      "en": "\"Of course. Why wouldn't I?\""
+    },
+    {
+      "vi": "\"Lúc nào?\"",
+      "zh-Hans": "“什么时候去的？”",
+      "en": "\"When?\""
+    },
+    {
+      "vi": "Anh định nói cuối tuần, nhưng không nhớ lần gần nhất mình đi là cuối tuần nào. Anh có một tài khoản xem phim ở nhà, vài tháng trước còn mua gói dùng cả năm. Tối nào về sớm anh cũng có thể mở ra xem, chỉ có điều phần lớn những lúc ấy anh còn muốn xem nốt công việc. Có khi bật một bộ phim lên, nghe tiếng người nói chuyện trong khi trả lời tin nhắn.",
+      "zh-Hans": "他正想说周末，却想不起最近一次去看电影是哪一个周末。他家里有个影视平台的账户，几个月前还买了一年的会员。每天晚上回得早就能打开看，只不过多数时候，他还想把工作看完。有时开了一部电影，一边听里面的人说话，一边回复消息。",
+      "en": "He was about to say at weekends, but couldn't remember which weekend he'd last gone on. He had a streaming account at home and had even paid for a year's subscription a few months earlier. Any evening he got home early, he could turn something on to watch. The trouble was that most of those times he still wanted to finish looking at his work. Sometimes he switched on a movie and listened to people talking while answering messages."
+    },
+    {
+      "vi": "Anh nói hôm nào rảnh sẽ đi.",
+      "zh-Hans": "他说哪天有空就去看。",
+      "en": "He said he'd go when he had a free day."
+    },
+    {
+      "vi": "Mạnh Lệ đưa cho anh cái bát, bảo canh còn nóng, uống đi. Anh múc một bát. Chưa đưa lên miệng, người bên kia gọi tới. Anh xin lỗi mọi người, đứng lên ra ngoài nghe.",
+      "zh-Hans": "孟丽递给他一个碗，说汤还热着，喝一点儿吧。他舀了一碗，没送到嘴边，那一头又有人打电话过来。他向大家道歉，起身到外面接电话。",
+      "en": "Lydia Scott handed him a bowl and told him to have some soup while it was still hot. He ladled out a bowlful. Before he'd raised it to his lips, someone on the other end called him. He apologized to everyone and got up to take the call outside."
+    },
+    {
+      "vi": "Cuộc gọi không dài. Người phụ trách đối tác hỏi có thể gửi danh sách thông tin cần trước chiều không, anh bảo được. Anh đứng ngoài quán, gõ vài dòng vào ghi chú, rồi quay vào. Những người còn lại đã ăn gần xong. Khánh hỏi anh có muốn gọi thêm gì không. Anh nhìn đĩa cá, bảo khỏi.",
+      "zh-Hans": "通话没持续多久。负责合作事项的人问能不能在下午之前把所需信息的清单发来，他说可以。他站在餐馆外面，在备忘录里打了几行字，然后回到店里。其余的人都快吃完了。陶庆问他还想不想再点什么。他看了看鱼盘，说不用了。",
+      "en": "The call wasn't long. The person in charge of the partnership asked whether a list of required information could be sent over before the afternoon, and he said yes. He stood outside the restaurant, typed a few lines into his notes, then went back in. The others were nearly finished eating. Felix asked if he wanted to order anything else. He looked at the fish plate and said no."
+    },
+    {
+      "vi": "Anh thanh toán. Mọi người cảm ơn, có người nói lần sau đến lượt em. Anh bảo khi nào cậu được tăng lương hãy mời.",
+      "zh-Hans": "他结了账。大家纷纷道谢，有人说下次轮到我请。他说等你涨工资了再请吧。",
+      "en": "He paid the bill. Everyone thanked him. Someone said it would be their turn next time. He said they could treat him once they got a pay rise."
+    },
+    {
+      "vi": "Trên đường về, anh nhận được tin nhắn của một người bạn tên Cảnh, từng chơi cầu lông với anh trước khi chuyển nhóm. Cảnh hỏi tối nay có thiếu người, anh tới không. Anh đã hẹn từ đầu tuần, còn đem vợt theo để dưới gầm bàn. Anh trả lời sẽ cố đến. Cảnh bảo cố tức là không đến rồi, giọng trêu. Viễn gửi một biểu tượng cười, nói lần này thật.",
+      "zh-Hans": "回去途中，他收到一个朋友景文发来的消息。调组前，他曾跟景文一起打羽毛球。景文问今晚人手不够，他来不来。明远从周初就约好了，还把球拍带到公司放在桌子底下。他回说会尽量赶过去。景文开玩笑说，你尽量就是来不了了。明远发了个笑脸，说这次是真的。",
+      "en": "On his way back he received a message from a friend called Reid, who used to play badminton with him before he transferred departments. Reid said they were short a player tonight and asked if he was coming. Nate had agreed at the start of the week and had even brought his racket to work, keeping it under his desk. He replied that he'd try to get there. Reid teased him that trying meant he wasn't coming. Nate sent a smiley and said this time he really would."
+    },
+    {
+      "vi": "Đầu giờ chiều, đối tác gửi thêm yêu cầu. Anh cùng Khánh và Mạnh Lệ xem từng phần, tính xem nhóm phải dành bao nhiêu người ở mỗi giai đoạn. Mạnh Lệ thấy hai mốc trùng nhau, nhắc anh cần đề xuất tách. Anh đồng ý. Đến năm giờ, họ đã có bản dự kiến, gửi cấp trên. Ông Tào hỏi có phương án nếu đối tác không đồng ý đổi lịch không.",
+      "zh-Hans": "刚到下午，合作方又发来了更多要求。他和陶庆、孟丽一起逐项查看，计算每个阶段小组需要安排多少人。孟丽发现两个时间节点撞在一起，提醒他得提议错开。他同意了。到五点，他们已经拟好初步方案，发给了上级。曹问如果合作方不同意更改日程，他们有没有别的方案。",
+      "en": "Early in the afternoon, the partner sent further requirements. He went through each section with Felix and Lydia Scott, calculating how many people the team would have to allocate at each stage. Lydia Scott noticed that two milestones coincided and reminded him that he needed to propose separating them. He agreed. By five they had a preliminary plan and sent it up to management. Mason asked whether there was an alternative if the partner didn't agree to change the schedule."
+    },
+    {
+      "vi": "Viễn mở bảng. Anh có thể ghi rằng lúc cao điểm nhóm cần thêm một người phụ trách kiểm tra, hai người phối hợp từ bộ phận khác. Nhưng anh không biết ông Tào có duyệt hay không. Anh nghĩ đến cơ hội mới và những lần được khen vì xử lý công việc sớm. Anh gửi bản phương án có ghi điều kiện hỗ trợ, kèm một dòng rằng nhóm sẽ tiếp tục tìm cách giảm xung đột.",
+      "zh-Hans": "明远打开任务表。他可以在上面写明，高峰期小组需要增加一位检查负责人，再加两位来自其他部门的协作人员。但他不知道曹会不会批准。他想起这个新机会，也想起从前因为提前处理好工作而得到表扬的那些时候。他发了注明支援条件的方案，附上一行说明小组会继续设法减少冲突。",
+      "en": "Nate opened the spreadsheet. He could specify that at peak periods his team needed one additional person in charge of checks and two people from other departments to coordinate with them. But he didn't know whether Mason would approve it. He thought about the new opportunity and the times he'd been praised for completing work early. He sent the proposal with the support conditions noted and a line saying the team would keep looking for ways to reduce conflicts."
+    },
+    {
+      "vi": "Ông Tào đáp đã xem, mai họp thêm.",
+      "zh-Hans": "曹答复说已经看了，明天继续开会。",
+      "en": "Mason replied that he'd seen it and they'd discuss it further tomorrow."
+    },
+    {
+      "vi": "Anh nhìn đồng hồ. Đã đến giờ phải đi nếu muốn tới sân cầu. Khánh thu dọn máy, bảo ngày mai xử lý tiếp nhé. Anh nói được, mọi người về đi. Anh tự xếp giấy tờ, mở tài liệu của đối tác một lần nữa.",
+      "zh-Hans": "明远看了看钟。如果还想赶到羽毛球场，现在就该出发了。陶庆收拾电脑，说事情明天再处理吧。明远说好，大家都回去吧。他一边自行整理材料，一边再次打开合作方的资料。",
+      "en": "Nate checked the clock. It was time to leave if he wanted to get to the badminton court. Felix packed up his computer and said they'd continue tomorrow. Nate agreed and told everyone to go home. He sorted his papers himself and opened the partner's document again."
+    },
+    {
+      "vi": "Trong đó có một số việc anh chưa hiểu rõ, có thể hỏi vào cuộc họp ngày mai. Anh lại nghĩ nếu hiểu trước thì nói chuyện sẽ chủ động hơn. Anh mở thêm một bảng, điền vài thông tin đã có. Đến lúc đứng dậy, Cảnh đã gửi ảnh sân cầu, hỏi anh đang ở đâu.",
+      "zh-Hans": "里面有些事项他还没弄明白，可以在明天的会上问。不过他又想，要是提前弄懂，就能在谈话中更主动。他再打开一张表，把已掌握的一些信息填进去。等他起身时，景文已经发了一张球场照片，问他在哪里。",
+      "en": "There were a few things in it that he still didn't understand, which he could ask about at the meeting tomorrow. But he thought that if he understood them beforehand, he'd be better prepared for the discussion. He opened another spreadsheet and entered some information he already had. By the time he stood up, Reid had sent him a photograph of the court, asking where he was."
+    },
+    {
+      "vi": "Anh nhìn cái túi vợt dưới bàn.",
+      "zh-Hans": "他看着桌子底下的球拍袋。",
+      "en": "He looked at the racket bag beneath his desk."
+    },
+    {
+      "vi": "\"Xin lỗi, nay chắc không tới kịp.\"",
+      "zh-Hans": "“对不起，今天大概来不及了。”",
+      "en": "\"Sorry, I don't think I'm going to make it today.\""
+    },
+    {
+      "vi": "Cảnh nhắn không sao, bọn họ vừa kiếm được người thay. Viễn trả lời hôm khác mày nhắn tao nhé. Cảnh gửi một biểu tượng giơ tay. Anh không biết đó có phải lời đồng ý hay chỉ là cách kết thúc câu chuyện.",
+      "zh-Hans": "景文回消息说没事，他们刚找到一个人替补。明远回复说，下回你记得再叫我。景文发来一个举手的表情。他不知道那算是答应了，还是一种结束谈话的方式。",
+      "en": "Reid messaged back that it was fine, they'd just found a replacement. Nate replied to let him know next time. Reid sent a raised-hand emoji. He didn't know whether it was an agreement or simply a way of ending the conversation."
+    },
+    {
+      "vi": "Trước lúc rời công ty, Viễn đi ngang qua phòng họp, thấy một người lao công đang thu những cốc nước bỏ lại từ sáng. Anh nhớ mình có để một cái cốc ở đó, quay vào nhấc đi, đem tới chỗ rửa. Chị bảo cứ đặt xuống chị làm được. Anh nói cái của em, để em đem đi, rồi hỏi hôm nay chị có phải làm muộn không. Chị bảo còn một tầng nữa, chắc cũng đúng giờ như mọi ngày.",
+      "zh-Hans": "离开公司之前，明远经过会议室，看见一位保洁员正在收拾早上遗留的水杯。他想起自己也有个杯子留在那里，便转进去拿走，带到清洗处。她说放下就行，她来做。他说是自己的杯子，自己拿去吧，又问她今天需不需要晚下班。她说还剩一层楼，大概和平常一样准时结束。",
+      "en": "Before leaving the office, Nate passed the meeting room and saw a cleaner gathering cups left there since morning. He remembered he'd left a cup behind and went in to pick it up and take it to the washing area. She said he could just put it down and she'd do it. He said it was his own cup and he'd take it there, then asked whether she had to work late today. She said she'd only got one more floor to do and would probably finish at the usual time."
+    },
+    {
+      "vi": "Anh chào chị, bước ra thang máy. Kính trong thang phản chiếu chiếc túi máy tính và cái vợt dài ở tay anh. Có một thời anh rất thích cái cảm giác mỗi buổi chiều xách vợt đi thẳng từ công ty tới sân. Những người chơi không quan tâm anh phụ trách việc gì. Họ chỉ hỏi anh cầm vợt bên nào, có chịu chạy hay không. Hôm nào thua nhiều, cả nhóm cười rồi đi ăn. Anh còn giữ trong điện thoại một danh sách ngày đặt sân, tiền thuê mỗi lần chia đều, có hôm Cảnh ứng trước.",
+      "zh-Hans": "他告别了她，走进电梯。电梯的玻璃映出他的电脑包，还有手上那把长长的球拍。曾经有一段时间，他特别喜欢每天下午提着球拍，从公司直接去球场的感觉。一起打球的人不关心他负责什么工作，只问他用哪只手握拍，肯不肯跑动。哪天输得多，大家一阵笑，然后去吃饭。他还在手机里留着一张订球场的日期表，每次租场费平摊，有时候是景文先垫钱。",
+      "en": "He said goodbye and stepped into the elevator. The glass reflected his laptop bag and the long racket in his hand. There was a time he'd loved the sensation of carrying his racket straight from work to the badminton court every afternoon. His fellow players didn't care what he was responsible for at work. They only asked which hand he held his racket in and whether he was willing to run. On days when they lost badly, the whole group would laugh and go out to eat. He still kept a list on his phone of the court booking dates, the rental split equally each time, with Reid occasionally paying in advance."
+    },
+    {
+      "vi": "Từ lúc chuyển nhóm, anh bắt đầu báo đến muộn. Ban đầu mọi người chừa cho anh một suất. Sau có lần họ chờ gần nửa giờ, anh mới báo bận. Từ đó Cảnh thường hỏi anh trước khi đặt sân, không còn mặc định anh sẽ đến.",
+      "zh-Hans": "自从换了组，他开始通知大家自己会迟到。最初大家还会为他留个位。后来有一回，他们等了快半个小时，他才发消息说有事。从那以后，景文通常订球场前先问他一声，不再理所当然地认为他会来。",
+      "en": "Since changing teams, he'd begun telling them he would be late. At first everyone saved him a place. Then once they'd waited nearly half an hour before he told them he was busy. Ever since, Reid usually asked him before booking a court rather than assuming that he would come."
+    },
+    {
+      "vi": "Anh không trách Cảnh. Thuê sân không rẻ, thiếu một người thì những người còn lại phải tự bù tiền hoặc chơi thiếu. Anh thậm chí đã nói nếu hôm nào chưa chắc anh tới, bọn mày cứ tìm người khác trước. Lúc nói câu ấy anh nghĩ sẽ có lúc sắp xếp lại được công việc.",
+      "zh-Hans": "他不怪景文。租球场不便宜，少一个人，剩下的人就得自己补钱，或者人数不够也得打。他甚至说过，哪天我不确定能不能去，你们就先找别人吧。说那话的时候，他以为自己总会有机会重新安排工作。",
+      "en": "He didn't blame Reid. Renting courts wasn't cheap, and if a person was missing, the others had to cover the cost or make do with fewer players. He'd even said that on days when he wasn't sure whether he could come, they should find someone else first. When he said that, he'd thought there would be a chance to rearrange his workload."
+    },
+    {
+      "vi": "Ở quầy bảo vệ, bố anh gọi điện. Viễn bước sang một bên, hỏi có chuyện gì không. Ông hỏi gần đây làm ăn thế nào, anh kể cấp trên đang hỏi về một dự án lớn. Bố nói tốt, cấp trên tin thì cứ làm, có cơ hội phải biết nắm lấy. Sau đó ông hỏi hôm tới có về ăn cơm không, mẹ anh vừa mua một con cá.",
+      "zh-Hans": "到了保安台，爸爸打来电话。明远走到一旁，问有什么事。爸爸问最近工作怎么样，他就说上级正在问自己一个大项目的事。爸爸说好啊，上级信任你就好好做，有机会要懂得抓住。接着又问他过几天回不回来吃饭，他妈妈刚买了一条鱼。",
+      "en": "At the security desk, his father called. Nate stepped aside and asked whether something was the matter. His father asked how things had been at work lately, and Nate told him about his supervisor asking him to look at a major project. His father said that was good, that if management trusted him he should get on with it, and when opportunities came along one had to seize them. Then he asked whether Nate would come home to eat in the next few days, since his mother had just bought a fish."
+    },
+    {
+      "vi": "\"Cuối tuần này con xem đã.\"",
+      "zh-Hans": "“这周末我先看看。”",
+      "en": "\"I'll see about this weekend.\""
+    },
+    {
+      "vi": "Ông bảo thứ bảy nếu bận thì chủ nhật. Anh nói để con nhắn lại. Giọng bố không có vẻ thất vọng, ông còn nói cá có thể để đông lạnh, lúc nào về thì ăn.",
+      "zh-Hans": "爸爸说星期六忙的话，那就星期日。明远说等我给您发消息吧。爸爸的语气听起来并不失望，还说鱼可以冷冻起来，什么时候回来就什么时候吃。",
+      "en": "His father said if he was busy Saturday, then Sunday would do. Nate said he'd message him back. His father didn't sound disappointed, and even said they could freeze the fish and have it whenever he came home."
+    },
+    {
+      "vi": "Ngày trước khi anh mới tốt nghiệp, bố từng chạy đi hỏi một người quen có biết công ty nào đang cần người. Ông đem về một tờ giấy ghi địa chỉ, giục anh thử. Viễn đã không đi phỏng vấn ở chỗ ấy, vì vừa được gọi vào công ty hiện tại. Bố cười, nói tự tìm được càng tốt; từ đó mỗi lần kể với hàng xóm, ông thường nhấn mạnh con trai tự xin được việc.",
+      "zh-Hans": "当初他刚毕业，爸爸曾去找一个熟人打听，问知不知道哪家公司在招人。他带回一张写着地址的纸，催明远去试一试。远没有去那家公司面试，因为刚被现在这家公司录用了。爸爸笑着说自己找到的工作更好，从那以后，每次跟邻居说起，都会强调儿子是靠自己找的工作。",
+      "en": "When he'd first graduated, his father had gone around asking an acquaintance whether he knew of any companies hiring. He'd brought home a piece of paper with an address on it and urged Nate to give it a try. Nate hadn't interviewed there because he'd just been called to join his present company. His father had laughed and said finding his own job was even better, and from then on, whenever he mentioned it to the neighbors, he always stressed that his son had found employment by himself."
+    },
+    {
+      "vi": "Hôm ông nghe tin anh được thăng chức, ông mua thêm một đĩa thịt, gọi mấy người thân sang ăn. Viễn về khá muộn, ngồi chưa được bao lâu đã phải lấy máy trả lời một việc. Bố vỗ vai anh, bảo làm quản lý tất nhiên nhiều chuyện. Lúc ấy anh thấy tự hào.",
+      "zh-Hans": "爸爸听说他升职那天，多买了一盘肉，把几个亲戚叫来吃饭。明远回去得很晚，没坐多久就得拿起手机处理一件事。爸爸拍着他的肩膀，说做管理的当然事情多。那时明远觉得很骄傲。",
+      "en": "The day his father heard he'd been promoted, he'd bought an extra plate of meat and invited some relatives over to eat. Nate had come home quite late and hadn't been sitting there long before he had to take out his phone to deal with something. His father patted him on the shoulder, saying of course a manager had a lot to attend to. At that moment he'd felt proud."
+    },
+    {
+      "vi": "Bây giờ ông bảo cá để dành hôm khác cũng không sao. Anh chợt nghĩ tháng này mình về nhà mấy lần rồi. Có thể là một lần vào đầu tháng, ngồi chưa tới tối.",
+      "zh-Hans": "现在爸爸说鱼留到哪天再吃也没关系。明远忽然想起自己这个月回过几次家。也许是在月初的时候回去过一次，还没坐到晚上就走了。",
+      "en": "Now his father was saying it didn't matter if they saved the fish for another day. Nate suddenly wondered how many times he'd visited home that month. Perhaps once at the beginning of the month, when he'd left before evening."
+    },
+    {
+      "vi": "Anh định hỏi bố dạo này còn đi bộ sáng không, lại nghe tiếng thông báo xe đã đến. Anh nói lát nữa về đến nhà con gọi, bố ừ, bảo đi đường cẩn thận.",
+      "zh-Hans": "他想问爸爸最近早晨还散不散步，却听见车已到的通知。他说等会儿到家再打电话。爸爸应了一声，提醒他路上小心。",
+      "en": "He was about to ask whether his father still went for morning walks lately when he heard a notification saying his ride had arrived. He said he'd call when he got home. His father said all right and told him to be careful on the way."
+    },
+    {
+      "vi": "Viễn lên xe. Đi được một đoạn, anh mở lại bảng phương án, thấy còn một dòng chưa đánh dấu. Anh làm nốt, lưu tệp, rồi nhìn qua cửa kính. Xe chạy qua khu sân cầu mà anh vừa hủy hẹn, nhưng từ đường lớn không thấy những người đang chơi.",
+      "zh-Hans": "明远上了车。开出一段路后，他重新打开方案表，发现还有一行没标记。他做完最后那一项，保存文件，然后往车窗外望去。车经过了他刚取消约定的羽毛球场所在的区域，不过从大路上看不到那些正在打球的人。",
+      "en": "Nate got into the car. After traveling for a while, he reopened the proposal spreadsheet and found one line not yet marked. He finished it, saved the file, and then looked out the window. The car passed the area where the badminton court he'd just canceled on was located, but from the main road he couldn't see the people playing."
+    },
+    {
+      "vi": "Anh mang vợt về.",
+      "zh-Hans": "他把球拍带回了家。",
+      "en": "He took his racket home."
+    },
+    {
+      "vi": "Ở nhà, anh cất túi máy tính, mở tủ lạnh. Cái hộp chưa ăn hết từ hôm qua đã không còn ngon, anh đem bỏ, gọi một phần cơm. Trong lúc chờ, anh đứng trước ti vi, chọn thử một bộ phim có thời lượng gần hai tiếng. Anh nhìn giờ, tính nếu xem hết sẽ ngủ muộn. Anh quay sang điện thoại, chọn một đoạn video ngắn hơn.",
+      "zh-Hans": "到家后，他放好电脑包，打开冰箱。昨天没吃完的那盒饭已经不好吃了，他把它扔掉，叫了一份饭。等待时，他站在电视前试着选了一部将近两个小时的电影。他看了看时间，算了一下，要是看完就得晚睡。于是又转向手机，选了一段更短的视频。",
+      "en": "At home, he put away his laptop bag and opened the refrigerator. Yesterday's unfinished food was no longer good, so he threw it out and ordered a meal. While waiting, he stood in front of the television and tried selecting a film that was almost two hours long. He checked the time and calculated that if he watched it all the way through, he'd sleep late. He turned back to his phone and chose a shorter video."
+    },
+    {
+      "vi": "Đồ ăn tới. Anh ngồi ăn ở bàn, trả lời hai tin nhắn của đồng nghiệp. Xong bữa, anh mở phim, chọn nghe không quá lớn vì sợ phiền nhà bên. Đến đoạn một nhân vật bước ra khỏi cửa, điện thoại lại sáng; anh dừng phim, xem tin.",
+      "zh-Hans": "饭送来了。他坐在桌旁吃着，回了同事的两条消息。吃完，他打开电影，因为怕打扰邻居，把音量调得不太大。演到一个角色走出门的地方，手机又亮了；他暂停电影，查看消息。",
+      "en": "The food arrived. He sat at the table to eat and replied to two messages from coworkers. After the meal he put on the film, keeping the volume down for fear of disturbing his neighbors. When a character reached the part where he was going out the door, his phone lit up again; he paused the movie to check the message."
+    },
+    {
+      "vi": "Người nhắn là Cảnh, gửi bức ảnh cả nhóm ở sân, nói lần sau tới sớm thì còn chỗ. Anh gửi lời chúc mọi người chơi vui. Anh nhìn chiếc vợt tựa cạnh tường, nhớ lần gần đây nhất căng lại dây có lẽ từ đầu mùa hè.",
+      "zh-Hans": "发来消息的是景文，送了一张大家在球场上的合影，说下次早点来就还有位置。他回复说祝大家玩得开心。他望着靠在墙边的球拍，想起最近一次重新绷球拍线大概还是在夏初。",
+      "en": "It was Reid, sending a photo of the whole group at the court and saying that if Nate came early next time there would still be room. He sent his wishes for everyone to have a good game. He looked at the racket leaning against the wall. It had probably been since the beginning of summer that he'd last had it restrung."
+    },
+    {
+      "vi": "Phim đã dừng, trên màn hình người đàn ông vẫn đang cầm tay nắm cửa.",
+      "zh-Hans": "电影暂停了，屏幕上，那男人的手仍握着门把手。",
+      "en": "The movie was paused, the man on the screen still holding the door handle."
+    },
+    {
+      "vi": "Viễn lấy điện thoại, úp xuống bàn. Anh bấm nút phát tiếp.",
+      "zh-Hans": "明远拿起手机，在桌上扣了下去。他按下继续播放的按钮。",
+      "en": "Nate picked up his phone and set it face down on the table. He pressed play again."
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "story_id": "nguoi-cu-chua-tung-roi-di",
+  "story_title": {
+    "zh-Hans": "故人未曾远去",
+    "en": "The One Who Never Left",
+    "vi": "Người Cũ Chưa Từng Rời Đi"
+  },
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "cover_image": null,
+  "story_status": "ongoing",
+  "planned_chapters": 46,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第一章　两盏灯",
+        "en": "Chapter 1 — The Two Lamps",
+        "vi": "Chương 1 – Hai chiếc đèn"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2840,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第二章　一根手指",
+        "en": "Chapter 2 — One Finger",
+        "vi": "Chương 2 – Một ngón tay"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2814,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第三章　虾油",
+        "en": "Chapter 3 — Shrimp Oil",
+        "vi": "Chương 3 – Mỡ tôm"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2820,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第四章　扶梯子的人",
+        "en": "Chapter 4 — The Man at the Ladder",
+        "vi": "Chương 4 – Người giữ thang"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2878,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第五章　工钱",
+        "en": "Chapter 5 — Wages",
+        "vi": "Chương 5 – Tiền công"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2852,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 6,
+      "hui": 6,
+      "chapter_title": {
+        "zh-Hans": "第六章　雨棚下",
+        "en": "Chapter 6 — Under the Tin Awning",
+        "vi": "Chương 6 – Dưới mái tôn"
+      },
+      "file": "chapters/6.json",
+      "vi_words": 2820,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 7,
+      "hui": 7,
+      "chapter_title": {
+        "zh-Hans": "第七章　回头",
+        "en": "Chapter 7 — Turn Around",
+        "vi": "Chương 7 – Quay lại"
+      },
+      "file": "chapters/7.json",
+      "vi_words": 2813,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 8,
+      "hui": 8,
+      "chapter_title": {
+        "zh-Hans": "第八章　生日蛋糕",
+        "en": "Chapter 8 — Birthday Cake",
+        "vi": "Chương 8 – Bánh sinh nhật"
+      },
+      "file": "chapters/8.json",
+      "vi_words": 2841,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 9,
+      "hui": 9,
+      "chapter_title": {
+        "zh-Hans": "第九章　末班车",
+        "en": "Chapter 9 — Last Bus",
+        "vi": "Chương 9 – Chuyến cuối"
+      },
+      "file": "chapters/9.json",
+      "vi_words": 2828,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 10,
+      "hui": 10,
+      "chapter_title": {
+        "zh-Hans": "第十章　两碗",
+        "en": "Chapter 10 — Two Bowls",
+        "vi": "Chương 10 – Hai bát"
+      },
+      "file": "chapters/10.json",
+      "vi_words": 2854,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 11,
+      "hui": 11,
+      "chapter_title": {
+        "zh-Hans": "第十一章　请帖",
+        "en": "Chapter 11 — The Invitation",
+        "vi": "Chương 11 – Lời mời"
+      },
+      "file": "chapters/11.json",
+      "vi_words": 2829,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 12,
+      "hui": 12,
+      "chapter_title": {
+        "zh-Hans": "第十二章　打一个试试",
+        "en": "Chapter 12 — Try It",
+        "vi": "Chương 12 – Gọi thử"
+      },
+      "file": "chapters/12.json",
+      "vi_words": 2819,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 13,
+      "hui": 13,
+      "chapter_title": {
+        "zh-Hans": "第十三章　四点半",
+        "en": "Chapter 13 — Half Past Four",
+        "vi": "Chương 13 – Bốn giờ rưỡi"
+      },
+      "file": "chapters/13.json",
+      "vi_words": 2856,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 14,
+      "hui": 14,
+      "chapter_title": {
+        "zh-Hans": "第十四章　鱼市",
+        "en": "Chapter 14 — Fish Market",
+        "vi": "Chương 14 – Chợ cá"
+      },
+      "file": "chapters/14.json",
+      "vi_words": 2822,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 15,
+      "hui": 15,
+      "chapter_title": {
+        "zh-Hans": "第十五章　同一班车",
+        "en": "Chapter 15 — On the Same Bus",
+        "vi": "Chương 15 – Chung chuyến"
+      },
+      "file": "chapters/15.json",
+      "vi_words": 2859,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 16,
+      "hui": 16,
+      "chapter_title": {
+        "zh-Hans": "第十六章　提议",
+        "en": "Chapter 16 — An Offer",
+        "vi": "Chương 16 – Đề nghị"
+      },
+      "file": "chapters/16.json",
+      "vi_words": 2836,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 17,
+      "hui": 17,
+      "chapter_title": {
+        "zh-Hans": "第十七章　复写纸",
+        "en": "Chapter 17 — Carbon Paper",
+        "vi": "Chương 17 – Tờ giấy than"
+      },
+      "file": "chapters/17.json",
+      "vi_words": 2826,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 18,
+      "hui": 18,
+      "chapter_title": {
+        "zh-Hans": "第十八章　拒收",
+        "en": "Chapter 18 — Refused",
+        "vi": "Chương 18 – Không nhận"
+      },
+      "file": "chapters/18.json",
+      "vi_words": 2802,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 19,
+      "hui": 19,
+      "chapter_title": {
+        "zh-Hans": "第十九章　练字",
+        "en": "Chapter 19 — Copybook",
+        "vi": "Chương 19 – Tập viết"
+      },
+      "file": "chapters/19.json",
+      "vi_words": 2806,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 20,
+      "hui": 20,
+      "chapter_title": {
+        "zh-Hans": "第二十章　十二箱",
+        "en": "Chapter 20 — Twelve Boxes",
+        "vi": "Chương 20 – Mười hai thùng"
+      },
+      "file": "chapters/20.json",
+      "vi_words": 2807,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-21T08:59:42Z"
+    }
+  ]
+}

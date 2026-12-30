@@ -1,0 +1,674 @@
+{
+  "story_title": "Những Điều Chúng Ta Không Đồng Ý",
+  "story_title_zh-Hans": "我们意见不一的事",
+  "story_title_en": "Things We Disagree On",
+  "volume": 1,
+  "volume_title": "Những chuyện tưởng như nhỏ",
+  "volume_title_zh-Hans": "看似微不足道的小事",
+  "volume_title_en": "Seemingly Small Things",
+  "chapter": 17,
+  "chapter_title": {
+    "vi": "Người thua cuộc",
+    "zh-Hans": "失败者",
+    "en": "The Loser"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Nhân tỉnh giấc vì tiếng mẹ kéo cánh cửa sắt. Lúc mở mắt, anh trông thấy một vệt sáng đã lên đến ngang cái quạt đặt trên kệ sách. Anh với tay tìm điện thoại, thấy một tin nhắn gửi từ tối hôm trước mà mình chưa đọc.",
+      "zh-Hans": "仁杰被母亲拉开铁门的声音吵醒了。他睁开眼，发现一道光已经照到书架上那台风扇的高度。他伸手摸手机，看见一条昨晚发来、自己还没读过的消息。",
+      "en": "Simon woke to the sound of his mother pulling the iron door open. When he opened his eyes, a strip of sunlight had reached the level of the fan on his bookshelf. He reached for his phone and saw a message from the previous evening that he hadn't read."
+    },
+    {
+      "vi": "Người phụ trách dự án nói rằng bên thuê ngừng phát triển sản phẩm, các công việc chưa được giao chính thức cũng bị hủy. Người ấy cảm ơn anh vì mấy tuần qua đã cùng nhóm thử nghiệm, hứa thanh toán những phần đã được xác nhận. Hai chữ cảm ơn ở cuối tin nhắn có dấu chấm. Nhân đọc đi đọc lại, không tìm được câu hỏi nào để trả lời ngoài việc hỏi khi nào nhận tiền.",
+      "zh-Hans": "项目负责人说，委托方停止开发产品，尚未正式委派的工作也都取消了。那人感谢他这几个星期参与小组测试，答应支付已确认的部分。消息末尾的“谢谢”后面有个句号。仁杰反复读了几遍，想不出还有什么可问的，除了什么时候能拿到钱。",
+      "en": "The project supervisor said the client had stopped developing the product and that any work not formally assigned had also been canceled. The supervisor thanked him for the weeks he had spent testing with the team and promised payment for the approved work. There was a full stop after the words thank you at the end. Simon read the message over and over, unable to think of anything to ask except when he would receive his money."
+    },
+    {
+      "vi": "Anh không hỏi ngay. Anh mở thư mục trên máy tính, nhìn sáu bản thiết kế giao diện mình làm thử trong thời gian ấy. Sau mỗi lần sửa, một thứ trong bản cũ lại có thể đem sang bản mới, cho nên anh không bao giờ xóa hẳn chúng. Bây giờ sáu thư mục nằm cạnh nhau, tất cả đều có những cái tên rất có vẻ hy vọng.",
+      "zh-Hans": "他没有立刻问。他打开电脑里的文件夹，看着那段时间试做的六版界面设计。每改一次，旧版总还有某个部分可以用于新版，因此他从来不把它们彻底删掉。现在六个文件夹并排放着，名字个个看上去充满希望。",
+      "en": "He did not ask straightaway. He opened a folder on his computer and looked at six trial interface designs he had made over that period. After each revision there was always something in the old version that could be carried into the new one, so he never deleted them entirely. Now six folders sat side by side, all with names that sounded full of hope."
+    },
+    {
+      "vi": "Một người bạn gửi tin mời anh đến ăn mừng vì vừa được nhận làm ở một công ty lớn. Dưới tin nhắn là hình chụp một góc văn phòng với những chiếc ghế mới và dãy màn hình rộng. Nhân gõ chữ chúc mừng, thêm một cái biểu tượng vỗ tay rồi xóa dòng định viết rằng mình cũng đang tính tìm một chỗ tương tự.",
+      "zh-Hans": "一个朋友发消息邀请他去庆祝，自己刚被一家大公司录用了。消息下面是办公室一角的照片，有崭新的椅子和一排宽大的显示器。仁杰打了几个字祝贺，加上鼓掌的表情，又删掉了原本想写的那句，说自己也正打算找类似的工作。",
+      "en": "A friend messaged to invite him out to celebrate having just been hired by a large company. Under the message was a photo of a corner of the office with new chairs and a row of wide monitors. Simon typed his congratulations, added a clapping emoji, then deleted the line he had been about to write about looking for a similar position himself."
+    },
+    {
+      "vi": "Đến gần trưa, Lệ mở cửa nhà, đặt túi thức ăn xuống.",
+      "zh-Hans": "快到中午时，秀丽打开家门，把装食物的袋子放下。",
+      "en": "Nearly noon, Vera opened the door and set down a bag of food."
+    },
+    {
+      "vi": "— Sao giờ mới dậy?",
+      "zh-Hans": "——怎么现在才起来？",
+      "en": "“Why are you only getting up now?”"
+    },
+    {
+      "vi": "— Con dậy lâu rồi.",
+      "zh-Hans": "——我早就起来了。",
+      "en": "“I've been up for ages.”"
+    },
+    {
+      "vi": "— Thế ăn gì chưa?",
+      "zh-Hans": "——那吃东西了吗？",
+      "en": "“Have you eaten anything?”"
+    },
+    {
+      "vi": "— Con chưa đói.",
+      "zh-Hans": "——我还不饿。",
+      "en": "“I'm not hungry yet.”"
+    },
+    {
+      "vi": "Lệ lấy từng hộp ra, để phần của Nhân vào bát. Cô vừa từ quán nước về thay bình, vẫn còn mùi lá trà và xà phòng rửa cốc trên tay.",
+      "zh-Hans": "秀丽一个盒子一个盒子地拿出来，把仁杰的那份盛进碗里。她刚从茶水摊回来换水壶，手上还有茶叶和洗杯子的肥皂味。",
+      "en": "Vera took out the containers one by one and put Simon’s portion in a bowl. She had just returned from the drink stall to change a jug; her hands still smelled of tea leaves and dish soap."
+    },
+    {
+      "vi": "— Hôm nay không phải làm à?",
+      "zh-Hans": "——今天不用干活吗？",
+      "en": "“Don't you have work today?”"
+    },
+    {
+      "vi": "Nhân nói dự án người ta dừng. Lệ hỏi dừng đến bao giờ. Anh đáp là dừng hẳn.",
+      "zh-Hans": "仁杰说项目停了。秀丽问停到什么时候。他说是彻底停了。",
+      "en": "Simon told her the project had stopped. Vera asked until when. He said it was over for good."
+    },
+    {
+      "vi": "— Vậy tiền đâu?",
+      "zh-Hans": "——那钱呢？",
+      "en": "“Then what about the money?”"
+    },
+    {
+      "vi": "— Phần đã làm họ sẽ trả.",
+      "zh-Hans": "——已经做的部分会给钱。",
+      "en": "“They’ll pay for the work I've done.”"
+    },
+    {
+      "vi": "— Thì bao giờ?",
+      "zh-Hans": "——什么时候？",
+      "en": "“When?”"
+    },
+    {
+      "vi": "— Mẹ để con hỏi đã.",
+      "zh-Hans": "——妈妈让我先问一下。",
+      "en": "“Let me ask them first, Mum.”"
+    },
+    {
+      "vi": "Lệ kéo cái ghế ngồi xuống, đôi dép vẫn chưa cởi. Cô nhìn con trai, miệng mấp máy một lát rồi nói:",
+      "zh-Hans": "秀丽拉出一把椅子坐下，拖鞋还没脱。她看着儿子，嘴唇动了动，才说：",
+      "en": "Vera pulled out a chair and sat down, still wearing her slippers. She looked at her son, her lips moving for a moment before she spoke:"
+    },
+    {
+      "vi": "— Bên cửa hàng đồ gia dụng đầu đường đang cần người. Sáng có người vào hỏi mẹ biết ai không. Hay con đến hỏi thử?",
+      "zh-Hans": "——路口那家家用品店在招人。今天早上有人来问我认不认识合适的人。要不你去问问？",
+      "en": "“The household goods shop at the end of the street needs someone. Somebody came in this morning asking whether I knew anyone. Why don't you go and ask?”"
+    },
+    {
+      "vi": "Nhân đẩy bát cơm ra xa hơn một chút.",
+      "zh-Hans": "仁杰把饭碗推远了一点。",
+      "en": "Simon pushed his bowl of rice a little farther away."
+    },
+    {
+      "vi": "— Con có làm việc bán hàng đâu.",
+      "zh-Hans": "——我又不是做销售的。",
+      "en": "“I don't do sales.”"
+    },
+    {
+      "vi": "— Thì hỏi công việc gì đã.",
+      "zh-Hans": "——那先问问是什么活呀。",
+      "en": "“Ask what the job is, then.”"
+    },
+    {
+      "vi": "— Mẹ có biết con đang làm gì không?",
+      "zh-Hans": "——妈知道我是做什么的吗？",
+      "en": "“Do you know what I’m doing, Mum?”"
+    },
+    {
+      "vi": "— Biết. Ngồi máy tính.",
+      "zh-Hans": "——知道。在电脑前坐着。",
+      "en": "“I do. Sitting at the computer.”"
+    },
+    {
+      "vi": "— Thế thì thôi.",
+      "zh-Hans": "——那算了。",
+      "en": "“Forget it, then.”"
+    },
+    {
+      "vi": "Lệ đứng dậy, bưng bình nước vừa thay ra cửa.",
+      "zh-Hans": "秀丽起身，把刚换好的水壶拎到门口。",
+      "en": "Vera stood up and carried the newly changed jug to the door."
+    },
+    {
+      "vi": "— Ừ, thôi thì ăn cơm đi. Mẹ không ăn hộ con được.",
+      "zh-Hans": "——嗯，那就先吃饭吧。我总不能替你吃。",
+      "en": "“Fine, have your meal. I can't eat it for you.”"
+    },
+    {
+      "vi": "Cửa khép. Nhân nhìn bát cơm, trong đó có một miếng trứng chiên gập làm đôi để vừa lòng bát. Anh bật máy tính, mất một lúc tìm lại số điện thoại người phụ trách. Trong lúc chờ đối phương trả lời, anh ăn hết miếng trứng.",
+      "zh-Hans": "门关上了。仁杰看着饭碗，里边有一块折成两半、刚好放得下的煎蛋。他打开电脑，花了一会儿找到负责人的电话号码。等对方回消息时，他把那块煎蛋吃完了。",
+      "en": "The door closed. Simon looked at the bowl, which contained a piece of fried egg folded in half to fit. He switched on his computer and took a while to find the supervisor's phone number again. While waiting for a reply, he finished the egg."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Chiều hôm ấy Kiên ngồi ở chiếu nghỉ tầng hai, kiểm tra túi đồ trước khi ra làm một việc bảo trì do Hòa giới thiệu. Nhân đi ngang qua, nhìn thấy anh đang đánh dấu mấy giờ đã làm trong cuốn sổ nhỏ.",
+      "zh-Hans": "那天下午，志坚坐在二楼楼梯平台上，检查工具包，准备去做志和介绍的一项维修工作。仁杰经过，看见他正在小本子上标记已经干过的几个小时。",
+      "en": "That afternoon Leon sat on the second-floor landing checking his tool bag before leaving for a maintenance job Paul had recommended. Simon passed by and saw him marking down the hours he had worked in a small notebook."
+    },
+    {
+      "vi": "— Anh làm ở đấy đều rồi à?",
+      "zh-Hans": "——你已经在那儿固定干活了？",
+      "en": "“Are you working there regularly now?”"
+    },
+    {
+      "vi": "— Cũng có mấy buổi. Tuần nào có việc thì đi. Sao, em cần thợ à?",
+      "zh-Hans": "——也干了几班。有活的星期就去。怎么，你需要找个维修工？",
+      "en": "“A few shifts. I go in weeks when there's work. Why, do you need a repairman?”"
+    },
+    {
+      "vi": "— Em cần việc.",
+      "zh-Hans": "——我需要工作。",
+      "en": "“I need work.”"
+    },
+    {
+      "vi": "Kiên khép sổ. Anh hỏi Nhân biết làm gì. Nhân nói làm thiết kế vài thứ trên mạng, nhận cả việc chỉnh hình, làm phụ đề, dựng những đoạn giới thiệu ngắn. Anh kể tên một số thứ nghe rất dễ làm, nhưng thực ra càng làm càng thấy có nhiều người giỏi hơn mình.",
+      "zh-Hans": "志坚合上本子，问仁杰会做些什么。仁杰说会在网上设计一些东西，也接修图、做字幕、剪短介绍片的活。他说出了几样听起来很容易做的事，可真正做起来，越做越发现比自己厉害的人很多。",
+      "en": "Leon closed his notebook and asked what Simon could do. Simon said he designed things online and also took on image editing, subtitles, and short promotional videos. He listed a number of things that sounded easy, though the more he did them the more he discovered how many people were better than he was."
+    },
+    {
+      "vi": "Kiên ngẫm nghĩ.",
+      "zh-Hans": "志坚想了想。",
+      "en": "Leon considered this."
+    },
+    {
+      "vi": "— Cái tờ chỉ dẫn cho khách ở chỗ anh làm, người ta muốn sửa lại, bảo đọc khó quá. Anh không biết có phải việc của em không.",
+      "zh-Hans": "——我干活的地方，有张给客人看的指引，他们想改改，说太难读了。不知道这算不算你的活。",
+      "en": "“The instructions for visitors where I work need redoing. They say they're hard to read. I don't know if that's the kind of thing you do.”"
+    },
+    {
+      "vi": "— Có thể. Nhưng nếu chỉ sửa một cái tờ giấy thì người ta tự làm cũng được.",
+      "zh-Hans": "——可能算吧。但只是改一张纸的话，他们自己也能做。",
+      "en": "“Maybe. But if it's just changing a sheet of paper, they could do it themselves.”"
+    },
+    {
+      "vi": "— Họ tự làm được mà hiện giờ vẫn khó đọc.",
+      "zh-Hans": "——他们是能自己做，可现在还是难读。",
+      "en": "“They can do it themselves, and yet it's still hard to read.”"
+    },
+    {
+      "vi": "Nhân cười. Kiên nhìn anh chăm chú.",
+      "zh-Hans": "仁杰笑了。志坚仔细看着他。",
+      "en": "Simon laughed. Leon looked at him closely."
+    },
+    {
+      "vi": "— Có chuyện gì à?",
+      "zh-Hans": "——有事啊？",
+      "en": "“Has something happened?”"
+    },
+    {
+      "vi": "Nhân ngồi xuống bậc thang, đặt điện thoại trên đầu gối. Anh kể về tin nhắn sáng nay, rồi bất chợt kể luôn chuyện người bạn mới được nhận việc. Kiên gật đầu, nghe được một lúc thì hỏi trong mấy tuần thử nghiệm ấy, Nhân có được trả tiền không.",
+      "zh-Hans": "仁杰坐到台阶上，把手机放在膝盖上。他说起今天早上的消息，又突然说起朋友刚找到工作的事。志坚点头听了一会儿，问那几个星期的测试有没有工钱。",
+      "en": "Simon sat down on the step, resting his phone on his knee. He told him about that morning's message and suddenly went on to tell him about his friend who had just got a job. Leon nodded and listened for a while, then asked whether Simon had been paid for the weeks of testing."
+    },
+    {
+      "vi": "— Có một phần. Còn công em tự bỏ ra để nghĩ thêm, người ta không tính.",
+      "zh-Hans": "——有一部分。我自己额外花工夫想的东西，他们不算。",
+      "en": "“Some of it. They don't count the extra time I put into thinking of things.”"
+    },
+    {
+      "vi": "— Em nghĩ thêm để làm gì?",
+      "zh-Hans": "——那你额外想那些做什么？",
+      "en": "“What were you thinking of extra things for?”"
+    },
+    {
+      "vi": "— Để lúc dự án chạy, em có thể làm tiếp. Có khi họ giao cả cho em.",
+      "zh-Hans": "——等项目开始运作，我就能接着做下去。说不定他们会全部交给我。",
+      "en": "“So that when the project got going I could keep working on it. They might have given me the whole thing.”"
+    },
+    {
+      "vi": "— Thế lúc xuống tiền họ có nói chắc không?",
+      "zh-Hans": "——那你投入的时候，他们说得准吗？",
+      "en": "“When you put that investment in, did they give you any assurances?”"
+    },
+    {
+      "vi": "— Không. Làm kiểu này có ai chắc đâu anh.",
+      "zh-Hans": "——没有。干这种活哪有人能说得准。",
+      "en": "“No. Nobody can promise much with this kind of work.”"
+    },
+    {
+      "vi": "— Ừ, anh cũng thế. Họ bảo mai có việc, anh dọn sẵn đồ; sáng mai họ bảo hoãn, anh lại cất.",
+      "zh-Hans": "——嗯，我也一样。人家说明天有活，我把东西准备好；明早又说推迟，我就收起来。",
+      "en": "“Yeah, same here. They tell me there's work tomorrow, I get my things ready, then tomorrow morning they postpone it and I put everything away.”"
+    },
+    {
+      "vi": "Nhân ngồi im. Anh vẫn nghĩ công việc của Kiên buồn tẻ. Hôm nào cần thì người ta gọi, ngày nào không cần thì anh ấy không biết đi đâu, lại thấy may vì có thêm một buổi trống. Nhưng khi nghe Kiên nói, Nhân nhận ra một số thứ mình lo có lẽ người kia đã lo từ lâu, chỉ là tên công việc không giống nhau.",
+      "zh-Hans": "仁杰默默坐着。他一直觉得志坚的工作很乏味。哪天需要就叫他，哪天不需要他都不知道去哪儿，还会觉得平白多出半天休息也算幸运。可是听着志坚的话，仁杰意识到自己烦恼的一些事情，对方可能已经烦恼很久了，只是工作的名称不同。",
+      "en": "Simon sat in silence. He had always thought Leon's work was dull. They called him on days they needed him; on days they didn't, he had nowhere to go and was glad of an extra free shift. But listening to Leon now, Simon realized that some of the things he worried about might have been worrying the other man for a long time. Only the names of their jobs were different."
+    },
+    {
+      "vi": "— Anh có bao giờ nghĩ mình làm cái gì đấy to hơn không? — Nhân hỏi.",
+      "zh-Hans": "——你有没有想过做点更大的事？——仁杰问。",
+      "en": "“Have you ever thought about doing something bigger?” Simon asked."
+    },
+    {
+      "vi": "— Có chứ. Trước đây anh còn nghĩ sẽ mua được một căn nhà không phải đi qua cầu thang chung. Chưa kể hồi mới cưới, anh định hai vợ chồng đi chơi xa mỗi năm một lần.",
+      "zh-Hans": "——有啊。以前我还想过买个不用走公共楼梯的房子呢。别说刚结婚那会儿，我还打算跟妻子每年出去远游一次。",
+      "en": "“Of course. I used to think I could buy a home where I didn't have to use a communal staircase. Not to mention that when we first got married I planned for us to take a trip somewhere far away every year.”"
+    },
+    {
+      "vi": "— Thế giờ?",
+      "zh-Hans": "——那现在呢？",
+      "en": "“And now?”"
+    },
+    {
+      "vi": "— Giờ anh muốn có việc thứ hai đều như việc thứ nhất. Cái to thì để đấy, có điều kiện tính tiếp.",
+      "zh-Hans": "——现在我希望能有第二份跟第一份一样稳定的活。大的事先放一放，有条件了再考虑。",
+      "en": "“Now I'd like a second job that’s as regular as the first. The big things can wait until there's a chance to think about them.”"
+    },
+    {
+      "vi": "Nhân cầm điện thoại, nhìn giờ.",
+      "zh-Hans": "仁杰拿起手机看时间。",
+      "en": "Simon picked up his phone to check the time."
+    },
+    {
+      "vi": "— Em sợ cứ nhận việc linh tinh rồi hết cả ngày, cuối cùng chẳng còn làm được cái mình muốn.",
+      "zh-Hans": "——我怕一直接些零碎的活，一天下来就没时间了，最后再也做不了自己真正想做的事。",
+      "en": "“I’m afraid that if I keep taking odd jobs they'll fill my whole day, and in the end I'll never get to do what I actually want.”"
+    },
+    {
+      "vi": "— Có thể. Thế em thử tính xem em cần bao nhiêu thời gian để làm cái em muốn.",
+      "zh-Hans": "——有可能。那你算算做你想做的事需要多长时间。",
+      "en": "“That's possible. Try working out how much time you actually need for what you want to do.”"
+    },
+    {
+      "vi": "— Chưa biết.",
+      "zh-Hans": "——还不知道。",
+      "en": "“I don't know yet.”"
+    },
+    {
+      "vi": "— Còn cần bao nhiêu tiền để sống?",
+      "zh-Hans": "——那生活需要多少钱呢？",
+      "en": "“And how much money do you need to live?”"
+    },
+    {
+      "vi": "Nhân không trả lời. Thực ra anh biết mình cần tiền điện thoại, tiền mạng, tiền thay thiết bị mỗi khi hỏng, tiền ăn những lúc ra ngoài gặp khách. Còn tiền nhà, tiền gas, thức ăn để trong tủ lạnh, anh chỉ đoán. Hôm nào mẹ đi chợ về, anh giúp xách đồ. Anh chưa bao giờ hỏi cái túi nặng ấy trị giá bao nhiêu.",
+      "zh-Hans": "仁杰没有回答。事实上，他知道自己需要手机费、网费、设备坏了要换的费用、外出见客户时的饭钱。至于房租、燃气费、冰箱里的食品，他只能猜测。母亲买菜回来的时候，他会帮忙把东西提进屋。他从来没有问过那个沉重的袋子值多少钱。",
+      "en": "Simon didn't answer. In fact, he knew he needed money for his phone, internet, and replacements when equipment broke, and for meals when he went out to meet clients. But the cost of housing, gas, and the food in the refrigerator he could only guess. When his mother returned from the market he helped carry her groceries. He had never asked how much that heavy bag was worth."
+    },
+    {
+      "vi": "Kiên nhìn giờ, đeo túi đứng dậy.",
+      "zh-Hans": "志坚看了眼时间，背起包站起来。",
+      "en": "Leon checked the time, slung his bag on, and stood up."
+    },
+    {
+      "vi": "— Anh phải đi rồi. Nếu em muốn xem cái tờ giấy kia thì tối nhắn anh. Anh hỏi trước, chứ anh không hứa họ thuê.",
+      "zh-Hans": "——我得走了。你想看看那张指引的话，晚上给我发消息。我先帮你问问，可不保证他们会雇你。",
+      "en": "“I have to go. If you want to look at those instructions, message me tonight. I'll ask first, but I can't promise they'll hire you.”"
+    },
+    {
+      "vi": "Nhân cảm ơn. Kiên xuống đến cuối cầu thang lại quay lên:",
+      "zh-Hans": "仁杰道了谢。志坚走到楼梯尽头，又回过头来：",
+      "en": "Simon thanked him. Leon got to the bottom of the stairs, then turned back:"
+    },
+    {
+      "vi": "— Mà thôi, đừng ngồi ngay giữa lối. Tí có người xách xe lên thì vướng.",
+      "zh-Hans": "——对了，别坐在路中间。一会儿有人扛车上来，会碍事。",
+      "en": "“Oh, and don't sit in the middle of the way. You'll be in the way if someone carries a bike upstairs.”"
+    },
+    {
+      "vi": "Nhân đứng dậy, phủi bụi sau quần. Anh trở vào nhà, mở một tệp bảng tính mới rồi nhìn ô đầu tiên khá lâu.",
+      "zh-Hans": "仁杰站起来，拍掉裤子后面的灰。他回到屋里，新建了一个电子表格文件，久久看着第一个单元格。",
+      "en": "Simon stood up and brushed the dust from the back of his trousers. He went inside, opened a new spreadsheet, and stared at the first cell for quite a while."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Lệ hết đá viên sớm hơn bình thường. Nhân xuống quán lúc trời vừa tối, đưa cho mẹ một túi đá mua ngoài. Cô ngạc nhiên vì anh không gọi điện hỏi trước có cần không.",
+      "zh-Hans": "秀丽的冰块比平时更早用完了。天刚黑，仁杰就到茶水摊来，递给母亲一袋从外面买的冰。她很惊讶，因为他没有事先打电话问需不需要。",
+      "en": "Vera ran out of ice earlier than usual. Simon came down to the stall just as it got dark and handed his mother a bag of ice he had bought elsewhere. She was surprised he hadn't called first to ask whether she needed it."
+    },
+    {
+      "vi": "— Con thấy bình gần hết. Mua tiện ấy mà.",
+      "zh-Hans": "——我看桶里快没了。顺便就买了。",
+      "en": "“I saw it was almost gone. I picked some up while I was out.”"
+    },
+    {
+      "vi": "Lệ xé miệng túi, đổ đá vào thùng xốp rồi hỏi con đã xin được tiền công chưa. Nhân nói người ta sẽ thanh toán phần đã xác nhận vào kỳ tới. Lệ bảo nhớ hỏi lại, làm công không phải xin tiền.",
+      "zh-Hans": "秀丽撕开袋口，把冰倒进泡沫箱，又问儿子讨到工钱没有。仁杰说下一期会支付已确认的部分。秀丽让他记得再问一次，干活拿工钱可不是求别人给钱。",
+      "en": "Vera tore open the bag, poured the ice into the foam cooler, and asked whether her son had managed to get his wages. Simon said they would pay the approved portion in the next payment cycle. Vera told him to remember to follow up. Getting paid for work wasn't begging for money."
+    },
+    {
+      "vi": "Thảo đến uống nước, vẫn mặc chiếc áo giao hàng. Cô tháo mũ bảo hiểm, chỗ tóc ép sát trán ướt mồ hôi. Nhân mua thêm một cái bánh, đẩy về phía cô.",
+      "zh-Hans": "芳草来喝水，身上还穿着送货时的衣服。她摘下头盔，被压在额头上的头发湿透了。仁杰又买了一块点心，推到她面前。",
+      "en": "Flora arrived for a drink, still in her delivery clothes. She removed her helmet; the hair plastered against her forehead was wet with sweat. Simon bought another snack and pushed it toward her."
+    },
+    {
+      "vi": "— Anh Kiên bảo chỗ anh ấy có cái việc sửa bảng chỉ dẫn.",
+      "zh-Hans": "——志坚哥说他那儿有个修改指引牌的活。",
+      "en": "“Leon said there's a job redoing the directions sign where he works.”"
+    },
+    {
+      "vi": "— Ừ, thấy nhắn em rồi. Cậu muốn làm à?",
+      "zh-Hans": "——嗯，他给我发消息说过。你想接吗？",
+      "en": "“Yes, he messaged me about it. Do you want to do it?”"
+    },
+    {
+      "vi": "— Em đang hỏi.",
+      "zh-Hans": "——我正在问。",
+      "en": "“I'm asking about it.”"
+    },
+    {
+      "vi": "— Làm được thì lấy tiền người ta cho đàng hoàng. Đừng cứ bảo làm thử xong để đấy. Kiên ngày trước cũng thế, ai nhờ xem hộ cái gì là làm nửa buổi, về nhà bảo có người biết mình thì sau này sẽ có việc. Sau này tận đâu không thấy.",
+      "zh-Hans": "——能做就该正正经经收人家的钱。别总说试做，弄完就算了。志坚以前也这样，人家请他帮忙看看什么，他就干上半天，回来还说让别人认识自己以后就会有活。结果那个以后不知道是猴年马月。",
+      "en": "“If you can do it, charge them properly. Don't keep calling it a trial and then just letting it go. Leon used to do that too. Somebody would ask him to look at something and he'd spend half a day on it, then come home saying people knowing him would bring him work later. Who knows when that later is supposed to be?”"
+    },
+    {
+      "vi": "Lệ ngồi xuống ghế, chen vào:",
+      "zh-Hans": "秀丽坐到椅子上，插了一句：",
+      "en": "Vera sat down and joined in:"
+    },
+    {
+      "vi": "— Cháu cứ nghe nó nói, nhà nào cũng có người coi bữa cơm tự mọc lên.",
+      "zh-Hans": "——你听听她的话。哪一家都有以为饭会自己长出来的人。",
+      "en": "“Just listen to what she's saying. Every household has someone who thinks dinner grows by itself.”"
+    },
+    {
+      "vi": "Nhân nhíu mày.",
+      "zh-Hans": "仁杰皱了皱眉。",
+      "en": "Simon frowned."
+    },
+    {
+      "vi": "— Mẹ muốn con làm gì mẹ nói thẳng đi.",
+      "zh-Hans": "——妈妈想让我干什么就直说吧。",
+      "en": "“If there's something you want me to do, Mum, just say it.”"
+    },
+    {
+      "vi": "— Thì mẹ bảo đến hỏi việc ở cửa hàng.",
+      "zh-Hans": "——我不是叫你去那家店问问吗？",
+      "en": "“I told you to go ask at the shop.”"
+    },
+    {
+      "vi": "— Mẹ làm như người ta nhận là con có việc ngay. Có khi họ nhìn con còn chẳng muốn hỏi tên.",
+      "zh-Hans": "——您说得好像人家一招人我就马上有了工作。说不定他们看见我连名字都懒得问。",
+      "en": "“You make it sound as though someone's hiring so I've got a job straightaway. They might see me and not even want to ask my name.”"
+    },
+    {
+      "vi": "Thảo nhấp một ngụm nước.",
+      "zh-Hans": "芳草抿了一口水。",
+      "en": "Flora took a sip of her drink."
+    },
+    {
+      "vi": "— Cũng đúng. Người ta cứ tưởng mình có quyền chọn việc, thực tế còn phải được người ta chọn lại.",
+      "zh-Hans": "——也是。大家总以为有选择工作的权利，其实还得让别人反过来选自己。",
+      "en": "“That's true. People tend to think they're entitled to choose their work, but in practice they've got to be chosen in return.”"
+    },
+    {
+      "vi": "Nhân nhìn cô, thấy nhẹ người vì có người nói hộ. Nhưng Thảo tiếp:",
+      "zh-Hans": "仁杰看着她，觉得有人替自己说话，松了口气。但芳草接着说：",
+      "en": "Simon looked at her, relieved to have someone speak on his side. But Flora went on:"
+    },
+    {
+      "vi": "— Mà nếu không hỏi thì chắc chắn chẳng biết họ có chọn mình không.",
+      "zh-Hans": "——不过你要是不问，就肯定不知道他们会不会选你。",
+      "en": "“But if you don't ask, you'll never find out whether they would choose you.”"
+    },
+    {
+      "vi": "— Em đâu muốn cả đời đứng bán hàng.",
+      "zh-Hans": "——我又不想一辈子站在店里卖东西。",
+      "en": "“I don't want to spend my whole life standing in a shop selling things.”"
+    },
+    {
+      "vi": "— Cậu bán thử một tháng, có ai bắt cậu ký cả đời đâu.",
+      "zh-Hans": "——你试卖一个月，又没人逼你签一辈子的合同。",
+      "en": "“Try it for a month. Nobody's making you sign up for life.”"
+    },
+    {
+      "vi": "— Chị đi giao hàng, chị có thấy người khác coi thường mình không?",
+      "zh-Hans": "——姐，你送货的时候，会觉得别人瞧不起你吗？",
+      "en": "“Flora, when you're delivering things, do you feel that other people look down on you?”"
+    },
+    {
+      "vi": "Thảo ngẩng lên.",
+      "zh-Hans": "芳草抬起头。",
+      "en": "Flora looked up."
+    },
+    {
+      "vi": "— Có. Nhất là mấy người xuống muộn, bắt chị đứng chờ, rồi bảo có thấy hàng giao đến đâu mà vội. Cũng có người nói nhẹ nhàng. Sao?",
+      "zh-Hans": "——会。特别是有些人下来得晚，让我站着等，还说反正东西都送到了，急什么。也有人说话客气。怎么了？",
+      "en": "“Yes. Especially people who come down late, make me stand around waiting, and then say the delivery isn't going anywhere, so what's the rush? There are people who speak kindly too. Why?”"
+    },
+    {
+      "vi": "— Em không muốn đi làm rồi bị người ta đối xử như thế.",
+      "zh-Hans": "——我不想出去上班，然后被人那样对待。",
+      "en": "“I don't want to go out to work and be treated like that.”"
+    },
+    {
+      "vi": "Cô lấy khăn lau mặt.",
+      "zh-Hans": "她拿毛巾擦了擦脸。",
+      "en": "She took a towel and wiped her face."
+    },
+    {
+      "vi": "— Chị cũng không muốn. Có hôm về đến nhà còn cãi nhau với Kiên vì một chuyện chẳng liên quan. Nhưng không phải vì chị không thích bị coi thường mà ngày nào chị cũng có thể không đi làm.",
+      "zh-Hans": "——我也不想。有时候回到家还跟志坚为一点不相干的事吵架。可我不喜欢被人瞧不起，也不能因此天天都不上班。",
+      "en": "“Neither do I. Some days I come home and get into an argument with Leon about something completely unrelated. But just because I don't like being looked down on doesn't mean I can stay away from work every day.”"
+    },
+    {
+      "vi": "Lệ đứng dậy đưa nước cho khách. Nhân nhìn đôi bàn tay mẹ đặt dưới cái khay, một tay giữ cốc, một tay lấy tiền thừa. Anh biết ngồi một lát nữa mẹ sẽ đem câu chuyện của Thảo ra làm ví dụ rằng khổ đến mấy người ta cũng đi làm. Anh đã chuẩn bị sẵn trong đầu câu phản bác rằng không ai có nghĩa vụ chịu khổ chỉ vì người trước từng chịu.",
+      "zh-Hans": "秀丽起身给客人送水。仁杰看着母亲托着盘子的双手，一只扶着杯子，一只找零。过一会儿，母亲肯定会拿芳草的故事作例子，说别人再苦也还是去工作。他已经在心里准备好了反驳，说谁都没有义务因为前一辈受过苦就跟着受苦。",
+      "en": "Vera got up to serve a customer. Simon watched his mother's hands under the tray, one holding a glass steady, the other taking out change. He knew that after sitting down again his mother would use Flora's story as an example of how others went to work no matter how hard it was. In his mind he had already prepared the retort that nobody was obliged to suffer simply because people before them had suffered."
+    },
+    {
+      "vi": "Nhưng Lệ không nói điều ấy. Khi khách đi, cô ngồi lại, thở ra:",
+      "zh-Hans": "但秀丽没有说那话。客人走后，她重新坐下，吐了一口气：",
+      "en": "But Vera said no such thing. When the customer left, she sat down again and let out a breath:"
+    },
+    {
+      "vi": "— Mẹ không mong con làm cái việc con ghét. Mẹ chỉ muốn sau này mẹ không mở được quán nữa, con biết phải làm sao.",
+      "zh-Hans": "——妈妈不盼你去做讨厌的活。妈妈只希望将来开不了这个摊子时，你知道该怎么办。",
+      "en": "“I don't wish for you to do work you hate. I just want you to know what to do when I can no longer open this stall.”"
+    },
+    {
+      "vi": "Nhân không nhìn mẹ. Từ khi nhớ được mọi chuyện, anh đã thấy bà ngồi dưới mái hiên, hết mùa nóng đến mùa lạnh. Thỉnh thoảng mẹ nghỉ một ngày vì mệt, anh lại thấy quán đóng cửa hơi lạ, như một đoạn đường vốn có đèn bỗng nhiên tắt. Anh chưa từng nghĩ đoạn đường ấy sẽ có ngày thôi sáng hẳn.",
+      "zh-Hans": "仁杰没有看母亲。从自己有记忆起，他就见她坐在屋檐下，从热季到冷季。偶尔母亲累了休息一天，他会觉得茶水摊关着的样子很奇怪，像一段原本有灯的街道忽然熄了灯。他从来没想过那段路有一天会彻底不再亮起来。",
+      "en": "Simon did not look at his mother. As long as he could remember he had seen her sitting beneath that awning, through hot seasons and cold ones. Occasionally when she was tired and took a day off, the sight of the stall closed seemed odd to him, like a stretch of street that was always lit suddenly going dark. He had never thought that stretch of street might one day stop being lit for good."
+    },
+    {
+      "vi": "— Con biết rồi.",
+      "zh-Hans": "——我知道了。",
+      "en": "“I know.”"
+    },
+    {
+      "vi": "Lệ nói:",
+      "zh-Hans": "秀丽说：",
+      "en": "Vera said:"
+    },
+    {
+      "vi": "— Không biết cũng đừng nói biết. Mẹ còn chẳng biết nhiều cái. Thế thì mình tính dần.",
+      "zh-Hans": "——不知道也别说知道。妈妈自己还有好多事不知道呢。那就慢慢一起算吧。",
+      "en": "“Don't say you know if you don't. There are plenty of things I don't know either. We'll work it out bit by bit.”"
+    },
+    {
+      "vi": "Thảo đứng lên thanh toán. Cô đưa Nhân một số điện thoại của người từng nhờ họ chỉnh lại hình sản phẩm, nói có thể hỏi xem họ còn cần người không. Cô không biết người ấy trả hơn hay kém chỗ khác.",
+      "zh-Hans": "芳草起身付钱。她把一个曾经请他们帮忙修改商品图片的人的电话号码给了仁杰，说可以问问还缺不缺人。她不知道那人给的工钱比别处多还是少。",
+      "en": "Flora stood up to pay. She gave Simon the number of someone who had previously asked them to edit product images, saying he could ask if they needed anyone. She didn't know whether the person paid more or less than other clients."
+    },
+    {
+      "vi": "Nhân lưu số. Lúc cô đi rồi, anh hỏi mẹ:",
+      "zh-Hans": "仁杰保存了电话号码。等她走了，他问母亲：",
+      "en": "Simon saved the number. When she was gone, he asked his mother:"
+    },
+    {
+      "vi": "— Tiền một tháng nhà mình hết khoảng bao nhiêu?",
+      "zh-Hans": "——咱家一个月大概得花多少钱？",
+      "en": "“How much does our household spend in a month, roughly?”"
+    },
+    {
+      "vi": "— Sao?",
+      "zh-Hans": "——怎么？",
+      "en": "“Why?”"
+    },
+    {
+      "vi": "— Thì mẹ tính thử đi.",
+      "zh-Hans": "——您先算算嘛。",
+      "en": "“Just work it out for me.”"
+    },
+    {
+      "vi": "Lệ kể tiền mua thức ăn khác với tiền nhập về bán, điện dùng ở quán phải tính một phần, tiền nước dùng cả nhà, chưa kể có những tháng phải thay thứ này sửa thứ kia. Nhân nghe được nửa chừng thì nhận ra tiền ăn không phải khoản dễ tính nhất. Anh lấy điện thoại ghi chép, hỏi một lúc rồi cất lại vì có khách đến.",
+      "zh-Hans": "秀丽说买来自己吃的食物要跟进货的钱分开算，摊上用的电也要分一部分，水是全家用的，更别说有的月份要换这个修那个。仁杰听到一半意识到，饭钱并不是最好算的那笔账。他拿手机记下来，又问了一会儿，因为客人来了，就把手机收起。",
+      "en": "Vera explained that food bought for themselves was separate from stock for the stall, a portion of electricity went toward running the stall, and water was used by the whole household, not to mention the months when something needed replacing or repairing. Halfway through, Simon realized the food budget wasn't the easiest part to calculate. He took notes on his phone, asked questions for a while longer, then put it away when a customer arrived."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Mấy ngày sau, Nhân đến cửa hàng mà Lệ nhắc. Người quản lý hỏi anh có thể làm cả ngày cuối tuần không. Anh nói đang tìm công việc bán thời gian, có thể sửa nội dung giới thiệu sản phẩm nếu cần. Người ấy đưa cho anh xem đống ảnh đã chụp lâu rồi chưa đăng hết. Họ không hứa điều gì, bảo nếu có việc sẽ gọi.",
+      "zh-Hans": "几天后，仁杰去了秀丽说的那家店。经理问他周末能不能上整天班。他说自己在找兼职，如果需要，也能修改商品介绍内容。那人给他看了堆早就拍好却还没发完的照片。他们没有作任何承诺，只说有活就叫他。",
+      "en": "A few days later Simon went to the shop Vera had mentioned. The manager asked whether he could work all day on weekends. He said he was looking for part-time work and could edit product descriptions if needed. The manager showed him a pile of pictures taken a long time ago that still had not all been posted. They made no promises and said they would call if there was work."
+    },
+    {
+      "vi": "Chỗ Kiên giới thiệu cũng chỉ trả một khoản nhỏ cho việc làm lại bản chỉ dẫn. Nhân nhận. Anh đưa hai mẫu, bị yêu cầu bỏ những hình mình thấy đẹp vì người đọc chủ yếu chỉ muốn biết cần đến đâu. Đến lần sửa cuối, nó trông đơn giản đến mức anh không muốn đem khoe với bạn. Người thuê đồng ý và thanh toán.",
+      "zh-Hans": "志坚介绍的地方也只肯付一小笔钱重做指引。仁杰接了。他交上两个样稿，人家却要求删掉他觉得漂亮的图片，因为读者主要只想知道去哪个地方。改到最后一版，东西简单到他不想拿给朋友炫耀。雇主接受并付了钱。",
+      "en": "The place Leon had recommended offered only a small sum for redoing the instructions. Simon took it. He submitted two designs and was asked to remove pictures he thought attractive, because readers mainly wanted to know where to go. By the last revision, the result looked so simple that he didn't want to show it off to his friends. The client accepted it and paid him."
+    },
+    {
+      "vi": "Anh ngồi một lúc trước tin báo nhận tiền. Số đó không đủ để sống hết một tháng, nhưng đủ cho vài việc mà trước đây anh chưa từng tự hỏi đã được ai trả.",
+      "zh-Hans": "他在到账通知前坐了一会儿。那笔钱不够一个月生活，却足够应付几件以前他从未问过是由谁付钱的事情。",
+      "en": "He sat looking at the payment notification for a while. The sum would not last him a whole month, but it would cover a few things he had never previously wondered who paid for."
+    },
+    {
+      "vi": "Buổi tối, Nhân gọi điện chúc mừng người bạn mới nhận việc. Họ nói chuyện một lúc về những người cùng học cũ. Người bạn thừa nhận chưa biết có qua được thời gian thử việc không, đang ở một chỗ trọ xa cơ quan, hôm nào kẹt xe thì mất gần hết buổi tối. Nhân định bảo như thế mà cũng gọi là thành công à, nhưng nghe bạn kể về cảm giác lần đầu tự trả tiền đặt cọc phòng, anh lại thấy mình chẳng có gì để giễu.",
+      "zh-Hans": "晚上，仁杰给刚找到工作的朋友打电话道贺。两人聊了一会儿以前的同学。朋友承认不知道能不能通过试用期，住在离公司很远的出租屋里，遇到堵车就几乎把整个晚上耗掉了。仁杰本想说这样也叫成功啊，可听朋友说第一次自己付出租房押金时的感受，他又觉得自己没什么资格嘲笑。",
+      "en": "That evening Simon called to congratulate his friend on the new job. They talked a while about old classmates. The friend admitted he did not know if he would pass his probation period, was renting a room far from the office, and on days when traffic was bad lost nearly all his evening. Simon nearly said, “You call that success?” But hearing his friend describe the feeling of paying a rental deposit himself for the first time, he felt he had nothing to mock."
+    },
+    {
+      "vi": "— Lúc nào rảnh ra uống nước nhé.",
+      "zh-Hans": "——有空出来喝杯东西吧。",
+      "en": "“Let's go out for a drink when you're free.”"
+    },
+    {
+      "vi": "— Ừ, để qua đợt này đã.",
+      "zh-Hans": "——好，等我忙过这阵子吧。",
+      "en": "“Sure, let me get through this stretch first.”"
+    },
+    {
+      "vi": "Cuộc gọi kết thúc. Nhân xuống sân đổ rác, gặp một người hàng xóm đang cho đứa con nhỏ tập đi xe đạp. Cứ mỗi khi bánh xe vẹo sang bên trái, chị lại giữ đuôi yên, chạy vài bước. Đứa bé lớn tiếng bảo mẹ bỏ ra; lúc chị buông tay thật, nó lập tức gọi mẹ. Nhân đứng chờ hai mẹ con đi khỏi lối. Người mẹ hỏi anh có vừa đi làm về không. Nhân nói mình làm ở nhà.",
+      "zh-Hans": "通话结束了。仁杰到院里倒垃圾，碰见一个邻居正在教小孩子骑自行车。每当车轮歪向左边，她就抓住车座后面跑几步。小孩大声喊妈妈放手；她真的放开时，小孩立刻又喊妈妈。仁杰站着等他们离开通道。孩子的母亲问他是不是刚下班回来。仁杰说自己在家工作。",
+      "en": "The call ended. Simon went down to the courtyard to take out the rubbish and saw a neighbor teaching her little child to ride a bicycle. Every time the wheel veered left she held on to the back of the saddle and ran a few steps. The child yelled at her to let go; the instant she actually did, it called for its mother. Simon stood waiting for them to move off the passageway. The mother asked whether he had just got back from work. Simon said he worked at home."
+    },
+    {
+      "vi": "— Sướng thật. Chị đi làm từ sáng, đến giờ mới được ra đây.",
+      "zh-Hans": "——真舒服啊。我从早上就去上班，到现在才有空来这儿。",
+      "en": "“How nice. I've been at work since morning and only just got out here.”"
+    },
+    {
+      "vi": "— Em cũng đang muốn tìm chỗ đi làm như chị.",
+      "zh-Hans": "——我也正想找个像您这样出去上班的地方。",
+      "en": "“I’m actually looking for a place where I can go out to work like you.”"
+    },
+    {
+      "vi": "Người mẹ ngạc nhiên, rồi cười.",
+      "zh-Hans": "那位母亲很惊讶，随后笑了。",
+      "en": "The mother looked surprised, then laughed."
+    },
+    {
+      "vi": "— Thế à? Công ty chị đang cắt bớt người đấy. Vừa bước vào làm đã lo mai phải bước ra. Chỗ nào ổn thì đi.",
+      "zh-Hans": "——是吗？我们公司正在裁员呢。刚走进去上班，就担心明天得走出去。有稳定的地方就去吧。",
+      "en": "“Really? My company is cutting staff. You walk in to start work and immediately worry you might have to walk out tomorrow. If you find somewhere stable, take it.”"
+    },
+    {
+      "vi": "Đứa bé lại gọi, chị bỏ dở câu chuyện, chạy tới giữ xe. Nhân chẳng biết người ấy làm nghề gì, chỉ biết lần nào gặp chị cũng ăn mặc chỉnh tề, hồi trước anh còn nghĩ chắc công việc tốt lắm nên mới phải đi sớm về muộn. Anh đem túi rác đến đúng chỗ rồi lên nhà, không kể với mẹ lời chị vừa nói. Nếu kể, có khi mẹ sẽ bảo càng phải tranh thủ lúc còn có người tuyển. Cũng có khi bà sẽ nhớ đến chuyện người đàn ông từng làm ở quán bên kia đường, mới tháng trước còn nói với bà rằng công ty chẳng bao giờ thiếu việc.",
+      "zh-Hans": "小孩又叫起来，她没把话说完，就跑过去扶车。仁杰不知道她从事什么工作，只知道每次见她都穿得很整齐，以前他还以为她的工作一定很好，才会早出晚归。他把垃圾袋放到该放的地方才上楼，没有把她刚说的话告诉母亲。要是说了，母亲也许会说更得趁现在还有人招聘。也许她会想起曾经在对面店里干活的那个男人，上个月他还跟她说，他们公司从来不缺活干。",
+      "en": "The child called again, and she broke off to run over and steady the bicycle. Simon didn't know what she did for a living, only that she was smartly dressed whenever he met her. In the past he had assumed she must have a good job to leave home so early and return so late. He took his rubbish bag to the proper place and went upstairs without telling his mother what the woman had said. If he told her, she might say that made it all the more important to act while people were still hiring. Or she might remember the man who once worked at the shop across the road, who only last month had told her his company never ran short of work."
+    },
+    {
+      "vi": "Trong phòng, anh viết một danh sách những việc mình còn muốn làm. Có việc không cần vốn, có việc cần mua thêm thiết bị, có việc anh tưởng chỉ mất một tuần nhưng đã kéo dài ba tháng. Anh không xóa chúng. Anh chỉ dành riêng một cột cho công việc có thể kiếm tiền và định chừa vài buổi trong tuần cho những việc chưa biết sẽ mang lại gì.",
+      "zh-Hans": "在房间里，他列出自己还想做的事情。有的不用本钱，有的得添置设备，有的原以为只用一周，却已拖了三个月。他没有删掉它们，只另外划出一栏写能挣钱的工作，打算每周留出几个半天给那些不知道会带来什么结果的事情。",
+      "en": "In his room he wrote a list of the things he still wanted to do. Some needed no investment, some required equipment, and some he had thought would take a week but had already stretched to three months. He did not delete them. He simply set aside a column for work that could earn money and intended to reserve a few sessions each week for things whose results he did not yet know."
+    },
+    {
+      "vi": "Lệ về, thấy con trai đang ngồi bàn ăn với cuốn sổ thì hỏi có định thi gì không.",
+      "zh-Hans": "秀丽回来，见儿子坐在饭桌前翻着本子，问他是不是打算参加什么考试。",
+      "en": "Vera returned home, saw her son sitting at the dining table with a notebook, and asked if he was planning to take some kind of exam."
+    },
+    {
+      "vi": "— Mẹ lại đây một tí.",
+      "zh-Hans": "——妈妈过来一下。",
+      "en": "“Mum, come here a second.”"
+    },
+    {
+      "vi": "Anh cho mẹ xem một khoản dự kiến có thể góp mỗi tháng nếu những công việc nhỏ đều đặn. Lệ nhìn kỹ rồi nói:",
+      "zh-Hans": "他给母亲看了一个估算的数额，假如那些小活能保持稳定，他每个月可以交这么多。秀丽仔细看了看，说道：",
+      "en": "He showed her an estimated amount he might be able to contribute each month if the small jobs came regularly. Vera looked at it closely and said:"
+    },
+    {
+      "vi": "— Đợi nhận được rồi hãy tính. Giờ tiền đâu mà góp.",
+      "zh-Hans": "——等拿到了再算吧。现在你哪来的钱交。",
+      "en": "“Work it out when you receive it. Where would you get the money to contribute now?”"
+    },
+    {
+      "vi": "— Con tính trước thôi.",
+      "zh-Hans": "——我只是先算一下。",
+      "en": "“I'm just working it out ahead of time.”"
+    },
+    {
+      "vi": "— Ừ. Thế năm sau con kiếm nhiều, mẹ xin thêm nhé?",
+      "zh-Hans": "——嗯。那明年你挣多了，妈妈再多要点啊？",
+      "en": "“Right. So if you earn more next year, can I ask for more?”"
+    },
+    {
+      "vi": "Nhân cười.",
+      "zh-Hans": "仁杰笑了。",
+      "en": "Simon laughed."
+    },
+    {
+      "vi": "— Mẹ cứ đòi. Đòi được thì đòi.",
+      "zh-Hans": "——您尽管要。要得到就要。",
+      "en": "“Go ahead and ask. If you can get it, get it.”"
+    },
+    {
+      "vi": "Lệ lấy bát đũa ra. Anh đứng lên lấy cơm, chia một phần cho mẹ. Bà hỏi riêng một câu rằng anh đã thấy làm việc có vui hơn chưa. Nhân lắc đầu.",
+      "zh-Hans": "秀丽拿出碗筷。他站起来盛饭，给母亲分了一份。她单独问了句，他现在觉得干活开心一点了没有。仁杰摇头。",
+      "en": "Vera took out the bowls and chopsticks. He stood up to serve the rice, giving his mother a portion. She asked him one other thing: whether he found work any more enjoyable now. Simon shook his head."
+    },
+    {
+      "vi": "— Nếu sáng dậy không cần làm gì mà vẫn có cơm ăn, con vẫn thích hơn.",
+      "zh-Hans": "——要是早上起来什么都不用做，还是有饭吃，那我更喜欢。",
+      "en": "“If I could get up in the morning and have my meals without doing anything, I'd still prefer that.”"
+    },
+    {
+      "vi": "— Mẹ cũng thích.",
+      "zh-Hans": "——妈妈也喜欢。",
+      "en": "“So would I.”"
+    },
+    {
+      "vi": "Anh nhìn bà, tưởng mẹ trêu mình. Lệ chỉ đặt bát xuống bàn, kéo ghế ngồi.",
+      "zh-Hans": "他看着她，以为母亲在逗自己。秀丽只是把碗放在桌上，拉过椅子坐下。",
+      "en": "He looked at her, thinking she was joking. Vera simply set down her bowl and pulled out a chair."
+    },
+    {
+      "vi": "— Nhưng hôm nào con nấu thì đừng luộc rau lâu quá. Lần trước mẹ ăn chẳng còn vị gì.",
+      "zh-Hans": "——不过哪天你做饭，青菜就别煮太久。上次吃着一点味道都没了。",
+      "en": "“But when you cook, don't boil the vegetables too long. Last time they had no flavor left.”"
+    },
+    {
+      "vi": "Nhân mở điện thoại, thêm một dòng nhỏ dưới bảng tính. Anh ghi phần tiền ăn mình có thể đưa mẹ đầu tiên, để trống ngày. Sáng hôm sau vẫn có những thư xin việc cần gửi, mấy đoạn thiết kế chưa xong và một hóa đơn đến hạn. Không có thứ gì trong số ấy biến mất vì anh đã đưa ra một dự định.",
+      "zh-Hans": "仁杰打开手机，在表格下面又加了一小行。他写上第一笔自己可以给母亲的伙食费，日期留空。第二天早上仍然会有求职信要寄、几个设计片段没完成，还有一张到期账单。这些东西没有一件因为他做了个打算就消失了。",
+      "en": "Simon opened his phone and added one small line below his spreadsheet. He put down the first amount for food he could give his mother, leaving the date blank. The following morning there would still be job applications to send, a few pieces of design work to finish, and a bill coming due. None of these had disappeared because he had made a plan."
+    },
+    {
+      "vi": "Anh cất điện thoại. Lệ gắp cho con một miếng trứng. Anh gắp trả bà nửa miếng.",
+      "zh-Hans": "他收起手机。秀丽夹了一块煎蛋给儿子。他夹了半块还给她。",
+      "en": "He put his phone away. Vera picked up a piece of egg with her chopsticks and gave it to her son. He gave half of it back to her."
+    }
+  ]
+}

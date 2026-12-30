@@ -1,0 +1,49 @@
+{
+  "chapter": 22,
+  "volume": null,
+  "hui": null,
+  "chapter_title": {
+    "en": "A Note from the Digitizer",
+    "vi": "Vài lời của người số hóa",
+    "zh-Hans": "数字化整理者附言"
+  },
+  "translation_style": "Commentary",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "en": "On Japanese Pronunciation",
+      "vi": "Về cách phát âm tiếng Nhật",
+      "zh-Hans": "关于日语发音"
+    },
+    {
+      "en": "Although simplified, the following general rules will help the reader unfamiliar with Japanese to come close enough to Japanese pronunciation.",
+      "vi": "Những quy tắc chung sau đây tuy đã giản lược, vẫn có thể giúp bạn đọc chưa quen tiếng Nhật phát âm gần đúng.",
+      "zh-Hans": "以下通则虽经简化，仍可帮助不熟悉日语的读者读出大致准确的日语发音。"
+    },
+    {
+      "en": "There are five vowels: a (as in fAther), i (as in machIne), u (as in fOOl), e (as in fEllow), and o (as in mOle). Although certain vowels become nearly “silent” in some environments, this phenomenon can be safely ignored for the purpose at hand.",
+      "vi": "Có năm nguyên âm, a (như trong tiếng Anh fAther), i (như trong machIne), u (như trong fOOl), e (như trong fEllow) và o (như trong mOle). Một vài nguyên âm trong những trường hợp nhất định gần như “câm”, nhưng với mục đích ở đây, ta cứ yên tâm bỏ qua hiện tượng ấy.",
+      "zh-Hans": "元音有五个，a（如英语 fAther）、i（如 machIne）、u（如 fOOl）、e（如 fEllow）和 o（如 mOle）。某些元音在特定语境中几乎不发声，不过就眼下的用途而言，尽可略去这种现象不计。"
+    },
+    {
+      "en": "Consonants roughly approximate their corresponding sounds in English, except for r, which is actually somewhere between r and l (this is why the Japanese have trouble distinguishing between English r and l), and f, which is much closer to h.",
+      "vi": "Phụ âm phát âm gần giống các âm tương ứng trong tiếng Anh, trừ r, thực ra nằm đâu đó giữa r và l (bởi vậy người Nhật khó phân biệt r và l trong tiếng Anh), và f, gần với h hơn nhiều.",
+      "zh-Hans": "辅音大致接近英语中相应的读音，例外是 r，实际介于 r 与 l 之间（这就是日本人难以区分英语 r 和 l 的缘故），还有 f，读音更接近 h。"
+    },
+    {
+      "en": "The spelling “KWAIDAN” is based on premodern Japanese pronunciation; when Hearn came to Japan, the orthography reflecting this pronunciation was still in use. In modern Japanese the word is pronounced KAIDAN.",
+      "vi": "Lối viết “KWAIDAN” dựa theo cách phát âm tiếng Nhật thời trước. Khi Hearn đến Nhật, lối chính tả ghi lại cách phát âm ấy vẫn còn được dùng. Trong tiếng Nhật ngày nay, từ này đọc là KAIDAN.",
+      "zh-Hans": "KWAIDAN 这一拼法依据的是近代以前的日语读音。赫恩到日本时，反映这种读音的写法还在沿用。现代日语读作 KAIDAN。"
+    },
+    {
+      "en": "There are many ellipses in the text. Hearn often used them in this book; they do not represent omissions by the digitizer.",
+      "vi": "Trong sách có nhiều dấu chấm lửng. Hearn thường dùng dấu ấy trong cuốn này, không phải người số hóa đã lược bớt văn bản.",
+      "zh-Hans": "书中省略号很多。赫恩写这本书时常用省略号，并非数字化整理者删节了原文。"
+    },
+    {
+      "en": "Author’s original notes are in brackets, those by the digitizer are in parentheses.",
+      "vi": "Chú thích nguyên thủy của tác giả đặt trong ngoặc vuông, chú thích của người số hóa đặt trong ngoặc tròn.",
+      "zh-Hans": "作者原注用方括号，数字化整理者的注释用圆括号。"
+    }
+  ]
+}

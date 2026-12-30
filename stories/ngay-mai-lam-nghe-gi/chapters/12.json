@@ -1,0 +1,474 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 12,
+  "chapter_title": {
+    "vi": "Đôi bàn tay không biết làm việc",
+    "zh-Hans": "不懂干活的双手",
+    "en": "Hands That Do Not Know How to Work"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Việt đứng trước cửa xưởng một lúc lâu vì không biết đi vào bằng lối nào. Phía ngoài có tấm biển lớn, phía dưới là các mẫu chữ nổi gắn trên một vách gỗ, chỗ nào cũng có vật liệu dựa tường. Một người đàn ông đang cúi xem cuộn giấy, nghe tiếng gọi thì ngẩng lên, chỉ vào đường nhỏ giữa hai dãy hàng.",
+      "zh-Hans": "卓越在作坊门口站了好一会儿，因为不知道该从哪条路进去。外面挂着一块大招牌，下面是一面木板墙，上面贴着立体字样品，到处都有材料靠墙码放。一个男人正弯腰查看一卷纸，听到有人叫便抬起头，指了指两排货物之间的小通道。",
+      "en": "Evan stood outside the workshop for quite a while, unsure which way to go in. Outside was a large sign, and beneath it a wooden wall displaying raised lettering samples. Materials were propped against the walls everywhere. A man was bending over a roll of paper; hearing someone call, he looked up and pointed to a narrow passage between two rows of goods."
+    },
+    {
+      "vi": "— Cậu là người nhắn cho tôi hôm qua?",
+      "zh-Hans": "——你就是昨天给我发消息的那个人？",
+      "en": "“Are you the one who messaged me yesterday?”"
+    },
+    {
+      "vi": "— Vâng. Em là Việt. Em làm thiết kế.",
+      "zh-Hans": "——是的。我叫卓越。我做设计。",
+      "en": "“Yes. I'm Evan. I do design work.”"
+    },
+    {
+      "vi": "Người kia bảo anh đợi. Ông quay lại nói gì đó với một người thợ đang xem kích thước của một tấm biển, rồi mới đi tới chỗ Việt. Ông tên Kỳ. Trước đó họ chỉ trao đổi vài câu qua một nhóm giới thiệu việc làm, nơi ông đăng tin cần người phụ và biết thiết kế mẫu biển hiệu là một lợi thế.",
+      "zh-Hans": "那个人让他等一下。他回身跟一名正在查看招牌尺寸的工匠说了些什么，才朝卓越走过来。他叫子奇。此前两人只在一个求职介绍群里简单聊过几句，他在那里发帖招助手，表示会设计招牌样稿是个优势。",
+      "en": "The man told him to wait. He turned to say something to a worker looking at the measurements of a sign before walking over to Evan. His name was Oscar. Previously they had only exchanged a few words in a job referral group, where Oscar had posted a notice looking for an assistant, with an ability to design sign mockups being an advantage."
+    },
+    {
+      "vi": "Việt đưa ông xem hồ sơ công việc trên điện thoại. Những sản phẩm cũ của anh phần lớn không thể đem theo, anh chỉ giữ các mẫu cá nhân tự làm và vài thiết kế được phép đưa vào hồ sơ. Ông Kỳ nhìn một lúc, phóng to bức hình có cái quầy bán sách và những hàng chữ đặt ở vị trí rất gọn.",
+      "zh-Hans": "卓越用手机给他看自己的作品集。以前的作品大部分不能带走，他只保留了自己独立创作的个人作品，以及几张经过允许可放进作品集的设计稿。子奇看了一会儿，放大一幅书摊的图片，画面上几行文字的位置安排得很整齐。",
+      "en": "Evan showed him his portfolio on his phone. Most of his previous work couldn't be taken with him; he'd kept only self-made personal pieces and a few designs he was allowed to include in his portfolio. Oscar looked for a while, zooming in on an image of a book stall with lettering neatly positioned."
+    },
+    {
+      "vi": "— Cái quầy này cậu làm thật ở đâu?",
+      "zh-Hans": "——这个柜台，你在哪儿真正做出来过？",
+      "en": "“Where did you actually make this stall?”"
+    },
+    {
+      "vi": "— Đây là bản thiết kế thử thôi ạ.",
+      "zh-Hans": "——这只是个试做的设计稿。",
+      "en": "“It's only a mockup.”"
+    },
+    {
+      "vi": "— Thế đã đứng ngoài đường xem người ta đọc chữ trên biển như thế nào chưa?",
+      "zh-Hans": "——那你有没有真的站在街上，看过人家是怎么读招牌上的字的？",
+      "en": "“Have you ever stood out in the street and watched how people read lettering on signs?”"
+    },
+    {
+      "vi": "Việt nói ngày trước anh thường khảo sát người dùng, nhưng chủ yếu là phần mềm. Ông hỏi anh đã từng đo một chỗ để lắp bảng, tính diện tích vật liệu, phối hợp với người làm đồ thực tế hay đón nhận một kiện hàng chưa. Anh trả lời chưa.",
+      "zh-Hans": "卓越说，过去自己经常做用户调研，不过主要是针对软件。对方问他有没有为安装招牌量过一个位置、计算过材料面积、跟实际做东西的人配合过，或者收过一批货。卓越回答说没有。",
+      "en": "Evan said he used to do user research quite often, although mainly for software. Oscar asked whether he'd ever measured a location for a sign, calculated the area of the materials, coordinated with the people actually making something, or accepted a consignment of goods. He answered no."
+    },
+    {
+      "vi": "Ông Kỳ trả điện thoại.",
+      "zh-Hans": "子奇把手机还给他。",
+      "en": "Oscar handed the phone back."
+    },
+    {
+      "vi": "— Cậu làm được mẫu thì tốt, tôi cũng hay cần. Nhưng bây giờ chỗ tôi cần nhất là người phụ những việc ở đây. Không phải người vẽ ảnh đẹp.",
+      "zh-Hans": "——你能做样稿是好事，我也经常用得上。但现在我这里最需要的是帮人干活的助手，不是画漂亮图片的人。",
+      "en": "“It's good you can do mockups. I need them fairly often. But what I need most right now is someone to help with things here, not somebody who draws pretty pictures.”"
+    },
+    {
+      "vi": "Việt nhìn quanh. Góc cuối xưởng có một đống gỗ nhỏ xếp thành ô, trên bàn đặt vài chiếc thước và những mẫu vật liệu. Anh đã hình dung mình sẽ đến trình bày một vài thiết kế, rồi ông chủ xưởng thấy thế có thể giao những công việc liên quan đến phần mềm hoặc hình ảnh. Đến lúc đứng giữa những thứ có thể chạm vào được, anh mới hiểu những người ở đây không nhất thiết cần điều anh đang có.",
+      "zh-Hans": "卓越环顾四周。作坊最里边的角落，几堆小木料整整齐齐地分格放着；桌上放着几把尺子和一些材料样品。他原来想象着自己来这里展示几张设计稿，作坊老板看过以后，或许会交给自己一些软件或图像方面的工作。如今真正站在这些伸手可以摸到的东西之间，他才明白这里的人并不一定需要自己已有的那些本领。",
+      "en": "Evan looked around. In the far corner of the workshop, small pieces of wood were stacked into compartments. Several measuring tools and material samples lay on a table. He had pictured himself coming to present a few designs, and the workshop owner, once he saw them, perhaps giving him tasks that involved software or imagery. Only when he stood among objects that could actually be touched did he understand that the people here didn't necessarily need what he had to offer."
+    },
+    {
+      "vi": "— Nếu em muốn học việc thì sao ạ?",
+      "zh-Hans": "——那要是我想来学手艺呢？",
+      "en": "“What if I'd like to learn the trade?”"
+    },
+    {
+      "vi": "Ông Kỳ hỏi anh có thể đến liên tục vào buổi nào. Việt nói buổi sáng thường phải ở nhà lo cho cha, sau bữa trưa có thể đi. Một số hôm anh cần đưa ông cụ đi làm việc riêng, sẽ báo trước.",
+      "zh-Hans": "子奇问他一天中什么时候可以持续过来。卓越说早晨通常要在家照顾父亲，午饭之后可以来。有些日子得带父亲去办些私人的事，他会提前告知。",
+      "en": "Oscar asked which part of the day he could come regularly. Evan said he usually had to stay home in the mornings to look after his father, but could come after lunch. On certain days he'd have to take his father to attend to personal matters and would let them know beforehand."
+    },
+    {
+      "vi": "— Vậy cậu thử mấy buổi chiều. Có công việc gì phù hợp thì tôi giao, không đụng máy hoặc làm việc cần tay nghề khi chưa được hướng dẫn. Cậu không giữ được thời gian thì mình nói thẳng từ đầu.",
+      "zh-Hans": "——那你就试几个下午吧。有合适的活儿我会给你安排。没经过指导，不许碰机器，也不许做需要专门技能的活儿。你要是没法保证时间，我们一开始就说清楚。",
+      "en": "“Then try a few afternoons. I'll assign suitable jobs if there are any. No touching machinery or doing skilled work you haven't been shown how to do. If you can't keep to the hours, let's be clear about it from the start.”"
+    },
+    {
+      "vi": "Việt đồng ý ngay, rồi quay ra cổng mới nhớ chưa hỏi tiền công. Anh trở vào. Ông Kỳ nghe xong, cười bảo ấy mới là chuyện cần hỏi. Hai người nói rõ mức công cho buổi thử và phần việc được giao, không có cam kết tuyển lâu dài.",
+      "zh-Hans": "卓越立刻答应了，转身走到门口才想起还没问工钱。他又回去。子奇一听，笑着说那才是该问的问题。两人说清了试工时的报酬和负责的工作，并没有承诺长期录用。",
+      "en": "Evan agreed immediately, then walked out to the gate before remembering he hadn't asked about pay. He went back. On hearing the question, Oscar laughed and said that was exactly what needed asking. They agreed on the pay for the trial sessions and the assigned tasks, without any commitment to longer-term employment."
+    },
+    {
+      "vi": "Tiền ít hơn khoản Việt từng nhận để làm một màn hình đơn giản. Anh vẫn nhắn cho cha biết chiều ấy mình có việc.",
+      "zh-Hans": "那笔钱比卓越以前设计一个简单界面拿到的报酬还要少。他还是给父亲发消息，告诉他下午自己有工作了。",
+      "en": "The pay was less than Evan had once received for designing a simple screen. He still messaged his father to let him know he had work that afternoon."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Cha anh đang sửa đôi dép ở hành lang khi nghe tiếng cửa. Ông đeo kính thấp trên sống mũi, cầm một đoạn dây, nheo mắt như tìm cách luồn qua chỗ thủng.",
+      "zh-Hans": "听到开门声时，父亲正在走廊里修一双拖鞋。眼镜架得很低，他捏着一段带子，眯着眼睛，仿佛在找办法把带子从破洞里穿过去。",
+      "en": "His father was repairing a pair of slippers in the corridor when he heard the door. He wore his glasses low on his nose, holding a bit of strap and squinting as if trying to find a way to thread it through the hole."
+    },
+    {
+      "vi": "Việt bỏ túi xuống, hỏi cha sao không vứt đôi ấy đi. Ông bảo đế còn tốt.",
+      "zh-Hans": "卓越放下包，问父亲怎么不把那双拖鞋扔掉。老人说鞋底还是好的。",
+      "en": "Evan set his bag down and asked why his father didn't throw the slippers away. His father said the soles were still good."
+    },
+    {
+      "vi": "— Con mua đôi mới để trong tủ rồi mà.",
+      "zh-Hans": "——我不是买了双新的放在柜子里了吗？",
+      "en": "“I bought you a new pair. They're in the cupboard.”"
+    },
+    {
+      "vi": "— Đôi mới để đi ra ngoài. Cái này đi trong nhà.",
+      "zh-Hans": "——新的留着出门穿。这个在家穿。",
+      "en": "“The new ones are for going out. These are for indoors.”"
+    },
+    {
+      "vi": "Việt ngồi xuống, cầm chiếc dép nhìn một lúc. Chỗ thủng thực ra đã rộng lắm rồi, nhưng khi cha kéo dây, chiếc quai lại khít vào đúng vị trí. Ông xỏ chân thử, đứng lên đi vài bước, hài lòng.",
+      "zh-Hans": "卓越坐下来，拿起拖鞋看了一会儿。那个洞其实已经很大了，但父亲把带子一拉，鞋带又严丝合缝地回到了原来的位置。他穿上试了试，站起来走了几步，露出满意的神色。",
+      "en": "Evan sat down, took the slipper, and looked at it for a while. The hole was actually quite wide now, but when his father pulled the strap, it fit neatly back into position. He slipped his foot into it, stood up, and took a few steps, satisfied."
+    },
+    {
+      "vi": "— Hôm nay con đi đâu?",
+      "zh-Hans": "——你今天去哪儿了？",
+      "en": "“Where did you go today?”"
+    },
+    {
+      "vi": "— Xin làm ở một cái xưởng.",
+      "zh-Hans": "——去一家作坊找工作。",
+      "en": "“I applied for work at a workshop.”"
+    },
+    {
+      "vi": "— Xưởng gì?",
+      "zh-Hans": "——什么作坊？",
+      "en": "“What sort of workshop?”"
+    },
+    {
+      "vi": "— Làm biển với đồ gỗ.",
+      "zh-Hans": "——做招牌和木制品。",
+      "en": "“They make signs and wooden things.”"
+    },
+    {
+      "vi": "Cha anh nhìn vào đôi tay anh. Anh chờ ông hỏi sao một người học bao nhiêu năm lại đi làm ở xưởng. Ông chỉ hỏi:",
+      "zh-Hans": "父亲望着他的双手。他等着老人问，为什么读了那么多年书，却要跑去作坊里做工。父亲只是问道：",
+      "en": "His father looked at his hands. Evan waited for him to ask why someone who had studied for so many years was going to work in a workshop. Instead his father only asked:"
+    },
+    {
+      "vi": "— Có gần nhà không?",
+      "zh-Hans": "——离家近吗？",
+      "en": "“Is it close to home?”"
+    },
+    {
+      "vi": "— Đi một đoạn xe buýt, xuống đi bộ thêm chút nữa.",
+      "zh-Hans": "——坐一段公共汽车，下车再走一小段路。",
+      "en": "“A ride on the bus, and a bit of walking after I get off.”"
+    },
+    {
+      "vi": "— Thế bữa trưa làm sớm, đến giờ con đi.",
+      "zh-Hans": "——那午饭早点做，到时间你就走。",
+      "en": "“Then we'll make lunch early so you can leave on time.”"
+    },
+    {
+      "vi": "Việt đi lấy gạo. Buổi sáng ông cụ vẫn tự dọn được phòng và xuống tầng dưới mua vài thứ, nhưng chuyện ăn uống, đi lấy thuốc đã được kê hoặc việc gì phải đi xa thì Việt thường lo. Lúc còn làm ở Lam Trục, anh đã sắp xếp nhiều ngày ở nhà, tranh thủ quãng nghỉ. Sau khi mất việc, anh tưởng mình sẽ rảnh hơn. Những ngày không nhận được việc mới, anh lại thường ngồi trước máy tính đến khuya, thử các công cụ, xem hồ sơ tuyển dụng, so sánh giá dịch vụ. Cha anh đi ngang qua phòng, thấy anh ngồi đúng cái ghế ấy, vẫn tưởng ban ngày anh đang làm cho một công ty.",
+      "zh-Hans": "卓越去拿米。早上老人仍然可以自己整理房间、下楼买些东西，但吃饭、去取已经开好的药或者其他需要出远门的事，通常都是卓越负责。还在蓝轴系统公司工作时，他已经把许多天安排成在家办公，利用工作间歇去办这些事情。失业之后，他以为自己会有更多空余时间。可那些没有接到新活儿的日子，他反而经常在电脑前坐到深夜，试用工具、看招聘信息、比较服务报价。父亲从房间经过，看见他仍然坐在原来的椅子上，白天还以为他正在为某家公司工作。",
+      "en": "Evan went to get the rice. In the mornings the old man could still tidy his own room and go down a floor to buy a few things, but it was usually Evan who handled meals, collecting prescribed medication, or anything requiring a trip farther away. While still at Lam Trục Systems, he'd arranged many days of working from home, making use of breaks. After losing his job, he had thought he would have more free time. Instead, on days when he received no new work, he often sat in front of the computer until late, trying tools, looking at job listings and comparing service prices. When his father passed his room and saw him on the same chair, he still assumed that during the day Evan was working for a company."
+    },
+    {
+      "vi": "— Con chưa chắc làm lâu đâu nhé — Việt nói từ bếp.",
+      "zh-Hans": "——我不一定会在那里做很久。——卓越从厨房里说道。",
+      "en": "“I might not be working there for long, you know,” Evan said from the kitchen."
+    },
+    {
+      "vi": "— Ừ. Thì đi thử.",
+      "zh-Hans": "——嗯。试试看呗。",
+      "en": "“All right. Just give it a try.”"
+    },
+    {
+      "vi": "Ông cụ đặt đôi dép cạnh cửa, đi vào lấy bát. Việt không hiểu nổi vì sao những lời đơn giản ấy làm anh nhẹ người hơn hẳn các câu tự động viên mình đọc trên mạng.",
+      "zh-Hans": "老人把拖鞋放到门边，进屋拿碗。卓越也不知道为什么，这几句简单的话，比他在网上读过的那些自我激励的语句让他轻松得多。",
+      "en": "His father placed the slippers beside the door and went in to get the bowls. Evan couldn't understand why those simple words made him feel so much more at ease than the words of self-encouragement he'd read online."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Buổi làm đầu tiên, Việt được giao phân loại mẫu vật liệu, ghi lại tên và tình trạng theo danh sách của xưởng. Người phụ trách là anh Chí, hơn Việt vài tuổi, thường nói rất ít. Anh đưa cho Việt một cái thước và chỉ những món cần ghi lại kích thước. Có món cùng màu nhưng mặt bên khác nhau, nhìn qua ảnh khó phân biệt.",
+      "zh-Hans": "第一次去作坊工作，卓越被分配的任务是将材料样品分类，按照作坊的清单记录名称和状态。负责人叫志扬，比卓越大几岁，平时话很少。他给了卓越一把尺子，指了指哪些东西需要记下尺寸。有些样品颜色一样，侧面却不同，单从照片上很难分辨。",
+      "en": "During his first shift, Evan was asked to sort material samples and record their names and condition in accordance with the workshop inventory. The person in charge was Leo, a few years older than Evan and usually a man of few words. He gave Evan a ruler and showed him which items needed their dimensions recorded. Some shared a color but had different sides, making them hard to distinguish from a photograph."
+    },
+    {
+      "vi": "Việt ghi xong một dãy, nghĩ công việc tương đối dễ. Đến lúc Chí đối chiếu, anh mới biết mình đã đặt nhầm hai tấm mẫu. Tên chúng chỉ khác nhau một chữ, nhưng mỗi tấm dùng cho một loại bề mặt khác.",
+      "zh-Hans": "卓越记完一排，觉得这项工作还算容易。等到志扬来核对，他才发现自己把两片样品放错了。两者的名称只相差一个字，但各自是用在不同种类表面上的。",
+      "en": "Evan finished recording one row and thought the task relatively easy. Only when Leo cross-checked the items did he discover that he'd put two samples in the wrong places. Their names differed by just one word, but the two were intended for different surfaces."
+    },
+    {
+      "vi": "— Nếu đưa khách xem nhầm, đến lúc làm không giống cái họ chọn thì phải giải thích mất công — Chí nói.",
+      "zh-Hans": "——要是给顾客看错了，最后做出来的东西不像人家选的那个，解释起来可费劲。——志扬说道。",
+      "en": "“If we show a customer the wrong one and the finished work doesn't look like what they chose, it'll take a lot of explaining,” Leo said."
+    },
+    {
+      "vi": "Việt xin lỗi, bắt đầu lại. Anh đề nghị chụp ảnh rồi dùng công cụ nhận diện để lập danh mục nhanh. Chí hỏi chụp mặt nào. Việt nói chụp mặt có màu.",
+      "zh-Hans": "卓越道了歉，重新开始。他提议拍照，再借助识别工具迅速建立目录。志扬问拍哪一面。卓越说拍带颜色的那面。",
+      "en": "Evan apologized and started over. He suggested taking photographs and using a recognition tool to catalogue them quickly. Leo asked which side he would photograph. Evan said the colored side."
+    },
+    {
+      "vi": "— Thế khách muốn biết mặt sau ra sao?",
+      "zh-Hans": "——那如果顾客想知道背面是什么样呢？",
+      "en": "“What if a customer wants to know what the underside looks like?”"
+    },
+    {
+      "vi": "Anh bổ sung ảnh mặt sau. Chí lại hỏi làm sao biết tấm trong ảnh chính là tấm đang để ở ngăn thứ ba nếu sau này có ai chuyển chỗ. Việt nhìn những món đồ, rồi nhìn bảng ghi. Cuối cùng hai người thống nhất giữ tên và dấu nhận biết rõ ràng cho từng mẫu, chụp ảnh để tra lại chứ không dùng ảnh thay việc đối chiếu.",
+      "zh-Hans": "卓越又补充了背面的照片。志扬接着问，要是以后有人把样品换了地方，怎么知道照片里的那一片，就是现在放在第三格里的那一片。卓越看看那些东西，再看看记录表。最后两个人同意，每份样品仍保留清晰的名称和标记，用照片辅助查找核对，而不取代实际核对的步骤。",
+      "en": "He added photographs of the back. Leo then asked how anyone would know that the sample in the image was the one currently in the third compartment if somebody changed its location later. Evan looked at the objects, then at the record sheet. In the end the two agreed to keep clear names and identifying marks for each sample, using photographs for reference rather than replacing physical comparison with images."
+    },
+    {
+      "vi": "Khi xong, Việt ngồi nghỉ bên cửa. Hai ngón tay anh dính bụi, một vết nhỏ trên mu bàn tay chắc do cọ vào mép chiếc kệ. Anh lấy khăn lau. Chí đi ngang thấy vậy, lấy cho anh một cốc nước.",
+      "zh-Hans": "干完活，卓越坐在门边休息。他两根手指沾满灰尘，手背上有一道小划痕，大概是蹭到架子的边缘了。他拿块布擦了擦。志扬经过看见，给他拿来一杯水。",
+      "en": "When they finished, Evan sat near the door to rest. Two of his fingers were dusty, and a small mark on the back of his hand was probably from brushing the edge of a shelf. He wiped it with a cloth. Leo noticed as he walked past and got him a glass of water."
+    },
+    {
+      "vi": "— Trước cậu làm ở đâu?",
+      "zh-Hans": "——你以前在哪儿工作？",
+      "en": "“Where did you work before?”"
+    },
+    {
+      "vi": "— Lam Trục Systems.",
+      "zh-Hans": "——蓝轴系统公司。",
+      "en": "“Lam Trục Systems.”"
+    },
+    {
+      "vi": "— Cái công ty lớn gần bờ biển ấy à?",
+      "zh-Hans": "——海边附近那家大公司？",
+      "en": "“That big company near the coast?”"
+    },
+    {
+      "vi": "— Vâng.",
+      "zh-Hans": "——是的。",
+      "en": "“Yes.”"
+    },
+    {
+      "vi": "— Sao sang đây?",
+      "zh-Hans": "——怎么到这儿来了？",
+      "en": "“What brought you here?”"
+    },
+    {
+      "vi": "— Bị cắt giảm.",
+      "zh-Hans": "——被裁员了。",
+      "en": "“I was laid off.”"
+    },
+    {
+      "vi": "Chí ừ một tiếng. Anh đặt cốc lên bàn, kéo ghế ngồi một lát. Anh nói hồi trước mình cũng từng làm ở một cửa hàng đồ gia dụng, sau cửa hàng đóng cửa thì theo người thân đi học nghề. Bây giờ vẫn có những việc ở xưởng anh không làm, phải gọi người khác.",
+      "zh-Hans": "志扬嗯了一声。他把杯子放在桌上，拉过椅子坐了一会儿。他说自己过去也曾在一家家居用品店工作；后来商店关了门，就跟着亲戚去学手艺。直到现在，作坊里仍有些活儿他做不了，必须叫别人来。",
+      "en": "Leo murmured an acknowledgment. He set the glass on the table, pulled up a chair, and sat for a while. He said that in the past he had worked in a homewares shop as well. After it closed, he'd followed a relative into training for a trade. Even now there were some jobs in the workshop that he didn't do and had to call someone else to do."
+    },
+    {
+      "vi": "Việt hỏi học bao lâu mới quen tay. Chí đáp tùy việc, có thứ làm được trong mấy tuần, có thứ lâu hơn nhiều. Quan trọng là biết cái gì mình chưa làm được.",
+      "zh-Hans": "卓越问，学多久手才熟。志扬回答说得看具体的活儿，有些几个星期就能做，有些得很久。要紧的是知道自己还有哪些东西不会做。",
+      "en": "Evan asked how long it took to become proficient. Leo replied that it depended on the task; some could be done in a few weeks, while others took much longer. The important thing was knowing what you still couldn't do."
+    },
+    {
+      "vi": "Buổi chiều ấy, Việt về nhà khi áo đã có mùi gỗ và mồ hôi. Anh ăn cơm, rửa bát rồi mở máy tính. Một bản thiết kế của anh đăng lên mạng hôm trước được nhiều người khen. Có người hỏi dùng công cụ nào để tạo ra hiệu ứng ấy. Anh trả lời tên công cụ, hướng dẫn một thao tác nhỏ, nhận được lời cảm ơn.",
+      "zh-Hans": "那个下午，卓越回家时，衣服上已经沾上了木料和汗水的气味。他吃饭、洗碗，然后打开电脑。前一天发到网上的一张设计稿受到了不少人的夸赞。有人问他是用什么工具做出那种效果的。他回复了工具名称，讲解了一个小操作，得到了对方的感谢。",
+      "en": "That afternoon, when Evan got home, his shirt smelled of wood and sweat. He ate dinner, washed the dishes, and opened his computer. A design he'd posted online the day before had received a lot of praise. Someone asked what tool he'd used to produce that effect. He named the tool, explained one small operation, and received a thank-you."
+    },
+    {
+      "vi": "Anh ngồi nhìn hình ảnh rất lâu. Một buổi làm việc ở xưởng có thể chẳng đáng kể với số thời gian anh vừa bỏ ra để tạo hình đó. Nhưng không ai đã trả tiền cho bức ảnh.",
+      "zh-Hans": "他坐着，久久望着那张图。相比他刚用来创作那个图像的时间，在作坊工作一下午也许算不了什么。然而并没有人给那张图付过钱。",
+      "en": "He sat looking at the image for a long time. An afternoon's work in the workshop might have been nothing compared with the time he'd spent producing that image. But no one had paid him for it."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Ông Kỳ giao Việt thử làm mẫu cho một cửa hàng giặt đồ trong phố. Chủ cửa hàng thuê một mặt bằng nhỏ bên dưới dãy nhà, muốn thay biển đã bạc màu. Khách đưa một tấm ảnh tham khảo có nền xám, chữ mảnh và một hình con chim nằm ở góc.",
+      "zh-Hans": "子奇让卓越试着给街上的一家洗衣店设计样稿。店主租了一排房屋楼下的一间小门面，想把已经褪色的招牌换掉。顾客给了一张参考图：灰色底，细细的字，角落里有只鸟的图案。",
+      "en": "Oscar assigned Evan to try making a mockup for a laundry shop on the street. The shopkeeper rented a small ground-floor commercial unit in a row of houses and wanted to replace her faded sign. The customer supplied a reference image with a gray background, thin lettering, and a bird in one corner."
+    },
+    {
+      "vi": "Việt mở máy tạo một loạt phương án, chọn ra ba bản đẹp nhất. Anh đem tới xưởng, tự tin nghĩ lần này mới là dịp mình giúp được nhiều hơn.",
+      "zh-Hans": "卓越打开电脑做出一系列方案，选出最漂亮的三个。他带到作坊，自信地想，这回总算有机会让自己多帮上点忙了。",
+      "en": "Evan opened his computer, generated a series of alternatives, and selected the three best-looking ones. He took them to the workshop, confident that this time he would finally have the chance to be more useful."
+    },
+    {
+      "vi": "Ông Kỳ nhìn rồi hỏi kích thước cửa hàng.",
+      "zh-Hans": "子奇看了看，问店面的尺寸。",
+      "en": "Oscar looked them over and asked about the shop's dimensions."
+    },
+    {
+      "vi": "— Em có hình mặt tiền đây.",
+      "zh-Hans": "——我这里有门面的照片。",
+      "en": "“I've got a photo of the frontage here.”"
+    },
+    {
+      "vi": "— Hình không phải kích thước.",
+      "zh-Hans": "——照片不是尺寸。",
+      "en": "“A photo isn't a measurement.”"
+    },
+    {
+      "vi": "— Khách bảo chiều ngang bằng cái biển cũ.",
+      "zh-Hans": "——顾客说横向的宽度跟旧招牌一样。",
+      "en": "“The customer said it should be as wide as the old sign.”"
+    },
+    {
+      "vi": "— Biển cũ còn đấy. Phải hỏi họ có cho đo tận nơi không.",
+      "zh-Hans": "——旧招牌还在呢。得问问人家能不能到现场去量。",
+      "en": "“The old sign is still there. We have to ask whether they'll let us measure it on site.”"
+    },
+    {
+      "vi": "Việt cùng Chí đến cửa hàng vào cuối buổi chiều. Chị chủ đang tất bật trả đồ cho khách, thấy họ tới thì xin đợi một lát. Việt ngồi cạnh cửa, quan sát những người ra vào. Có người tới nhận quần áo, ngẩng lên nhìn bảng từ phía vỉa hè rồi mới rẽ vào. Có người đẩy xe đi chậm, thấy chữ mới dừng. Hàng cây bên đường che gần hết một phía của biển cũ.",
+      "zh-Hans": "傍晚时分，卓越和志扬一起去了洗衣店。店主正忙着把衣物交还给顾客，看见两人到来，就请他们等等。卓越坐在门边，看着进进出出的人。有来取衣服的人站在人行道上先抬头看看招牌，然后才转进店里。有人推着车慢慢走，看到字才停下来。路旁的树遮住了旧招牌的一边，几乎什么也看不到。",
+      "en": "Evan and Leo went to the shop toward the end of the afternoon. The woman who ran it was busily handing clothes back to customers. Seeing them arrive, she asked them to wait a little. Evan sat by the door and watched the people going in and out. Some who came to collect laundry looked up at the sign from the pavement before turning in. Others wheeled their vehicles along slowly and stopped when they saw the lettering. A row of roadside trees hid almost one entire side of the old sign."
+    },
+    {
+      "vi": "Mẫu chữ mảnh anh chọn trông rất thanh nhã trên màn hình. Đứng chếch từ bên kia đường, nhìn chiếc biển hiện tại, anh bắt đầu nghi ngờ nó có còn đọc được hay không.",
+      "zh-Hans": "他选的细字体在屏幕上看起来很雅致。站在街对面斜着望向现有的招牌时，他开始怀疑那种字还能不能读清楚。",
+      "en": "The thin lettering he'd selected looked elegant on a screen. Standing diagonally across the road, looking at the current sign, he began to doubt whether it would still be readable."
+    },
+    {
+      "vi": "Anh hỏi chủ cửa hàng người ta thường tìm đến đây vì thấy biển hay do hẹn trước. Chị nói cả hai. Những người lần đầu thường nhầm với cửa hàng bán quần áo cách đó vài căn. Chị không cần hình con chim, chỉ thích cái màu trong bức ảnh tham khảo. Muốn người ta nhìn vào biết đây là tiệm giặt.",
+      "zh-Hans": "他问店主，人们通常是看见招牌才找到这里，还是事先约好的。她说两种都有。头一次来的常常和隔了几间门面的服装店弄混。她不需要鸟的图案，只喜欢参考图片里的颜色。她希望别人一眼就看出来这里是洗衣店。",
+      "en": "He asked the shopkeeper whether people generally found the shop by seeing the sign or came by prior arrangement. She said both. First-time customers often confused it with a clothes shop a few premises away. She didn't need the image of a bird; she just liked the color in the reference picture. She wanted people to see at a glance that this was a laundry."
+    },
+    {
+      "vi": "— Vậy mình giữ màu chị thích, còn chữ rõ hơn nhé?",
+      "zh-Hans": "——那我们保留您喜欢的颜色，文字弄清楚一点儿，好吗？",
+      "en": "“Then let's keep the color you like and make the wording clearer?”"
+    },
+    {
+      "vi": "— Cứ cho chị xem. Nhưng đừng làm to đến mức thô quá.",
+      "zh-Hans": "——给我看看就行。不过别大得太粗俗。",
+      "en": "“Show me what you've got. Just don't make it so big that it looks crude.”"
+    },
+    {
+      "vi": "Chí đo phần vị trí cần thiết theo công việc của mình. Việt xin phép chụp mặt tiền, tránh chụp người đi qua và những món đồ của khách đang đặt trên quầy. Về xưởng, anh tạo lại bản mẫu với tỷ lệ được xác nhận. Anh thử nhiều bố cục bằng AI, rồi tự chọn phương án có chữ rõ, tương phản tốt hơn. Chí đưa anh một vài mẫu bề mặt, giải thích hình trên máy khác vật liệu thực như thế nào khi để ngoài ánh sáng.",
+      "zh-Hans": "志扬按自己的职责测量了需要安装招牌的位置。卓越得到允许后拍摄门面，避开路过的人和柜台上摆着的顾客物品。回到作坊，他按照确认过的比例重新制作样稿。他用AI试了许多布局，然后自己挑了一个文字更清晰、对比更好的方案。志扬拿给他一些材料表面样品，解释放在室外光线下，实际材料如何不同于电脑里的图像。",
+      "en": "Leo measured the relevant installation area as part of his work. Evan asked permission to photograph the frontage, avoiding people walking past and customers' goods on the counter. Back at the workshop he recreated the mockups using confirmed proportions. He tried several layouts with AI, then selected a version himself with clearer lettering and better contrast. Leo showed him a few surface samples and explained how the real materials, when placed outside in the light, differed from images on a computer."
+    },
+    {
+      "vi": "Mỗi lần Việt nghĩ đã xong, lại có một chuyện phát sinh. Phần chữ anh muốn đặt lệch khỏi giữa vướng một thứ trên mặt tiền. Một màu rất đẹp trong bản xem thử không tương ứng hẳn với mẫu sẵn có. Nếu đổi sang loại khác, chủ cửa hàng phải trả thêm. Việt đề nghị hai phương án có mức chi phí khác nhau để khách lựa chọn, không hứa bản nào sẽ giống ảnh tuyệt đối.",
+      "zh-Hans": "每次卓越觉得已经做完，总有新的问题冒出来。他想把文字偏离中心，却与门面上的某样东西冲突。一种在预览稿里很漂亮的颜色，并不完全对应现有的样品。要换用另一种材料，店主就得多付钱。卓越提出两个不同费用的方案，供顾客选择，没有承诺哪一种会和图片毫无差别。",
+      "en": "Every time Evan thought he was done, something else came up. The off-center lettering he wanted would be obstructed by something on the frontage. A color that looked beautiful in the preview didn't correspond exactly to the samples in stock. Switching to another kind of material would cost the shopkeeper extra. Evan proposed two versions at different prices for her to choose between, without promising an exact match to an image."
+    },
+    {
+      "vi": "Chị chủ chọn phương án giản dị hơn cả. Chữ lớn, bỏ con chim, giữ nền sáng hơn một chút.",
+      "zh-Hans": "店主选择了最朴素的一个方案。字大些，去掉鸟的图案，底色再浅一点。",
+      "en": "The shopkeeper chose the simplest version of all. Larger lettering, no bird, and a slightly lighter background."
+    },
+    {
+      "vi": "— Thế này được rồi em ạ, nhìn là biết chỗ giặt.",
+      "zh-Hans": "——这个就可以了。看一眼就知道是洗衣的地方。",
+      "en": "“This will do. People will be able to see immediately that it's a laundry.”"
+    },
+    {
+      "vi": "Anh hơi tiếc phương án mình thích nhất. Trong buổi bàn giao thiết kế, anh đưa bản đã chốt cùng ghi chú về phần cần kiểm tra lại trước khi thi công. Ông Kỳ xác nhận công thiết kế được trả theo thỏa thuận; công việc gia công và lắp do người của xưởng đảm nhiệm. Việt sẽ không tham gia phần chưa được học.",
+      "zh-Hans": "他对自己最喜欢的方案略有遗憾。在设计交付时，他提交了最终确定的版本，并注明施工前需要重新查验的部分。子奇确认设计费用将依照约定支付；加工和安装交由作坊的人负责。卓越不会参加自己尚未学过的环节。",
+      "en": "He felt a little regret about his favorite version. At the design handover, he presented the approved version along with notes on the things that needed rechecking prior to fabrication. Oscar confirmed that the design would be paid as agreed, and fabrication and installation would be done by the workshop's staff. Evan would not participate in the aspects he hadn't yet been trained in."
+    },
+    {
+      "vi": "— Cậu thấy lần này mất bao lâu? — ông hỏi.",
+      "zh-Hans": "——你觉得这次花了多少时间？——子奇问道。",
+      "en": "“How long do you think that took you this time?” he asked."
+    },
+    {
+      "vi": "— Phần tạo mẫu chưa tới một buổi. Còn lại đi lại với sửa nhiều hơn.",
+      "zh-Hans": "——做样稿没用半天。剩下的来回跑和修改，花的时间更多。",
+      "en": "“Creating the mockups took less than one session. Traveling there and back and making revisions took longer.”"
+    },
+    {
+      "vi": "— Vậy lần sau đừng báo khách là một buổi làm xong cái biển.",
+      "zh-Hans": "——那下次别告诉顾客一下午就能做完一块招牌。",
+      "en": "“Then next time don't tell the customer an entire sign can be finished in one afternoon.”"
+    },
+    {
+      "vi": "Việt bật cười. Anh nhớ những lần khách ở công ty cũ nhìn một bản giao diện và hỏi vì sao chỉ việc đổi màu nút mà mất nhiều ngày. Câu trả lời của anh bao giờ cũng dài hơn câu hỏi. Đến giờ, khi chính mình nhìn xưởng, anh cũng đã từng nghĩ không hiểu sao một mẫu biển lại phải hỏi nhiều như thế.",
+      "zh-Hans": "卓越笑出声来。他想起以前，客户看着旧公司的界面设计稿，总问为什么只不过改个按钮的颜色就要花好几天。自己的答案永远比他们的问题要长。而如今他自己来到作坊，也曾不明白为什么设计一块招牌，要问这么多问题。",
+      "en": "Evan burst out laughing. He remembered occasions at his former company when customers looked at a screen design and asked why merely changing a button color took several days. His answer was always longer than the question. When he had first looked at this workshop, he too hadn't understood why a mockup for a sign required so many questions."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Hôm lắp xong biển, Việt qua xem từ bên ngoài. Chị chủ vừa đem một giỏ quần áo ra quầy, nhận ra anh liền vẫy tay. Chị bảo một khách mới đến nhờ nhìn thấy chữ từ phía ngã đường, không biết có phải do biển mới không, nhưng chị thấy dễ nhìn.",
+      "zh-Hans": "安装完招牌的那天，卓越经过那里，从店外看了看。店主刚把一筐衣服拿到柜台边，认出他便招手。她说有个新顾客是从岔路口看到了字才来的，不知道是不是新招牌的功劳，不过她自己觉得看起来更清楚了。",
+      "en": "On the day the sign was fitted, Evan went by to see it from the outside. The shopkeeper had just brought a basket of clothes to the counter. Recognizing him, she waved. She said a new customer had come in after seeing the lettering from the intersection. She didn't know whether that was because of the new sign, but it seemed easier to read."
+    },
+    {
+      "vi": "Việt đi qua bên kia đường rồi quay lại. Tấm biển không đẹp bằng bản render ban đầu của anh. Có một đoạn bóng đổ từ mái che, màu nền cũng hơi khác. Nhưng chữ đứng rõ ràng trên một mặt bằng mà anh đã thực sự bước vào.",
+      "zh-Hans": "卓越走到马路对面，又走了回来。那块招牌没有他最初的渲染图那么漂亮。从遮棚上投下来一片阴影，底色也略有不同。不过文字清清楚楚地立在那里，就在他真正进去过的一间门面上。",
+      "en": "Evan crossed the road and came back again. The sign wasn't as beautiful as his initial render. A shadow fell across it from the awning, and the background color was a little different, too. But the lettering stood clearly on the frontage of a place he had actually walked into."
+    },
+    {
+      "vi": "Anh chụp một hình riêng của biển sau khi được chủ cửa hàng đồng ý. Trong hồ sơ công việc, lần này bên cạnh ảnh mẫu sẽ có một ảnh thật và vài dòng ghi rõ anh đảm nhiệm phần nào, những phần khác thuộc về đội xưởng. Anh không muốn người xem hiểu nhầm mình đã biết làm tất cả.",
+      "zh-Hans": "经店主同意后，他拍了一张只包含招牌的照片。这一次，他的作品集里样稿照片旁边会有一张实拍图，还有几行字，明确写着自己负责哪个部分，其他部分属于作坊团队。他不希望浏览的人误以为自己已经什么都会做。",
+      "en": "With the shopkeeper's permission, he took a photograph specifically of the sign. In his portfolio, this time there would be a picture of real work alongside the mockup, and a few lines stating exactly which part he had been responsible for and which parts belonged to the workshop team. He didn't want anyone to mistake him for having learned how to do everything."
+    },
+    {
+      "vi": "Ở trạm xe, Việt nhận được tin nhắn của một người quen cũ hỏi có muốn nhận làm một số ảnh minh họa trong tuần tới không. Anh định trả lời ngay là được. Rồi anh nhìn đoạn lịch trong điện thoại, nhớ buổi học việc và cả buổi đã hẹn ở nhà. Anh hỏi thời hạn, số ảnh, các yêu cầu sửa. Người quen bảo chưa có yêu cầu cụ thể, cứ làm vài ảnh trước cho bên thuê chọn. Việt đề nghị đợi đến khi nội dung rõ ràng hơn mới xác nhận. Người kia không nhắn lại ngay. Anh cất máy, lên xe.",
+      "zh-Hans": "在车站，卓越收到一个老相识的消息，问他下周愿不愿意接一些插图来做。他本想立刻答应。后来他看了看手机里的时间表，记起去作坊学习的时段，还有一段已经约好在家处理事情的时间。他询问截止日期、插图数量和修改要求。熟人说暂时没有具体要求，先做几张给委托方选就是了。卓越提议等具体内容更清楚后再作确认。对方没有马上回消息。他收起手机，上了车。",
+      "en": "At the bus stop, Evan received a message from an old acquaintance asking whether he wanted to make some illustrations in the coming week. He was about to reply immediately that he would. Then he looked at the schedule on his phone and remembered his training sessions and a time already set aside at home. He asked about the deadline, the number of illustrations, and revisions. His acquaintance said there were no specific requirements yet; Evan could just make a few images for the client to choose from. Evan suggested waiting until the details were clearer before confirming. The other person didn't reply at once. He put his phone away and got on the bus."
+    },
+    {
+      "vi": "Về đến nhà, cha anh đang ngồi nghe bản tin. Trên màn hình có hình một nhà kho dùng các thiết bị tự động ở một quốc gia khác. Người dẫn chương trình nói hiệu suất đã tăng, còn việc làm bảo trì cũng có yêu cầu kỹ năng mới. Ông cụ nghe một lúc, hỏi Việt những việc cậu làm ở xưởng có bị máy làm mất không.",
+      "zh-Hans": "回到家，父亲正在听新闻。屏幕上播放另一个国家采用自动化设备的一座仓库的画面。主持人说效率提高了，维护岗位也出现了新的技能要求。老人听了一会儿，问卓越，现在在作坊做的那些工作，会不会也被机器取代。",
+      "en": "When he got home, his father was sitting listening to the news. On the screen was an image of a warehouse using automated equipment in another country. The presenter said efficiency had increased and maintenance jobs had new skill requirements, too. The old man listened for a moment, then asked Evan whether the work he did at the workshop might also be taken over by machines."
+    },
+    {
+      "vi": "— Có chứ bố. Nhiều việc người ta đã dùng máy lâu rồi. Sau này chắc thêm nữa.",
+      "zh-Hans": "——当然会啊，爸。很多工作早就用机器了。以后估计会更多。",
+      "en": "“Of course, Dad. People have used machines for many things for a long time. They'll probably use them for more in the future.”"
+    },
+    {
+      "vi": "— Thế con học làm gì?",
+      "zh-Hans": "——那你学来做什么？",
+      "en": "“Then what are you learning it for?”"
+    },
+    {
+      "vi": "Việt thay áo, treo lên móc. Anh chưa có một câu trả lời hay. Chỉ biết nếu hiểu một ít về vật liệu, về cách người ta sử dụng đồ và nơi đồ được đặt, lần sau anh sẽ không đem một tấm ảnh tới rồi tưởng mình đã biết đủ.",
+      "zh-Hans": "卓越换下衣服，挂到衣钩上。他还没有一个像样的答案。他只知道，如果多了解一点材料、人们如何使用东西，以及东西摆放的地方，下次就不会只拿一张图片过去，还以为自己已经知道得足够多了。",
+      "en": "Evan changed his shirt and hung it on a hook. He didn't have a good answer yet. He only knew that if he understood a little about materials, how people used things, and where those things went, then the next time he wouldn't bring in a picture and think he already knew enough."
+    },
+    {
+      "vi": "— Thì trước mắt có người cần những việc ấy. Con học được phần nào thì làm phần ấy.",
+      "zh-Hans": "——眼下还是有人需要这些工作的。我能学会哪一部分，就做哪一部分。",
+      "en": "“For the moment there are people who need that work. I'll do the parts I can learn.”"
+    },
+    {
+      "vi": "Cha anh gật đầu. Ông hỏi ngày hôm sau có thể đi lấy một món đồ đã gửi sửa ở gần nhà không. Việt xem lịch. Sáng hôm sau anh không đến xưởng nên có thể đi cùng ông. Chiều lại có một buổi phụ sắp mẫu đã hẹn.",
+      "zh-Hans": "父亲点了点头。他问第二天能不能去附近取回送去修理的一件东西。卓越看看日程。明早不用去作坊，所以可以陪父亲过去。下午则已经约好去帮忙整理样品。",
+      "en": "His father nodded. He asked whether the next day they could go and pick up an item from nearby that he'd sent for repair. Evan checked his schedule. He wasn't going to the workshop in the morning and could go with him. In the afternoon he had another appointment to help organize samples."
+    },
+    {
+      "vi": "Sau bữa cơm, Việt vẫn mở máy, tiếp tục tìm việc thiết kế số. Anh nhận một lời hỏi về một bản giao diện nhỏ, gửi lại báo giá và phạm vi. Cả công việc đó lẫn công ở xưởng chưa đủ để có một tháng thu nhập như trước. Anh cũng chưa đủ tay nghề để nhận những đơn đồ gỗ riêng. Nhưng giờ đây hồ sơ của anh không chỉ có những thứ tồn tại trong màn hình.",
+      "zh-Hans": "吃完饭，卓越还是打开电脑，继续找数字设计的工作。他收到一个有关设计小型界面的询问，发过去自己的报价和服务范围。那份工作加上作坊的工钱，还不能让他拥有一个像从前那样的月收入。他也还没有足够的手艺去独立接木制品订单。不过现在，他的作品集并不只包含存在于屏幕里的东西了。",
+      "en": "After dinner, Evan still opened his computer and continued looking for digital design work. He received an inquiry about a small interface and sent back his quote and scope of work. That job and the workshop pay together wouldn't give him the monthly income he used to have. Nor did he yet have enough skill to take his own orders for wooden products. But nowadays his portfolio no longer contained only things that existed on a screen."
+    },
+    {
+      "vi": "Cha anh đi qua, đặt chiếc dép cũ đã sửa lại cạnh cửa phòng.",
+      "zh-Hans": "父亲经过，走到房门边放下刚修好的那双旧拖鞋。",
+      "en": "His father walked past and set the old slippers he'd repaired beside the door."
+    },
+    {
+      "vi": "— Mấy hôm nữa con hỏi người ở xưởng có chỗ nào làm chân ghế không nhé. Cái ghế ngoài bếp cứ lung lay.",
+      "zh-Hans": "——过几天你帮我问问作坊里的人，哪里有修椅子腿的。厨房那把椅子老是摇晃。",
+      "en": "“In a few days, ask the people at the workshop if they know where they repair chair legs, would you? That chair out in the kitchen keeps wobbling.”"
+    },
+    {
+      "vi": "Việt nói để con hỏi, rồi đứng dậy xem chiếc ghế. Nó đã được chêm một miếng bìa gấp. Anh không tự tháo ra sửa, chỉ nhìn những chỗ nối và thử ghi nhớ xem phải hỏi gì.",
+      "zh-Hans": "卓越说自己会问，然后站起来去看那把椅子。椅子腿下已经垫了片折叠的硬纸板。他并没有自行动手把椅子拆下来修，只是看看那些连接的地方，努力记住应该请教哪些问题。",
+      "en": "Evan said he'd ask, then stood up to look at the chair. A folded piece of cardboard had already been wedged underneath. He didn't take it apart to try repairing it himself, but just looked at the joints and tried to remember what he ought to ask."
+    },
+    {
+      "vi": "Ở chỗ làm cũ, người ta từng trả lương cho anh để nhận ra những điều mà người khác không để ý trên màn hình. Bây giờ anh còn phải học cách để ý đến cả chiếc ghế mình ngồi mỗi ngày.",
+      "zh-Hans": "以前的工作中，人家曾付工资请他找出别人没有注意到的屏幕上的问题。如今，他还得学习怎么留意自己每天坐的那把椅子。",
+      "en": "At his old workplace, he'd been paid to notice things on the screen that other people didn't. Now he also had to learn to pay attention to the very chair he sat on every day."
+    }
+  ]
+}

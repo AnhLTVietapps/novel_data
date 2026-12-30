@@ -1,0 +1,469 @@
+{
+  "story_id": "ho-so-vat-song",
+  "story_title": "Hồ Sơ Vật Sống",
+  "title_zh": "异生档案",
+  "title_en": "The Anomalous Life Archives",
+  "volume": 1,
+  "volume_title": "Căn Hộ Không Người",
+  "story_status": "ongoing",
+  "volume_draft_status": "completed",
+  "edition": "long",
+  "planned_volume_chapters": 20,
+  "planned_chapters": null,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "vi",
+    "zh-Hans",
+    "en"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "vi_words": 57623,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Chương 1 — Đơn khiếu nại lúc nửa đêm",
+      "vi_words": 2821,
+      "file": "chapters/1.json",
+      "title_vi": "Chương 1 — Đơn khiếu nại lúc nửa đêm",
+      "title_zh-Hans": "第一章——午夜投诉",
+      "title_en": "Chapter 1 – The Midnight Complaint",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 1 — Đơn khiếu nại lúc nửa đêm",
+        "zh-Hans": "第一章——午夜投诉",
+        "en": "Chapter 1 – The Midnight Complaint"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Chương 2 — Người bảo vệ",
+      "vi_words": 2830,
+      "file": "chapters/2.json",
+      "title_vi": "Chương 2 — Người bảo vệ",
+      "title_zh-Hans": "第二章——保安",
+      "title_en": "Chapter 2 – The Security Guard",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 2 — Người bảo vệ",
+        "zh-Hans": "第二章——保安",
+        "en": "Chapter 2 – The Security Guard"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Chương 3 — Căn hộ 704",
+      "vi_words": 2932,
+      "file": "chapters/3.json",
+      "title_vi": "Chương 3 — Căn hộ 704",
+      "title_zh-Hans": "第三章——704公寓",
+      "title_en": "Chapter 3 — Apartment 704",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 3 — Căn hộ 704",
+        "zh-Hans": "第三章——704公寓",
+        "en": "Chapter 3 — Apartment 704"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Chương 4 — Ba người",
+      "vi_words": 2866,
+      "file": "chapters/4.json",
+      "title_vi": "Chương 4 — Ba người",
+      "title_zh-Hans": "第四章——三个人",
+      "title_en": "Chapter 4 — Three People",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 4 — Ba người",
+        "zh-Hans": "第四章——三个人",
+        "en": "Chapter 4 — Three People"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Chương 5 — Những người hàng xóm",
+      "vi_words": 2905,
+      "file": "chapters/5.json",
+      "title_vi": "Chương 5 — Những người hàng xóm",
+      "title_zh-Hans": "第五章——邻居们",
+      "title_en": "Chapter 5 – The Neighbors",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 5 — Những người hàng xóm",
+        "zh-Hans": "第五章——邻居们",
+        "en": "Chapter 5 – The Neighbors"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Chương 6 — Tiếng nước trong tường",
+      "vi_words": 2848,
+      "file": "chapters/6.json",
+      "title_vi": "Chương 6 — Tiếng nước trong tường",
+      "title_zh-Hans": "第六章——墙里的水声",
+      "title_en": "Chapter 6 – The Sound of Water in the Wall",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 6 — Tiếng nước trong tường",
+        "zh-Hans": "第六章——墙里的水声",
+        "en": "Chapter 6 – The Sound of Water in the Wall"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Chương 7 — Bữa cơm tối",
+      "vi_words": 2987,
+      "file": "chapters/7.json",
+      "title_vi": "Chương 7 — Bữa cơm tối",
+      "title_zh-Hans": "第七章——晚饭",
+      "title_en": "Chapter 7 – Dinner",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 7 — Bữa cơm tối",
+        "zh-Hans": "第七章——晚饭",
+        "en": "Chapter 7 – Dinner"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Chương 8 — Bản ghi âm",
+      "vi_words": 2967,
+      "file": "chapters/8.json",
+      "title_vi": "Chương 8 — Bản ghi âm",
+      "title_zh-Hans": "第八章——录音",
+      "title_en": "Chapter 8 – The Recording",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 8 — Bản ghi âm",
+        "zh-Hans": "第八章——录音",
+        "en": "Chapter 8 – The Recording"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Chương 9 — Một người mất tích",
+      "vi_words": 2950,
+      "file": "chapters/9.json",
+      "title_vi": "Chương 9 — Một người mất tích",
+      "title_zh-Hans": "第九章——一个失踪的人",
+      "title_en": "Chapter 9 – A Missing Person",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 9 — Một người mất tích",
+        "zh-Hans": "第九章——一个失踪的人",
+        "en": "Chapter 9 – A Missing Person"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Chương 10 — Tầng kỹ thuật",
+      "vi_words": 3000,
+      "file": "chapters/10.json",
+      "title_vi": "Chương 10 — Tầng kỹ thuật",
+      "title_zh-Hans": "第十章——设备层",
+      "title_en": "Chapter 10 – The Utility Level",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 10 — Tầng kỹ thuật",
+        "zh-Hans": "第十章——设备层",
+        "en": "Chapter 10 – The Utility Level"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Chương 11 — Bản vẽ năm 1989",
+      "vi_words": 2823,
+      "file": "chapters/11.json",
+      "title_vi": "Chương 11 — Bản vẽ năm 1989",
+      "title_zh-Hans": "第十一章——1989年的图纸",
+      "title_en": "Chapter 11 — The 1989 Plan",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 11 — Bản vẽ năm 1989",
+        "zh-Hans": "第十一章——1989年的图纸",
+        "en": "Chapter 11 — The 1989 Plan"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Chương 12 — Viện số 17",
+      "vi_words": 2866,
+      "file": "chapters/12.json",
+      "title_vi": "Chương 12 — Viện số 17",
+      "title_zh-Hans": "第十二章——第十七研究所",
+      "title_en": "Chapter 12 — Institute No. 17",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 12 — Viện số 17",
+        "zh-Hans": "第十二章——第十七研究所",
+        "en": "Chapter 12 — Institute No. 17"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Chương 13 — Người thuê nhà cuối cùng",
+      "vi_words": 2841,
+      "file": "chapters/13.json",
+      "title_vi": "Chương 13 — Người thuê nhà cuối cùng",
+      "title_zh-Hans": "第十三章——最后的住户",
+      "title_en": "Chapter 13 – The Last Tenant",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 13 — Người thuê nhà cuối cùng",
+        "zh-Hans": "第十三章——最后的住户",
+        "en": "Chapter 13 – The Last Tenant"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Chương 14 — Đừng trả lời",
+      "vi_words": 2864,
+      "file": "chapters/14.json",
+      "title_vi": "Chương 14 — Đừng trả lời",
+      "title_zh-Hans": "第十四章——不要回应",
+      "title_en": "Chapter 14 – Do Not Answer",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 14 — Đừng trả lời",
+        "zh-Hans": "第十四章——不要回应",
+        "en": "Chapter 14 – Do Not Answer"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Chương 15 — Sơ tán",
+      "vi_words": 2841,
+      "file": "chapters/15.json",
+      "title_vi": "Chương 15 — Sơ tán",
+      "title_zh-Hans": "第十五章——疏散",
+      "title_en": "Chapter 15 – Evacuation",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 15 — Sơ tán",
+        "zh-Hans": "第十五章——疏散",
+        "en": "Chapter 15 – Evacuation"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Chương 16 — Giọng nói của đội trưởng",
+      "vi_words": 2824,
+      "file": "chapters/16.json",
+      "title_vi": "Chương 16 — Giọng nói của đội trưởng",
+      "title_zh-Hans": "第十六章——队长的声音",
+      "title_en": "Chapter 16 – The Team Leader’s Voice",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 16 — Giọng nói của đội trưởng",
+        "zh-Hans": "第十六章——队长的声音",
+        "en": "Chapter 16 – The Team Leader’s Voice"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Chương 17 — Thứ sống trong tường",
+      "vi_words": 2831,
+      "file": "chapters/17.json",
+      "title_vi": "Chương 17 — Thứ sống trong tường",
+      "title_zh-Hans": "第十七章——活在墙里的东西",
+      "title_en": "Chapter 17 – What Lives in the Wall",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 17 — Thứ sống trong tường",
+        "zh-Hans": "第十七章——活在墙里的东西",
+        "en": "Chapter 17 – What Lives in the Wall"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Chương 18 — Phương án cách ly",
+      "vi_words": 2895,
+      "file": "chapters/18.json",
+      "title_vi": "Chương 18 — Phương án cách ly",
+      "title_zh-Hans": "第十八章——隔离方案",
+      "title_en": "Chapter 18 – The Isolation Plan",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 18 — Phương án cách ly",
+        "zh-Hans": "第十八章——隔离方案",
+        "en": "Chapter 18 – The Isolation Plan"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Chương 19 — Căn nhà im tiếng",
+      "vi_words": 2884,
+      "file": "chapters/19.json",
+      "title_vi": "Chương 19 — Căn nhà im tiếng",
+      "title_zh-Hans": "第十九章——寂静的房子",
+      "title_en": "Chapter 19 — The Silent House",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 19 — Căn nhà im tiếng",
+        "zh-Hans": "第十九章——寂静的房子",
+        "en": "Chapter 19 — The Silent House"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Chương 20 — Hồ sơ bị sửa",
+      "vi_words": 2848,
+      "file": "chapters/20.json",
+      "title_vi": "Chương 20 — Hồ sơ bị sửa",
+      "title_zh-Hans": "第二十章——被修改的档案",
+      "title_en": "Chapter 20 — The Altered Record",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chương 20 — Hồ sơ bị sửa",
+        "zh-Hans": "第二十章——被修改的档案",
+        "en": "Chapter 20 — The Altered Record"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:14:08Z"
+    }
+  ],
+  "completed_translation_chapters": 20,
+  "story_title_zh_Hans": "异生档案",
+  "story_title_en": "The Anomalous Life Archives",
+  "volume_title_zh_Hans": "无人公寓",
+  "volume_title_en": "The Unoccupied Apartment"
+}

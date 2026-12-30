@@ -1,0 +1,359 @@
+{
+  "story_title": "Hồ Sơ Vật Sống",
+  "story_title_zh-Hans": "异生档案",
+  "story_title_en": "The Anomalous Life Archives",
+  "volume": 1,
+  "volume_title": "Căn Hộ Không Người",
+  "volume_title_zh-Hans": "无人公寓",
+  "volume_title_en": "The Unoccupied Apartment",
+  "chapter": 17,
+  "chapter_title": {
+    "vi": "Chương 17 — Thứ sống trong tường",
+    "zh-Hans": "第十七章——活在墙里的东西",
+    "en": "Chapter 17 – What Lives in the Wall"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Buổi sáng, người giữ xe của ban quản lý mang tới cổng khối ba một tập giấy đã cong mép. Anh tìm được trong ngăn bàn những bản ghi việc sửa ống từ năm ngoái, liền hỏi đội điều tra có cần không. Văn Thâm nhận, giở xem từng tờ. Phần lớn là phiếu kê tiền thay van, thông cống, mua gioăng và thay bóng đèn. Có tờ chỉ viết bằng một nét bút nguệch ngoạc: kiểm tra thấm tầng hầm, chưa tìm được nguồn.",
+      "zh-Hans": "早晨，物业的停车管理员拿着一沓卷了边的纸来到三号楼门口。他在抽屉里找到去年维修管道的一些记录，便过来问调查组是否需要。文深接了过去，一张一张地翻看。大部分是更换阀门、疏通下水道、购买密封圈和更换灯泡的费用清单。有张纸上只有一行潦草的手写字：检查地下室渗水，暂未查到源头。",
+      "en": "In the morning, the management company's parking attendant brought a stack of papers with curled edges to the entrance of Building Three. He'd found records of pipe repairs from the previous year in his desk drawer and come to ask whether the investigators needed them. Simon accepted the papers and read them one by one. Most were bills for replacing valves, clearing drains, buying seals, and changing light bulbs. One bore only one scrawled handwritten line: basement seepage inspection, source as yet unidentified."
+    },
+    {
+      "vi": "Anh giữ tờ ấy lại cùng mấy tờ có ghi vị trí. Người giữ xe bảo đây là các khoản nhỏ, nếu muốn tìm hồ sơ thiết kế thì phải chờ ông Mã liên hệ người cũ. Văn Thâm nói họ đã có bản sao những thứ cần thiết, nhờ anh cứ giữ lại bất kỳ giấy tờ nào tìm được.",
+      "zh-Hans": "他保留了那一张和另外几张注明位置的纸。停车管理员说这些是些小开支，想找设计资料的话还得等马经理联系以前的人。文深说他们已经拿到了必要资料的副本，请他把能够找到的文件都保留下来。",
+      "en": "He set that paper aside, together with several other pages specifying locations. The parking attendant explained that these were minor expenses, and if they wanted design records they'd have to wait for Mr. Mason to contact the former staff. Simon told him they already had copies of the necessary material and asked him to retain any documents he could find."
+    },
+    {
+      "vi": "— Còn phòng gửi xe của chúng tôi thì sao? — anh ta hỏi. — Có một khách để xe điện ở trong, ngày nào cũng gọi tôi.",
+      "zh-Hans": "“那我们的存车房怎么办呢？”他问，“有个客人的电动车还在里面，天天给我打电话。”",
+      "en": "\"What about our vehicle parking room, then?\" he asked. \"One customer's left an electric bike inside, and he's calling me every day.\""
+    },
+    {
+      "vi": "— Cứ ghi lại thông tin của khách. Khi đội kiểm tra xác nhận được khu vực nào vào được, sẽ có người liên hệ.",
+      "zh-Hans": "“先把顾客的信息记下来。等检查人员确认哪些区域可以进入，就会有人联系他。”",
+      "en": "\"Just record the customer's details. Once the inspection team has confirmed which areas can be entered, somebody will get in touch.\""
+    },
+    {
+      "vi": "Anh ta định hỏi thêm, nhưng thấy một nhóm người đang chuyển thiết bị từ xe xuống thì xếp giấy tờ, rời đi. Lúc tránh đường, anh bước lùi lên mép bồn hoa. Trên cổ tay còn đeo vòng chìa khóa lớn, dù suốt mấy hôm nay gần như chẳng có xe nào để lấy.",
+      "zh-Hans": "他还想问些什么，可看到一群人正在把设备从车上搬下来，就收拾好纸张离开了。他让开路时后退一步，踩上花坛边沿。他的手腕上还挂着一大串钥匙，虽然这几天几乎没有车可以取。",
+      "en": "He was going to ask something more, but seeing a group unloading equipment from a vehicle he gathered up the remaining papers and left. As he gave way, he stepped backward onto the edge of a flowerbed. A large ring of keys still hung from his wrist, though virtually nobody had been able to collect a vehicle for the past few days."
+    },
+    {
+      "vi": "Văn Thâm mang tập giấy vào xe làm việc. Hàn đứng bên bàn, xem bản vẽ năm 1989 đặt cạnh bản vẽ chung cư, hai bên có ảnh chụp hiện trường. Nhược Lan vừa nhận được một phần dữ liệu từ thiết bị đặt trong khu vực cấm. Cô nhích chiếc máy tính để Văn Thâm ngồi xuống.",
+      "zh-Hans": "文深把纸张带进工作车。韩正站在桌旁，看着放在公寓楼图纸旁边的一九八九年图纸，两侧摊有现场照片。若兰刚接收到布设于禁区内的设备传来的部分资料。她将电脑稍稍挪开，让文深坐下。",
+      "en": "Simon carried the papers into the mobile work unit. Burke stood by a table, examining the 1989 drawings laid beside the apartment building plans with photographs of the site on either side. Nora had just received part of the data from equipment installed in the restricted area. She shifted her computer slightly so Simon could sit down."
+    },
+    {
+      "vi": "Trên bản vẽ cũ có một khoảng nằm về phía tây của nền khối ba hiện nay. Hành lang thuộc phần công trình bên dưới, nối với các phòng nhỏ. Những đường dùng cho kỹ thuật của tòa nhà mới đi xuyên ngang phía trên đó. Không phải tất cả vị trí đều đã được đối chiếu. Một số khoảng trên bản vẽ đã bị lấp hoặc không còn cửa nhìn thấy được, còn một số chỗ tồn tại nhưng không được ghi rõ trên hồ sơ công trình mới.",
+      "zh-Hans": "老图纸上有一个区域，大约位于现今三号楼基底的西边。廊道属于底下的建筑部分，与一些小房间相连。新楼的设备管线从其上方穿过。并非所有位置都已核对过。图纸上的一些空处已经填实，或者没有看得见的入口了，还有一些地方虽然存在，却未在新工程的资料上明确标出。",
+      "en": "On the old plan was a space west of the present footprint of Building Three. Its corridor belonged to the underlying structure and connected to a number of small rooms. The new building's utility lines ran across it above. Not every location had been cross-checked. Some spaces on the plan had been filled in or no longer had visible entrances, while others still existed but weren't clearly indicated in the new construction records."
+    },
+    {
+      "vi": "— Chúng ta cần thấy bên trong, trước khi quyết định làm gì — Hàn nói. — Nhất là phần sát cái biển hôm qua.",
+      "zh-Hans": "“决定做什么之前，我们必须看看里面的情况。”韩正说，“尤其是昨天那块牌子旁边的部分。”",
+      "en": "\"We need to see inside before deciding what to do,\" Burke said. \"Especially the section alongside that sign we saw yesterday.\""
+    },
+    {
+      "vi": "Người phụ trách kết cấu đứng bên cạnh ông, giải thích những điểm đã được kiểm tra và những phần chưa thể cho người vào. Cô Nhược Lan chỉ hỏi một câu: thiết bị có thể tiếp cận khoảng đó mà không đưa người tới sát lớp mô không? Người kia nói có, với điều kiện thao tác trong phạm vi đã được xác nhận. Không ai yêu cầu mở rộng lối vào bằng mọi giá. Một nhân viên từng bị thương trong đợt sơ tán, cả nhóm đều biết cái giá của việc tiến thêm mà chưa có đánh giá.",
+      "zh-Hans": "负责结构的人员站在他身边，解释已检查的点位和尚不能让人进入的部分。若兰只问了一个问题：能不能让设备接近那片区域，而不把人送到紧贴组织层的地方？对方说可以，条件是在已确认的范围内操作。没人要求无论如何都要扩展入口。疏散期间曾有一名工作人员受伤，大家都清楚没有事先评估就再向前一步的代价。",
+      "en": "The structural lead stood beside him, explaining the points that had been inspected and the sections people still could not enter. Nora had just one question: could the equipment approach that space without bringing people right up to the layer of tissue? The man said it could, provided they operated within the verified area. Nobody demanded that the entrance be widened at any cost. An employee had been injured during the evacuation; everybody knew the price of going one step farther without assessing the situation."
+    },
+    {
+      "vi": "Khi chờ đội chuyên trách chuẩn bị, Văn Thâm mở ảnh lúc khảo sát ngày trước. Bên cạnh cái biển có một khe chứa những vật liệu khác nhau. Chữ còn đọc được là buồng lưu giữ. Anh thử tìm thêm bằng cách xem những ảnh bên cạnh, nhưng mọi thứ chỉ rõ hơn một chút. Hàn bảo anh không cần đoán các ký tự mất nét. Cứ giữ ảnh gốc, nhìn thấy gì ghi cái đó.",
+      "zh-Hans": "等待专责小组准备时，文深打开前一天勘察时拍的照片。牌子边上有一条缝，包含着各种不同的材料。还能辨认出来的字是“存放室”。他试着看看旁边的照片来找更多线索，却只是清楚了一点。韩正让他不必去猜那些字迹缺损的字符。保存原图，看见什么就记录什么。",
+      "en": "While waiting for the specialist team to prepare, Simon opened the photographs from the previous day's survey. Beside the sign was a crack holding different materials. The characters that could still be read meant storage chamber. He tried looking at the adjacent photographs to see if he could make out anything more, but gained only a slightly clearer picture. Burke told him there was no need to guess at the damaged characters. Keep the original images and record what is visible."
+    },
+    {
+      "vi": "Ngoài cửa kính, một chiếc khăn sọc phơi trên ban công tầng hai vẫn còn ướt. Không ai nhớ thu vào. Gió thổi một góc khăn đập nhẹ vào thành lan can. Mấy hôm trước ở chỗ đó, mỗi buổi sáng người chủ nhà đều phơi quần áo trước khi đi làm. Văn Thâm đã nhìn thấy bà qua một clip cư dân cung cấp, gương mặt chỉ xuất hiện thoáng qua khi bà đặt chậu xuống sàn.",
+      "zh-Hans": "车窗外，二楼阳台上晾着的一条条纹毛巾还湿着。没人记得收进屋里。风把毛巾的一角吹得轻轻拍打栏杆。就在前几天，每天早晨那家房主都在上班前把衣服晾在这里。文深在居民提供的一段视频里看见过她，等她把水盆放到地上时，面孔在画面中一闪而过。",
+      "en": "Outside the window, a striped towel hanging on a second-floor balcony was still wet. Nobody had remembered to bring it in. The wind blew one corner of the towel lightly against the railing. Just days before, the owner had hung up laundry there every morning before going to work. Simon had seen her in a video supplied by a resident, her face appearing briefly in the shot when she put a basin down on the floor."
+    },
+    {
+      "vi": "Giờ bên trên khăn cũng không có cửa sổ nào mở.",
+      "zh-Hans": "如今毛巾上方没有一扇窗户开着。",
+      "en": "Now there wasn't a single open window above the towel."
+    },
+    {
+      "vi": "— Bắt đầu được rồi — người phụ trách thông báo.",
+      "zh-Hans": "“可以开始了。”负责人通知道。",
+      "en": "\"We're ready to start,\" the person in charge announced."
+    },
+    {
+      "vi": "Văn Thâm đeo tai nghe. Trên màn hình trước mặt anh, hình ảnh hiện lên tối, sau đó dần sáng khi nguồn chiếu được điều chỉnh. Ở phía ngoài vùng đã được xác nhận an toàn, Hàn theo dõi cùng đội chuyên trách. Tiếng người trao đổi rất ít, chỉ có các thông báo cần thiết, ngoài ra họ dùng những tín hiệu đã thống nhất.",
+      "zh-Hans": "文深戴上耳机。他面前的屏幕先是出现了黑暗的图像，光源经过调整后又逐渐变亮。在经确认的安全区域外侧，韩正与专责小组一起监视。人们说话很少，仅做必要的通报，其余时候使用已经约定好的信号。",
+      "en": "Simon put on his headphones. On the screen in front of him, the image appeared dark and then gradually brightened as the light source was adjusted. Burke was monitoring operations with the specialist team on the outside of the area confirmed safe. They talked very little, giving only the necessary notifications and communicating otherwise by the agreed signals."
+    },
+    {
+      "vi": "Khi cửa buồng lưu giữ được mở lại bằng biện pháp đã phê duyệt, không khí cũ thoát ra mang mùi đá ướt và vỏ quả bị bỏ lâu ngày. Một người phía ngoài ngẩng đầu nhìn, nói nghe mùi ẩm. Không có dấu hiệu nào lúc ấy cho phép xác định mùi do đâu, nên người phụ trách ghi lại rồi không cho tiến gần.",
+      "zh-Hans": "按已批准的方法重新打开存放室的门时，一股陈旧的空气冒了出来，带着湿石头和久置果皮的味道。外面有人抬头看，说闻到一股潮味。当时没有任何迹象足以确认气味的来源，负责人只是把此事记下来，没有准许再靠近。",
+      "en": "When the door to the storage chamber was reopened by the approved means, stale air escaped, carrying the smells of wet stone and fruit peel left for some time. Somebody on the outside looked up and said there was a musty smell. Nothing at that point indicated where the smell originated, so the person in charge recorded it and didn't let anyone draw nearer."
+    },
+    {
+      "vi": "Camera đi trước.",
+      "zh-Hans": "摄像头先行。",
+      "en": "The camera went in first."
+    },
+    {
+      "vi": "Buồng hẹp, trần thấp hơn Văn Thâm hình dung khi xem bản vẽ. Một phần tường đã bị tháo khi xây hệ thống kỹ thuật của chung cư. Chỗ tiếp giáp hiện lên trong ảnh không đều, với những mép vật liệu khác tuổi nhau. Nước từng ngấm qua nhiều năm, để lại các vệt dài. Vài đốm rỉ màu nâu loang trên một phần khung kim loại.",
+      "zh-Hans": "室内狭窄，顶棚比文深看图纸时想象的还要低。建公寓楼的设施系统时，一部分墙体已经被拆掉。图像上接合处参差不齐，不同年代的材料边缘彼此相交。水曾经多年渗过这里，留下一道道长痕。金属框架的部分表面晕染着几处棕色的锈斑。",
+      "en": "The chamber was narrow with a lower ceiling than Simon had pictured from the drawings. Part of the wall had been demolished during construction of the apartment building's utility system. The junction looked uneven on the screen, its edges exposing materials of different ages. Water seeping through over many years had left long streaks. A few brown spots of rust spread across a section of metal frame."
+    },
+    {
+      "vi": "Góc phòng thoạt tiên giống một bức tường phủ vật liệu cách ẩm. Một thứ màu tro dính trên bề mặt, trải xuống như tấm màn bị nước làm cho nặng. Ánh sáng rọi qua, tấm màn ấy không lay động như vải.",
+      "zh-Hans": "房间一角最初看着像是一面覆盖防潮材料的墙。有个灰色的东西粘在表面，垂下来像一张被水浸得沉重的帘子。光照过来，那张帘子却不像布一样晃动。",
+      "en": "At first the corner of the room resembled a wall covered in moisture-proof material. Something ash-gray clung to its surface, draping downward like a curtain weighed down with water. But when the light passed over it, the curtain didn't stir like cloth."
+    },
+    {
+      "vi": "Sau đó nó co lại.",
+      "zh-Hans": "接着它收缩了。",
+      "en": "Then it contracted."
+    },
+    {
+      "vi": "Văn Thâm cúi sát màn hình. Từ giữa phần mô có những dải màu xám nhạt, kéo dài rồi mất vào các khe. Trên một dải nhìn rõ được, những bọng trong suốt căng lên, xẹp xuống. Nhịp không đều. Một bọng đứng yên, bọng bên cạnh rung, rồi cả đoạn chuyển động như khi gió quét qua mặt vũng nước.",
+      "zh-Hans": "文深俯身靠近屏幕。从组织部分的中央延伸出一道道浅灰色带状物，随后在缝隙中消失。其中一条看得清楚，上面的透明气囊时而鼓涨，时而瘪下，节奏并不一致。一只气囊静止，旁边一只颤动起来，然后整段开始运动，就像一阵风拂过水洼的表面。",
+      "en": "Simon leaned close to the screen. Pale gray bands extended from the middle of the tissue and disappeared into crevices. On one clearly visible band, translucent sacs swelled and deflated. Their rhythm was irregular. One sac stayed still, the one beside it vibrated, then the whole section began to move like wind sweeping over the surface of a puddle."
+    },
+    {
+      "vi": "Người điều khiển thiết bị giữ nguyên góc nhìn.",
+      "zh-Hans": "设备操作员保持视角不变。",
+      "en": "The equipment operator held the viewing angle steady."
+    },
+    {
+      "vi": "Nhược Lan nhìn hình ảnh một lúc lâu. Cô phóng to vừa đủ để so sánh với những hình đã có. Không phải mọi cấu trúc quan sát được đều giống nhau, nhưng cô nhận ra những cụm bọng và phần mô liên kết đã từng xuất hiện ở mẫu cạnh hốc kỹ thuật. Ở đây chúng còn gắn liền với phần rộng hơn nhiều.",
+      "zh-Hans": "若兰久久地看着影像。她放大到适于同现有照片比对的程度。并非所有观察到的构造都相同，但是她认出了曾在设备洞口旁的样本中出现的气囊团和连结组织。在这里，它们还和大得多的部分连在一起。",
+      "en": "Nora watched the footage for a long time. She magnified it just enough to compare it with the images they already had. Not all the structures she observed were identical, but she recognized clusters of sacs and connecting tissue that had appeared in the sample from the edge of a utility opening. Here, they were further joined to a much larger portion."
+    },
+    {
+      "vi": "— Có thể thấy sự liên tục giữa những dải này — cô nói.",
+      "zh-Hans": "“可以看到这些条带之间的连续性。”她说。",
+      "en": "\"You can see continuity between these bands,\" she said."
+    },
+    {
+      "vi": "— Vậy đây là một con? — người ngồi cạnh Văn Thâm hỏi.",
+      "zh-Hans": "“那这是一个个体？”坐在文深旁边的人问。",
+      "en": "\"So this is one individual?\" asked the person sitting beside Simon."
+    },
+    {
+      "vi": "Nhược Lan lắc đầu.",
+      "zh-Hans": "若兰摇了摇头。",
+      "en": "Nora shook her head."
+    },
+    {
+      "vi": "— Chưa xác định. Cái chúng ta đang thấy có thể là một cá thể, cũng có thể là một khối sống dạng tập đoàn. Tôi chỉ có thể nói hiện tại những vùng mô này có liên hệ vật chất rõ ràng.",
+      "zh-Hans": "“还不能确定。我们看到的可能是一个个体，也可能是一团群体形态的生命物质。目前我只能说，这几处组织有明显的物质连接。”",
+      "en": "\"Not yet established. What we're seeing might be a single individual or a living mass in the form of a colony. All I can say now is that these areas of tissue are clearly physically linked.\""
+    },
+    {
+      "vi": "Văn Thâm cố định ánh mắt ở đoạn giữa màn hình. Anh từng thấy ảnh mẫu, từng nghe Cao Kỳ kể về thứ đó nhưng khi ấy thứ anh tưởng tượng luôn là một phần thân thể hoàn chỉnh nằm đâu đó ngoài khung hình. Có một đầu, một phía trước hoặc ít nhất một cái gì để nhìn lại người khác.",
+      "zh-Hans": "文深定定地望向屏幕中间那一段。以前他看过样本的照片，也听高奇讲过这东西，可当时他想象的总是一具完整身体的一部分，那身体就藏在画面范围以外的某个地方。有个头，有个前端，或者至少有个部位能回望别人。",
+      "en": "Simon fixed his eyes on the middle of the screen. He'd seen images of samples and heard Eric Holt's description of the thing, but what he'd always pictured had been part of a complete body that lay somewhere beyond the frame. There'd be a head, a front, or at least some feature with which it could look back at people."
+    },
+    {
+      "vi": "Không có gì trong buồng này phù hợp với hình dung đó.",
+      "zh-Hans": "这间室内没有任何符合那种想象的东西。",
+      "en": "Nothing in this chamber corresponded to that image."
+    },
+    {
+      "vi": "Một cụm bọng phồng lên, phía rìa co rất nhẹ. Tiếng trẻ con phát ra từ loa giám sát.",
+      "zh-Hans": "一团气囊鼓了起来，边缘极轻微地收缩。监控扬声器里传出小孩的声音。",
+      "en": "A cluster of sacs swelled, their edges contracting slightly. A child's voice came from the monitoring speaker."
+    },
+    {
+      "vi": "— Cha về rồi!",
+      "zh-Hans": "“爸爸回来啦！”",
+      "en": "\"Dad's home!\""
+    },
+    {
+      "vi": "Cảm giác đầu tiên của anh không phải sợ. Anh muốn tìm đứa trẻ ấy. Theo phản xạ, mắt anh chạy qua một góc phòng rồi tới cái khoảng tối dưới khung cửa. Anh biết không có trẻ con ở đây, biết âm ấy đã được thu từ trước, nhưng một phần tri giác của anh vẫn chờ có một bóng nhỏ bước ra khỏi chỗ camera không thấy.",
+      "zh-Hans": "他的第一感觉不是恐惧，而是想找到那个孩子。眼睛本能地扫过屋角，再扫到门框下的一片黑暗。他知道这里没有小孩，也知道这个声音之前就已经有过录音，但他的部分知觉仍在等着一个小小的身影从摄像头看不见的地方走出来。",
+      "en": "His first sensation wasn't fear. He wanted to find the child. Instinctively his eyes swept across a corner of the room and toward the dark space beneath the doorframe. He knew there were no children here, and knew that this sound had already been recorded in the past, but part of his perception still expected a small figure to step out from a place the camera could not see."
+    },
+    {
+      "vi": "Nhược Lan chỉ lên màn hình.",
+      "zh-Hans": "若兰指向屏幕。",
+      "en": "Nora pointed at the screen."
+    },
+    {
+      "vi": "— Ở đây.",
+      "zh-Hans": "“这里。”",
+      "en": "\"Here.\""
+    },
+    {
+      "vi": "Họ xem lại phần hình vừa ghi theo thời gian, đối chiếu với âm. Những dải mô căng lên, chùng xuống, trùng thời điểm các phần âm tách ra. Giữa câu có một đoạn hụt hơi không đúng như tiếng trẻ bình thường. Cô đề nghị ghi rõ điều quan sát được, chưa kết luận toàn bộ cơ chế tạo âm dựa vào hình ảnh ấy.",
+      "zh-Hans": "他们重新查看刚记录的影像，把时间和音频相对照。每段组织都在绷紧、松弛，与各个音段传出的时刻相符。话语中间出现了一次不像正常孩子说话时那样自然的气息中断。她提出如实记录观察到的情况，而不是凭这些图像就断定整个声响生成机制。",
+      "en": "They reviewed the footage just recorded, comparing the timing with the sound. Strips of tissue grew taut and slackened, coinciding with the times the different parts of the sound broke out. In the middle of the sentence was an unnatural break in the childlike delivery. She proposed recording precisely what they'd observed and not using this footage to draw a conclusion about the entire sound-producing mechanism."
+    },
+    {
+      "vi": "Họ đã nghe tiếng trẻ con qua trần, qua gần cửa căn 704 và trong bản thu gửi từ điện thoại của cư dân. Lần đầu tiên Văn Thâm nhìn được phần tạo ra thứ âm thanh đó. Nó không có khuôn mặt. Không có cổ họng như người. Cũng chẳng có hai cái môi nhỏ đang cử động theo câu gọi cha.",
+      "zh-Hans": "他们曾透过天花板、七〇四的门附近和居民手机上传来的录音听见小孩子的声音。这是文深第一次看见制造那种声音的部位。它没有面孔，没有人的喉咙，也没有那对跟着喊爸爸这句话蠕动的小嘴唇。",
+      "en": "They'd heard the child's voice through the ceiling, near the door of 704, and in the recording sent from a resident's phone. For the first time, Simon had been able to see the part producing that sound. It had no face, no human throat. It didn't even have the pair of little lips moving in time with the call to Dad."
+    },
+    {
+      "vi": "Từ một phía khác trong buồng, có giọng phụ nữ dặn bỏ giày.",
+      "zh-Hans": "从室内另一侧传来一个女人的声音，嘱咐人脱鞋。",
+      "en": "From another part of the chamber came a woman's voice telling somebody to take off their shoes."
+    },
+    {
+      "vi": "Rồi tiếng bát.",
+      "zh-Hans": "然后是碗的声响。",
+      "en": "Then the sound of bowls."
+    },
+    {
+      "vi": "Anh tháo một bên tai nghe, đưa mắt về phía Hàn. Ông vẫn đứng yên ở lối ngoài, không có động tác gì. Sau vài giây, anh nghe thông báo giữ thiết bị tại chỗ, không tiến gần hơn.",
+      "zh-Hans": "他摘下一边的耳机，朝韩正看了一眼。韩正还站在外面的入口处，没有动作。几秒钟后，文深听见指令：保持设备在当前位置，不再接近。",
+      "en": "He took off one side of his headphones and looked in Burke's direction. The man remained standing at the outside access point and hadn't moved. Several seconds later came an instruction to hold the equipment where it was and not approach any farther."
+    },
+    {
+      "vi": "Nhược Lan ghi mốc thời gian. Cô không yêu cầu lặp thêm, cũng không lấy một đoạn giọng mới cho nó nghe để thử. Mục tiêu hiện giờ là xác định phạm vi và sự liên hệ giữa các phần quan sát được. Hình ảnh vừa rồi được gửi về cùng âm thanh, giữ cả đoạn trước và sau sự kiện để kiểm tra.",
+      "zh-Hans": "若兰记下时间点。她没有要求重放，也没取一段新声音给它听来做试验。现阶段的目的在于确定可观察部分的范围及彼此联系。刚刚的画面连同声音一起传回，事件前后的片段也都保留下来供检查。",
+      "en": "Nora noted the time. She didn't ask for anything to be repeated or play a new sound to it as a test. Their current objective was to establish the range of the observed portions and connections between them. The footage they'd just captured was transmitted together with the sound, preserving the sections before and after the event as well for examination."
+    },
+    {
+      "vi": "Họ khảo sát qua các điểm tiếp cận khác đã được chấp thuận. Trên sơ đồ, phần mô dày được đánh dấu trong buồng cũ, những nhánh mỏng theo khe ẩm lên trục phía tây. Có một số điểm xa hơn ở trên cao, nhưng giữa chúng và phần thân chưa quan sát được hoàn toàn. Nhược Lan dùng nét đứt chỉ những đoạn còn khuất, nét liền cho nơi đã thấy cấu trúc liên kết.",
+      "zh-Hans": "他们从其他已经获准的接近点进行调查。示意图上，厚实的组织被标注在旧室内，较细的分支沿潮湿缝隙延伸到西侧竖井。有些更远的点在高处，但它们和主体部分之间没有完全被观察到。若兰用虚线标出仍然被遮挡的区段，实线标出已观察到连接构造的地方。",
+      "en": "They surveyed the area from other approved access points. On the plan the thicker tissue was marked inside the old chamber, with thinner branches extending along wet cracks up the west shaft. There were some still farther points higher above, but the area between those locations and the main body hadn't been observed in its entirety. Nora used dashed lines for the remaining obscured sections and solid lines for connections that had been seen."
+    },
+    {
+      "vi": "Nếu chỉ căn cứ vào nơi người dân nghe thấy trẻ con gọi, họ có thể nghĩ mục tiêu ở căn 704. Nếu chỉ căn cứ vào lời kể của một người phụ nữ nghe thấy tiếng chồng gọi ở dưới, vị trí cũng có thể thay đổi. Giữa nguồn phát mà thiết bị xác nhận và nơi cư dân xác định bằng tai có đường dẫn khác nhau.",
+      "zh-Hans": "如果单凭居民听见孩子呼唤的地点，他们可能以为目标就在七〇四。如果只根据某个女人听见丈夫从下面叫自己的叙述，地点还可能改变。设备所确定的声源与居民凭耳朵判断的位置之间存在各种不同的传导路径。",
+      "en": "If they based it only on where residents heard the child call, they might have believed the target was in Apartment 704. If they relied solely on an account by a woman who heard her husband calling to her from below, that location might change. Different paths conducted the sound between the source established with equipment and the location guessed by residents' ears."
+    },
+    {
+      "vi": "Bản vẽ cũ không cho biết sinh vật đã lan đến đâu. Bản vẽ mới không cho biết tất cả khoảng rỗng còn sót lại từ công trình trước. Hai loại tài liệu bổ sung cho nhau, nhưng cả hai đều không thay thế được hiện trạng.",
+      "zh-Hans": "旧图纸说明不了生物已经蔓延到了哪儿。新图纸也无法说明旧设施遗留的所有空腔。这两类资料互相补足，却都不能代替现场实际的情况。",
+      "en": "The old drawings couldn't show how far the organism had spread. The new drawings didn't reveal every void left over from the earlier structure. The two sets of materials supplemented one another, but neither could replace the actual circumstances at the site."
+    },
+    {
+      "vi": "Văn Thâm lật mấy tờ phiếu sửa chữa người giữ xe đưa lúc sáng. Anh tìm được thời điểm một vụ thấm nước, đặt cạnh thông tin về lần sửa chữa bếp đã được chủ cũ kể lại. Hàn nhắc anh mới chỉ dùng những sự kiện có chứng cứ để dựng lại trình tự. Chưa có cách nào khẳng định lần thấm nào đã tạo điều kiện cho mô lan, cũng chưa biết giữa hai thời điểm đó nó phát triển liên tục hay có giai đoạn ngừng hoạt động.",
+      "zh-Hans": "文深翻阅了一下早上停车管理员送来的维修记录，找到了一次发生渗水的日期，把它和以前的业主提供的厨房维修时间放在一起看。韩正提醒他目前只是在用有证据的事件重建顺序。还无法断定哪次渗水给组织扩展创造了条件，也不知道两个时间点间，它是持续生长还是有过休眠阶段。",
+      "en": "Simon flipped through the repair bills brought that morning by the parking attendant. He found the time of one water seepage incident and put it beside the details of the kitchen repairs given by the former owner. Burke reminded him that for now he was only reconstructing a sequence using documented events. There was still no way to determine which instance of seepage had allowed the tissue to spread, or know if it had grown continuously between those times or had entered periods of inactivity."
+    },
+    {
+      "vi": "Văn Thâm tìm căn 604 trên bản vẽ chung cư. Chỗ Bành Lâm đứng gõ lên trần nằm gần một đường kỹ thuật của tòa nhà. Anh nhận ra một việc rất đơn giản: hàng ngày, những người ở các tầng không có lý do gì để nghĩ tới phần khoảng rỗng chạy qua nhà họ. Họ mở cửa bếp, kéo ghế, nói chuyện với con cái, còn mọi thứ bên kia tường vẫn tồn tại theo một cách không ai biết. Nếu có người gọi điện cho ban quản lý ngay từ mấy năm trước, chỉ với thông tin nghe tiếng rửa bát của nhà trên, anh cũng không hình dung nổi sẽ bắt đầu điều tra từ đâu.",
+      "zh-Hans": "文深在公寓楼图纸上找到了六〇四。彭林站着敲天花板的位置临近一条楼宇设备通道。他意识到一个很简单的情况：平日里，各层居民没有任何理由去想经过自己家中的空腔。他们开厨房的门、挪椅子、和孩子讲话，墙的另一侧却有些东西一直在以人们不知晓的方式存在。如果有人从几年前就给物业打电话，信息只有听见上面住户刷碗的声音，连他都无法想象会从哪里着手调查。",
+      "en": "Simon looked up Apartment 604 on the building plan. The place where Iris Dunn had stood tapping the ceiling was near one of the building's utility routes. He realized something very simple: in their day-to-day lives the residents of each floor had no reason to think about the voids passing through their homes. They opened their kitchen doors, moved chairs, spoke to their children, while things on the other side of the wall went on existing in ways nobody knew. If somebody had called the management office years ago with nothing but a report of hearing the neighbors above doing the dishes, he couldn't even imagine where he'd begin an investigation."
+    },
+    {
+      "vi": "Trong góc buồng có nhiều mảnh vật liệu nhỏ, cùng vỏ côn trùng và những sợi rất giống xơ vải. Chúng mắc giữa các nếp mô. Camera cho thấy một vùng sẫm màu, nhưng không nhìn được phần dưới.",
+      "zh-Hans": "室内一角有许多小块材料，还有昆虫的外壳和一些很像布纤维的细丝，夹在组织褶皱之间。摄像头照出一片暗区，可看不到下面的部分。",
+      "en": "A corner of the chamber contained little fragments of material, insect shells, and strands quite like fibers from cloth. They were caught between folds in the tissue. The camera showed a dark patch but was unable to see the part below."
+    },
+    {
+      "vi": "— Nó ăn những thứ đó à? — Văn Thâm hỏi.",
+      "zh-Hans": "“它吃这些东西吗？”文深问。",
+      "en": "\"Does it eat those things?\" Simon asked."
+    },
+    {
+      "vi": "— Có thể tận dụng một phần vật chất ở môi trường này. Cũng có thể nhiều thứ chỉ bị giữ lại trong khe vì nó bám vào. Chưa đủ mẫu để kết luận.",
+      "zh-Hans": "“有可能它会利用一部分环境中的物质。也可能许多东西只是因为它粘在裂缝间而被截留下来。样本不足以支持结论。”",
+      "en": "\"It may make use of some of the material in its environment. It may also be that many of those things are merely trapped in the crevices because of the way it adheres. We don't have sufficient samples to conclude anything.\""
+    },
+    {
+      "vi": "— Nó sống ở đấy nhiều năm mà không ra ngoài tìm thức ăn?",
+      "zh-Hans": "“它在那儿活了好多年，没到外面去找过食物？”",
+      "en": "\"It's been living there for years without going outside to find food?\""
+    },
+    {
+      "vi": "Nhược Lan nói sinh vật có hoạt động sinh học vẫn phải tiêu thụ vật chất và năng lượng. Giữa những gì có trong buồng và những gì đi qua đường kỹ thuật của công trình, có nhiều khả năng cần kiểm tra. Nếu họ không hiểu nó được duy trì bằng cách nào, việc di chuyển tới môi trường khác cũng không thể dự đoán chắc chắn.",
+      "zh-Hans": "若兰说生物只要有生理活动，就需要消耗物质和能量。室内现有物质以及经过建筑物设备通道的物质，有许多可能性需要检查。如果他们不了解维系其生存的方式，就没有办法确切预测将它转移到另一个环境会怎么样。",
+      "en": "Nora said that as long as the organism was biologically active it needed to consume matter and energy. The contents of the chamber and the things passing through the building's utility conduits offered many possible explanations that needed to be examined. If they didn't understand what kept it alive, they couldn't reliably predict what would happen when it was moved to a different environment."
+    },
+    {
+      "vi": "Một đoạn hình từ tầng trên được gửi xuống. Một khe có mô mỏng, những nhịp chuyển động yếu hơn ở buồng lưu giữ. Cô đối chiếu với đoạn thu cùng thời gian. Phạm vi hoạt động của phần mô có thể không trùng hẳn với phạm vi âm thanh truyền tới. Đây là điều quan trọng vì trong mấy lần kiểm tra trước, chính những tiếng vọng trong khoảng rỗng đã khiến mọi người định vị sai.",
+      "zh-Hans": "一段从上层拍到的影像传了下来。一条缝隙内有很薄的组织，活动的节奏没有存放室里的那样强。她同一时段的录音相比对。组织活动的区域可能不能完全等同于声音传到的区域。这一点很重要，因为早先的几次检查中，正是在空腔传播的回声导致大家弄错了方位。",
+      "en": "A piece of footage arrived from an upper floor. In a crack lay a thin piece of tissue, with movements that were weaker than those in the storage chamber. She compared the images with the sound recorded at the same time. The range of the tissue's activity might not coincide perfectly with the range over which its sounds were transmitted. This was important, for in previous checks it had been exactly those echoes within the voids that had led people to misidentify their locations."
+    },
+    {
+      "vi": "Gần một giờ sau, khi hoạt động của thiết bị giảm và không còn các âm trao đổi ở điểm tiếp cận, các bọng xẹp dần. Phần mô dày vẫn nằm yên trên mặt tường. Ánh sáng không làm nó rời đi. Không có nhánh nào được quan sát thấy tách ra để rượt theo người.",
+      "zh-Hans": "近一个小时之后，随着设备的活动减少、接近点也不再有交流话语的声音，气囊逐渐瘪下。厚实的组织部分仍静静地贴在墙面上。光线没能使它离开。也没有观察到哪一道分支脱落下来追赶人。",
+      "en": "Nearly an hour later, with the equipment operating less and no more sounds of people exchanging information at the access points, the sacs gradually deflated. The thicker tissue remained motionless on the surface of the wall. The light did not cause it to move away. No branches were observed detaching to pursue people."
+    },
+    {
+      "vi": "Nhược Lan chỉ vào chỗ phía sau, nơi có những vệt ẩm rất rõ.",
+      "zh-Hans": "若兰指着后面一块有着清晰水渍的区域。",
+      "en": "Nora pointed to a place at the back where distinct damp streaks were visible."
+    },
+    {
+      "vi": "— Có vẻ môi trường ấy phù hợp với nó hơn những vùng khô phía ngoài. Cần theo dõi lâu hơn. Việc nó đáp lại tiếng gọi không nhất thiết có nghĩa nó đang tìm người để ăn.",
+      "zh-Hans": "“看上去这个环境比外面干燥的区域更适合它。还需要长期观察。它会回应呼唤，并不一定意味着正在找人当食物。”",
+      "en": "\"It looks as though this environment suits it better than the dry areas outside. We need longer observation. The fact that it answers calls does not necessarily mean it's looking for people to eat.\""
+    },
+    {
+      "vi": "— Cao Kỳ suýt chết — Văn Thâm nói.",
+      "zh-Hans": "“高奇差点死了。”文深说。",
+      "en": "\"Eric Holt nearly died,\" Simon said."
+    },
+    {
+      "vi": "Cô nhìn anh.",
+      "zh-Hans": "她看向他。",
+      "en": "She looked at him."
+    },
+    {
+      "vi": "— Tôi không nói nó vô hại.",
+      "zh-Hans": "“我没有说它无害。”",
+      "en": "\"I didn't say it was harmless.\""
+    },
+    {
+      "vi": "Văn Thâm nhớ trong bệnh viện, Cao Kỳ kể mình nghe ông Mã gọi từ chỗ khuất. Một người làm bảo trì sẽ phản ứng thế nào nếu nghe thấy chính người giao việc gọi tới? Không cần phải tin vào bất kỳ điều bất thường nào. Anh chạy qua trong lúc đang làm việc, rồi không tìm được chỗ đặt chân. Sau khi ngã, đến tiếng kêu cứu của anh cũng trở thành một thứ không còn giúp xác định được vị trí.",
+      "zh-Hans": "文深记得高奇在医院里说的那件事，听见马经理在隐蔽处叫自己。一个检修工听见正是自己的派工人叫他，会作何反应？那根本不需要相信任何异常的东西。他工作时赶了过去，却找不到可以踩脚的地方。摔下去后，甚至连他自己的求救声也成了一种无法再用于确认他方位的声音。",
+      "en": "Simon remembered Eric Holt in the hospital room saying he'd heard Mr. Mason calling from a place concealed from sight. How would a maintenance worker react if he heard somebody who gave him assignments calling him? It took no belief in anything abnormal. While doing his job, he'd hurried over and found there was nowhere to put his feet. After his fall, even his cry for help had become something that could not help to identify his location anymore."
+    },
+    {
+      "vi": "— Nếu anh ấy không ngã, liệu nó có làm gì anh ấy không?",
+      "zh-Hans": "“要是他没有掉下去，那东西还会对他做什么吗？”",
+      "en": "\"If he hadn't fallen, would it have done anything to him?\""
+    },
+    {
+      "vi": "— Chúng ta không biết.",
+      "zh-Hans": "“我们不知道。”",
+      "en": "\"We don't know.\""
+    },
+    {
+      "vi": "Nhược Lan trả lời chậm, không thêm giả thiết. Người ta có thể thử suy đoán về bản năng dựa vào hình thể, nhưng trong trường hợp đang điều tra, chưa có bằng chứng cho thấy thứ này hiểu câu nào là tiếng kêu cứu và câu nào là một phần bữa cơm. Chưa thấy nó giết người cũng không phải lý do để gán cho nó một ý định tốt.",
+      "zh-Hans": "若兰回答得很慢，没有添加任何假设。人们也许可以根据形态推测某种本能，但在他们正在调查的情况下，还没有证据表明这东西懂得哪一句是人在喊救命，哪一句是一顿饭里的对话。没有看见它杀人，也不是把某种善意归给它的理由。",
+      "en": "Nora replied slowly, without adding any theories. People might attempt to make guesses about instinct from an organism's form, but in the case they were investigating, there was no evidence that the thing understood which sentence was a cry for help and which was part of a family dinner. Nor was the fact they'd never seen it kill somebody a reason to ascribe good intentions to it."
+    },
+    {
+      "vi": "Hàn yêu cầu trong báo cáo phải có hai nội dung tách biệt. Một là đã phát hiện một dạng mô sống có liên quan trực tiếp tới các âm bất thường. Hai là mức độ nguy hiểm đối với người và công trình, dựa trên những sự cố đã xảy ra và những khả năng chưa được loại trừ. Chưa cần đặt tên mới.",
+      "zh-Hans": "韩正要求报告包含两个独立的内容。第一，发现了与异常声响直接相关的一种活组织。第二，根据已发生的事故及尚未排除的可能性，对人员和建筑工程所构成的危险程度。目前不必定出新名称。",
+      "en": "Burke required the report to contain two distinct items. First, they'd discovered a form of living tissue directly associated with the unusual sounds. Second, the extent of the danger it posed to people and to the building, based on the incidents that had occurred and the possibilities that couldn't yet be excluded. There was no need to give it a new name."
+    },
+    {
+      "vi": "Khi thiết bị chuyển hướng để lưu hình những chỗ quan trọng trước lúc rút ra, Văn Thâm thấy gần khung cửa còn một tấm biển kim loại. Nó nằm dưới lớp vật liệu bong, mép biển lật nghiêng. Hai ký tự và một chữ số bên cạnh dấu gạch vẫn có thể đọc được.",
+      "zh-Hans": "设备撤出前调转方向，记录一些重要位置的图像，文深注意到门框附近还有一块金属牌。它位于一团脱落的材料下面，牌边翻斜着。横线旁边的两个字符和一个数字依然清晰可辨。",
+      "en": "As the equipment changed direction to preserve images of important locations before withdrawing, Simon saw another metal plate near the doorframe. It lay beneath some fallen material with its edge tilted. Two characters and a number beside a dash were still legible."
+    },
+    {
+      "vi": "HS-4.",
+      "zh-Hans": "HS-4。",
+      "en": "HS-4."
+    },
+    {
+      "vi": "Anh đánh dấu tọa độ hình ảnh và nhờ ghi yêu cầu bảo quản hiện vật. Nhược Lan quay sang màn hình, đối chiếu với những tài liệu đã tìm được. Không có cuốn sổ vận chuyển nào đi cùng tấm biển. Không có danh mục ghi nó được đưa đến đây từ đâu, là mẫu thu thập trong tự nhiên hay sản phẩm của một chương trình nghiên cứu. Sự hiện diện của tấm biển cùng phần mô chỉ củng cố mối liên hệ giữa buồng và cơ sở cũ. Phần còn lại vẫn phải tra cứu.",
+      "zh-Hans": "他标记图像的坐标，要求记录保全物品的事项。若兰转头看屏幕，把它与已经找到的资料相对照。牌子旁没有相应的运输登记簿，也没有记录显示它是从哪里运到这里的，是自然环境中采集的样本，还是某个研究项目的产物。金属牌同组织部分一同存在，只是加强了这间室与旧设施间的联系，其余的还必须继续查找。",
+      "en": "He marked the coordinates on the image and asked for a requirement to preserve the artifact to be recorded. Nora turned to the screen and checked against the material they'd found. There was no transport log to go with the plate. No inventory told them where it had been brought from, whether it had been collected in nature or was the product of a research program. The presence of the plate together with the tissue only strengthened the connection between the chamber and the old facility. The rest still needed investigation."
+    },
+    {
+      "vi": "Hàn xem hình rồi bảo giữ nguyên hiện trường. Ông nhắc người ghi biên bản đưa vị trí tấm biển vào sơ đồ. Văn Thâm tắt chế độ phóng lớn, nhìn lại toàn bộ góc buồng.",
+      "zh-Hans": "韩正看过图像后，就叫人保持原状。他提醒负责记录的人把牌子的位置也标注到示意图中。文深关闭放大模式，重新望着整间室的那个角落。",
+      "en": "Burke viewed the picture and ordered the scene kept intact. He reminded the recording officer to put the sign's location on the plan. Simon turned off the zoom mode and looked again at the corner of the chamber as a whole."
+    },
+    {
+      "vi": "Trước lúc rút thiết bị, một cụm bọng nhỏ ở rìa tấm mô co lên. Vang ra một tiếng giống giọt nước rơi vào chậu.",
+      "zh-Hans": "收回设备前，组织片边缘有一小团气囊收缩了一下。响起一声宛如水珠掉进盆里。",
+      "en": "Before they withdrew the equipment, a little cluster of sacs at the edge of the tissue contracted. There came a sound like a drop of water falling into a basin."
+    },
+    {
+      "vi": "Anh chờ tiếng nữa.",
+      "zh-Hans": "他等着下一声。",
+      "en": "He waited for another sound."
+    },
+    {
+      "vi": "Không có ai đáp lại. Âm thanh tan vào khoảng tối.",
+      "zh-Hans": "没有任何人回应。声响消散在黑暗中。",
+      "en": "Nobody answered. The sound faded into the darkness."
+    }
+  ]
+}

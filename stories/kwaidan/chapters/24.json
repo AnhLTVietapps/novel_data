@@ -1,0 +1,29 @@
+{
+  "chapter": 24,
+  "volume": null,
+  "hui": null,
+  "chapter_title": {
+    "en": "Author’s Note",
+    "vi": "Lời tác giả",
+    "zh-Hans": "作者附言"
+  },
+  "translation_style": "Commentary",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "en": "Most of the following Kwaidan, or Weird Tales, have been taken from old Japanese books,—such as the Yasō-Kidan, Bukkyō-Hyakkwa-Zenshō, Kokon-Chomonshū, Tama-Sudaré, and Hyaku-Monogatari. Some of the stories may have had a Chinese origin: the very remarkable “Dream of Akinosuké,” for example, is certainly from a Chinese source. But the story-teller, in every case, has so recolored and reshaped his borrowing as to naturalize it... One queer tale, “Yuki-Onna,” was told me by a farmer of Chōfu, Nishitama-gōri, in Musashi province, as a legend of his native village. Whether it has ever been written in Japanese I do not know; but the extraordinary belief which it records used certainly to exist in most parts of Japan, and in many curious forms... The incident of “Riki-Baka” was a personal experience; and I wrote it down almost exactly as it happened, changing only a family-name mentioned by the Japanese narrator.",
+      "vi": "Phần nhiều những truyện Kwaidan, tức chuyện quái lạ, sau đây đều rút từ sách cổ Nhật Bản, như Yasō-Kidan, Bukkyō-Hyakkwa-Zenshō, Kokon-Chomonshū, Tama-Sudaré và Hyaku-Monogatari. Có truyện có lẽ gốc từ Trung Hoa, chẳng hạn “Giấc mộng của Akinosuké” hết sức đặc sắc chắc chắn bắt nguồn từ Trung Hoa. Nhưng lần nào người kể cũng tô lại màu, nắn lại dáng câu chuyện mượn về đến nỗi nó hóa thành chuyện bản xứ… Riêng một chuyện lạ, “Tuyết nữ”, tôi được nghe một người làm ruộng ở Chōfu, huyện Nishitama, xứ Musashi kể lại như một truyền thuyết của làng mình. Chẳng biết chuyện ấy đã bao giờ được viết ra bằng tiếng Nhật chưa, nhưng niềm tin khác thường ghi lại trong ấy thì hẳn đã từng có ở hầu khắp nước Nhật, dưới bao hình thức kỳ lạ… Chuyện “Chàng ngốc Riki” là chuyện chính tôi trải qua. Tôi ghi lại gần như y nguyên sự việc, chỉ đổi một tên họ mà người kể chuyện Nhật đã nhắc đến.",
+      "zh-Hans": "以下的怪谈，即奇异故事，大多取自日本古书，如《夜窗鬼谈》《佛教百科全书》《古今著闻集》《玉帘》和《百物语》。有些故事可能源自中国，譬如极为奇妙的《秋之助之梦》就肯定来自中国。不过讲故事的人每每将借来的故事重新着色塑形，使之成了本乡本土的传说……其中一桩奇谈《雪女》，是武藏国西多摩郡调布的一位农人当作故乡村中的传说讲给我的。它是否曾用日文写下来，我并不知道。不过故事里记载的那种奇异信仰，过去确实以种种离奇的形式存在于日本大部分地区……《傻子阿力》是我的亲身经历。我几乎照实记下了原委，只改了日本讲述者提到的一个姓氏。"
+    },
+    {
+      "en": "L. H.",
+      "vi": "L. H.",
+      "zh-Hans": "L. H."
+    },
+    {
+      "en": "TŌKYŌ, JAPAN, January 20th, 1904.",
+      "vi": "Tōkyō, Nhật Bản, ngày 20 tháng Giêng năm 1904.",
+      "zh-Hans": "日本东京，1904年1月20日。"
+    }
+  ]
+}

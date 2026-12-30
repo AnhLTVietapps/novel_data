@@ -1,0 +1,510 @@
+{
+  "story_id": "thanh-pho-khong-co-vua",
+  "story_title": {
+    "vi": "Thành Phố Không Có Vua",
+    "en": "The City Without a King",
+    "zh-Hans": "无王之城"
+  },
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "volume": 1,
+  "chapter": 2,
+  "hui": 2,
+  "chapter_title": {
+    "zh-Hans": "第2章　五个签名的文书",
+    "en": "Chapter 2 — A Document with Five Signatures",
+    "vi": "Chương 2 – Tờ giấy năm chữ ký"
+  },
+  "segments": [
+    {
+      "vi": "Đêm ấy có mưa. Ninh thức giấc vì nghe tiếng mẹ kê cái thúng đựng gạo từ dưới đất lên ghế. Mái nhà nhà hắn nghiêng sang một bên, cứ gặp mưa nặng hạt là nước theo đầu kèo chảy xuống vách.",
+      "en": "It rained that night. Edmund woke when he heard his mother lifting the rice basket off the ground and onto a chair. Their roof sloped to one side; whenever it rained heavily, water ran down the wall from the ends of the rafters.",
+      "zh-Hans": "那夜下了雨。李宁听见母亲把盛米的筐从地上搬到椅子上，醒了过来。他家的屋顶朝一边倾斜，每逢大雨，水就顺着椽头流到墙上。"
+    },
+    {
+      "vi": "Lúc hắn dậy, mẹ đã nhóm lửa. Du đang ngồi bên cửa bẻ than, thỉnh thoảng quay lưng tránh khói.",
+      "en": "By the time he got up, his mother had lit the fire. Robin was sitting by the door breaking up charcoal, occasionally turning his back to avoid the smoke.",
+      "zh-Hans": "他起身时，母亲已经生了火。李游坐在门边掰木炭，不时转过身去躲烟。"
+    },
+    {
+      "vi": "— Mẹ làm bánh thật à?",
+      "en": "“Mother, are you really making cakes?”",
+      "zh-Hans": "“娘，您真做蒸糕呀？”"
+    },
+    {
+      "vi": "— Thì làm hai chục cho nhà thợ, thêm sáu cái cho các con. Lấy chỗ nào mang chỗ ấy đến, đừng để ai bảo nhà mình bán bánh bằng gạo của kho.",
+      "en": "“Well, twenty for the artisans, and another six for you two. Deliver only what each place ordered. Don't let anyone say our family is selling cakes made with rice from the public granary.”",
+      "zh-Hans": "“给工匠坊做二十块，再给你们做六块。哪家订的就送哪家，别让人说我们拿公仓的米做糕卖。”"
+    },
+    {
+      "vi": "Ninh cười. Mẹ hắn đưa cái giỏ, bảo đi sang Bờ Vôi trước rồi hẵng đến nha. Mưa tạnh, ở đầu phố còn đọng một vũng nước đục. Hắn phải xắn gấu quần đi qua, hai tay giữ giỏ bánh cho khỏi nghiêng.",
+      "en": "Edmund smiled. His mother handed him the basket and told him to visit Limebank first, then go to the archives. The rain had stopped and a pool of muddy water remained at the end of the street. He rolled up his trouser legs to cross it, gripping the basket with both hands to keep it from tilting.",
+      "zh-Hans": "李宁笑了。母亲递给他篮子，叫他先去石灰岸再去衙署。雨停了，街口还积着一汪浑水。他只好挽起裤脚走过，两手扶住篮子，免得倾斜。"
+    },
+    {
+      "vi": "Tới đầu phường, hắn thấy Tạ Mận đang cuộn một tấm vải nhuộm chưa khô vào thanh gỗ. Hai người thợ của bà đứng đợi nhận phần công việc hôm qua. Mận bảo cả hai đi ra cầu hỏi giờ làm, còn mình phải đi họp. Bà nhận bánh, đưa Xoan một cái đĩa để chia cho những người vừa tới.",
+      "en": "At the entrance to the guild district, he saw Maud Dyer winding a length of still-damp dyed cloth onto a wooden rod. Two of her workers were waiting to collect the work assigned to them the previous day. Maud told them both to go to the bridge and ask about the working hours, since she had a meeting to attend. She took the cakes and gave Elsie a plate to share them out among those who had just arrived.",
+      "zh-Hans": "到坊口时，他看见谢梅正把一匹还没干的染布卷到木杆上。她的两个工人等着领昨天那份活。谢梅叫两人去桥那边问上工的时间，自己得去开会。她接过蒸糕，给楝儿一个碟子，让她分给刚来的人。"
+    },
+    {
+      "vi": "— Cái này tiền tôi trả. Cái sổ tôi đưa anh hôm qua thì hôm nay cứ đem đi.",
+      "en": "“I'll pay for these. As for the ledger I gave you yesterday, take it along today.”",
+      "zh-Hans": "“这些钱我来付。昨天给你的册子，今天就带去吧。”"
+    },
+    {
+      "vi": "— Tôi chép vào một tờ kê rồi.",
+      "en": "“I've copied the information into a list already.”",
+      "zh-Hans": "“我已经抄到一张清单上了。”"
+    },
+    {
+      "vi": "— Cả tên những người không thuộc phường?",
+      "en": "“Even the names of people who aren't in our guild?”",
+      "zh-Hans": "“连不属于我们坊的人名也抄了？”"
+    },
+    {
+      "vi": "Ninh đáp đã có tên. Mận tháo cái tạp dề đang buộc trước bụng, cuộn lại treo bên cửa. Bà đi cùng hắn, vừa đi vừa cắn bánh, vì nếu trở lại đây ăn thì chẳng biết đến lúc nào.",
+      "en": "Edmund said he had included their names. Maud untied the apron around her waist, rolled it up, and hung it by the door. She set out with him, taking bites of her cake as they walked; if she waited until she came back here to eat, there was no telling when that would be.",
+      "zh-Hans": "李宁说都写上了。谢梅解下围在腰间的围裙，卷好挂在门边。她跟他一道走，边走边咬蒸糕，因为等回这里再吃，谁知要到什么时候了。"
+    },
+    {
+      "vi": "Nghị đường nằm bên cạnh sân luyện lính, không xa nha lưu chiếu. Phòng nghị sự trước kia dành cho quan lại các huyện vào thành chờ diện kiến, về sau mới kê thêm một cái bàn dài cho những người đứng đầu phường. Trên vách vẫn còn những móc treo gươm đã gỉ. Bên trong không có ghế nào để riêng cho người mang giấy tờ. Ninh thường đứng sau lưng chú Hoành để ghi.",
+      "en": "The city council stood beside the soldiers' drill yard, not far from the Edict Archives. The council chamber had originally been used by officials from the counties to await an audience when they came to the city. Only later had a long table been added for the heads of the guilds. Rusted sword hooks remained on the wall. Inside there was no seat set aside for the people carrying documents. Edmund usually stood behind Uncle Walter to take notes.",
+      "zh-Hans": "城议堂在士兵操练场旁，离留诏署不远。议事厅原先是各县官员进城候见的地方，后来才为各坊首领添了一张长桌。墙上还留着生锈的挂剑钩。屋里没有给送文书的人专设的椅子。李宁平常站在李衡叔背后记录。"
+    },
+    {
+      "vi": "Đến nơi đã thấy quản bếp nha trấn thủ. Anh ta đem một cái bảng gỗ, có hàng số đã xóa và viết lại vì mặt bảng ẩm. Ninh chép số ấy sang giấy. Người quản bếp nhắc hắn ghi thêm hai người đang thay ca ở cửa Bắc, chiều qua về muộn. Họ có tên trong sổ, nhưng hôm qua không lĩnh cơm.",
+      "en": "The garrison office's kitchen overseer was already there when they arrived. He had brought a wooden board, on which a row of figures had been erased and rewritten because the surface was damp. Edmund copied the figures onto paper. The overseer reminded him to add two men who were changing shifts at the North Gate and had returned late yesterday afternoon. Their names were in the register, but they had not collected their meals yesterday.",
+      "zh-Hans": "到场时，镇署的伙房管事已经到了。他带来一块木板，板面受潮，一行数字擦掉重写过。李宁把数字抄到纸上。管事提醒他再加上两个在北门换班的人，昨日下午回来晚了。册子上有姓名，不过昨天没领到饭。"
+    },
+    {
+      "vi": "Vương Thái cũng có mặt. Anh nhận ra Ninh, chìa ngón tay chỉ cái bảng.",
+      "en": "Otto Brand was also present. He recognized Edmund and pointed a finger at the board.",
+      "zh-Hans": "王泰也在。他认出了李宁，伸手指着木板。"
+    },
+    {
+      "vi": "— Thế này đủ chưa?",
+      "en": "“Is this enough now?”",
+      "zh-Hans": "“这下够了吧？”"
+    },
+    {
+      "vi": "— Đủ cho việc của anh. Nhưng còn việc của người khác.",
+      "en": "“Enough for your business. But there's also everyone else's.”",
+      "zh-Hans": "“你们的事是够了。不过还有别人的事。”"
+    },
+    {
+      "vi": "Người lính đứng tránh sang một bên để vị đại diện phường chợ đi ngang.",
+      "en": "The soldier moved to one side to let the market guild representative pass.",
+      "zh-Hans": "士兵侧身让路，好让市坊代表走过去。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Bản lưu từ điện Ngói Trắng được Tống Thư mang tới khi mọi người đã ngồi đủ. Ông đặt nó trên tấm nỉ giữa bàn, không cho ai tự tay lật. Lý Hoành đọc từng đoạn bản ở nha, ông Tống lần dòng trên bản ở điện. Ninh viết những chỗ khác nhau trên một tờ giấy. Cuối cùng chỉ có một lỗi chép tên của người chứng nhận ở phần cuối, các khoản đều giống nhau.",
+      "en": "Hugh Locke brought the copy kept at White Tile Palace when everyone was seated. He set it on a pad of felt in the middle of the table and permitted nobody to turn its pages themselves. Walter Hale read the office copy passage by passage, while Master Locke followed the lines in the palace copy. Edmund recorded the discrepancies on a sheet of paper. In the end, the only difference was a copying error in the name of the certifying witness at the end; all the provisions were identical.",
+      "zh-Hans": "等众人坐齐，宋书带来了白瓦殿收藏的那份。他把文书搁在桌中央的毡垫上，不许旁人亲手翻阅。李衡逐段念署内的副本，宋大人依着宫中本子逐行核查。李宁把不同之处写在纸上。最后只有文末证明人的姓名抄错一字，各项条文均相同。"
+    },
+    {
+      "vi": "Thượng thư Đường Sách tháo chiếc khóa áo, nhìn vào tờ Ninh vừa viết. Ông hỏi bản này từng được dùng bao nhiêu lần.",
+      "en": "Minister Alaric Voss unfastened the clasp of his robe and looked at the sheet Edmund had just written. He asked how many times these rules had been put to use.",
+      "zh-Hans": "尚书唐策解开衣扣，看着李宁刚写好的纸，问这份规例曾用过多少次。"
+    },
+    {
+      "vi": "— Có lần đầu là năm ban hành, ngoài ra chưa tìm thấy. — Hoành đáp.",
+      "en": "“The first time was the year they were promulgated. Apart from that, we have not found another instance,” Walter replied.",
+      "zh-Hans": "“颁布之年首次施用，此外尚未查到。”李衡答。"
+    },
+    {
+      "vi": "— Vậy năm ấy sau bao lâu thì nhận chiếu nối ngôi?",
+      "en": "“And how long did it take to receive an edict of succession that year?”",
+      "zh-Hans": "“那一年，又过了多久才奉到继位诏书？”"
+    },
+    {
+      "vi": "— Ngày thứ mười một.",
+      "en": "“On the eleventh day.”",
+      "zh-Hans": "“第十一天。”"
+    },
+    {
+      "vi": "Quách Dần, trấn thủ, ngồi bên trái Đường Sách. Ông không mặc áo giáp, nhưng tay áo có một vết rách vừa khâu mà chỉ chưa cắt. Ông lấy tờ kê nhà bếp từ tay Ninh.",
+      "en": "Roderick Kent, the garrison commander, sat to Alaric Voss's left. He wore no armor, but there was a rent in his sleeve that had just been stitched, the thread ends not yet trimmed. He took the kitchen inventory from Edmund.",
+      "zh-Hans": "镇守使郭寅坐在唐策左侧。他没有穿甲，袖口却有一处刚缝好的裂口，线头都还没剪。他从李宁手里接过伙房的清单。"
+    },
+    {
+      "vi": "— Kho đóng thêm một ngày thôi là tôi phải rút bớt người gác. Tôi không muốn đến ngày thứ mười một mới có gạo.",
+      "en": "“If the granary stays closed just one more day, I'll have to withdraw some of my guards. I don't want to wait until the eleventh day for rice.”",
+      "zh-Hans": "“粮仓再关一天，我就得撤掉些守卫。我可不想等到第十一天才有米。”"
+    },
+    {
+      "vi": "Đường Sách đáp rằng ngay cả khi bản lệ được xác nhận, số gạo phát vẫn cần có giới hạn. Nếu các nhà quan lấy nó làm lương mới, số ghi trong kho sẽ không đủ.",
+      "en": "Alaric Voss replied that even if the rules had been confirmed, any releases of rice still needed a limit. If the various official households took its provisions as additional rations, the quantity recorded in the granary would not suffice.",
+      "zh-Hans": "唐策答，即使规例已经核验，拨米的数量仍须有限度。倘若各官家都把它当成新增的口粮，仓中记载的米便不够用了。"
+    },
+    {
+      "vi": "— Người đi giữ cửa không phải người nhà tôi.",
+      "en": "“The people standing guard at the gates aren't members of my household.”",
+      "zh-Hans": "“守门的人不是我家里的人。”"
+    },
+    {
+      "vi": "— Tôi nói chung.",
+      "en": "“I was speaking generally.”",
+      "zh-Hans": "“我说的是一般情形。”"
+    },
+    {
+      "vi": "— Vậy ngày hôm nay ông định phát hay không?",
+      "en": "“So are you going to release grain today or not?”",
+      "zh-Hans": "“那么今天您究竟发不发粮？”"
+    },
+    {
+      "vi": "Mận ngồi bên cạnh hai đại diện phường bến đò và phường chợ. Người bến đò là ông Độ, tóc đã bạc gần hết; người phường chợ là bà Cúc, chủ ba quầy mắm, có thói quen nghe ai nói số tiền thì đưa đầu ngón tay gõ lên bàn. Đại diện điền chủ là Phan Nghị, mới đến nhưng đã đặt trước mặt mình một tờ kê thuế ruộng rất sạch sẽ.",
+      "en": "Maud sat beside the representatives of the ferry guild and the market guild. The ferry representative was Master Cooper, whose hair had gone almost entirely white. The market representative was Madam Margery, the owner of three fermented fish stalls, who had a habit of tapping her fingertips on the table whenever anyone mentioned a sum of money. The landowners' representative was Baldwin Cross; though he had only just arrived, he had already laid an immaculate land-tax statement in front of him.",
+      "zh-Hans": "谢梅坐在渡坊和市坊两名代表旁边。渡坊代表是杜老，头发几乎全白了；市坊代表是菊娘，经营三处鱼酱摊，听人说到钱数，便惯于用指尖敲桌。地主代表潘毅虽才到场，面前已经摆好一张干干净净的田税清单。"
+    },
+    {
+      "vi": "Mận lên tiếng.",
+      "en": "Maud spoke up.",
+      "zh-Hans": "谢梅开了口。"
+    },
+    {
+      "vi": "— Hôm qua tôi có bốn mươi bảy thợ không được nhận tiền. Nếu nói gạo cho người còn đi làm, họ tính thế nào?",
+      "en": "“Yesterday I had forty-seven workers who didn't get paid. If you're talking about rice for those still working, how will you count them?”",
+      "zh-Hans": "“我手下昨天有四十七个工人没领到钱。若说粮是发给还在做工的人，他们怎么算？”"
+    },
+    {
+      "vi": "Quách Dần hỏi họ có tiếp tục sửa cầu không. Bà đáp người quản việc đã cho nghỉ, sợ đại tang không được động búa.",
+      "en": "Roderick Kent asked whether they were continuing the bridge repairs. She replied that the foreman had sent them home, fearing that nobody was allowed to wield a hammer during the great mourning.",
+      "zh-Hans": "郭寅问他们是否继续修桥。她答，工头已经遣散了人，怕大丧之时不能动锤。"
+    },
+    {
+      "vi": "— Tôi sẽ cho sửa nếu cần thiết. — Dần nói. — Nhưng công trình của thành do phòng công chính trả tiền.",
+      "en": "“I'll permit repairs if necessary,” Roderick said. “But city projects are paid for by the public works office.”",
+      "zh-Hans": "“必要的话，我会准许修缮。”寅说，“不过城里的工程由工务房付工钱。”"
+    },
+    {
+      "vi": "— Phòng công chính đóng cửa. Có người bảo phải chờ lệnh ngài.",
+      "en": "“The public works office is closed. Somebody said we have to await your orders.”",
+      "zh-Hans": "“工务房关着门。有人说得等您的命令。”"
+    },
+    {
+      "vi": "Ông Dần nhìn Đường Sách. Ninh cúi đầu ghi, nghe tiếng người kế bên kéo ghế. Đường Sách giải thích ngày có tang theo lệ phải tạm dừng những việc dựng mới, còn tu bổ đường sá để người qua lại thì không thuộc số ấy. Mận hỏi ông có thể viết lại câu vừa nói được không.",
+      "en": "Roderick looked at Alaric Voss. Edmund kept writing with his head bowed, hearing the scrape of a chair next to him. Alaric Voss explained that, according to the rules, new construction must be suspended during a day of mourning, but repairs to roads so that people could continue traveling did not fall under that restriction. Maud asked if he could put what he had just said in writing.",
+      "zh-Hans": "寅望向唐策。李宁低头记录，听见旁边有人挪动椅子。唐策解释，丧日期间依例暂停新建工程，但为行人通行而修补道路，不在此限。谢梅问他能不能把刚才那句话写下来。"
+    },
+    {
+      "vi": "Ông Sách hơi nhíu mày.",
+      "en": "Minister Alaric frowned slightly.",
+      "zh-Hans": "唐尚书微微皱眉。"
+    },
+    {
+      "vi": "— Ta chưa định đổi lệ.",
+      "en": "“I have no intention of changing the rules.”",
+      "zh-Hans": "“我还没有改动旧例的打算。”"
+    },
+    {
+      "vi": "— Tôi không xin đổi lệ. Người ở cầu không được nghe ông nói câu đó.",
+      "en": "“I'm not asking you to change them. The people at the bridge aren't here to hear you say that.”",
+      "zh-Hans": "“我没请您改规例。桥上的人可听不到您说这句话。”"
+    },
+    {
+      "vi": "Ninh để giấy trắng sang bên tay phải, chờ Lý Hoành ra hiệu.",
+      "en": "Edmund set a clean sheet of paper to his right, waiting for Walter Hale's signal.",
+      "zh-Hans": "李宁把白纸搁在右手边，等李衡示意。"
+    },
+    {
+      "vi": "Bùi Nghi, người giữ kho, đem sổ số lượng lên. Ông mất nhiều thời gian tháo nút dây vì trước khi đến đã buộc hai vòng. Số cuối trong sổ là một nghìn hai trăm sáu mươi thạch. Đường Sách hỏi lần kiểm hàng trực tiếp gần nhất. Bùi đáp đầu tháng, nhưng vài lô được chuyển vào gian sát cửa nước sau lần kiểm.",
+      "en": "Gilbert Stone, the granary superintendent, brought up the inventory ledger. He spent some time untying its cord, having wound it twice before arriving. The last figure in the ledger was one thousand two hundred and sixty shi. Alaric Voss asked when the stock had last been checked in person. Stone replied that it had been at the beginning of the month, but several shipments had been moved into the section next to the water gate after the inspection.",
+      "zh-Hans": "监仓官裴仪拿出库存簿来。他费了许多时间解绳，因为来之前缠了两圈。册子末尾的数目是一千二百六十石。唐策问最近一次亲自盘货是什么时候。裴答月初，但盘点之后有几批货又被搬到了临水门的一间仓房。"
+    },
+    {
+      "vi": "— Có ghi số nhập?",
+      "en": "“Are the incoming quantities recorded?”",
+      "zh-Hans": "“入库数量可有记载？”"
+    },
+    {
+      "vi": "— Có.",
+      "en": "“Yes.”",
+      "zh-Hans": "“有。”"
+    },
+    {
+      "vi": "— Có người chịu trách nhiệm lúc nhập?",
+      "en": "“Was someone responsible when they arrived?”",
+      "zh-Hans": "“入库时可有负责的人？”"
+    },
+    {
+      "vi": "— Hai người.",
+      "en": "“Two men.”",
+      "zh-Hans": "“两个人。”"
+    },
+    {
+      "vi": "— Có ai kiểm lại từ lúc mưa lớn không?",
+      "en": "“Has anyone checked them since the heavy rain?”",
+      "zh-Hans": "“大雨以后有人复查过吗？”"
+    },
+    {
+      "vi": "Bùi Nghi nhìn xuống sổ.",
+      "en": "Gilbert Stone looked down at the ledger.",
+      "zh-Hans": "裴仪低头看着簿子。"
+    },
+    {
+      "vi": "— Chưa hết. Có chỗ phải dời hàng.",
+      "en": "“Not all of them. Some stock had to be moved.”",
+      "zh-Hans": "“还没查完。有些地方得搬货。”"
+    },
+    {
+      "vi": "Ninh ngẩng đầu lên. Tờ sổ nhà bếp vẫn nằm bên mép bàn, trên ấy những con số mấy chục đấu bỗng có vẻ rất nhỏ, song không ai chắc hơn về số hàng nằm trong kho.",
+      "en": "Edmund raised his head. The kitchen inventory still lay by the edge of the table. Its figures of a few dozen dou suddenly seemed very small, yet nobody was any more certain of how much grain actually lay in the granary.",
+      "zh-Hans": "李宁抬起了头。伙房清单仍在桌边，上面不过几十斗的数字忽然显得很小，可仓里究竟有多少粮，也没人更有把握。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Vũ Dư không có chỗ thường trực ở nghị đường. Ông tới với tư cách chủ thuyền từng cung cấp lương, đứng ngoài cửa cho đến khi được gọi vào. Ông mang theo một mảnh giấy gấp tư, tờ giấy dính sáp ở nếp gấp.",
+      "en": "Oswin Marsh had no permanent seat on the city council. He had come in his capacity as a boat owner who had supplied grain before, and stood outside the door until he was invited in. With him was a document folded into quarters, with wax adhering to a crease.",
+      "zh-Hans": "武余在城议堂没有常设席位。他以曾经供应粮食的船主身份来到这里，在门外站着，直到被叫进去。他随身带了一份折成四折的文书，折痕处还沾着蜡。"
+    },
+    {
+      "vi": "— Tôi không có ý tới đòi tiền giữa lúc có quốc tang. Nhưng ngày mai tới lượt bến Tây nhận thóc để đi huyện Mễ. Xin cho tôi biết hợp đồng cũ còn làm hay không.",
+      "en": "“I didn't come intending to demand payment during the national mourning. But tomorrow it's the West Landing's turn to receive paddy for Me County. Please tell me whether the old contract still stands.”",
+      "zh-Hans": "“我不是有意在国丧期间来讨账。但明天轮到西埠接粮，送往米县。请告诉我旧契约还作不作数。”"
+    },
+    {
+      "vi": "Bùi Nghi bảo hợp đồng cũ có căn cứ, ông cứ làm theo. Vũ Dư mở giấy, chỉ vào số hàng một trăm tám mươi thạch. Đó là phần ông đã giao trước hồi cuối mùa hạ cho thành khi đường vận chuyển từ phía nam bị ngập.",
+      "en": "Gilbert Stone said the old contract was valid and he could carry on as agreed. Oswin Marsh opened the document and pointed to the figure of one hundred and eighty shi. It was the grain he had delivered to the city in advance at the end of summer, when the transport route from the south had been flooded.",
+      "zh-Hans": "裴仪说旧约有据，按约办即可。武余展开文书，指着一百八十石的数目。这是夏末时南来的运输道路被淹，他预先供给城里的那批粮。"
+    },
+    {
+      "vi": "— Lúc ấy hẹn trả bằng gạo mới. Đến ngày hẹn, kho bảo tôi chờ. Hôm qua có người lại bảo ấn khóa rồi, chờ vua sau.",
+      "en": "“They promised to repay me in new rice. When the appointed day came, the granary told me to wait. Yesterday someone told me the seal had been locked away, and to wait for the next king.”",
+      "zh-Hans": "“当时说好了拿新米还。到了交还之日，仓里叫我等。昨天又有人说印封起来了，得等下一任国王。”"
+    },
+    {
+      "vi": "Phan Nghị nhìn mảnh giấy. Ông cho rằng nếu trả gạo vào lúc này thì gạo ở kho dùng việc khác sẽ giảm. Vũ Dư đáp không có gạo lấy ra, ông phải lấy tiền sẵn đi mua; đã hai tuần ông trả tiền cho người khuân nhưng không có chuyến về.",
+      "en": "Baldwin Cross looked at the document. He argued that repaying the rice now would reduce what the granary could use for other affairs. Oswin Marsh replied that if the rice was not released, he would have to use his own cash to buy it; he had paid his porters for two weeks already, but there had been no return shipment.",
+      "zh-Hans": "潘毅看了看那份文书。他认为此时还米，仓里用于其他事务的米就会减少。武余答，不拿粮出来，他便得动用手头的钱去买；搬运工的钱他已经付了两个星期，可迟迟没有回程的货。"
+    },
+    {
+      "vi": "— Nếu bao nhiêu người đến nhận nợ cũng mở kho cho họ, thì lương thành còn đâu? — Phan Nghị hỏi.",
+      "en": "“If we open the granary for everyone who comes to collect a debt, what will be left of the city's provisions?” Baldwin Cross asked.",
+      "zh-Hans": "“若多少人来讨债就给多少人开仓，城里的口粮还剩什么？”潘毅问。"
+    },
+    {
+      "vi": "— Có nghĩa gạo của tôi đã biến thành lương thành rồi à?",
+      "en": "“Does that mean my rice has already become the city's provisions?”",
+      "zh-Hans": "“就是说我的米已经变成城里的口粮了？”"
+    },
+    {
+      "vi": "Ninh thấy Bùi Nghi cầm bút định viết, rồi lại đặt xuống. Người giữ kho đề nghị xác minh giấy của Vũ Dư, ít nhất xác nhận đã có một khoản hàng chưa trả. Đường Sách đồng ý, nhưng không cho lập giấy hẹn mới về thời hạn giao.",
+      "en": "Edmund watched Gilbert Stone pick up his brush as though to write, only to set it down again. The superintendent proposed verifying Oswin Marsh's document, at least to confirm that there was a consignment yet to be repaid. Alaric Voss agreed, but forbade issuing a new commitment as to the delivery date.",
+      "zh-Hans": "李宁看见裴仪提笔欲写，却又放下了。监仓官提议核验武余的文书，至少确认有一批粮尚未归还。唐策同意，但不准另立约定交还日期的文书。"
+    },
+    {
+      "vi": "— Tôi muốn tên tôi có trong sổ, không phải cái miệng của các ông. — Vũ Dư nói. — Tôi giao hàng thật. Kho còn hay không phải là việc kho báo cho tất cả mọi người biết.",
+      "en": "“I want my name in the register, not in your assurances,” Oswin Marsh said. “I really did deliver that grain. Whether the granary still has any is something it needs to tell everyone.”",
+      "zh-Hans": "“我要我的名字在簿子上，不是在各位嘴里。”武余说，“粮是我实实在在交的。仓里还有没有，是粮仓该告诉所有人的事。”"
+    },
+    {
+      "vi": "Ông Độ bên phường bến đò hắng giọng. Ông nói có thể không phải mỗi Vũ Dư chờ, số người có giấy thuê bốc hàng mà chưa lĩnh tiền ở bến cả tháng nay gần trăm. Mận hỏi có danh sách không; ông Độ nói đang gom, trước khi tới còn có người đưa thêm.",
+      "en": "Master Cooper from the ferry guild cleared his throat. He said perhaps Oswin Marsh was not the only one waiting; the number of people at the landings holding cargo-handling contracts who had not been paid that whole month was nearly a hundred. Maud asked if he had a list. Master Cooper said he was still collecting the names, and some more had been given to him just before he came.",
+      "zh-Hans": "渡坊的杜老清了清嗓子。他说或许不止武余一个人在等，埠头上有装卸雇工凭据、整个月都没领到钱的人已近百。谢梅问有无名单，杜老说正在收集，来这里前还有人送来新的。"
+    },
+    {
+      "vi": "Đường Sách xin mọi người quay về việc cấp lương trước. Ninh viết số giấy đối chiếu của Vũ Dư vào biên bản, nghe tiếng ông chủ thuyền thở mạnh qua mũi. Khi ra khỏi phòng, Vũ Dư dừng lại ở bậc cửa.",
+      "en": "Alaric Voss asked everyone to return first to the question of issuing provisions. Edmund wrote the reference number for checking Oswin Marsh's document in the minutes, hearing the boat owner breathe heavily through his nose. On leaving the chamber, Oswin Marsh paused at the threshold.",
+      "zh-Hans": "唐策请众人先回到拨粮之事。李宁把武余文书的核对编号记入会议记录，听见船主重重地从鼻子里呼气。武余出门时在门槛处停了一下。"
+    },
+    {
+      "vi": "— Đừng để đến mai lại phải đem cả cái thuyền tới làm chứng.",
+      "en": "“Don't make me bring my whole boat along tomorrow as a witness.”",
+      "zh-Hans": "“可别让我明天连船都拖来作证。”"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Nơi phát gạo cho quân và công thợ vốn không cùng một ngăn trong kho. Bùi Nghi lấy cái bút lớn, vẽ ra hai hình vuông trên tờ giấy nháp để giải thích. Hai ngăn ấy có cửa riêng, người xuất kho phải đeo thẻ của ngăn mình. Bên nhà bếp quân lính đã có danh sách và biểu định lượng, còn công thợ phần lớn lĩnh tiền, chưa có biểu phát gạo trực tiếp.",
+      "en": "Rice for the soldiers and for the city workers was originally kept in different compartments of the granary. Gilbert Stone took a large brush and drew two squares on a piece of scrap paper to explain. The two compartments had separate doors; whoever issued grain had to wear a tag for the correct compartment. The army kitchen had lists and ration tables in place, while most workers were paid in cash and had no schedule for direct distribution of rice.",
+      "zh-Hans": "军粮和工食原本不在仓里同一个隔间。裴仪取了支大笔，在草稿纸上画两个方块作解释。两个隔间各有自己的门，出库的人须佩戴本仓格的牌子。军队伙房已有名单和定量表，工人却大多领现钱，还没有直接发米的表格。"
+    },
+    {
+      "vi": "Đường Sách đề nghị phát cho những người giữ thành đúng phần ăn của một ngày, không tính ba ngày nha trấn thủ xin. Với thợ, ông cho rằng nên mở sổ xác nhận công trước, vì có thể người thuê thợ đã ứng tiền mà họ vẫn ghi tên xin gạo.",
+      "en": "Alaric Voss proposed releasing exactly one day's provisions for the city guards, not the three days the garrison office had requested. As for the workers, he thought the labor certification register should be opened first, since employers might have advanced them payment and they could still enter their names to request rice.",
+      "zh-Hans": "唐策提议给守城的人按一日口粮拨发，不按镇署所请的三日计算。至于工人，他认为应先开工时核验簿，因为也可能雇主已经预付了工钱，他们却仍登记请粮。"
+    },
+    {
+      "vi": "Mận chưa đồng ý. Bà đưa ra số người đã làm buổi sáng, hỏi bao giờ tiền thật đến tay.",
+      "en": "Maud did not yet agree. She gave them the number of people who had worked in the morning, and asked when actual money would reach their hands.",
+      "zh-Hans": "谢梅没有马上同意。她拿出上午已经出工的人数，问实钱何时能领到手。"
+    },
+    {
+      "vi": "— Chưa làm cả ngày thì cũng không thể ứng nguyên ngày công.",
+      "en": "“If they haven't worked a full day, we can't advance a full day's pay either.”",
+      "zh-Hans": "“没有做满一天，也不能预支一整日的工钱。”"
+    },
+    {
+      "vi": "— Người quản việc bảo họ từ sáu giờ đến, đợi ở cầu đến tám giờ rồi giải tán. Bảo họ chưa làm cả ngày thì đúng, nhưng hai tiếng kia ai trả?",
+      "en": "“The foreman told them to come at six. They waited at the bridge until eight and were dismissed. It's true they didn't work a full day. But who pays for those two hours?”",
+      "zh-Hans": "“工头叫人六点到，大家在桥上等到八点才散。说他们没做满一天是没错，可那两个钟头谁来付钱？”"
+    },
+    {
+      "vi": "Ông Sách im lặng, nhìn Phan Nghị. Người điền chủ bảo ở ruộng, trời mưa không cấy được thì chủ ruộng cũng không trả tiền cấy. Ông Độ hỏi nếu chủ bắt người cấy lội nước đến nơi rồi mới cho về thì có tính không. Bà Cúc thôi gõ ngón tay lên bàn.",
+      "en": "Minister Alaric fell silent and looked at Baldwin Cross. The landowner said that if rain kept transplanting from being done in the fields, the landowner did not pay the transplanting wages either. Master Cooper asked whether it counted if the owner made the workers wade through the water to get there before sending them home. Madam Margery stopped tapping her fingers on the table.",
+      "zh-Hans": "唐尚书沉默下来，看向潘毅。地主说田里下雨不能插秧，田主也不给插秧的工钱。杜老问，要是田主让插秧的人蹚水到了地方才叫他们回去，算不算工？菊娘不再用指头敲桌。"
+    },
+    {
+      "vi": "— Người ta đợi thì họ mất buổi chợ. Hai tiếng đối với ông là hai tiếng; đối với người gánh cá có khi mất cả tiền mua cá. Tùy người bắt họ đợi chứ.",
+      "en": "“When people have to wait, they lose their market time. Two hours are just two hours to you; to someone carrying fish to sell, that can mean even losing what they paid for the fish. It depends on who made them wait.”",
+      "zh-Hans": "“人家等着，便耽误了一趟集市。两个钟头对您来说就是两个钟头；对挑鱼的人，也许连买鱼的本钱都赔进去。得看是谁叫他们等的。”"
+    },
+    {
+      "vi": "Ninh ghi lại. Hắn không thêm nhận xét về tờ giấy của Du. Lý Hoành ghé xuống, nhắc viết phần thỏa thuận nếu có, đừng ghi cuộc cãi nhau thành quyết định.",
+      "en": "Edmund wrote that down. He added no comment about Robin's document. Walter Hale leaned over, reminding him to record the terms of the agreement if there was one, and not to write the argument down as a decision.",
+      "zh-Hans": "李宁把这话记下，没有附加关于李游那张凭证的评语。李衡俯身提醒他，若有商定事项要写明，不要把争吵写成决议。"
+    },
+    {
+      "vi": "Cuối cùng, họ đồng ý cho phòng công chính xác nhận từng phần công thực tế, kể cả giờ phải có mặt theo lệnh, trên cơ sở sổ người quản việc và nhân chứng. Việc gạo hôm nay tách ra, chỉ cấp cho nhóm người có xác nhận và chưa nhận lương, một suất theo số người, không thay cho kỳ thanh toán tiền công. Mận muốn những người không thuộc phường cũng có quyền đến đối chiếu. Việc ấy được thêm vào.",
+      "en": "In the end, they agreed to allow the public works office to certify each actual portion of labor, including the hours when workers had been ordered to be present, on the basis of the foremen's registers and witnesses. The rice for today would be handled separately, released only to people whose work had been certified and who had not received their pay, a ration per person, not in place of the normal wage payment. Maud wanted people outside the guilds to have the right to submit their records for verification as well. That provision was added.",
+      "zh-Hans": "最终，他们同意工务房依据工头的册子和证人，逐一核认实际出工的部分，包括奉命到场的时段。今日拨米另作一项，只发给已经核认、却未领到工钱的人，按人数给一份口粮，不抵正常工钱的结付。谢梅希望坊外的人也有权前来核对。此项被加了进去。"
+    },
+    {
+      "vi": "Bùi Nghi hỏi chính xác số gạo tối đa. Ninh làm phép tính từ bảng của nha trấn thủ và danh sách hiện có, cộng một lượng dự phòng nhỏ cho tên bị bỏ. Đường Sách gạch số ở cuối, hạ xuống.",
+      "en": "Gilbert Stone asked for the precise maximum amount of rice. Edmund calculated it from the garrison office's inventory and the lists available, adding a small reserve for omitted names. Alaric Voss crossed out the figure at the end and lowered it.",
+      "zh-Hans": "裴仪问精确的米粮上限。李宁依镇署清单和已有名单计算，再加少量余粮留给漏登的人。唐策划掉末尾的数字，往下调了。"
+    },
+    {
+      "vi": "— Không quá mười thạch cho cả hai nhóm. Sáng mai đếm kho. Nếu số hàng thực thấp, phải họp lại.",
+      "en": "“No more than ten shi in total for both groups. Count the stock tomorrow morning. If the actual stock is low, we must meet again.”",
+      "zh-Hans": "“两组加起来不得超过十石。明早盘仓。若实际存量偏低，就得再开议。”"
+    },
+    {
+      "vi": "Quách Dần cúi xuống tờ giấy. Ông đề nghị giao nhận ngay ở kho, không mang cả đoàn người đến nghị đường. Mận đồng ý nếu có người đại diện của hai phường đứng tại nơi cân, và danh sách của từng tổ được phép đối chiếu.",
+      "en": "Roderick Kent bent over the paper. He proposed receiving and distributing the provisions directly at the granary, instead of bringing whole groups of people to the council. Maud agreed provided that representatives of the two guilds stood at the weighing station, with each work group's list open to verification.",
+      "zh-Hans": "郭寅俯身看着文书。他建议就在粮仓交接，不要全队全队地把人带到议堂。谢梅同意，但条件是两坊代表到称量处站着，各组名单须准许核对。"
+    },
+    {
+      "vi": "Ninh chép lại từng điều. Trên một trang giấy có số gạo, cách ghi người nhận, thứ tự đối chiếu và thời điểm hết hạn. Những người dự họp không cần chép hết lên bảng trước chợ, nhưng phải công bố điều kiện nhận và giờ phát. Số tiền công còn nợ chưa được xóa vì đã phát một ít gạo; khoản gạo cứu cấp có mục riêng.",
+      "en": "Edmund copied out every provision. A single page recorded the amount of rice, how recipients would be registered, the order in which records were to be checked, and the time the authorization expired. There was no need to put all the attendees' names on the board in front of the market, but the eligibility requirements and distribution time had to be published. Wage arrears were not canceled simply because a little rice had been distributed; relief grain had its own entry.",
+      "zh-Hans": "李宁逐条抄写。一张纸上有米粮数量、收粮者登记方法、核对顺序和到期时刻。与会者姓名不必全写到市前的告示板上，但领粮条件和发放时间必须公布。欠付的工钱不能因为发过一点米就注销；救急粮款另有项目。"
+    },
+    {
+      "vi": "Đường Sách hỏi Lý Hoành liệu việc này có cần ấn hoa bạc không.",
+      "en": "Alaric Voss asked Walter Hale whether the silver-flower seal was required for this.",
+      "zh-Hans": "唐策问李衡，此事需不需要银花印。"
+    },
+    {
+      "vi": "— Nếu cần ấn, điều lệ không có ích. Hai viên quan và ba đại diện phường ký. Nghị đường giữ một bản, nha lưu chiếu giữ một bản, công bố một bản trích.",
+      "en": "“If it required the seal, the rules would be useless. Two officials and three guild representatives must sign it. The council keeps one copy, the Edict Archives keeps another, and an extract is published.”",
+      "zh-Hans": "“若需要印玺，这条规例便没有用。两名官员和三坊代表签字，议堂留一份，留诏署留一份，另行公布一份节录。”"
+    },
+    {
+      "vi": "Phan Nghị hỏi tại sao tên mình không thuộc ba chữ ký ấy. Lý Hoành chỉ rõ bản lệ gọi đích danh phường thợ, phường bến và phường chợ. Người điền chủ ngồi thẳng lưng, yêu cầu ghi ông có mặt và phản đối việc phát từ kho trong khi chưa biết hàng thực có bao nhiêu. Ninh ghi đúng như vậy.",
+      "en": "Baldwin Cross asked why his name was not among the three signatures. Walter Hale pointed out that the rules specified the artisans', ferry, and market guilds by name. The landowner sat up straight and demanded that the record state his presence and his opposition to releasing grain from the granary while its actual stock was unknown. Edmund wrote precisely that.",
+      "zh-Hans": "潘毅问为什么三个签名里没有他的名字。李衡指出规例明文指定工匠坊、渡坊和市坊。地主坐直身子，要求记载他在场，且反对尚不知真实库存便自仓中拨粮。李宁照实记录。"
+    },
+    {
+      "vi": "Đường Sách ký trước. Quách Dần ký bên dưới. Bà Cúc đọc nhẩm lại đoạn nói về người đã nhận lương rồi mới ký. Ông Độ phải nhờ Ninh đưa bút nhỏ hơn, bởi bàn tay cứng khó viết bằng chiếc bút lớn. Mận ký cuối cùng, chữ Mận hơi nghiêng về phải, có một cái móc dài.",
+      "en": "Alaric Voss signed first. Roderick Kent signed below him. Madam Margery murmured through the passage concerning persons who had already received wages before signing. Master Cooper had to ask Edmund for a smaller brush, since his stiff hand made writing with the large one difficult. Maud signed last; the character for Maud slanted slightly to the right, with a long hook.",
+      "zh-Hans": "唐策先签，郭寅签在他下面。菊娘默念了一遍有关已领过工钱者的条文，这才签字。杜老请李宁给他换一支小笔，僵硬的手用大笔不好写。谢梅最后签字，那个“谢梅”字微微右倾，拖着一个长钩。"
+    },
+    {
+      "vi": "Năm chữ ký được hong khô ngay giữa bàn. Ninh phủ lên chúng tấm giấy mỏng. Người quản bếp đã đứng ngoài hiên nãy giờ, nghe nói sắp có bản để xuống kho liền tới cạnh cửa. Trên mặt anh ta có một vết than đen.",
+      "en": "The five signatures were left to dry right in the middle of the table. Edmund covered them with a thin sheet. The kitchen overseer, who had been waiting on the veranda all this time, came to the door on hearing that a copy would soon be available for the granary. There was a black smudge of charcoal on his face.",
+      "zh-Hans": "五个签名就在桌子正中晾着。李宁往上盖了一张薄纸。从刚才便一直站在廊下的伙房管事，听说快有文书可以送去粮仓，赶忙来到门边。他脸上有一道黑炭印。"
+    },
+    {
+      "vi": "— Cho tôi xin giờ. Tôi còn phải ngâm gạo.",
+      "en": "“Please give me the time. I still have to soak the rice.”",
+      "zh-Hans": "“请给我个时辰。我还得泡米。”"
+    },
+    {
+      "vi": "Quách Dần quay sang hỏi Bùi Nghi thời gian mở ngăn. Người coi kho nói phải có mặt người giữ khóa thứ hai, chậm nhất đầu giờ chiều.",
+      "en": "Roderick Kent turned to ask Gilbert Stone when the compartment would open. The superintendent said the second key-holder had to be present; it would be no later than early afternoon.",
+      "zh-Hans": "郭寅转向裴仪，问及开仓时刻。监仓官说第二个持钥匙的人必须到场，最迟午后不久便可开。"
+    },
+    {
+      "vi": "Ninh ghi giờ bên cạnh biểu cấp. Hắn tự kiểm lại từng số, ký tên ở phần người chép, nhỏ hơn năm cái tên phía trên.",
+      "en": "Edmund wrote the time beside the allocation schedule. He checked every figure again himself and signed the section for the recording clerk, his name smaller than the five above.",
+      "zh-Hans": "李宁把时刻写在拨粮表旁。他亲自逐个复核数字，在抄录人那一栏签了字，字比上面五个姓名小。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Nghị đường vừa tan, Mận gõ cửa phòng Đường Sách. Bà vẫn chờ một mảnh giấy cho phép tiếp tục sửa cầu. Đường Sách đứng giữa hai người tới hỏi việc tổ chức đám tang, phải trở vào bàn lấy bút.",
+      "en": "As soon as the council meeting ended, Maud knocked at Alaric Voss's office. She was still waiting for a slip of paper permitting the bridge repairs to continue. Alaric Voss was standing between two people inquiring about the organization of the funeral, and had to go back to his desk for his brush.",
+      "zh-Hans": "城议堂刚散会，谢梅就敲响唐策办公的门。她还等着一纸准许继续修桥的文书。唐策站在两个询问丧礼筹办的人中间，只得回案边取笔。"
+    },
+    {
+      "vi": "Cả ba mất thêm một lúc để viết bản giải thích: công trình mới dừng theo lệ, công trình tu bổ cần thiết không dừng; người quản việc phải tự xác định đoạn cần làm, không được mượn điều ấy để dựng thêm nhịp cầu ngoài dự toán. Mận mang bản trích, gửi Du đem tới cho người quản việc. Ninh gặp em giữa chợ, hỏi nó hôm nay còn cái giấy cũ không.",
+      "en": "The three of them spent some more time writing the clarification: new works were suspended according to the rules, while necessary repairs could continue. The foreman must determine the stretches of work required himself, and could not invoke the clarification to build extra bridge spans beyond the estimate. Maud took an extract and entrusted it to Robin for delivery to the foreman. Edmund met his brother in the market and asked whether he still had the old piece of paper today.",
+      "zh-Hans": "三人又花了些时间写解释文书：新建工程依例暂停，必要的修缮不得停止；工头须自行确定需要修缮的路段，不得借此在预算外增建桥跨。谢梅拿着节录，托李游交给工头。李宁在市中遇见弟弟，问他今天还带着旧凭证没有。"
+    },
+    {
+      "vi": "Du lấy ra từ trong áo.",
+      "en": "Robin took it out of his robe.",
+      "zh-Hans": "李游从衣内拿了出来。"
+    },
+    {
+      "vi": "— Em giữ đây.",
+      "en": "“Here, I've kept it.”",
+      "zh-Hans": "“我收着呢。”"
+    },
+    {
+      "vi": "— Mang cả cái ấy đi.",
+      "en": "“Take that one along too.”",
+      "zh-Hans": "“把那张也带去。”"
+    },
+    {
+      "vi": "Cậu đi rồi, Ninh trở lại nha. Chú Hoành đang tìm người để đến kiểm kho sáng mai. Ông đọc ba cái tên, bảo hắn đi cùng và giữ bản chép riêng. Việc của hắn là ghi số thấy tận mắt, không copy cột số cũ của Bùi Nghi khi cân chưa xong.",
+      "en": "After the boy departed, Edmund went back to the archives. Uncle Walter was seeking people to inspect the granary the following morning. He read three names, and told Edmund to go with them and keep a separate record. His job was to write the quantities he saw with his own eyes, not to copy Gilbert Stone's old figures before the weighing was finished.",
+      "zh-Hans": "弟弟走后，李宁回到留诏署。李衡叔正找明早盘仓的人。他念了三个名字，叫李宁一起去，另留一份记录。李宁的任务是记下亲眼看到的数字，不要称量还没结束，就照搬裴仪的旧账数。"
+    },
+    {
+      "vi": "— Chú không đi?",
+      "en": "“Aren't you coming, Uncle?”",
+      "zh-Hans": "“叔，您不去？”"
+    },
+    {
+      "vi": "— Ta phải ở đây đối chiếu những bản còn tồn. Cậu cứ hỏi họ từng bao.",
+      "en": "“I have to stay here to reconcile the other outstanding documents. Ask them about every sack.”",
+      "zh-Hans": "“我得留在这里核对其他未结的文书。你只管问他们一袋一袋的数。”"
+    },
+    {
+      "vi": "Ninh gật đầu. Qua cửa sổ, hắn thấy người công sai đem bản trích xuống cầu Bảy Giếng. Dưới mái quầy gạo hôm qua, có người lại đứng cãi giá. Từ giờ đến chiều, mười thạch ở kho chưa thể làm cho gạo ngoài chợ rẻ đi. Hắn không biết giá ngày mai sẽ là bao nhiêu. Nhưng nếu Du được ghi hai giờ vào sổ, mẹ hắn ít nhất sẽ không phải nghe câu hôm qua nó chẳng làm gì cả.",
+      "en": "Edmund nodded. Through the window he saw the official messenger carrying the extract down to Seven Wells Bridge. Beneath the roof of yesterday's rice stall, someone was once more arguing about the price. From now until the afternoon, ten shi from the granary could not make the rice in the market any cheaper. He did not know the price tomorrow. But if Robin had two hours recorded in the register, his mother would at least not have to hear that he had done nothing yesterday.",
+      "zh-Hans": "李宁点点头。透过窗子，他看见公差带着节录往七井桥去。昨天的米摊檐下，又有人正因价格争论。从现在到下午，粮仓那十石米还不能让市上的米便宜下来。他不知道明日的米价会是多少。但若李游的两个钟头能记进册里，母亲至少不用再听别人说他昨天什么也没干。"
+    },
+    {
+      "vi": "Bên bàn kế, một người thư lại đang cắt giấy công bố. Hắn thấy người kia chép tiêu đề là phát lương miễn phí trong ngày có tang, vội kéo tờ giấy về phía mình.",
+      "en": "At the next desk a clerk was cutting paper for the notices. Edmund saw him write the heading “Free Distribution of Provisions During the Mourning” and hastily pulled the paper toward himself.",
+      "zh-Hans": "隔桌的书吏正裁告示用的纸。李宁见他抄下标题“丧日无偿发粮”，赶紧把纸拉到自己跟前。"
+    },
+    {
+      "vi": "— Chỗ này phải ghi cho những ai. Người bên bờ tây mà gánh con sang lại không có tên trong hai nhóm thì mất cả buổi đi về.",
+      "en": "“This part must say who is eligible. A person on the west bank who carries a child across only to find they're not listed in either group will waste half a day coming and going.”",
+      "zh-Hans": "“这里得写明给哪些人。西岸的人要是挑着孩子过来，却发现两组里都没名字，来来去去便浪费半天。”"
+    },
+    {
+      "vi": "Người thư lại đưa cho hắn chiếc thước. Họ phải đo thêm một dòng, viết nhỏ hơn những chữ phía trên mà vẫn giữ đủ khoảng cách để người đứng dưới mái hiên đọc được.",
+      "en": "The clerk passed him a ruler. They had to measure out an additional line, writing the characters smaller than those above while leaving enough spacing for the people standing under the eaves to read.",
+      "zh-Hans": "书吏把尺子递给他。他们得再量出一行，把字写得比上面小，又留出足够间距，好叫站在檐下的人看得清。"
+    },
+    {
+      "vi": "Xong đâu đấy, Ninh quay vào lấy quyển sổ mới, đánh dấu trang đầu bằng một sợi chỉ.",
+      "en": "Once everything was done, Edmund went back inside to fetch a new ledger, marking the first page with a length of thread.",
+      "zh-Hans": "诸事办妥，李宁转身进去取出一本新册，在第一页夹了根线作记号。"
+    }
+  ]
+}

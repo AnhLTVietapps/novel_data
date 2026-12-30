@@ -1,0 +1,621 @@
+{
+  "story_id": "nguoi-cu-chua-tung-roi-di",
+  "story_title": {
+    "zh-Hans": "故人未曾远去",
+    "en": "The One Who Never Left",
+    "vi": "Người Cũ Chưa Từng Rời Đi"
+  },
+  "story_status": "ongoing",
+  "volume": 1,
+  "volume_title": {
+    "zh-Hans": "已故之人",
+    "en": "The Dead Man",
+    "vi": "Người đã chết"
+  },
+  "chapter": 19,
+  "hui": 19,
+  "chapter_title": {
+    "zh-Hans": "第十九章　练字",
+    "en": "Chapter 19 — Copybook",
+    "vi": "Chương 19 – Tập viết"
+  },
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_style": "Modern Literary English",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "zh-Hans": "怀安到家时，父亲正在练毛笔字。瓷碟里的水黑得厉害，直到父亲把笔伸进去，怀安才知道里头养了两条金鱼。",
+      "en": "When Nathaniel got home his father was practising his calligraphy. The water in the china dish was so black that it was only when his father dipped his brush in it that Nathaniel discovered two goldfish living there.",
+      "vi": "Lúc Hoài An về đến nhà, bố cậu đang tập viết chữ bằng bút lông. Nước trong cái đĩa sứ đã đen đến nỗi lúc bố cậu nhúng bút vào, Hoài An mới biết trong đĩa có nuôi hai con cá vàng."
+    },
+    {
+      "zh-Hans": "一条摆了摆尾巴，另一条没动。走近一看，两条都是画在碟底的。父亲用笔尖挑起一根刚掉的笔毛，搭在碟沿上。鱼尾巴也跟着上来了。",
+      "en": "One flicked its tail. The other lay still. Closer up he saw they were both painted on the bottom. With the tip of his brush his father fished out a loose hair and laid it across the rim. The fish’s tail came up with it.",
+      "vi": "Một con quẫy đuôi, con kia nằm im. Cậu bước đến gần, thấy cả hai đều vẽ dưới đáy đĩa. Bố cậu lấy đầu bút khều một sợi lông vừa rụng ra, vắt ngang miệng đĩa. Cái đuôi cá cũng theo lên."
+    },
+    {
+      "zh-Hans": "“帮爸把水倒了。”",
+      "en": "“Empty that for me, will you?”",
+      "vi": "“Con đổ hộ bố đĩa nước.”"
+    },
+    {
+      "zh-Hans": "他端起碟子，走了两步又回来。左手还拿着信封，碟里的水太满，一只手端准得洒在地毯上。他把信封搁在砚台旁。",
+      "en": "He picked up the dish, took two steps and turned back. He still had the envelope in his left hand and the dish was too full to carry in one hand without spilling ink on the carpet. He put the envelope down beside the inkstone.",
+      "vi": "Cậu cầm cái đĩa lên, đi được hai bước lại quay về. Tay trái cậu vẫn giữ cái phong bì, cái đĩa đầy quá, cầm một tay thế nào cũng đổ ra thảm. Cậu đặt phong bì xuống bên cạnh nghiên mực."
+    },
+    {
+      "zh-Hans": "等他换了清水进来，父亲还低着头，面前摊着红格子纸。写的是个寿字，底下还差一点。笔锋落下去，轻轻一按，提起来，纸上留了一滴浑圆的墨珠，从这边望去，连天花板上的灯都照在里头。",
+      "en": "When he came back with clean water his father was still bent over the sheet ruled in red squares. He was writing the character for longevity. It wanted one dot at the bottom. The brush came down, pressed lightly and lifted, leaving a bead of ink so plump that from where Nathaniel stood he could see the ceiling light reflected in it.",
+      "vi": "Lúc cậu đem nước sạch vào, bố cậu vẫn cúi đầu trên tờ giấy kẻ ô đỏ. Ông viết chữ thọ, ở dưới còn thiếu một chấm. Ngòi bút hạ xuống, ấn nhẹ một cái, nhấc lên, chỗ ấy đọng lại một giọt mực tròn căng, từ bên này nhìn sang, trông thấy cả cái bóng đèn trên trần nhà."
+    },
+    {
+      "zh-Hans": "他把笔挂上笔架。",
+      "en": "His father hung up the brush.",
+      "vi": "Ông treo bút lên giá."
+    },
+    {
+      "zh-Hans": "“你见过他了。”",
+      "en": "“You’ve seen him.”",
+      "vi": "“Con đã gặp nó.”"
+    },
+    {
+      "zh-Hans": "怀安放下水碟。他本来头一句要问的是，爸，你还记得陆沉舟吗。现在想起这句话，自己都觉得好笑。一路上他只担心父亲会摘下眼镜，把信封拿到眼前挪来挪去，说你讲清楚点，隔了这么久，爸什么都不记得了。",
+      "en": "Nathaniel set the dish down. The first thing he’d meant to ask was, Dad, do you remember Julian Blake? It seemed ridiculous now. All the way here he’d been afraid his father would take off his glasses, move the envelope back and forth before his eyes and say, You’ll have to give me a bit more to go on, son. It’s been so long I can’t remember a thing.",
+      "vi": "Hoài An đặt đĩa nước xuống. Câu đầu tiên cậu định hỏi là bố có nhớ Lục Trầm Chu không. Nghĩ đến câu ấy bây giờ, cậu thấy mình buồn cười. Cả dọc đường cậu chỉ lo bố cậu sẽ tháo kính ra, cầm phong bì đưa đi đưa lại trước mắt, rồi bảo con nói rõ một tí, lâu quá bố chẳng nhớ gì cả."
+    },
+    {
+      "zh-Hans": "“您练了多久，才写得跟我一样？”",
+      "en": "“How long did you have to practise to get my handwriting right?”",
+      "vi": "“Bố tập bao lâu thì giống được chữ con?”"
+    },
+    {
+      "zh-Hans": "“一个下午。”",
+      "en": "“An afternoon.”",
+      "vi": "“Một buổi chiều.”"
+    },
+    {
+      "zh-Hans": "父亲伸手去拿毛巾。怀安抢先一把拿了过来。",
+      "en": "His father reached for the towel. Nathaniel snatched it up first.",
+      "vi": "Ông với tay lấy khăn. Hoài An giật lấy trước."
+    },
+    {
+      "zh-Hans": "“那您再坐这儿一个下午。把您做过的事一件一件写给他。签您自己的名字。”",
+      "en": "“Then sit here for another afternoon. Write down everything you did for him to read. Sign your own name.”",
+      "vi": "“Thế thì bố ngồi đây một buổi chiều nữa. Viết cho anh ấy từng việc bố đã làm. Ký tên mình vào.”"
+    },
+    {
+      "zh-Hans": "一滴水从父亲指尖落在纸上。他摊开手看了看，像是才发觉手湿了。怀安把毛巾搭回椅背。这回他在裤子上擦了擦手。",
+      "en": "A drop of water fell from his father’s fingertip onto the paper. He spread his hand as if he’d only just noticed it was wet. Nathaniel put the towel back over the chair. This time his father wiped his hand on his trousers.",
+      "vi": "Một giọt nước từ ngón tay ông rơi xuống giấy. Ông xòe bàn tay ra nhìn, như thể đến giờ mới nhận ra tay mình ướt. Hoài An vắt cái khăn trở lại thành ghế. Lần này ông chùi tay vào quần."
+    },
+    {
+      "zh-Hans": "“你先坐下。”",
+      "en": "“Sit down a minute, son.”",
+      "vi": "“Ngồi xuống đã con.”"
+    },
+    {
+      "zh-Hans": "“我在车上坐了一路了。”",
+      "en": "“I’ve been sitting all the way here.”",
+      "vi": "“Con ngồi suốt trên xe rồi.”"
+    },
+    {
+      "zh-Hans": "“那你让一让，爸得拿椅子。吃完饭我就一直站着。”",
+      "en": "“Then move over so I can get at the chair. I’ve been on my feet since dinner.”",
+      "vi": "“Thế con tránh ra cho bố lấy cái ghế. Bố đứng từ lúc ăn cơm đến giờ.”"
+    },
+    {
+      "zh-Hans": "他侧过身。父亲拉出椅子坐下，弯腰脱掉短袜，脚腕上勒出了两道印子。他每回坐飞机脚都肿。母亲总让他仰卧在长沙发上，脚搁在扶手上。扶手嫌低，还得垫两本词典。",
+      "en": "He stepped aside. His father pulled out the chair, sat down and peeled off his short socks. They’d left rings round his ankles. His feet always swelled on flights. His mother would make him lie on his back on the sofa with his feet up on the arm. The arm was a little low so she had to put two dictionaries on top of it.",
+      "vi": "Cậu né sang một bên. Bố cậu kéo ghế ra, ngồi xuống, cúi người tháo đôi tất ngắn đã hằn hai vòng quanh cổ chân. Hễ đi máy bay về là chân ông lại phù lên. Mẹ thường bắt ông nằm ngửa trên đi văng, gác chân lên tay vịn, tay vịn hơi thấp, bên trên còn phải kê thêm hai cuốn từ điển."
+    },
+    {
+      "zh-Hans": "两本词典还在沙发上。他拿过来，摞在父亲脚下。父亲抬脚让他垫好，等他直起腰才问。",
+      "en": "The dictionaries were still on the sofa. He fetched them and stacked them at his father’s feet. His father lifted his feet for him and waited until he’d straightened up to ask his question.",
+      "vi": "Hai cuốn từ điển vẫn để trên đi văng. Cậu lấy xuống, chồng lên nhau dưới chân bố. Ông nhấc chân lên cho cậu kê, đợi cậu đứng thẳng dậy mới hỏi."
+    },
+    {
+      "zh-Hans": "“是他让你来找我的？”",
+      "en": "“Did he send you?”",
+      "vi": "“Nó bảo con đến tìm bố à?”"
+    },
+    {
+      "zh-Hans": "“他叫我别来。”",
+      "en": "“He told me to stay away.”",
+      "vi": "“Anh ấy bảo đừng đi.”"
+    },
+    {
+      "zh-Hans": "沉舟的原话稍微长一点。到了楼梯口，他又跟下来一层，说这么晚了别去找你爸，明天再去，我陪你。怀安问他明早几点上工。他没回答，又跟着往下走了一层。",
+      "en": "Julian had said a little more than that. He’d followed him down a flight of stairs, saying it was late to go and see his father, leave it till tomorrow and I’ll come with you. Nathaniel had asked what time he started work in the morning. Without answering, Julian had followed him down another flight.",
+      "vi": "Lời anh nói dài hơn thế một chút. Ra đến cầu thang, Trầm Chu còn theo xuống một tầng, bảo cậu giờ này đừng đi tìm bố, để mai hẵng đi, anh đi cùng. Hoài An hỏi thế sáng mai mấy giờ anh đi làm. Anh chẳng trả lời, cứ thế theo cậu xuống thêm một tầng nữa."
+    },
+    {
+      "zh-Hans": "“那你怎么还来？”",
+      "en": "“So why did you come?”",
+      "vi": "“Thế sao con còn đi?”"
+    },
+    {
+      "zh-Hans": "“您什么时候听过他的话，倒要我听？”",
+      "en": "“When did you ever listen to him that you want me to start now?”",
+      "vi": "“Bố nghe lời anh ấy bao giờ mà bây giờ lại muốn con nghe?”"
+    },
+    {
+      "zh-Hans": "父亲把双脚收了回去。上头那本词典滑下来，夹在里头的薄纸扇子似的散开。他弯腰去捡，一张一张看过去。怀安站着等到第三张，耐心用完了，蹲下把余下的捡起来，一股脑儿塞进摊开的书页间。",
+      "en": "His father drew his feet back. The top dictionary slipped off and thin sheets of paper fanned out of it. He bent to pick them up, examining them one by one. By the third sheet Nathaniel had run out of patience. He squatted down, gathered up the rest and shoved them in wherever the book had fallen open.",
+      "vi": "Bố cậu rụt hai chân lại. Cuốn từ điển bên trên trượt xuống, mấy tờ giấy mỏng kẹp bên trong xòe ra như cái quạt. Ông cúi nhặt, xem từng tờ một, cậu đứng chờ đến tờ thứ ba thì hết kiên nhẫn, ngồi xổm xuống nhặt nốt, nhét cả vào giữa hai trang sách đang mở."
+    },
+    {
+      "zh-Hans": "“您从哪儿找的我的字？”",
+      "en": "“Where did you get a sample of my writing?”",
+      "vi": "“Bố lấy chữ con ở đâu?”"
+    },
+    {
+      "zh-Hans": "“还记得装早饭钱的铁盒吗？”",
+      "en": "“Do you remember the tin you kept your breakfast money in?”",
+      "vi": "“Con có nhớ cái hộp thiếc đựng tiền ăn sáng của con không?”"
+    },
+    {
+      "zh-Hans": "他记得。原先是只薄荷糖盒，盖上凸起一座雪山。母亲每晚临睡往里放几块钱，第二天早上他上学自己拿。上了高中，母亲改成每周给一次钱，盒里只剩几张旧得往饮料机里塞多少次都会被吐出来的零钱。",
+      "en": "He did. It had once held peppermints and had a snowcapped mountain in relief on the lid. Every night before bed his mother would put a few yuan in it for him to take on his way to school. In high school she switched to a weekly allowance and all that was left in the tin were a few notes so worn the drinks machine spat them out however often he fed them in.",
+      "vi": "Cậu nhớ. Cái hộp vốn đựng kẹo bạc hà, trên nắp có nổi lên một ngọn núi phủ tuyết. Mỗi tối trước khi đi ngủ, mẹ cậu bỏ vào đấy mấy đồng, sáng hôm sau cậu đi học tự lấy. Đến năm cậu lên cấp ba, mẹ đổi sang đưa tiền một tuần một lần, trong hộp chỉ còn mấy tờ tiền lẻ cũ đến nỗi nhét vào máy bán nước bao nhiêu lần nó cũng nhè ra."
+    },
+    {
+      "zh-Hans": "“你在盖子里头贴了张纸。”",
+      "en": "“You’d stuck a piece of paper inside the lid.”",
+      "vi": "“Bên trong nắp con có dán một mảnh giấy.”"
+    },
+    {
+      "zh-Hans": "“破钱拒收。”",
+      "en": "“Torn notes refused.”",
+      "vi": "“Tiền rách không nhận.”"
+    },
+    {
+      "zh-Hans": "他脱口背了出来。那阵子父亲常拿盒里的零钱去洗车，还回来的尽是菜场找的零票。有的粘着透明胶，粘过的地方硬邦邦的，对折起来能立在桌上。他写了张纸条贴进去，早上打开一看，父亲在下面批了一个字，准。",
+      "en": "The whole thing came back to him. His father used to help himself to change for the car wash and pay him back in notes from the market. Some had been mended with clear tape so stiff you could fold them in half and stand them on the table. He’d put up his notice and opened the tin in the morning to find his father had written a single word underneath. Approved.",
+      "vi": "Cậu buột miệng đọc được cả câu. Hồi ấy bố hay lấy tiền lẻ ở đấy đem đi rửa xe, trả lại toàn tiền người ta thối ở chợ, có tờ được dán bằng băng dính trong suốt, chỗ dán cứng đanh, gấp đôi lại có thể dựng đứng trên bàn. Cậu viết mảnh giấy ấy dán vào, buổi sáng mở hộp ra thấy ở dưới bố cậu phê một chữ duyệt."
+    },
+    {
+      "zh-Hans": "“您揭下来带到医院去了？”",
+      "en": "“Did you peel it off and take it to the hospital?”",
+      "vi": "“Bố bóc đem vào viện à?”"
+    },
+    {
+      "zh-Hans": "“连盒子一块儿拿去了。那时天天得给你妈买粥。卖粥的不肯找大票子。”",
+      "en": "“I took the tin. I had to buy your mother porridge every day. The man at the stall wouldn’t break a big note.”",
+      "vi": "“Bố đem cả hộp. Lúc ấy ngày nào cũng phải đi mua cháo cho mẹ con. Người bán cháo không chịu đổi tiền to.”"
+    },
+    {
+      "zh-Hans": "怀安把信封翻过来，用手指遮住其余的字。果然是他十六岁时的笔迹，那时候写横爱往长了拖，叫相邻的两个字碰头。上大学填入学登记表，一个格子只能写一个字，练了好久才改掉。",
+      "en": "Nathaniel turned the envelope over and covered the other writing with his fingers. It was his hand at sixteen, when he liked to draw out the horizontal strokes until neighbouring characters touched heads. At university the enrolment forms allowed one square per character. It had taken him ages to break the habit.",
+      "vi": "Hoài An lật phong bì lại, lấy ngón tay che đi mấy chữ còn lại. Đúng là chữ cậu hồi mười sáu tuổi, lúc viết còn thích kéo dài nét ngang ra, cho hai chữ liền nhau chạm đầu vào nhau. Lên đại học, điền phiếu nhập học phải viết mỗi chữ một ô, cậu tập mãi mới bỏ được."
+    },
+    {
+      "zh-Hans": "“您写一遍给我看看。”",
+      "en": "“Let me see you do it.”",
+      "vi": "“Bố viết thử cho con xem.”"
+    },
+    {
+      "zh-Hans": "父亲看着他。他拉开父亲肚子前那只浅抽屉，取出一支圆珠笔，按出笔尖，放进父亲手里。父亲转了转笔，免得笔夹硌着虎口，问写在哪儿。",
+      "en": "His father looked at him. Nathaniel opened the shallow drawer just in front of his father’s stomach, took out a ballpoint, clicked it and put it in his hand. His father turned the pen until the clip no longer dug into the web of his thumb and asked where to write.",
+      "vi": "Ông nhìn cậu. Cậu kéo cái ngăn bàn nông ngay trước bụng ông, lấy ra một cây bút bi, bấm đầu bút rồi đặt vào tay bố. Ông xoay cây bút cho cái lẫy cài túi áo khỏi cấn vào hổ khẩu, hỏi viết vào đâu."
+    },
+    {
+      "zh-Hans": "“这张纸背面。”",
+      "en": "“On the back of this.”",
+      "vi": "“Đằng sau tờ này.”"
+    },
+    {
+      "zh-Hans": "父亲把那张寿字翻了个面。没干的墨珠在桌毡上压扁了。笔头的小滚珠碾过粗纸，半路绊了一下，听得清清楚楚。头一个字略小，第二个跟信封上的一般大。",
+      "en": "His father turned over the sheet with the longevity character. The wet bead of ink flattened against the felt. Nathaniel could hear the little ball rolling over the rough paper, catching once halfway through. The first character was a shade small. The second was exactly the size of the one on the envelope.",
+      "vi": "Ông lật tờ giấy viết chữ thọ. Giọt mực chưa khô bị ép bẹp xuống miếng dạ lót bàn. Cậu nghe rõ tiếng viên bi nhỏ chạy trên mặt giấy ráp, nửa chừng vấp một cái. Chữ đầu tiên hơi nhỏ, chữ thứ hai vừa bằng chữ trên phong bì."
+    },
+    {
+      "zh-Hans": "“你看像吗？”",
+      "en": "“Does that look right to you?”",
+      "vi": "“Con xem có giống không?”"
+    },
+    {
+      "zh-Hans": "父亲问得很轻，嘴角还微微翘着。当初他教父亲用手机转账，父亲头一回自己给母亲转过去一毛钱，也是这样转过脸来问他。",
+      "en": "His father asked very softly, the corners of his mouth lifting a little. He’d turned to Nathaniel just like that the first time he’d managed to send his mother ten fen on his own after Nathaniel taught him to transfer money on his phone.",
+      "vi": "Bố cậu hỏi rất khẽ, khóe miệng còn hơi nhếch lên. Hồi cậu dạy ông dùng điện thoại chuyển tiền, lần đầu tự mình chuyển được một hào sang cho mẹ, ông cũng quay sang hỏi cậu như thế."
+    },
+    {
+      "zh-Hans": "“像。您再把他的名字写在上头吧。”",
+      "en": "“It does. Now put his name above it.”",
+      "vi": "“Giống. Bố viết thêm tên anh ấy vào bên trên đi.”"
+    },
+    {
+      "zh-Hans": "父亲搁下了笔。",
+      "en": "His father put the pen down.",
+      "vi": "Ông đặt bút xuống."
+    },
+    {
+      "zh-Hans": "“我的名字您会写，拒收两个字您也会写。写他的名字就这么难？”",
+      "en": "“You can write my name. You can write ‘refused’. Is his name so hard to write?”",
+      "vi": "“Bố viết được tên con, viết được cả hai chữ không nhận. Đến tên anh ấy thì khó quá à?”"
+    },
+    {
+      "zh-Hans": "“你的名字是他写的。”",
+      "en": "“He wrote your name.”",
+      "vi": "“Tên con là nó viết.”"
+    },
+    {
+      "zh-Hans": "“我知道。”",
+      "en": "“I know.”",
+      "vi": "“Con biết.”"
+    },
+    {
+      "zh-Hans": "“起先他写得很小，我叫他尽管往大了写，医院里按病房分信，字太小容易送错。”",
+      "en": "“He used to write it very small. I told him to go ahead and write it big. They sort letters by ward in hospital and if the writing’s too small they might deliver it to the wrong bed.”",
+      "vi": "“Hồi đầu nó viết bé lắm, bố bảo cứ viết to ra, ở bệnh viện người ta chia thư theo phòng, chữ bé quá dễ đưa nhầm.”"
+    },
+    {
+      "zh-Hans": "“后来他写大了没有？”",
+      "en": "“And did he write it bigger?”",
+      "vi": "“Thế anh ấy viết to ra chưa?”"
+    },
+    {
+      "zh-Hans": "“嗯。后来有一回，一个信封就够写你一个名字，那个寄字还是后来挤上去的。”",
+      "en": "“Yes. Once he barely had room for your name on the whole envelope. He had to squeeze in the ‘To’ afterwards.”",
+      "vi": "“Ừ. Về sau có lần một cái phong bì chỉ đủ viết tên con, cái chữ gửi phải chèn vào sau.”"
+    },
+    {
+      "zh-Hans": "父亲低头看桌面。怀安顺着他的目光望过去。蚂蚁大的一个寄字，孤零零地待在最左边。这下他才明白，为什么信封刚搁下，父亲就知道他见了谁。",
+      "en": "His father looked down at the desk. Nathaniel followed his gaze. Far off on the left stood the solitary ‘To’, the size of an ant. Now he knew how his father had known whom he’d seen the instant the envelope touched the desk.",
+      "vi": "Bố cậu nhìn xuống bàn. Hoài An dõi theo mắt ông. Cái chữ gửi bé bằng con kiến đứng một mình tít bên trái. Lúc này cậu mới hiểu vì sao vừa đặt phong bì xuống, bố đã biết cậu gặp ai."
+    },
+    {
+      "zh-Hans": "“您常见到他吗？”",
+      "en": "“Did you see him often?”",
+      "vi": "“Bố có gặp anh ấy nhiều không?”"
+    },
+    {
+      "zh-Hans": "“没你想的那么多。”",
+      "en": "“Less often than you think.”",
+      "vi": "“Ít hơn con tưởng.”"
+    },
+    {
+      "zh-Hans": "“我以为一次都没有。”",
+      "en": "“I thought you’d never seen him at all.”",
+      "vi": "“Con tưởng không lần nào.”"
+    },
+    {
+      "zh-Hans": "走廊里响起轱辘滚动的声音。有什么撞在门脚上，母亲在外面喊，帮妈妈开下门。沈先生双手撑着桌子要起来。怀安过去开了门。",
+      "en": "Wheels rattled along the passage. Something knocked against the bottom of the door and his mother called for someone to open up. His father braced both hands on the desk to get up. Nathaniel went to the door.",
+      "vi": "Ngoài hành lang có tiếng bánh xe lăn lục cục. Một cái gì đập vào chân cửa, mẹ cậu ở bên ngoài gọi với vào bảo mở cửa cho mẹ. Ông Thẩm chống hai tay lên bàn toan đứng lên. Hoài An đi ra mở."
+    },
+    {
+      "zh-Hans": "母亲坐在父亲的行李箱上，手里拎着一双拖鞋。见了他，便抬脚给他看，脚上那只鞋脱了底，翻折到后跟下去了。",
+      "en": "His mother sat on his father’s suitcase with a pair of slippers in her hand. She held up a foot to show him how the sole of her shoe had come loose and folded back under her heel.",
+      "vi": "Mẹ đang ngồi trên cái va li của bố, tay xách đôi dép lê. Thấy cậu, bà giơ chân lên cho cậu xem một bên đế dép bong ra, quặp ngược dưới gót."
+    },
+    {
+      "zh-Hans": "“你爸说给我买双健步鞋，从卧室走到这儿，正好走一趟。这是他的拖鞋，你拿给他。你什么时候回来的，妈怎么没听见？”",
+      "en": "“Your dad got me walking shoes. Just enough walking in them to get from the bedroom to here. Give him his slippers, will you? When did you get home? I didn’t hear you.”",
+      "vi": "“Bố con bảo mua cho mẹ đôi giày đi bộ, đi từ phòng ngủ sang đây được đúng một chuyến. Dép của bố đây, con đưa cho ông ấy. Sao con về mà mẹ chẳng nghe thấy gì thế?”"
+    },
+    {
+      "zh-Hans": "“回来一会儿了。您去接爸戴围巾了吗？”",
+      "en": "“I’ve been here a little while. Did you wear your scarf to meet Dad?”",
+      "vi": "“Con về được một lúc rồi. Mẹ đi đón bố có mang khăn không?”"
+    },
+    {
+      "zh-Hans": "“戴了。怎么啦？”",
+      "en": "“Yes. Why?”",
+      "vi": "“Có. Sao?”"
+    },
+    {
+      "zh-Hans": "“没什么。我还以为司机忘了给您。”",
+      "en": "“Nothing. I thought the driver might’ve forgotten to give it to you.”",
+      "vi": "“Không sao. Con cứ tưởng bác tài quên đưa.”"
+    },
+    {
+      "zh-Hans": "他也不知道自己问围巾做什么。母亲扶着儿子的胳膊肘站起来，弯腰捡起开了胶的鞋，用脚后跟把箱子推进门。他接住箱子，无意中挡住了她的路。她站定，越过他肩头往里看。",
+      "en": "He had no idea why he’d asked about the scarf. His mother took his elbow to get up, retrieved the broken shoe and nudged the suitcase over the threshold with her heel. In catching it he inadvertently blocked her way. She stood looking over his shoulder.",
+      "vi": "Cậu chẳng biết mình hỏi khăn làm gì. Mẹ cậu vịn khuỷu tay con trai đứng lên, cúi xuống nhặt chiếc giày đã sút đế, dùng gót chân đẩy cái va li qua ngưỡng cửa. Cậu đỡ cái va li, vô tình chặn lối bà đi vào. Bà đứng yên, ngó qua vai cậu."
+    },
+    {
+      "zh-Hans": "“又拿词典垫脚了？里头压着我几张发票，别给我弄丢了。”",
+      "en": "“Feet up on the dictionaries again? I’ve got some receipts pressed in there. Don’t lose them.”",
+      "vi": "“Lại lấy từ điển kê chân đấy à? Có mấy cái hóa đơn mẹ ép ở trong, đừng làm mất của mẹ.”"
+    },
+    {
+      "zh-Hans": "“我都捡起来了。”",
+      "en": "“I picked them all up.”",
+      "vi": "“Con nhặt hết rồi.”"
+    },
+    {
+      "zh-Hans": "“那好。你们爷俩接着聊。”",
+      "en": "“Good. I’ll leave you two to talk.”",
+      "vi": "“Ừ. Hai bố con cứ nói chuyện đi.”"
+    },
+    {
+      "zh-Hans": "母亲一脚高一脚低地朝卧室走去。到了拐角，她把另一只鞋也脱了。怀安听见两只鞋磕在一起，一下，两下。他把门带上了。",
+      "en": "She limped back towards the bedroom, taking off the other shoe at the turn in the passage. He heard the shoes knock together once, twice. He pulled the door shut.",
+      "vi": "Bà đi chân cao chân thấp về phía phòng ngủ. Đến chỗ rẽ, bà cởi nốt chiếc giày kia ra. Hoài An nghe tiếng hai chiếc giày đập vào nhau, một tiếng, hai tiếng. Cậu kéo cửa lại."
+    },
+    {
+      "zh-Hans": "“您别跟我说妈早就知道。”",
+      "en": "“Please don’t tell me Mum knew all along.”",
+      "vi": "“Bố đừng có bảo mẹ biết rồi.”"
+    },
+    {
+      "zh-Hans": "“刚才问问你妈不就知道了，何必问我。”",
+      "en": "“You could have asked her just now. Why ask me?”",
+      "vi": "“Con vừa hỏi mẹ con là biết ngay, việc gì phải hỏi bố.”"
+    },
+    {
+      "zh-Hans": "“我想听您说。”",
+      "en": "“I want to hear it from you.”",
+      "vi": "“Con muốn nghe bố nói.”"
+    },
+    {
+      "zh-Hans": "“信的事你妈不知道。有一回她看见我在写，问我写什么，我说练练怎么签你的名，好第二天替你去领钱。”",
+      "en": "“She didn’t know about the letters. Once she saw me writing and asked what it was. I told her I was practising your signature so I could collect some money for you the next day.”",
+      "vi": "“Về thư từ thì mẹ con không biết. Có lần mẹ con thấy bố ngồi viết, hỏi viết gì, bố bảo bố tập ký tên con để hôm sau đi lĩnh tiền hộ.”"
+    },
+    {
+      "zh-Hans": "“什么钱？”",
+      "en": "“What money?”",
+      "vi": "“Tiền gì?”"
+    },
+    {
+      "zh-Hans": "“你现在叫我再编一遍，我编不出来了。”",
+      "en": "“If you want me to make it up again now, I can’t.”",
+      "vi": "“Bây giờ con bảo bố bịa lại, bố chịu.”"
+    },
+    {
+      "zh-Hans": "父亲低下头找拖鞋穿。两只拖鞋都还在怀安手上。一双光脚在桌下摸索了一阵，最后只好一只踩在另一只上面。",
+      "en": "His father looked down to slip his feet into his slippers. Nathaniel was still holding both of them. The bare feet felt about under the desk for a moment until one finally came to rest on top of the other.",
+      "vi": "Ông cúi đầu xỏ dép. Cậu còn cầm cả đôi trong tay. Hai bàn chân trần dò dẫm một lúc dưới gầm bàn, cuối cùng đành giẫm lên nhau."
+    },
+    {
+      "zh-Hans": "怀安放下拖鞋，就势坐在箱子上。轮子滑出去一截，他赶紧用两脚撑住地板。从这里看过去，正好对着父亲的脸。在屋里待了这么久，他才留意父亲嘴唇上粘着一小片餐巾纸，大概是晚饭时留下的。",
+      "en": "Nathaniel set the slippers down and sat on the suitcase. It rolled a little and he had to brace his feet against the floor. Now he was level with his father’s face. For all the time they’d been in the room, he’d only just noticed a tiny scrap of tissue on his father’s lip, probably left over from dinner.",
+      "vi": "Hoài An đặt đôi dép xuống, ngồi luôn lên cái va li. Bánh xe trôi đi một đoạn, cậu phải chống hai chân xuống sàn. Từ đây nhìn sang vừa vặn trông thấy mặt bố. Hai người ở trong phòng lâu như thế, đến giờ cậu mới để ý trên môi ông có dính một mẩu giấy ăn nhỏ xíu, chắc từ bữa tối."
+    },
+    {
+      "zh-Hans": "“原信呢？”",
+      "en": "“Where are the actual letters?”",
+      "vi": "“Thư thật đâu?”"
+    },
+    {
+      "zh-Hans": "“我带回来了。他托我亲手交给你。”",
+      "en": "“I brought them home. He asked me to put them straight into your hands.”",
+      "vi": "“Bố đem về. Nó nhờ bố chuyển tận tay con.”"
+    },
+    {
+      "zh-Hans": "“我问现在在哪儿。”",
+      "en": "“Where are they now?”",
+      "vi": "“Con hỏi bây giờ ở đâu.”"
+    },
+    {
+      "zh-Hans": "“你起来一下。”",
+      "en": "“Stand up a minute.”",
+      "vi": "“Con đứng lên một tí.”"
+    },
+    {
+      "zh-Hans": "他站了起来。父亲朝他脚下指了指。他看着箱子，忽然想，也许这些年父亲走到哪儿都带着信。他去机场接过父亲多少回，每回到了车边都抢着帮他提箱子。",
+      "en": "He stood up. His father pointed down at his feet. Looking at the suitcase, Nathaniel wondered if his father had taken the letters everywhere with him all these years. How many times had he met his father at the airport? He’d always insisted on lifting the case into the car himself.",
+      "vi": "Cậu đứng lên. Bố cậu chỉ xuống dưới chân cậu. Cậu nhìn cái va li, bỗng nghĩ suốt những năm ấy có khi đi đến đâu bố cũng mang thư theo, mình từng đến sân bay đón bố bao nhiêu lần, ra đến xe chẳng lần nào không giành xách hộ ông."
+    },
+    {
+      "zh-Hans": "“把箱子推过去点。挡着抽屉了。”",
+      "en": "“Wheel it over a bit. It’s in the way of the drawer.”",
+      "vi": "“Con đẩy sang bên kia. Vướng cái ngăn kéo.”"
+    },
+    {
+      "zh-Hans": "右手最底下那个抽屉有别的抽屉三倍深。刚买这张桌子时，父亲叫木匠配了个严丝合缝的托盘，专放别人送的墨锭。两边各有一只贴平的折叠铜提手，平时见他用指甲一挑就起来了。今天弄了半天，竖起这边，那边又倒了。",
+      "en": "The bottom drawer on the right was three times as deep as the others. When he bought the desk his father had a carpenter fit a tray inside for the ink sticks people gave him. Two brass handles folded flat against the sides. Usually he could flick them up with a fingernail. Tonight he fumbled for ages. As soon as one was up the other fell flat.",
+      "vi": "Ngăn dưới cùng bên phải sâu gấp ba lần những ngăn khác. Hồi mới mua cái bàn này, ông Thẩm đặt thợ đóng thêm một cái khay vừa khít bên trong, đựng những thỏi mực người ta biếu. Hai bên có hai cái quai bằng đồng gập sát xuống, ngày thường cậu thấy ông lấy móng tay khều một cái là dựng lên được. Hôm nay ông loay hoay mãi, dựng được bên này, bên kia lại đổ."
+    },
+    {
+      "zh-Hans": "怀安替他扶住一边。父子俩把托盘抬上桌。一根白绳挂在盘底，提起来时带起了一整捆信封，到了父亲膝头那么高才滑脱，掉回抽屉里。",
+      "en": "Nathaniel held one up for him. Together they lifted the tray onto the desk. A white cord caught underneath it and pulled up a whole bundle of envelopes. It came loose at the height of his father’s knees and the bundle dropped back into the drawer.",
+      "vi": "Hoài An giữ hộ một bên. Hai bố con nhấc cái khay đặt lên bàn. Dưới đáy khay vướng một sợi dây màu trắng, lúc nhấc lên kéo theo cả một xấp phong bì, đến ngang đầu gối ông mới tuột ra, rơi trở lại trong ngăn kéo."
+    },
+    {
+      "zh-Hans": "“你自己拿，还是爸拿？”",
+      "en": "“Do you want to get them or shall I?”",
+      "vi": "“Con tự lấy hay để bố lấy?”"
+    },
+    {
+      "zh-Hans": "“他托您做什么来着？”",
+      "en": "“What did he ask you to do?”",
+      "vi": "“Anh ấy nhờ bố làm gì?”"
+    },
+    {
+      "zh-Hans": "父亲把手伸到信底下，双手递了过来，拇指按着绳结。怀安伸手接住。绳子太细，深深勒进纸里，整捆信两头都翘了起来。他以为会重得多。",
+      "en": "His father slipped a hand beneath the letters. He passed them over with both hands, his thumb on the knot. Nathaniel held out his hands. The fine cord had bitten deep into the paper and the bundle curled up at both ends. He’d thought it would weigh much more.",
+      "vi": "Bố cậu luồn tay xuống dưới xấp thư. Lúc đưa sang ông dùng cả hai tay, ngón tay cái đè lên chỗ thắt nút. Hoài An chìa tay ra đỡ. Sợi dây nhỏ quá, thít sâu vào giấy, làm cho cả xấp cong lên ở hai đầu. Cậu tưởng sẽ nặng hơn nhiều."
+    },
+    {
+      "zh-Hans": "最上头的信封一个字也没有。翻过来，封口有两道斜斜的圆珠笔印，一长一短，从封舌一直划到信封上，严丝合缝。他用指甲轻轻拨了拨纸角。封口完好。",
+      "en": "The top envelope was blank. On the back were two diagonal strokes in ballpoint, one long and one short, running from flap to envelope without a break. He tried the corner with his nail. The seal was intact.",
+      "vi": "Phong bì trên cùng không có lấy một chữ. Cậu lật mặt sau, thấy ở chỗ mép dán có hai đường bút bi gạch chéo, một đường ngắn một đường dài, nét bút từ nắp kéo xuống thân phong bì, liền lạc, không hề xê xích. Cậu lấy móng tay gẩy thử góc giấy. Mép dán còn nguyên."
+    },
+    {
+      "zh-Hans": "“写我名字的是套在外头的？”",
+      "en": "“The one with my name went over this?”",
+      "vi": "“Cái có tên con ở bên ngoài à?”"
+    },
+    {
+      "zh-Hans": "“嗯。我跟他说过，信到你手上得过好几个人的手，他怕人家看。”",
+      "en": "“Yes. I told him the letters had to pass through several hands to reach you. He was afraid people would read them.”",
+      "vi": "“Ừ. Hồi trước bố nói với nó thư đến tay con phải qua mấy người, nó sợ người ta xem.”"
+    },
+    {
+      "zh-Hans": "“那您怎么跟他解释，我既然拒收，为什么还把信留下？”",
+      "en": "“Then how did you explain my keeping the letters if I wouldn’t accept them?”",
+      "vi": "“Thế bố bảo anh ấy tại sao con không nhận mà vẫn giữ thư?”"
+    },
+    {
+      "zh-Hans": "“我说我替你留着。等你气消了再给你。”",
+      "en": "“I said I was keeping them for you. Until you cooled off.”",
+      "vi": "“Bố bảo bố giữ. Đợi con nguôi.”"
+    },
+    {
+      "zh-Hans": "“他问没问我气什么？”",
+      "en": "“Did he ask what I was angry about?”",
+      "vi": "“Anh ấy có hỏi con giận cái gì không?”"
+    },
+    {
+      "zh-Hans": "“问了。”",
+      "en": "“Yes.”",
+      "vi": "“Có.”"
+    },
+    {
+      "zh-Hans": "“您怎么说的？”",
+      "en": "“What did you say?”",
+      "vi": "“Bố bảo sao?”"
+    },
+    {
+      "zh-Hans": "“我叫他自己想。”",
+      "en": "“I told him to work it out for himself.”",
+      "vi": "“Bố bảo nó tự nghĩ lấy.”"
+    },
+    {
+      "zh-Hans": "他抬起头。父亲嘴唇上那片纸不见了。什么时候掉的呢，弯腰拿信时好像还在。他低头在手里那捆信上找了一遍，连信封两端的折缝都找了。",
+      "en": "He looked up. The bit of tissue on his father’s lip was gone. He tried to remember when it had fallen. Surely it had still been there when his father bent down for the letters. He examined the bundle in his hands, even looking in the folds at either end of the envelope.",
+      "vi": "Cậu ngẩng đầu. Mẩu giấy trên môi ông đã rơi mất. Cậu cố nhớ từ lúc nào, hình như lúc cúi xuống lấy thư nó vẫn còn đấy. Cậu nhìn xuống xấp thư trong tay mình, tìm một lượt trên mặt giấy, tìm cả trong nếp gấp ở hai đầu phong bì."
+    },
+    {
+      "zh-Hans": "“怀安。”",
+      "en": "“Nathaniel.”",
+      "vi": "“Hoài An.”"
+    },
+    {
+      "zh-Hans": "“您先别说话。”",
+      "en": "“Don’t say anything just yet.”",
+      "vi": "“Bố đừng nói gì vội.”"
+    },
+    {
+      "zh-Hans": "在医院有一阵子，他每天吃过晚饭就跟母亲要电话打。母亲问打给谁，他说还不知道，先看看手机里有谁的号码。母亲坐在身边，从头往下念，念一个他摇一下头。有天念到家里送桶装水的师傅，他说要不就打给这位叔叔吧。",
+      "en": "For a while in hospital he’d asked to make a phone call every evening after dinner. When his mother asked whom he wanted to call he’d say he didn’t know yet, let him see whose numbers they had. She’d sit beside him and read down the list and he’d shake his head at each name. One evening they’d got as far as the man who delivered their drinking water. All right, he’d said, let’s call him.",
+      "vi": "Ở bệnh viện, có một dạo cứ ăn cơm tối xong cậu lại xin mẹ cho gọi điện thoại. Mẹ hỏi gọi cho ai, cậu bảo chưa biết, để con xem trong máy có số ai đã. Mẹ ngồi xuống cạnh cậu, đọc từ trên xuống dưới cho cậu nghe, đọc đến đâu cậu lắc đầu đến đấy. Có hôm hai mẹ con đọc đến tên người đưa nước uống ở nhà, cậu bảo thôi gọi cho bác ấy cũng được."
+    },
+    {
+      "zh-Hans": "对方听出他的声音，问是不是小安，好久没见，去外地上学啦。他说是啊，可远了，又问您记不记得老来我家的那个哥哥，每回在楼下碰见您都帮您扛一桶上去的那个。",
+      "en": "The man had recognised his voice. Is that Little Nat? Haven’t seen you in ages. Gone away to school? Yes, a long way away, he’d said. Do you remember the boy who was always at our place, the one who’d carry a bottle up for you whenever he ran into you downstairs?",
+      "vi": "Bác ấy nghe giọng cậu, hỏi có phải Tiểu An không, lâu lắm không gặp, cháu đi học xa rồi à. Cậu bảo vâng, xa lắm, rồi hỏi bác còn nhớ cái anh hay sang nhà cháu, lần nào gặp bác ở dưới nhà cũng giúp bác vác một bình lên không."
+    },
+    {
+      "zh-Hans": "“记得啊。你俩又吵架啦？”",
+      "en": "“Course I do. You two had another row?”",
+      "vi": "“Nhớ chứ. Hai đứa lại cãi nhau đấy à?”"
+    },
+    {
+      "zh-Hans": "那天他握着电话，很久都想问，您怎么知道我们吵过架，什么时候吵的，为的什么。等他终于问出口，对方想了一会儿，说叔叔逗你呢，你们家要几桶水啊？",
+      "en": "He’d held on to the phone for ages wanting to ask, How did you know we had a row? When was it? What did we quarrel about? When he finally got the words out, the man thought for a bit and said, I was only teasing, lad. How many bottles do you need?",
+      "vi": "Hôm ấy cậu cầm máy mãi, muốn hỏi làm sao bác biết hai đứa từng cãi nhau, cãi lúc nào, vì việc gì. Đến lúc cậu hỏi ra miệng, bác ấy nghĩ một lát rồi bảo bác nói đùa đấy mà, thế nhà cháu lấy mấy bình?"
+    },
+    {
+      "zh-Hans": "后来每次想起这事他都难为情。现在坐在父亲面前，他忽然想知道陆沉舟到底把哪些事一桩桩翻出来想过，想完一件，觉得还不至于，又得去找下一件。他有没有人可以打电话问一问。",
+      "en": "The memory had always embarrassed him. Sitting opposite his father now he wondered what incidents Julian Blake had gone over one by one, deciding each in turn could hardly be bad enough and casting about for another. Had there been anyone he could ring and ask?",
+      "vi": "Về sau cứ nhớ lại chuyện ấy cậu lại thấy ngượng. Bây giờ ngồi trước mặt bố, cậu chợt muốn biết Lục Trầm Chu đã phải lần lượt đem những chuyện gì ra nghĩ, nghĩ xong một chuyện, thấy chưa đến nỗi, lại phải tìm một chuyện khác. Có ai để anh gọi điện hỏi hay không."
+    },
+    {
+      "zh-Hans": "他解开绳结。打结的地方已经发黄，解开后两头打着卷。父亲伸手来接，他摇了摇头，把箱子往桌边挪近了些，将信封一只只放到瓷碟和砚台之间的空处。",
+      "en": "He undid the knot. The cord had yellowed there and both ends curled tight as it came undone. His father held out a hand to help. He shook his head, edged the suitcase closer to the desk and laid the envelopes one at a time in the space between the dish and the inkstone.",
+      "vi": "Cậu cởi nút dây. Chỗ thắt nút đã ngả màu vàng, kéo ra hai đầu xoăn tít. Bố đưa tay ra đỡ, cậu lắc đầu, kéo cái va li lại gần bàn hơn, đặt từng phong bì xuống chỗ trống giữa cái đĩa sứ và nghiên mực."
+    },
+    {
+      "zh-Hans": "数到第十一只，他另起了一摞。第十三只格外厚，他捻了几下纸边，确定没拿重。数过二十，父亲端起水碟出去倒水，回来时空着两手。",
+      "en": "At eleven he started a new pile. The thirteenth was so thick he rubbed the edge several times to make sure he hadn’t picked up two. After twenty his father took the dish away to empty it. He came back empty-handed.",
+      "vi": "Đến cái thứ mười một cậu bắt đầu một chồng mới. Cái thứ mười ba dày hơn hẳn, cậu phải vê mép giấy mấy lần cho chắc mình không cầm hai cái. Qua cái thứ hai mươi, bố cậu nhấc đĩa nước đem đi đổ, lúc trở vào hai tay để không."
+    },
+    {
+      "zh-Hans": "整整齐齐四摞。余下三只放在刚才两条金鱼的位置。四十三只信封，封口都好好的。",
+      "en": "Four even piles. Three left over where the two goldfish had been. All forty-three seals were intact.",
+      "vi": "Bốn chồng đều nhau. Còn ba cái đặt vào chỗ hai con cá vàng lúc nãy. Cả bốn mươi ba chiếc đều nguyên mép dán."
+    },
+    {
+      "zh-Hans": "“还有吗，爸？”",
+      "en": "“Any more, Dad?”",
+      "vi": "“Còn nữa không bố?”"
+    },
+    {
+      "zh-Hans": "“没了。”",
+      "en": "“That’s all.”",
+      "vi": "“Hết rồi.”"
+    },
+    {
+      "zh-Hans": "“您再数一遍。”",
+      "en": "“Count them again.”",
+      "vi": "“Bố đếm lại đi.”"
+    },
+    {
+      "zh-Hans": "父亲把椅子拉近了。他推过去头一摞，父亲用拇指逐一拨过纸边，出声数着。数到第四只停了下来，问他要不要拿纸笔记下来保险些。",
+      "en": "His father drew up his chair. Nathaniel pushed the first pile across. His father thumbed through the edges, counting aloud. At four he stopped to ask whether it might be safer to get a pen and paper and keep a tally.",
+      "vi": "Ông kéo ghế lại gần. Cậu đẩy xấp đầu tiên sang, ông dùng ngón tay cái lần từng mép giấy, đếm thành tiếng. Đến cái thứ tư ông dừng lại, hỏi cậu hay là lấy giấy bút ghi ra cho chắc."
+    },
+    {
+      "zh-Hans": "“笔就在您手边。”",
+      "en": "“There’s a pen by your hand.”",
+      "vi": "“Bút ngay tay bố đấy.”"
+    },
+    {
+      "zh-Hans": "父亲拿起笔。寿字背面只写了拒收两个字，还空着一大片。他把纸拉到跟前，划了条竖线，左边写序号，右边写数量。怀安看他在第一格填了个一，忽然伸手按住了纸。",
+      "en": "His father picked up the pen. There was plenty of space on the back of the sheet with the longevity character, just ‘refused’ written there. He drew it towards him, ruled a vertical line and wrote ‘Item’ on the left and ‘Quantity’ on the right. As he put a one in the first space Nathaniel laid a hand on the paper.",
+      "vi": "Ông cầm bút lên. Mặt sau tờ giấy viết chữ thọ chỉ có hai chữ không nhận, còn thừa cả một khoảng rộng. Ông kéo tờ giấy về phía mình, kẻ một nét dọc, bên trái ghi số thứ tự, bên phải ghi số lượng. Hoài An nhìn ông điền số một vào ô đầu, bỗng đưa tay đè lên tờ giấy."
+    },
+    {
+      "zh-Hans": "“让我先拍一张。”",
+      "en": "“Let me get a picture first.”",
+      "vi": "“Để con chụp trước đã.”"
+    },
+    {
+      "zh-Hans": "他把缺了一角的信封放在刚写的两个字旁边，挪正了。从手机屏幕里看到父亲的食指还按在纸边上，他让父亲的手往上挪一点。父亲索性把手拿开了。",
+      "en": "He lined the torn envelope up beside the two freshly written characters. Through the phone he saw his father’s forefinger still holding the edge of the sheet. He asked him to move it up a little. His father took his hand away altogether.",
+      "vi": "Cậu đặt phong bì rách góc cạnh hai chữ vừa viết, dịch lại cho ngay ngắn. Qua màn hình điện thoại thấy ngón trỏ của bố vẫn còn đặt trên mép giấy, cậu bảo bố nhích tay lên một chút. Ông nhấc hẳn tay ra."
+    },
+    {
+      "zh-Hans": "“您按着吧。纸翘起来了。”",
+      "en": "“Keep it there. The paper’s curling up.”",
+      "vi": "“Bố cứ để đấy. Giấy nó cong.”"
+    },
+    {
+      "zh-Hans": "他发了照片。沉舟很快回了消息，问你还在家吗。他说还在，正数信呢，你等我一下。消息刚发出去，手机就在手心里振了起来。",
+      "en": "He sent the picture. Julian was quick to reply. Are you still at home? Yes, counting letters, give me a minute. He’d barely sent the message when the phone vibrated in his palm.",
+      "vi": "Cậu gửi ảnh đi. Trầm Chu trả lời rất nhanh, hỏi em còn ở nhà không. Cậu bảo còn, đang đếm thư, anh đợi em một lát. Tin nhắn vừa đi, điện thoại đã rung trong lòng bàn tay."
+    },
+    {
+      "zh-Hans": "“数到多少了？”",
+      "en": "“How many have you got to?”",
+      "vi": "“Em đếm được bao nhiêu rồi?”"
+    },
+    {
+      "zh-Hans": "“四十三。你记得写了多少封吗？”",
+      "en": "“Forty-three. Do you remember how many you wrote?”",
+      "vi": "“Bốn mươi ba. Anh nhớ anh viết bao nhiêu không?”"
+    },
+    {
+      "zh-Hans": "“我没数过。你翻翻看，背面有没有划了三道的？”",
+      "en": "“I never counted. Look on the back. Is there one with three strokes?”",
+      "vi": "“Anh không đếm. Em lật xem có cái nào ở đằng sau có ba gạch không?”"
+    },
+    {
+      "zh-Hans": "他开了免提，和父亲一起把信一摞摞翻过来。翻到最厚的那封，父亲递给了他。封舌上两道斜线，底下还单有一道短的，混在印好的边框里。",
+      "en": "He put the call on speaker and together they turned the piles over. At the thickest one his father passed it to him. Two diagonal strokes on the flap, a separate short one below, almost lost in the printed border.",
+      "vi": "Cậu bật loa ngoài, cùng bố lật từng chồng lên. Đến chiếc dày nhất, ông Thẩm đưa cho cậu. Hai gạch chéo trên nắp, một gạch ngắn nằm tách hẳn xuống dưới, lẫn vào đường viền in sẵn."
+    },
+    {
+      "zh-Hans": "“有。你装了什么进去，这么厚？”",
+      "en": "“Yes. What did you put in it to make it so thick?”",
+      "vi": "“Có. Anh cho cái gì vào đấy mà dày thế?”"
+    },
+    {
+      "zh-Hans": "“白纸。我想你在医院里大概没信纸。”",
+      "en": "“Blank paper. I thought you might not have any writing paper in hospital.”",
+      "vi": "“Giấy trắng. Anh nghĩ chắc ở trong viện em không có giấy viết thư.”"
+    },
+    {
+      "zh-Hans": "桌子那头，父亲还在数。数到十三，他又念了一遍十三，接着又念了一遍。怀安关掉免提，让他从头数起。",
+      "en": "At the other end of the desk his father was still counting. At thirteen he said thirteen again, then thirteen once more. Nathaniel switched off the speaker and let him start from the beginning.",
+      "vi": "Ở đầu bàn bên kia, bố cậu vẫn đếm tiếp. Đến mười ba ông đọc lại mười ba, rồi đọc mười ba thêm một lần nữa. Hoài An tắt loa ngoài, để ông đếm lại từ đầu."
+    }
+  ]
+}

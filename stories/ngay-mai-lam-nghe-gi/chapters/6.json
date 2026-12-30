@@ -1,0 +1,599 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 6,
+  "chapter_title": {
+    "vi": "Ngày bảng tên biến mất",
+    "zh-Hans": "工牌消失的那一天",
+    "en": "The Day the Name Badges Disappeared"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Uyên đến văn phòng sớm hơn giờ hẹn. Cô không bật đèn trong gian làm việc của mình, chỉ đặt túi xuống ghế, nhìn qua tấm kính sang dãy bàn bên kia. Máy pha cà phê ở góc phòng đang chạy chế độ làm nóng. Một nhân viên đặt cái cốc vào, đứng chờ với vẻ thiếu ngủ. Khi trông thấy Uyên, anh ta giơ tay chào. Cô chào lại.",
+      "zh-Hans": "静姝比约定的时间早一些到了办公室。她没开自己工作区的灯，只把包放到椅子上，透过玻璃望着对面那排办公桌。房间角落的咖啡机正在预热。一名员工把杯子放进去，一脸没睡醒的样子，站在旁边等着。看见静姝，他举手打了个招呼。她回了个招呼。",
+      "en": "Olivia arrived at the office before her scheduled time. She didn't switch on the lights in her workspace, but set her bag on a chair and looked through the glass toward the row of desks opposite. The coffee machine in the corner was warming up. An employee put his cup in place and stood waiting, looking sleep-deprived. When he saw Olivia, he raised a hand in greeting. She waved back."
+    },
+    {
+      "vi": "Trong ngăn kéo có một gói bánh quy chưa bóc. Uyên lấy ra, định ăn thử một cái nhưng lại cất vào. Cô mở máy tính, xem lịch. Các cuộc hẹn trong buổi sáng được chia thành những khoảng ngắn, giữa hai cuộc có thời gian để người phụ trách cập nhật hồ sơ. Tên người sẽ đến chỉ hiện trên lịch của những người liên quan. Không có cái tên nào đi kèm một chữ mang ý nghĩa đánh giá.",
+      "zh-Hans": "抽屉里有一包还没拆封的饼干。静姝拿出来，本想吃一块，又收了回去。她打开电脑看日程。上午的会面时间被划分成一个个短时段，两场会面之间留出时间，让负责的人更新档案。要来的人名只显示在相关人员的日程上，每个名字旁边都没有任何带有评判意味的词语。",
+      "en": "There was an unopened packet of biscuits in the drawer. Olivia took it out, thought of having one, and put it away again. She opened her computer and checked her calendar. The morning meetings had been divided into short slots, with time between them for the staff responsible to update the records. The names of the people coming in appeared only on the calendars of those involved. No name was accompanied by a label that implied a judgment."
+    },
+    {
+      "vi": "Chính điều ấy cũng khiến cô khó chịu. Mấy năm làm việc với hồ sơ nhân sự, Uyên đã quen nhìn tên người bên cạnh chức danh, ngày bắt đầu làm việc, người quản lý, đôi khi cả những ghi chú về điều họ muốn học. Bây giờ những cái tên ấy lần lượt được xếp bên cạnh một giờ hẹn.",
+      "zh-Hans": "就连这一点也让她不舒服。这几年处理人事档案，静姝看惯了和姓名放在一起的职务、入职日期、主管，有时候还有关于当事人希望学些什么的备注。现在，这些名字依次排在一个个约定的时间旁边。",
+      "en": "That, too, made her uncomfortable. After years working with personnel records, Olivia had become accustomed to seeing names alongside job titles, start dates, managers, and sometimes even notes about what those people hoped to learn. Now the names were lined up one after another beside appointment times."
+    },
+    {
+      "vi": "Người đại diện nhân sự của khối mới đến trước ít phút. Chị ta đặt một tập giấy xuống bàn, hỏi:",
+      "zh-Hans": "新部门的人事代表提前几分钟到了。她把一沓纸放在桌子上，问道：",
+      "en": "The HR representative from the new division arrived a few minutes early. She set a stack of papers on the desk and asked:"
+    },
+    {
+      "vi": "— Chỗ ngồi ổn chứ?",
+      "zh-Hans": "——座位都安排妥当了吧？",
+      "en": "“Is the seating all right?”"
+    },
+    {
+      "vi": "— Ổn. Phòng bên cạnh cũng đã chuẩn bị rồi.",
+      "zh-Hans": "——没问题。隔壁房间也准备好了。",
+      "en": "“It's fine. The room next door is ready too.”"
+    },
+    {
+      "vi": "— Cảm ơn chị. Hôm nay có thể có người đề nghị thêm thời gian để hỏi.",
+      "zh-Hans": "——谢谢你。今天也许有人会要求多留点时间问问题。",
+      "en": "“Thank you. Some people may ask for more time to talk through their questions today.”"
+    },
+    {
+      "vi": "— Tôi để trống một khoảng vào buổi chiều.",
+      "zh-Hans": "——下午我留空了一段时间。",
+      "en": "“I've left some time free in the afternoon.”"
+    },
+    {
+      "vi": "Người kia gật đầu. Hai người cùng kiểm tra bản thông tin gửi cho nhân viên sau từng cuộc gặp. Không có câu nào nói rằng họ phải lập tức rời khỏi tòa nhà. Họ sẽ làm hết thời hạn bàn giao ngắn đã được thông báo, nhận các khoản thu nhập còn phải thanh toán và khoản hỗ trợ khi rời công ty theo hồ sơ riêng. Bộ phận mới là đầu mối xử lý những giấy tờ về sau. Người muốn xin trợ cấp thất nghiệp ở cơ quan công cộng của Tân Hải phải nộp hồ sơ và đáp ứng điều kiện riêng. Đó không phải một khoản Lam Trục trả thay, cũng không phải khoản tiền chắc chắn tự chuyển vào tài khoản.",
+      "zh-Hans": "对方点头。两个人一起检查了每次会面之后要发给员工的资料。没有一句话要求他们立刻离开这栋大楼。他们将在已经告知的短暂交接期内完成工作，按照各自的档案领取尚待支付的收入及离职补助。新部门是后续办理文件的联络窗口。希望向新海的公共机构申请失业补助的人，需要另行提交申请并符合相关条件。那既不是蓝轴系统公司代为支付的钱，也不是一定会自动打进账户的钱。",
+      "en": "The other woman nodded. Together they reviewed the information that would be sent to the employee after each meeting. There was nothing saying they had to leave the building at once. They would work through the short handover period already communicated to them, receive their outstanding pay and the support due to them on leaving the company in accordance with their individual records. The new department would be the point of contact for handling any later paperwork. Anyone wishing to claim unemployment benefits from a public agency in Tân Hải would have to file an application and meet separate eligibility conditions. It wasn't a payment made in their stead by Lam Trục Systems, nor money guaranteed to be transferred automatically to their accounts."
+    },
+    {
+      "vi": "Uyên đã đọc tất cả những câu ấy không biết bao nhiêu lần. Đến khi người đầu tiên đến, cô ngồi thẳng lưng, mời anh vào bằng giọng bình thường nhất có thể.",
+      "zh-Hans": "静姝不知已经把这些话读过多少遍了。第一个人到来时，她坐直身体，尽量用平常的语气请他进来。",
+      "en": "Olivia had read those sentences countless times. When the first person arrived, she sat upright and invited him in, using as ordinary a voice as she could."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Sơn đặt điện thoại úp xuống bàn.",
+      "zh-Hans": "远山把手机屏幕朝下放在桌上。",
+      "en": "Adam placed his phone face down on the table."
+    },
+    {
+      "vi": "Ở phía đối diện, người quản lý phụ trách cuộc gặp nói về việc hợp nhất bộ sản phẩm cũ với hệ thống dùng chung của tập đoàn. Phần mềm đang hoạt động sẽ tiếp tục được duy trì, khách hàng vẫn được phục vụ. Một vài chức năng sẽ chuyển sang các đội phát triển khác, một số dịch vụ có thể được tổ chức thành nhóm nhỏ hơn với sự hỗ trợ của công cụ tự động.",
+      "zh-Hans": "坐在对面的主管负责主持这次会面，他谈起将旧产品组并入集团的共享系统。正在运行的软件会继续维护，客户也会继续获得服务。有些功能将转交给其他开发团队，一些服务可能被整合成规模更小的团队，并由自动化工具提供支持。",
+      "en": "Across the table, the manager conducting the meeting spoke about merging the old product suite with the group's shared system. The software currently running would continue to be maintained, and customers would continue to receive service. Some functions would be transferred to other development teams, and certain services could be organized into smaller groups supported by automation tools."
+    },
+    {
+      "vi": "Sơn nghe đến câu vị trí công việc của anh sẽ chấm dứt thì ngẩng lên.",
+      "zh-Hans": "听到自己的工作岗位即将终止这句话，远山抬起头来。",
+      "en": "Adam looked up when he heard the sentence announcing that his position would be terminated."
+    },
+    {
+      "vi": "— Xin lỗi. Vị trí nào?",
+      "zh-Hans": "——不好意思。哪个岗位？",
+      "en": "“Sorry. Which position?”"
+    },
+    {
+      "vi": "Người kia nhắc lại chính tên chức danh của Sơn.",
+      "zh-Hans": "对方原样重复了一遍远山的职务名称。",
+      "en": "The other man repeated Adam's exact job title."
+    },
+    {
+      "vi": "— Nhưng sản phẩm vẫn chạy?",
+      "zh-Hans": "——可产品还继续运行？",
+      "en": "“But the product will keep running?”"
+    },
+    {
+      "vi": "— Vẫn chạy.",
+      "zh-Hans": "——会继续。",
+      "en": "“Yes.”"
+    },
+    {
+      "vi": "— Các phần triển khai đang có khách đợi thì sao?",
+      "zh-Hans": "——那些还有客户等着上线的项目怎么办？",
+      "en": "“What happens to the ongoing implementations that customers are waiting for?”"
+    },
+    {
+      "vi": "— Nó nằm trong kế hoạch chuyển giao. Bên tiếp nhận sẽ phân công.",
+      "zh-Hans": "——都列入移交计划了。接手的团队会分派工作。",
+      "en": "“They're included in the transfer plan. The receiving team will assign them.”"
+    },
+    {
+      "vi": "Sơn im lặng. Anh đã tưởng mình nghe một thông báo về việc đổi tên bộ phận. Mấy ngày qua, anh biết mọi chuyện không đơn giản, nhưng trong đầu vẫn dành một chỗ cho khả năng người ta cần mình tiếp tục phụ trách những việc đang dang dở.",
+      "zh-Hans": "远山沉默了。他原以为这是一场宣布部门更名的会面。过去几天，他已经知道事情没有那么简单，但心里还是为某种可能性留了个位置：也许他们需要自己继续负责剩下没做完的工作。",
+      "en": "Adam remained silent. He had thought he was hearing an announcement of a new department name. Over the last few days he had known things weren't so straightforward, but in his mind he had still left room for the possibility that they would need him to keep overseeing the unfinished work."
+    },
+    {
+      "vi": "— Tôi có thể sang đội bên kia không?",
+      "zh-Hans": "——我能调到那边的团队吗？",
+      "en": "“Can I transfer to that team?”"
+    },
+    {
+      "vi": "— Có một số vị trí mới mở nội bộ. Anh có thể ứng tuyển trong thời gian còn truy cập cổng tuyển dụng. Quyết định tuyển dụng thuộc về đội tiếp nhận, tôi không thể cam kết.",
+      "zh-Hans": "——现在有几项内部招聘岗位。您可以在还有招聘门户访问权限的这段时间里申请。录用决定由接手的团队负责，我不能保证。",
+      "en": "“Some positions have opened up internally. You can apply while you still have access to the recruitment portal. The hiring decision belongs to the receiving team. I can't make any commitment.”"
+    },
+    {
+      "vi": "— Họ đã có người phụ trách kết nối hệ thống đơn hàng chưa?",
+      "zh-Hans": "——订单系统的对接，他们已经有人负责了吗？",
+      "en": "“Do they already have someone responsible for integrating the order system?”"
+    },
+    {
+      "vi": "Người kia tra một tài liệu rồi đáp chưa nắm chi tiết phân công. Sơn quay sang Uyên.",
+      "zh-Hans": "对方查阅了一份文件，随后答道还不了解具体的人员安排。远山转向静姝。",
+      "en": "The manager checked a document and said he didn't yet know the details of who would be assigned to what. Adam turned to Olivia."
+    },
+    {
+      "vi": "— Thế chị có biết không?",
+      "zh-Hans": "——那您知道吗？",
+      "en": "“Do you know, then?”"
+    },
+    {
+      "vi": "— Chị nhận được danh sách vị trí được mở, không nhận thông tin ai sẽ làm từng phần của sản phẩm.",
+      "zh-Hans": "——我收到的是开放岗位清单，没有收到具体由谁负责产品哪一部分的信息。",
+      "en": "“I've received the list of openings, not information on who will work on each part of the product.”"
+    },
+    {
+      "vi": "Sơn nhìn vào tập giấy trước mặt. Anh muốn hỏi vì sao người ta có thể không biết những việc ai sẽ làm mà đã biết mình không còn cần thiết. Nhưng có lẽ câu hỏi ấy cũng không phải dành cho hai người đang ngồi trước anh.",
+      "zh-Hans": "远山望着面前那沓纸。他想问，为什么他们甚至不知道某些事情接下来由谁来做，却已经知道自己不再是必需的了。但也许这个问题并不是该问眼前这两个人的。",
+      "en": "Adam looked at the stack of papers in front of him. He wanted to ask how they could not know who would do the work, yet already know that he was no longer needed. But perhaps that wasn't a question for the two people sitting before him."
+    },
+    {
+      "vi": "Uyên giải thích lại thời điểm kết thúc, những việc cần hoàn thành và cách nhận hồ sơ cá nhân. Chị chỉ cho Sơn địa chỉ liên hệ ngoài hệ thống nội bộ để anh lưu lại. Anh đọc qua, chợt nhận ra thời gian làm việc của mình ở đây đã được thu gọn thành mấy mốc ghi rõ bằng ngày.",
+      "zh-Hans": "静姝又解释了一遍终止日期、需要完成的工作和领取个人档案的方式。她给远山指出一个内部系统之外的联络地址，让他保存下来。他扫了一遍，突然意识到，自己在这里工作的那段岁月，已经浓缩成几个注明日期的时间节点。",
+      "en": "Olivia went over the end date, what needed completing, and how to receive his personal documents. She showed Adam an external contact address he could save outside the internal system. He read through it and suddenly realized that his years working here had been reduced to a few explicitly dated milestones."
+    },
+    {
+      "vi": "— Tôi có phải đồng ý với nhận xét nào về năng lực của tôi không?",
+      "zh-Hans": "——我需要承认某项关于我工作能力的评价吗？",
+      "en": "“Am I required to agree with any assessment of my competence?”"
+    },
+    {
+      "vi": "— Không. Việc xác nhận đã nhận thông tin không phải là xác nhận rằng anh làm việc kém. Anh có thể đọc kỹ và gửi câu hỏi riêng.",
+      "zh-Hans": "——不需要。确认收到信息，并不是确认您工作表现不好。您可以仔细阅读，再单独提交问题。",
+      "en": "“No. Acknowledging receipt of the information is not acknowledgment of poor performance. You can read it carefully and send any questions separately.”"
+    },
+    {
+      "vi": "Sơn ký xác nhận đã nhận bản thông báo. Tay anh không run. Anh thậm chí còn phát hiện chiếc bút bị hết mực, đổi sang một chiếc khác. Khi đứng lên, anh có cảm giác mọi người trong phòng đang đợi mình nói thêm điều gì.",
+      "zh-Hans": "远山签字确认已收到通知。他的手没有发抖，甚至还发现那支笔没墨了，换了一支。站起来时，他觉得屋里的人仿佛都在等他再说点什么。",
+      "en": "Adam signed an acknowledgment of receipt of the notice. His hand did not shake. He even noticed the pen had run out of ink and swapped it for another. As he stood up, he felt as if everyone in the room was waiting for him to say something more."
+    },
+    {
+      "vi": "Cuối cùng anh chỉ hỏi:",
+      "zh-Hans": "最后，他只问了一句：",
+      "en": "Finally he asked only:"
+    },
+    {
+      "vi": "— Hôm nay tôi vẫn vào máy làm bình thường đúng không?",
+      "zh-Hans": "——今天我还可以照常登录电脑工作，对吧？",
+      "en": "“I can still log on and work as usual today, right?”"
+    },
+    {
+      "vi": "— Vâng. Quyền truy cập sẽ thay đổi theo kế hoạch bàn giao.",
+      "zh-Hans": "——是的。访问权限会按照交接计划进行调整。",
+      "en": "“Yes. Your access will change according to the handover plan.”"
+    },
+    {
+      "vi": "Anh cảm ơn rồi đi ra.",
+      "zh-Hans": "他道了谢，走了出去。",
+      "en": "He thanked them and went out."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Trước giờ ăn trưa, chiếc ghế ở phòng họp nhỏ được nhiều người kéo ra và đẩy lại. Trúc nhận được bản thông tin riêng, đi ra với một vẻ mặt bình tĩnh đến mức Nhi đang đứng ngoài hành lang phải hỏi:",
+      "zh-Hans": "午饭之前，小会议室里的那把椅子被不同的人拉出来，又推了回去。青竹拿到属于自己的通知，走出去时脸色平静得连站在走廊上的可儿都忍不住问：",
+      "en": "Before lunchtime, the chair in the small meeting room was pulled out and pushed back by a succession of people. Chloe received her own information and came out looking so composed that Mia, standing in the corridor, felt compelled to ask:"
+    },
+    {
+      "vi": "— Sao rồi em?",
+      "zh-Hans": "——怎么样了？",
+      "en": "“How did it go?”"
+    },
+    {
+      "vi": "— Xong rồi chị.",
+      "zh-Hans": "——办完了，姐。",
+      "en": "“It's done.”"
+    },
+    {
+      "vi": "Hai người nhìn nhau. Nhi không hỏi xong cái gì nữa. Chị đưa tay vuốt nhẹ một sợi tóc vướng trên vai áo Trúc.",
+      "zh-Hans": "两个人望着彼此。可儿没有再问是什么办完了。她伸手轻轻拂掉青竹肩头沾着的一根头发。",
+      "en": "They looked at one another. Mia didn't ask what was done. She reached over and gently brushed a strand of hair off Chloe's shoulder."
+    },
+    {
+      "vi": "Việt đến lấy nước ở máy pha cà phê. Anh đã mở điện thoại nhiều lần nhưng không gõ được câu nào vào cuộc trò chuyện của nhóm. Cuối cùng, khi Khải nhắn rằng nếu ai muốn ăn trưa thì xuống quán ở tầng dưới, anh là người đầu tiên trả lời.",
+      "zh-Hans": "卓越到咖啡机那里取水。他已经打开手机好几次，却始终没能往群聊里打出一句话。最后，明凯发消息说有人想吃午饭的话就去楼下的餐馆，他第一个回了消息。",
+      "en": "Evan went to get water at the coffee machine. He had opened his phone several times but couldn't type a single message in the group conversation. Finally, when Alex sent a message inviting anyone who wanted lunch to come down to the restaurant downstairs, he was the first to reply."
+    },
+    {
+      "vi": "Quán lúc ấy vẫn đông. Có một nhóm người mặc áo của công ty khác đang đặt món, cười rất lớn vì chiếc máy gọi đồ vừa đọc nhầm tên một khách. Khải chọn chiếc bàn dài trong góc. Anh đến trước, cởi áo khoác, đặt lên thành ghế. Việc đầu tiên anh làm khi mọi người lần lượt ngồi xuống vẫn là hỏi ai chưa gọi món.",
+      "zh-Hans": "餐馆那时候还很热闹。一群穿着另一家公司衣服的人正在点餐，有人笑得很大声，因为取餐叫号机刚刚把一位顾客的名字念错了。明凯选了角落里的长桌。他最先到，脱下外套，搭在椅背上。大家陆续落座时，他做的第一件事依然是问谁还没点餐。",
+      "en": "The restaurant was still crowded. A group in another company's shirts were placing orders and laughing loudly because the machine announcing orders had just misread a customer's name. Alex chose the long table in the corner. Having arrived first, he took off his jacket and hung it over the back of his chair. As the others sat down one after another, the first thing he did was still ask who hadn't ordered yet."
+    },
+    {
+      "vi": "Mẫn gọi một phần cơm đơn giản. Thịnh lấy thực đơn điện tử nhưng nhìn mãi không chọn được gì. Khi người phục vụ đi qua, Nhi giữ họ lại, gọi hai phần mì giống nhau, đẩy một phần về phía Việt.",
+      "zh-Hans": "思敏点了一份简单的米饭套餐。昌盛拿着电子菜单，盯了半天却不知道点什么。服务员经过时，可儿叫住了对方，点了两份一模一样的面，把其中一份推到卓越面前。",
+      "en": "Alice ordered a simple rice meal. Marcus picked up the electronic menu but stared at it without being able to choose anything. When a server passed, Mia stopped them, ordered two identical noodle dishes, and pushed one toward Evan."
+    },
+    {
+      "vi": "— Mày ăn cái này được không?",
+      "zh-Hans": "——这个你能吃吧？",
+      "en": "“Will this do for you?”"
+    },
+    {
+      "vi": "Việt gật đầu. Anh tự hỏi sao lúc mới vào công ty, mỗi khi cả nhóm có việc bận đến không kịp ăn thì Nhi cũng thường gọi hộ những người chưa chọn món. Chuyện ấy chẳng xuất hiện ở đâu trong hồ sơ bàn giao.",
+      "zh-Hans": "卓越点头。他不禁想起刚进公司的时候，每当组里忙得没时间吃饭，可儿也常常帮那些还没选好吃什么的人点餐。这件事在任何交接档案里都没有出现。",
+      "en": "Evan nodded. He recalled how, when he'd first joined the company, whenever the team was too busy to eat, Mia would often order for those who hadn't chosen anything. That had not appeared anywhere in the handover documents."
+    },
+    {
+      "vi": "Sơn nhìn quanh.",
+      "zh-Hans": "远山望了望四周。",
+      "en": "Adam looked around."
+    },
+    {
+      "vi": "— Chỗ mình có ai được sang bên mới không?",
+      "zh-Hans": "——我们这组有人转到新团队了吗？",
+      "en": "“Has anybody from our team been transferred to the new side?”"
+    },
+    {
+      "vi": "Khải đặt đũa xuống.",
+      "zh-Hans": "明凯放下筷子。",
+      "en": "Alex put down his chopsticks."
+    },
+    {
+      "vi": "— Anh chưa có thông tin về một người nào được giữ nguyên vị trí của đội cũ. Cả anh cũng vậy.",
+      "zh-Hans": "——我没收到旧团队里任何人保留原岗位的消息。我自己也一样。",
+      "en": "“I haven't heard about a single person from the old team keeping their position. That includes me.”"
+    },
+    {
+      "vi": "Thịnh lên tiếng rất khẽ:",
+      "zh-Hans": "昌盛轻声开口：",
+      "en": "Marcus spoke very quietly."
+    },
+    {
+      "vi": "— Em được bảo nếu sau này mở dự án cần đối tác xử lý dữ liệu thì có thể đăng ký nhà cung cấp.",
+      "zh-Hans": "——他们告诉我，要是以后启动需要数据处理合作方的项目，可以申请成为供应商。",
+      "en": "“They told me that if they open a project in the future that needs a data-processing partner, I can register as a vendor.”"
+    },
+    {
+      "vi": "— Thế là sao? — Việt hỏi.",
+      "zh-Hans": "——什么意思？——卓越问。",
+      "en": "“What does that mean?” Evan asked."
+    },
+    {
+      "vi": "— Không phải chuyển sang bên đó làm nhân viên. Họ nói em đăng ký như những bên khác, chờ xét hồ sơ, nếu có dự án.",
+      "zh-Hans": "——不是转过去当员工。他们说我跟其他供应商一样注册，等着审核资料，前提是有项目。",
+      "en": "“Not transferring there as an employee. They said I could register just like the other providers, have my documentation reviewed, and see if a project comes up.”"
+    },
+    {
+      "vi": "Mẫn nhìn cậu.",
+      "zh-Hans": "思敏望着他。",
+      "en": "Alice looked at him."
+    },
+    {
+      "vi": "— Có việc thì tốt. Cứ hỏi cho rõ trước khi ký cái gì.",
+      "zh-Hans": "——有工作做就好。签什么东西之前先问清楚。",
+      "en": "“It'd be good to have work. Make sure you understand everything before signing anything.”"
+    },
+    {
+      "vi": "— Em cũng chưa có gì để đăng ký. — Thịnh cười, hơi gượng. — Chắc phải tìm hiểu xem cần giấy tờ gì đã.",
+      "zh-Hans": "——我现在也没什么可以注册的。——昌盛勉强笑了一下。——恐怕得先搞明白需要哪些文件。",
+      "en": "“I don't even have anything to register yet.” Marcus gave an awkward laugh. “I'll probably need to find out what paperwork they require first.”"
+    },
+    {
+      "vi": "Không ai có ý định tranh luận chuyện người này may hơn người kia. Khải đột nhiên nhớ đến việc trước đây, khi cả nhóm ngồi vào đúng chiếc bàn này, anh thường là người thông báo thời hạn phát hành, phân việc còn thiếu và nhắc mọi người đừng nhận lịch nghỉ trùng nhau. Anh đã từng khó chịu vì người ta cứ hỏi việc ấy ở cả bữa ăn.",
+      "zh-Hans": "谁也没有打算争论哪个人比哪个人幸运。明凯突然记起从前大家坐在同一张桌子上时，自己总负责宣布发布期限、分派还没找到人做的任务、提醒大家不要在同一时间请假。以前别人连吃饭时都问他这类事情，他还觉得烦。",
+      "en": "Nobody intended to argue about whether one person was luckier than another. Alex suddenly remembered that when the team had sat at this very table in the past, he would usually announce release deadlines, allocate outstanding tasks, and remind people not to book overlapping leave. He used to get annoyed that they asked about those things even over meals."
+    },
+    {
+      "vi": "Hôm nay mọi người vẫn ở đó, nhưng anh không còn câu nào về lịch tuần tiếp theo ngoài việc xác nhận các mốc bàn giao.",
+      "zh-Hans": "今天，大家仍然都在这里，可除了确认交接时间节点，他没有一句关于下周安排的话可讲。",
+      "en": "Today everyone was still there, but he had nothing to say about the following week's schedule except confirmation of the handover milestones."
+    },
+    {
+      "vi": "— Có những phần việc phía mới chưa rõ — anh nói. — Mình ghi lại đúng tình trạng thôi. Cái nào chưa làm xong thì bảo chưa làm xong, đừng tự hứa thay cho bên nhận.",
+      "zh-Hans": "——新团队有些工作还不清楚，——他说。——我们就如实记录现状。没做完就说没做完，别擅自替接手的人作出承诺。",
+      "en": "“Some things on the new team's side aren't clear,” he said. “Let's document the actual status. Anything unfinished should be marked unfinished. Don't make promises on behalf of the receiving team.”"
+    },
+    {
+      "vi": "Trúc gật đầu.",
+      "zh-Hans": "青竹点点头。",
+      "en": "Chloe nodded."
+    },
+    {
+      "vi": "— Em muốn có người xác nhận đã nhận các trường hợp lỗi còn mở. Chứ em không muốn tháng sau xảy ra chuyện lại có người hỏi em.",
+      "zh-Hans": "——我希望有人确认已经收到那些仍未关闭的缺陷记录。不然下个月出了事，我可不想又有人来问我。",
+      "en": "“I want someone to confirm receipt of the open defect cases. I don't want somebody coming back to ask me next month when a problem occurs.”"
+    },
+    {
+      "vi": "— Được.",
+      "zh-Hans": "——没问题。",
+      "en": "“Of course.”"
+    },
+    {
+      "vi": "Uyên đến sau cùng. Cô kéo một chiếc ghế trống, ngồi gần Mẫn. Mọi người thoáng im lặng.",
+      "zh-Hans": "静姝最后一个到。她拉出一把空椅子，坐到思敏身旁。大家短暂地安静下来。",
+      "en": "Olivia arrived last. She pulled out an empty chair and sat near Alice. For a moment everyone was silent."
+    },
+    {
+      "vi": "Nhi hỏi:",
+      "zh-Hans": "可儿问：",
+      "en": "Mia asked:"
+    },
+    {
+      "vi": "— Chị ăn gì chưa?",
+      "zh-Hans": "——姐，你吃过了吗？",
+      "en": "“Have you had anything to eat?”"
+    },
+    {
+      "vi": "— Chưa.",
+      "zh-Hans": "——还没有。",
+      "en": "“Not yet.”"
+    },
+    {
+      "vi": "— Em gọi thêm nhé.",
+      "zh-Hans": "——那我再点一份吧。",
+      "en": "“I'll order something more, then.”"
+    },
+    {
+      "vi": "Uyên cảm ơn, nhìn xuống cốc nước. Không ai hỏi tại sao cô không nói sớm. Sự im lặng ấy không hẳn là dễ chịu, nhưng Uyên thấy biết ơn vì họ không bắt cô giải thích ở đó.",
+      "zh-Hans": "静姝道了谢，低头看着水杯。谁也没有问她为什么不早点说。那阵沉默不完全令人舒服，但静姝很感激他们没有逼自己在这里解释。",
+      "en": "Olivia thanked her and looked down at her glass of water. No one asked why she hadn't said anything earlier. The silence wasn't exactly comfortable, but Olivia was grateful that they had not demanded an explanation right there."
+    },
+    {
+      "vi": "Một lúc sau, chính Việt hỏi:",
+      "zh-Hans": "过了一会儿，卓越自己问道：",
+      "en": "A little while later, Evan himself asked:"
+    },
+    {
+      "vi": "— Chị thì thế nào?",
+      "zh-Hans": "——那你怎么样？",
+      "en": "“What about you?”"
+    },
+    {
+      "vi": "— Chị cũng kết thúc vị trí hiện tại. Qua hết thời gian bàn giao.",
+      "zh-Hans": "——我现在的岗位也要终止。交接期结束之后。",
+      "en": "“My current position is ending as well. After the handover period.”"
+    },
+    {
+      "vi": "Việt nhấc mắt. Sơn thở ra một tiếng ngắn. Mẫn đẩy đĩa rau lại gần Uyên.",
+      "zh-Hans": "卓越抬起眼睛。远山短短地呼出一口气。思敏把青菜盘子往静姝身边推了推。",
+      "en": "Evan lifted his eyes. Adam let out a short breath. Alice pushed the plate of vegetables closer to Olivia."
+    },
+    {
+      "vi": "— Ăn đi em. Để nguội ăn không ngon.",
+      "zh-Hans": "——吃吧。凉了就不好吃了。",
+      "en": "“Go on, eat. It won't taste good once it's cold.”"
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Thời hạn bàn giao đi qua không giống bất kỳ quãng thời gian nào trước đó. Những cuộc họp bớt dần, song việc viết tài liệu và giải đáp câu hỏi từ bên tiếp nhận lại nhiều hơn. Có hôm Sơn ngồi đến chiều chỉ để giải thích vì sao một phần mềm nhìn được trạng thái đơn hàng nhưng không thể tự quyết định thay đổi trạng thái ấy trong một trường hợp đặc biệt.",
+      "zh-Hans": "交接期过去的方式，跟之前经历过的任何一段时间都不同。会议越来越少，写文档、回答接手团队的问题却越来越多。有一天，远山坐到了下午，就为解释为什么一个软件在某种特殊情况下能够看到订单状态，却不能自行决定改变那个状态。",
+      "en": "The handover period went by unlike any previous stretch of time. Meetings gradually thinned out, while documenting things and answering questions from the receiving team increased. One day Adam sat there until the afternoon simply explaining why a piece of software could read an order status but could not decide to change that status in an exceptional case."
+    },
+    {
+      "vi": "Bên tiếp nhận dùng agent đọc tài liệu của anh rồi gửi lại một bản tóm tắt. Phần lớn nội dung đúng. Tuy nhiên, dòng nói về những đơn đang chờ xác minh đã mất chữ chưa. Sơn chỉ ra chỗ sai, yêu cầu sửa và ghi người xác nhận. Anh không muốn mình là người cuối cùng thấy lỗi ấy rồi bỏ mặc, dù ngày làm việc cuối đang đến gần.",
+      "zh-Hans": "接手团队用AI智能体读取他的文档，随后发回来一份摘要。大部分内容是正确的，不过提及待核验订单的那一行，漏了一个尚未的字眼。远山指出错误，要求更正并记录确认人。哪怕最后一个工作日正在逼近，他也不希望自己成了最后一个发现这个错误却任由它存在的人。",
+      "en": "The receiving team had an AI agent read his documentation and sent back a summary. Most of it was correct. However, the line about orders awaiting verification had lost the word not yet. Adam pointed out the error, asked for it to be corrected, and requested a record of the person who confirmed it. He didn't want to be the last person to have seen that error and left it unattended to, even as his final working day approached."
+    },
+    {
+      "vi": "Có người hỏi nếu sau này phát sinh vấn đề thì có thể nhắn riêng anh được không.",
+      "zh-Hans": "有人问他，假如今后遇到问题，可不可以私下给他发消息。",
+      "en": "Someone asked whether they could message him privately if a problem came up in the future."
+    },
+    {
+      "vi": "— Cứ đưa qua đầu mối hỗ trợ của công ty — Sơn đáp. — Sau khi nghỉ, tôi không có quyền truy cập hệ thống để kiểm tra nữa.",
+      "zh-Hans": "——通过公司的支持联络窗口提交就行。——远山答道。——离职以后，我就没有系统访问权限，没法检查了。",
+      "en": "“Just go through the company's support contact,” Adam replied. “After I leave, I won't have access to the system to check things.”"
+    },
+    {
+      "vi": "Người đó hiểu, gật đầu.",
+      "zh-Hans": "那人听懂了，点了点头。",
+      "en": "The person understood and nodded."
+    },
+    {
+      "vi": "Mẫn dành một buổi để phân loại tài liệu đã hoàn thành, những bản cần chỉnh và các ghi chú thuật ngữ. Nhi bàn giao cách liên hệ cho các khách có hồ sơ còn mở, tránh để họ phải kể lại toàn bộ câu chuyện. Trúc yêu cầu giữ nguyên danh sách những tình huống kiểm thử chưa được chấp nhận. Việt thu lại các bản thiết kế nằm rải rác trong thư mục dùng chung, đánh dấu bản nào chỉ là mẫu.",
+      "zh-Hans": "思敏花了一个时段把已完成的文档、需要修改的版本以及术语备注分类整理。可儿把还有未结工单的客户的联络方式交接清楚，免得让他们从头讲一遍整个事情。青竹要求保留尚未通过的测试场景的原始清单。卓越收集散落在共享文件夹里的设计稿，标明哪一份只不过是样稿。",
+      "en": "Alice devoted a session to sorting completed documentation, versions that needed editing, and terminology notes. Mia handed over contact arrangements for customers with open cases to save them from having to recount their entire stories. Chloe asked that the list of test scenarios not yet accepted be retained as it was. Evan gathered designs scattered around shared folders and marked the versions that were only examples."
+    },
+    {
+      "vi": "Thịnh được gửi thông tin về cổng dành cho nhà cung cấp bên ngoài. Cậu đọc được một nửa rồi đóng lại. Còn phải làm hết việc hiện tại, cậu tự nhủ. Khải kiểm tra những phần việc đã được ký nhận rồi chuyển danh sách còn lại sang cuộc họp cuối. Mỗi khi ai đó hỏi một câu ngoài phạm vi của anh, anh phải lặp lại rằng người phụ trách mới sẽ xác nhận.",
+      "zh-Hans": "昌盛收到外部供应商门户的资料，读到一半就关上了。他告诉自己，现在的工作还得做完。明凯核对已签收的工作，又把剩余清单转到最后一场会议上。每次有人问超出自己职责范围的问题，他都得重复说，新的负责人会确认。",
+      "en": "Marcus was sent information about the portal for external vendors. He read halfway through it and closed it. There was still his current work to finish, he told himself. Alex checked the tasks that had been signed off, then took the outstanding list to the final meeting. Whenever someone asked a question outside his remit, he had to repeat that the new person in charge would confirm it."
+    },
+    {
+      "vi": "Đến ngày cuối, bộ phận kỹ thuật thu thiết bị theo danh sách. Từng người được kiểm tra quyền truy cập, trả thẻ ra vào và lưu lại chứng từ xác nhận. Họ được giữ những giấy tờ của chính mình đã được phép sao lưu, không được chép kho mã, tài liệu khách hàng hoặc các tập dữ liệu nội bộ. Một chiếc túi đựng máy tính còn một mẩu giấy ghi mật khẩu cũ của mạng phòng họp. Nhân viên kỹ thuật bảo Sơn bỏ nó vào hộp tiêu hủy giấy, anh làm theo.",
+      "zh-Hans": "最后一天，技术部门按照清单回收设备。每个人的访问权限都经过检查，他们交还门禁卡，保留相关确认凭证。他们可以保存已经获准备份的个人资料，但不能复制代码库、客户文件或者内部数据集。一只笔记本电脑包里还有一张小纸，记着会议室无线网络的旧密码。技术人员让远山把它扔进碎纸销毁箱，他照做了。",
+      "en": "On the last day, the technical department collected equipment according to a list. Access permissions were checked for each person, access cards were returned, and confirmation records were retained. They could keep their own documents that they were permitted to back up, but couldn't copy code repositories, customer materials, or internal datasets. In a laptop bag there was still a scrap of paper bearing the old meeting room network password. The technical staff member told Adam to put it in the paper destruction bin, and he did so."
+    },
+    {
+      "vi": "Chiếc bảng tên của Trúc nằm trên bàn, bên cạnh một chậu cây nhỏ đã lâu không ra lá mới.",
+      "zh-Hans": "青竹的工牌放在桌子上，旁边有一小盆很久没长新叶子的植物。",
+      "en": "Chloe's name badge lay on her desk, next to a little potted plant that hadn't grown a new leaf in a long time."
+    },
+    {
+      "vi": "— Cái này em mang về được không? — cô hỏi người thu dọn.",
+      "zh-Hans": "——这个我能带回家吗？——她问整理物品的人。",
+      "en": "“Can I take this home?” she asked the person clearing things away."
+    },
+    {
+      "vi": "— Chậu của chị à?",
+      "zh-Hans": "——盆栽是你自己的？",
+      "en": "“Is it your plant?”"
+    },
+    {
+      "vi": "— Vâng, em tự mua.",
+      "zh-Hans": "——是的，我自己买的。",
+      "en": "“Yes, I bought it myself.”"
+    },
+    {
+      "vi": "— Được. Tên trên bảng thì chị để đây giúp em.",
+      "zh-Hans": "——好。工牌就请留在这里吧。",
+      "en": "“That's fine. Please leave the name badge here, though.”"
+    },
+    {
+      "vi": "Trúc gỡ chậu cây khỏi chiếc đĩa hứng nước, lấy một tờ giấy lau bàn cho sạch. Cô còn tìm được ở đó một chiếc kẹp tóc tưởng đã mất từ tháng nào. Bỏ chiếc kẹp vào túi áo, cô đứng nhìn mặt bàn. Giờ nghỉ trưa những hôm bận, cô thường ngồi ăn một mình ở đây, vừa ăn vừa xem danh sách việc. Tối nay về nhà, cô sẽ có thể nấu cơm sớm.",
+      "zh-Hans": "青竹把花盆从接水盘里拿出来，抽了张纸把桌子擦干净。她还在那儿找到了一个发夹，以为几个月前就丢了。把发夹塞进衣兜后，她站着看那张桌子。在忙碌的日子里，她常常一个人在这里吃午饭，边吃边查看任务清单。今天晚上回家，她倒可以早点做饭了。",
+      "en": "Chloe lifted the pot off its drip tray and took a sheet of paper to wipe the desk clean. She found a hair clip there as well, one she'd thought she'd lost months ago. She put the clip into her pocket and stood looking at the desk. At lunchtimes on busy days she had often eaten here alone, reading her task list as she ate. Tonight when she went home, she would be able to cook an early dinner."
+    },
+    {
+      "vi": "Ý nghĩ ấy đến bất ngờ, làm cô thấy chua chát.",
+      "zh-Hans": "这个念头突然冒出来，令她觉得有些心酸。",
+      "en": "The thought came unexpectedly, and it made her feel bitter."
+    },
+    {
+      "vi": "Ngoài cửa, Khải đã trả thẻ. Anh giữ cửa cho vài người đi qua, rồi đứng lùi về phía sau để nhân viên bảo vệ thu nốt mấy thẻ còn lại. Sơn xách ra một túi giấy có chiếc cốc uống nước, vài vật dụng cá nhân và một quyển sổ chưa viết hết. Anh không có nhiều đồ như mình tưởng.",
+      "zh-Hans": "门外，明凯已经交还了门禁卡。他扶着门，让几个人过去，随后退到一旁，好让保安把剩下的几张卡都收走。远山提着一只纸袋走出来，里面装了喝水用的杯子、几样私人物品和一本还没写完的本子。他的东西没有自己想象的那样多。",
+      "en": "Outside the door, Alex had returned his card. He held the door for several people to pass, then stepped back to let the security staff collect the remaining cards. Adam emerged with a paper bag containing his drinking mug, a few personal belongings, and a notebook he hadn't filled. He had fewer things than he'd imagined."
+    },
+    {
+      "vi": "Việt nhìn cả nhóm, hỏi có cần chụp ảnh không.",
+      "zh-Hans": "卓越看着大家，问要不要拍张照片。",
+      "en": "Evan looked at the group and asked whether they ought to take a photo."
+    },
+    {
+      "vi": "— Ảnh ở ngoài nhé. — Mẫn nói. — Trong kia còn bảng thông tin của người ta.",
+      "zh-Hans": "——到外面拍吧。——思敏说。——里面还有别人的信息板。",
+      "en": "“Outside, please,” Alice said. “Other people's information boards are still in there.”"
+    },
+    {
+      "vi": "Họ đứng ở khoảng sân trước tòa nhà. Trời nắng, Thịnh kê điện thoại trên bệ đá, hẹn giờ rồi chạy về chỗ. Tấm ảnh đầu có Khải nhắm mắt, tấm thứ hai Nhi đang chỉnh tóc. Không ai yêu cầu chụp tấm thứ ba.",
+      "zh-Hans": "他们站在大楼前的场地上。阳光很好，昌盛把手机架在石台上，设置好定时拍照就跑回队伍。第一张照片里明凯闭着眼睛，第二张照片里可儿正在理头发。没人要求拍第三张。",
+      "en": "They stood in the open area in front of the building. The sun was shining. Marcus propped his phone on a stone ledge, set a timer, and ran back into position. In the first photo, Alex had his eyes closed. In the second, Mia was adjusting her hair. No one asked for a third."
+    },
+    {
+      "vi": "Thịnh gửi ảnh vào nhóm trò chuyện cá nhân của tám người. Cậu hỏi có nên đổi tên nhóm không.",
+      "zh-Hans": "昌盛把照片发进八人的私人聊天群，问要不要改群名。",
+      "en": "Marcus sent the photos to the private group chat of the eight of them and asked whether the group should be renamed."
+    },
+    {
+      "vi": "— Để thế đi — Nhi nhắn. — Lát còn tìm được.",
+      "zh-Hans": "——就这样吧。——可儿发消息说。——晚些时候也容易找。",
+      "en": "“Leave it as it is,” Mia messaged. “So we can still find it later.”"
+    },
+    {
+      "vi": "Mẫn trả lời bằng một hình mặt cười. Trúc đã đi về hướng trạm xe, Sơn tưởng cô sẽ rẽ sang ngã bên kia. Cô quay lại bảo:",
+      "zh-Hans": "思敏回了一个笑脸。青竹已经往车站的方向走去，远山以为她会拐去另一边的路口。她转过头来说：",
+      "en": "Alice replied with a smiling face. Chloe had already started walking toward the bus stop, and Adam thought she would turn off at the other intersection. She turned back and said:"
+    },
+    {
+      "vi": "— Anh Sơn, chuyện cũ để bên mới lo nhé. Anh đừng nhận lời sửa gì nữa.",
+      "zh-Hans": "——远山哥，以前的事就让新团队处理吧。你不要再答应修什么东西了。",
+      "en": "“Adam, let the new team deal with the old work. Don't agree to fix anything else.”"
+    },
+    {
+      "vi": "— Ừ, biết rồi.",
+      "zh-Hans": "——嗯，知道了。",
+      "en": "“Yes, I know.”"
+    },
+    {
+      "vi": "— Em nhắc anh thôi. Có khi người ta quen gọi anh quá.",
+      "zh-Hans": "——我就是提醒你一下。人家恐怕太习惯来找你了。",
+      "en": "“I'm just reminding you. They may be too used to getting in touch with you.”"
+    },
+    {
+      "vi": "Sơn cười. Anh nhận ra Trúc vừa nói điều anh đã nói với đội tiếp nhận. Vậy mà nghe từ cô, nó lại có ý nghĩa khác hẳn.",
+      "zh-Hans": "远山笑了。他发现青竹刚才说的，正是自己已经对接手团队说过的话。可从她口中听见，又完全成了另一种意思。",
+      "en": "Adam smiled. He realized Chloe had just said to him what he had said to the receiving team. Yet hearing the words from her gave them a very different meaning."
+    },
+    {
+      "vi": "*",
+      "zh-Hans": "*",
+      "en": "*"
+    },
+    {
+      "vi": "Buổi tối thứ Sáu, Sơn về đến nhà trước khi trời tối. Hạ đang ngồi ở bàn ăn, chép lại vài ghi chú cho buổi làm việc ở thư viện hôm sau. Cô ngẩng đầu khi thấy chiếc túi giấy.",
+      "zh-Hans": "星期五晚上，天还没黑，远山就到家了。夏晴正坐在饭桌边，抄写第二天在图书馆工作时要用的几条笔记。看到纸袋时，她抬起了头。",
+      "en": "On Friday evening, Adam got home before dark. Julia was sitting at the dining table, copying out notes for her shift at the library the next day. She looked up when she saw the paper bag."
+    },
+    {
+      "vi": "— Có cái cốc mang về nữa à?",
+      "zh-Hans": "——还带了个杯子回来？",
+      "en": "“You brought a mug home, too?”"
+    },
+    {
+      "vi": "— Ừ. Để lại thì tiếc.",
+      "zh-Hans": "——嗯。留下怪可惜的。",
+      "en": "“Yes. It'd be a shame to leave it.”"
+    },
+    {
+      "vi": "Thằng bé từ phòng trong chạy ra, thò tay vào túi, tìm xem có bánh không. Sơn nhấc chiếc cốc ra, chỉ cho con cái hình in đã phai ở một bên. Nó xem một lát rồi bỏ đi tìm đồ chơi.",
+      "zh-Hans": "小男孩从里面的房间跑出来，把手伸进纸袋，想看看有没有糕点。远山拿出杯子，给儿子看一侧已经褪色的图案。小家伙看了一会儿，就跑去找玩具了。",
+      "en": "The little boy ran out from the inner room and reached into the bag to see if there were any treats. Adam lifted out the mug and showed his son the faded picture printed on one side. The boy looked at it for a moment, then went off to find a toy."
+    },
+    {
+      "vi": "Hạ đã biết về việc anh mất công việc. Trong những ngày bàn giao, hai vợ chồng chỉ mới nói với nhau các chuyện cần làm trước mắt. Cô hỏi anh đã nhận đủ giấy tờ chưa, anh đáp còn một bản phải đợi bên nhân sự gửi. Hạ lấy một chiếc khăn khô lót lên mặt bàn cho anh đặt cốc, nói nhớ để các giấy tờ trong cùng một chỗ.",
+      "zh-Hans": "夏晴已经知道他失业的事了。交接的这些天，两口子只谈过眼前必须做的事情。她问文件是不是都拿齐了，他说还有一份得等人事部门发来。夏晴拿了一块干布铺在桌面上，让他把杯子放上去，又说记得把那些文件放在同一个地方。",
+      "en": "Julia already knew about his losing his job. During the handover days, the only things the couple had discussed were what needed doing immediately. She asked if he'd received all his documents; he said there was still one the HR department had to send. Julia placed a dry cloth on the tabletop for the mug and told him to remember to keep all the paperwork together."
+    },
+    {
+      "vi": "— Em mai làm lúc mấy giờ? — Sơn hỏi.",
+      "zh-Hans": "——明天你几点上班？——远山问。",
+      "en": "“What time are you working tomorrow?” Adam asked."
+    },
+    {
+      "vi": "— Ca sáng. Trưa mới về.",
+      "zh-Hans": "——早班。中午才回来。",
+      "en": "“The morning shift. I'll be home at noon.”"
+    },
+    {
+      "vi": "— Anh đưa con ra ngoài chơi cho.",
+      "zh-Hans": "——我带孩子出去玩吧。",
+      "en": "“I'll take the boy out to play.”"
+    },
+    {
+      "vi": "Hạ nhìn anh một lát.",
+      "zh-Hans": "夏晴望着他片刻。",
+      "en": "Julia looked at him for a moment."
+    },
+    {
+      "vi": "— Thế mai anh định dậy lúc mấy giờ?",
+      "zh-Hans": "——那你明天打算几点起床？",
+      "en": "“So what time are you planning to get up tomorrow?”"
+    },
+    {
+      "vi": "Bình thường sáng thứ Sáu họ không bao giờ hỏi nhau câu đó. Sơn biết ở ngày hôm trước mình phải vào văn phòng lúc nào, cũng biết cuối tuần muốn ngủ thêm bao lâu. Bây giờ anh đứng cạnh bàn, nghĩ đến chiếc lịch không còn những dòng hẹn màu xanh, thấy mình không xác định nổi.",
+      "zh-Hans": "平常星期五早上，他们从不会问对方这个问题。远山在前一天就知道自己什么时候得去办公室，也知道周末自己想多睡多久。现在他站在饭桌旁，想起日历上已经没有那些蓝色的约会事项，竟发现自己连时间都定不下来。",
+      "en": "Normally on Friday mornings they never asked each other that question. Adam knew the day before what time he had to be in the office and knew how much longer he wanted to sleep at weekends. Now he stood by the table, thinking of his calendar without its rows of blue appointments, and found he couldn't even settle on a time."
+    },
+    {
+      "vi": "— Chắc... vẫn giờ cũ.",
+      "zh-Hans": "——大概……还是老时间吧。",
+      "en": "“Probably… the same time as before.”"
+    },
+    {
+      "vi": "Hạ gật đầu, đưa cho anh chiếc khăn lau chiếc cốc. Trong phòng, thằng bé đang tìm cách dựng mấy khối gỗ lên nhau. Anh cúi xuống, giúp nó đặt lại một miếng ở phía dưới cho thẳng. Lúc khối gỗ đứng được, nó sung sướng vỗ tay, bảo bố đừng đụng vào nữa.",
+      "zh-Hans": "夏晴点头，把擦杯子的布递给他。屋里，男孩子正想办法把几个木头积木垒起来。他弯下腰，帮儿子把底下一块积木摆正。等积木立住了，孩子高兴得直拍手，叫爸爸不要再碰了。",
+      "en": "Julia nodded and handed him the cloth to wipe the mug. In the other room, the little boy was trying to stack some wooden blocks. Adam bent down to help straighten one of the pieces at the bottom. Once the blocks stood up, the boy clapped happily and told his father not to touch them anymore."
+    },
+    {
+      "vi": "Anh rút hai bàn tay ra.",
+      "zh-Hans": "他把两只手都收了回来。",
+      "en": "He withdrew both hands."
+    }
+  ]
+}

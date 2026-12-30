@@ -1,0 +1,469 @@
+{
+  "story_id": "nhung-con-duong-khong-con-tren-ban-do",
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "story_status": "ongoing",
+  "volume_draft_status": "completed",
+  "edition": "long",
+  "planned_volume_chapters": 20,
+  "planned_chapters": null,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "vi_words": 57540,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Chương 1 — Hai mươi năm sau",
+      "vi_words": 2857,
+      "file": "chapters/1.json",
+      "title_zh": "第1章 — 二十年后",
+      "title_en": "Chapter 1 — Twenty Years Later",
+      "segments": 53,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第1章 — 二十年后",
+        "en": "Chapter 1 — Twenty Years Later",
+        "vi": "Chương 1 — Hai mươi năm sau"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Chương 2 — Tín hiệu buổi sáng",
+      "vi_words": 2896,
+      "file": "chapters/2.json",
+      "title_zh": "第2章 — 清晨的信号",
+      "title_en": "Chapter 2 — The Morning Signal",
+      "segments": 53,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第2章 — 清晨的信号",
+        "en": "Chapter 2 — The Morning Signal",
+        "vi": "Chương 2 — Tín hiệu buổi sáng"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Chương 3 — Tám người, một chiếc xe",
+      "vi_words": 2890,
+      "file": "chapters/3.json",
+      "title_zh": "第3章 — 八个人，一辆车",
+      "title_en": "Chapter 3 — Eight People, One Truck",
+      "segments": 47,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第3章 — 八个人，一辆车",
+        "en": "Chapter 3 — Eight People, One Truck",
+        "vi": "Chương 3 — Tám người, một chiếc xe"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Chương 4 — Rời vùng ổn định",
+      "vi_words": 2887,
+      "file": "chapters/4.json",
+      "title_zh": "第4章 — 离开稳定区",
+      "title_en": "Chapter 4 — Leaving the Stable Zone",
+      "segments": 31,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第4章 — 离开稳定区",
+        "en": "Chapter 4 — Leaving the Stable Zone",
+        "vi": "Chương 4 — Rời vùng ổn định"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Chương 5 — Cột mốc cây số 37",
+      "vi_words": 2909,
+      "file": "chapters/5.json",
+      "title_zh": "第5章 — 三十七公里路标",
+      "title_en": "Chapter 5 — Kilometer Marker 37",
+      "segments": 47,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第5章 — 三十七公里路标",
+        "en": "Chapter 5 — Kilometer Marker 37",
+        "vi": "Chương 5 — Cột mốc cây số 37"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Chương 6 — Con đường quay trở lại",
+      "vi_words": 2823,
+      "file": "chapters/6.json",
+      "title_zh": "第6章 — 返回原处的道路",
+      "title_en": "Chapter 6 — The Road That Leads Back",
+      "segments": 46,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第6章 — 返回原处的道路",
+        "en": "Chapter 6 — The Road That Leads Back",
+        "vi": "Chương 6 — Con đường quay trở lại"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Chương 7 — Chiếc cầu trong sương",
+      "vi_words": 2858,
+      "file": "chapters/7.json",
+      "title_zh": "第7章 — 雾中的桥",
+      "title_en": "Chapter 7 — The Bridge in the Mist",
+      "segments": 43,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第7章 — 雾中的桥",
+        "en": "Chapter 7 — The Bridge in the Mist",
+        "vi": "Chương 7 — Chiếc cầu trong sương"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Chương 8 — Bản đồ không còn đúng",
+      "vi_words": 2857,
+      "file": "chapters/8.json",
+      "title_zh": "第8章 — 地图不再准确",
+      "title_en": "Chapter 8 — The Map Is No Longer Right",
+      "segments": 33,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第8章 — 地图不再准确",
+        "en": "Chapter 8 — The Map Is No Longer Right",
+        "vi": "Chương 8 — Bản đồ không còn đúng"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Chương 9 — Phía bên kia",
+      "vi_words": 2836,
+      "file": "chapters/9.json",
+      "title_zh": "第9章 — 另一边",
+      "title_en": "Chapter 9 — The Other Side",
+      "segments": 33,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第9章 — 另一边",
+        "en": "Chapter 9 — The Other Side",
+        "vi": "Chương 9 — Phía bên kia"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Chương 10 — Thành phố vẫn sáng đèn",
+      "vi_words": 2841,
+      "file": "chapters/10.json",
+      "title_zh": "第10章 — 依旧亮着灯的城市",
+      "title_en": "Chapter 10 — The City Where the Lights Still Shine",
+      "segments": 34,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第10章 — 依旧亮着灯的城市",
+        "en": "Chapter 10 — The City Where the Lights Still Shine",
+        "vi": "Chương 10 — Thành phố vẫn sáng đèn"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Chương 11 — Những người bị mắc kẹt",
+      "vi_words": 2905,
+      "file": "chapters/11.json",
+      "title_zh": "第11章 — 被困的人们",
+      "title_en": "Chapter 11 — The People Who Were Trapped",
+      "segments": 68,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第11章 — 被困的人们",
+        "en": "Chapter 11 — The People Who Were Trapped",
+        "vi": "Chương 11 — Những người bị mắc kẹt"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Chương 12 — Chính quyền bên kia cầu",
+      "vi_words": 2894,
+      "file": "chapters/12.json",
+      "title_zh": "第12章 — 桥那边的政权",
+      "title_en": "Chapter 12 — The Government Across the Bridge",
+      "segments": 62,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第12章 — 桥那边的政权",
+        "en": "Chapter 12 — The Government Across the Bridge",
+        "vi": "Chương 12 — Chính quyền bên kia cầu"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Chương 13 — Giá của một lối thoát",
+      "vi_words": 2897,
+      "file": "chapters/13.json",
+      "title_zh": "第13章 — 一条出路的代价",
+      "title_en": "Chapter 13 — The Price of a Way Out",
+      "segments": 52,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第13章 — 一条出路的代价",
+        "en": "Chapter 13 — The Price of a Way Out",
+        "vi": "Chương 13 — Giá của một lối thoát"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Chương 14 — Thành phố di chuyển",
+      "vi_words": 2920,
+      "file": "chapters/14.json",
+      "title_zh": "第14章 — 移动的城市",
+      "title_en": "Chapter 14 — The Moving City",
+      "segments": 50,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第14章 — 移动的城市",
+        "en": "Chapter 14 — The Moving City",
+        "vi": "Chương 14 — Thành phố di chuyển"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Chương 15 — Khảo sát lần thứ hai",
+      "vi_words": 2949,
+      "file": "chapters/15.json",
+      "title_zh": "第15章 — 第二次勘察",
+      "title_en": "Chapter 15 — The Second Survey",
+      "segments": 45,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第15章 — 第二次勘察",
+        "en": "Chapter 15 — The Second Survey",
+        "vi": "Chương 15 — Khảo sát lần thứ hai"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Chương 16 — Quy luật của cây cầu",
+      "vi_words": 2819,
+      "file": "chapters/16.json",
+      "title_zh": "第16章 — 桥的规律",
+      "title_en": "Chapter 16 — The Bridge’s Pattern",
+      "segments": 66,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第16章 — 桥的规律",
+        "en": "Chapter 16 — The Bridge’s Pattern",
+        "vi": "Chương 16 — Quy luật của cây cầu"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:22Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Chương 17 — Hai phía của một thế giới",
+      "vi_words": 2871,
+      "file": "chapters/17.json",
+      "title_zh": "第17章 — 一个世界的两侧",
+      "title_en": "Chapter 17 — Two Sides of One World",
+      "segments": 59,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第17章 — 一个世界的两侧",
+        "en": "Chapter 17 — Two Sides of One World",
+        "vi": "Chương 17 — Hai phía của một thế giới"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:24Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Chương 18 — Mở lại con đường",
+      "vi_words": 2897,
+      "file": "chapters/18.json",
+      "title_zh": "第18章 — 重新开通道路",
+      "title_en": "Chapter 18 — Reopening the Road",
+      "segments": 51,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第18章 — 重新开通道路",
+        "en": "Chapter 18 — Reopening the Road",
+        "vi": "Chương 18 — Mở lại con đường"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:24Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Chương 19 — Chuyến xe đầu tiên",
+      "vi_words": 2876,
+      "file": "chapters/19.json",
+      "title_zh": "第19章 — 第一辆运输车",
+      "title_en": "Chapter 19 — The First Delivery Truck",
+      "segments": 45,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第19章 — 第一辆运输车",
+        "en": "Chapter 19 — The First Delivery Truck",
+        "vi": "Chương 19 — Chuyến xe đầu tiên"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:24Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Chương 20 — Tín hiệu tiếp theo",
+      "vi_words": 2858,
+      "file": "chapters/20.json",
+      "title_zh": "第20章 — 下一个信号",
+      "title_en": "Chapter 20 — The Next Signal",
+      "segments": 41,
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "zh-Hans": "第20章 — 下一个信号",
+        "en": "Chapter 20 — The Next Signal",
+        "vi": "Chương 20 — Tín hiệu tiếp theo"
+      },
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-22T10:41:24Z"
+    }
+  ],
+  "translated_chapters": 20,
+  "source_vi_words": 57540,
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "source_library_file_id": "libfile_aa6529185cbc8191bcc20df298818ece"
+}

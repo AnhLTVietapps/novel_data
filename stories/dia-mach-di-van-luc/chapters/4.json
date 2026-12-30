@@ -1,0 +1,634 @@
+{
+  "story_title": "Địa Mạch Dị Văn Lục",
+  "story_title_zh-Hans": "地脉异闻录",
+  "story_title_en": "Chronicles of the Hidden Earth",
+  "volume": 1,
+  "volume_title": "Bạch Cốt Động",
+  "volume_title_zh-Hans": "白骨洞",
+  "volume_title_en": "White Bone Cave",
+  "chapter": 4,
+  "chapter_title": {
+    "vi": "Chương 4 – Căn phòng khóa kín",
+    "zh-Hans": "第四章——锁着的房间",
+    "en": "Chapter 4 — The Locked Room"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Sáng ngày hẹn, tôi đến cửa hàng sớm hơn mọi ngày. Mới mở cửa đã thấy Tiểu Khương ngồi trên bậc thềm, ôm một cái cặp lồng. Nó bảo sáng nay ở nhà nấu xôi, mẹ nó cho tôi một phần, còn dặn phải ăn lúc đang nóng.",
+      "zh-Hans": "约定那天早上，我比平时更早到了店里。刚开门，就看见小姜坐在台阶上，抱着一个饭盒。他说家里今天早上做糯米饭，母亲给我留了一份，还叮嘱要趁热吃。",
+      "en": "On the morning of our appointment, I arrived at the shop earlier than usual. As soon as I opened the door, I saw Young Drake sitting on the step, holding a lunch tin. He said his family had made sticky rice that morning, and his mother had given him a portion for me, with instructions that I should eat it while it was hot."
+    },
+    {
+      "vi": "Tôi mở cặp lồng ra, bên trong có món dưa muối xào với mấy miếng đậu phụ. Nó thò đũa gắp lên một cái, bảo mẹ cho chú ăn đậu phụ, còn cháu ăn dưa muối.",
+      "zh-Hans": "我打开饭盒，里面还装着咸菜炒的几块豆腐。他伸筷子夹起一块，说他妈给叔吃豆腐，自己吃咸菜。",
+      "en": "I opened the lunch tin. Inside were some pickles stir-fried with a few pieces of tofu. He reached in with his chopsticks and picked out one piece, saying Mother had given Uncle the tofu and that he himself would eat the pickles."
+    },
+    {
+      "vi": "\"Thế ở nhà mày chưa ăn cơm à?\"",
+      "zh-Hans": "“你在家还没吃饭啊？”",
+      "en": "\"Haven't you eaten at home, then?\""
+    },
+    {
+      "vi": "\"Ăn rồi. Mẹ nói cái này là phần chú, cháu muốn ăn thì cứ sang hỏi chú.\"",
+      "zh-Hans": "“吃了。妈说这是叔的份，我想吃就过来问叔。”",
+      "en": "\"I have. Mum said this was yours, and if I wanted any, I'd have to come over and ask you.\""
+    },
+    {
+      "vi": "\"Ừ. Chú cho phép mày ăn dưa muối.\"",
+      "zh-Hans": "“嗯。叔准你吃咸菜。”",
+      "en": "\"All right. Uncle gives you permission to eat the pickles.\""
+    },
+    {
+      "vi": "Nó chọn một cái đậu phụ to nhất, đặt vào bát của tôi, rồi gắp thêm hai cái nhỏ cho mình.",
+      "zh-Hans": "他挑了最大的一块豆腐放进我碗里，又替自己夹了两小块。",
+      "en": "He chose the largest piece of tofu and placed it in my bowl, then picked up two smaller pieces for himself."
+    },
+    {
+      "vi": "Trưa qua tôi đã viết một tờ ghi chú về chiếc gương, đặt trong ngăn ngoài của cái hộp. Ba mảnh có thể ghép thành cùng một hình tròn, nhưng có mấy chỗ trên bề mặt tôi chưa hiểu. Chiếc gương từng bị tác động ở những thời điểm khác nhau. Một đường vỡ có phần cạnh sẫm màu, đường còn lại lộ ra lớp kim loại màu khác. Tôi không xác định được nó đã vỡ từ bao giờ.",
+      "zh-Hans": "昨天中午，我写了一张关于那面镜子的说明，放在盒子的外层。三块碎片确实能拼成一个圆，但表面有几处我还没弄明白。这面镜子曾在不同时间受过撞击。一道断口边缘发暗，另一道则露出了不同颜色的金属。我无法确定它是什么时候碎的。",
+      "en": "The previous noon, I had written a note on the condition of the mirror and placed it in the outer compartment of the box. The three fragments could be fitted together into a single circle, but there were several features of the surface I did not understand. The mirror had been subjected to impacts at different times. One fracture had a darkened edge, while the other exposed metal of a different colour. I could not determine when it had broken."
+    },
+    {
+      "vi": "Tôi định hôm nay sẽ hỏi Lâm Dư xem anh nhặt cả ba mảnh cùng lúc hay có ai đưa cho anh từng mảnh.",
+      "zh-Hans": "我打算今天问问林余，他是一次找齐三块碎片的，还是有人一块一块交给他的。",
+      "en": "I intended to ask Miles Green that day whether he had picked up all three fragments at once or whether someone had given them to him one at a time."
+    },
+    {
+      "vi": "Cái đồng hồ treo ở góc cửa hàng chạy chậm bảy phút. Khi kim dài chỉ đến số mười, có tiếng điện thoại bàn. Tôi đang cầm cái bát ăn xôi, lau qua tay rồi nhấc máy.",
+      "zh-Hans": "店角墙上的钟慢七分钟。分针指到十时，座机响了。我正端着装糯米饭的碗，草草擦了手，拿起听筒。",
+      "en": "The clock hanging in the corner of the shop was seven minutes slow. When the minute hand reached ten, the landline rang. I was holding my bowl of sticky rice; I quickly wiped my hands and picked up the receiver."
+    },
+    {
+      "vi": "Người gọi hỏi tôi có phải Tần Hoài Sơn không.",
+      "zh-Hans": "打电话的人问我是不是秦怀山。",
+      "en": "The caller asked whether I was Peter Cairn."
+    },
+    {
+      "vi": "\"Vâng.\"",
+      "zh-Hans": "“是的。”",
+      "en": "\"Yes.\""
+    },
+    {
+      "vi": "\"Anh có cửa hiệu sửa đồ ở đường này phải không?\"",
+      "zh-Hans": "“您是不是在这条街上开了一家修理店？”",
+      "en": "\"You run a repair shop on this street, is that right?\""
+    },
+    {
+      "vi": "Ông ta đọc đúng địa chỉ. Tôi bảo phải.",
+      "zh-Hans": "他念出了正确的地址。我说是。",
+      "en": "He read out the correct address. I said that was right."
+    },
+    {
+      "vi": "\"Anh quen một người tên Lâm Dư?\"",
+      "zh-Hans": "“您认识一个叫林余的人吗？”",
+      "en": "\"Do you know someone named Miles Green?\""
+    },
+    {
+      "vi": "Tôi nghe thấy trong giọng nói có gì đó khiến mình phải đặt hẳn bát xôi xuống bàn.",
+      "zh-Hans": "他声音里有种东西，让我不得不把装糯米饭的碗彻底放到桌上。",
+      "en": "There was something in his voice that made me set my bowl of sticky rice down on the table."
+    },
+    {
+      "vi": "\"Vâng. Có việc gì thế ạ?\"",
+      "zh-Hans": "“是的。请问有什么事？”",
+      "en": "\"Yes. May I ask what this is about?\""
+    },
+    {
+      "vi": "Người ấy giới thiệu họ Lý, đang làm việc ở đồn công an phụ trách khu vực có nhà trọ của Lâm Dư. Ông nói họ tìm được trên người Lâm một tờ phiếu có tên và số điện thoại của tôi. Hỏi có thể qua gặp tôi để trao đổi một số việc không.",
+      "zh-Hans": "那个人自称姓李，在负责林余所住旅店一带的派出所工作。他说他们从林余身上找到了一张写着我姓名和电话号码的单据，问能不能过来找我谈一些事情。",
+      "en": "The man introduced himself as Price and said he worked at the police station responsible for the area around Miles Green's lodging house. They had found a receipt on Green bearing my name and telephone number. He asked whether he could come over to discuss a few matters with me."
+    },
+    {
+      "vi": "Tôi hỏi anh ấy xảy ra chuyện gì rồi.",
+      "zh-Hans": "我问他出了什么事。",
+      "en": "I asked what had happened to Miles Green."
+    },
+    {
+      "vi": "Ông Lý ngừng một chút.",
+      "zh-Hans": "李先生停顿了一下。",
+      "en": "Mr Price paused for a moment."
+    },
+    {
+      "vi": "\"Anh ấy đã mất. Sáng nay người ta mới phát hiện.\"",
+      "zh-Hans": "“他已经去世了。今天早上刚发现的。”",
+      "en": "\"He's dead. He was discovered this morning.\""
+    },
+    {
+      "vi": "Tôi giữ nguyên cái ống nghe bên tai. Tiểu Khương vừa gắp hết đậu phụ trong cặp lồng, ngẩng đầu xin tôi miếng ở trong bát. Tôi dịch bát về phía nó.",
+      "zh-Hans": "我把听筒原样举在耳边。小姜刚把饭盒里的豆腐夹完，抬头问我能不能吃我碗里的那块。我把碗往他那边推了推。",
+      "en": "I held the receiver against my ear, unmoving. Young Drake had just finished the tofu in the lunch tin and looked up to ask for the piece in my bowl. I slid the bowl towards him."
+    },
+    {
+      "vi": "\"Anh nói người nào mất cơ ạ?\"",
+      "zh-Hans": "“您说谁去世了？”",
+      "en": "\"Who did you say had died?\""
+    },
+    {
+      "vi": "\"Lâm Dư.\"",
+      "zh-Hans": "“林余。”",
+      "en": "\"Miles Green.\""
+    },
+    {
+      "vi": "\"Anh ấy ba mươi hai tuổi phải không?\"",
+      "zh-Hans": "“他三十二岁，是吗？”",
+      "en": "\"He's thirty-two, is that right?\""
+    },
+    {
+      "vi": "\"Phải. Anh có thể cung cấp thêm thông tin không?\"",
+      "zh-Hans": "“是的。您能提供一些情况吗？”",
+      "en": "\"Yes. Could you provide us with some further information?\""
+    },
+    {
+      "vi": "Tôi nói được. Ông hẹn một lát nữa sẽ đến.",
+      "zh-Hans": "我说可以。他约好一会儿就过来。",
+      "en": "I said I could. He arranged to come over shortly."
+    },
+    {
+      "vi": "Đặt điện thoại xuống, tôi đứng dậy đi ra ngoài cửa. Bà bán bánh đã dọn xong hàng, bê chảo dầu xuống khỏi bếp. Cái chậu nước dùng để rửa đũa còn ở đấy. Tôi đứng nhìn chậu nước một lúc, đến khi bà hỏi sao hôm nay không ăn bánh, tôi mới nhận ra mình chẳng có việc gì cần đi ra ngoài.",
+      "zh-Hans": "放下电话，我站起来走到门外。卖饼的老太太已经收好了摊，把油锅从炉子上端了下来。洗筷子用的那盆水还在那儿。我站着看了一会儿那盆水，直到她问我今天怎么不吃饼，我才意识到自己根本没有出门要办的事。",
+      "en": "I put the phone down, got up and walked outside. The woman who sold fried cakes had already cleared away her stall and lifted her pan of oil off the stove. The basin of water she used for washing chopsticks was still there. I stood looking at it for a while; only when she asked why I wasn't having any cakes that day did I realize I had no reason to have come outside at all."
+    },
+    {
+      "vi": "Tôi lấy điện thoại trong túi, nhìn dãy số Lâm Dư đã lưu. Lần này tôi không gọi.",
+      "zh-Hans": "我从兜里掏出手机，看着存进去的林余的号码。这一次，我没有打过去。",
+      "en": "I took my phone out of my pocket and looked at the number I had saved for Miles Green. This time, I did not call it."
+    },
+    {
+      "vi": "Người nhà tôi có một thói quen. Khi cần hỏi chuyện người khác, mẹ thường hỏi từ những chuyện bé trước. Nếu tôi bảo một người hôm nay chưa đến nhà, bà sẽ hỏi nó ăn sáng chưa, nó có mang áo khoác không, rồi mới hỏi sao nó chưa đến. Hồi cha mất liên lạc, suốt mấy ngày đầu người đến nhà nói chuyện với bà cũng dùng cách ấy. Tôi nhớ họ ngồi uống nước, hỏi gần đây ông Tần có gửi thư về không, lần cuối gọi điện ông nói ở đâu, túi đi đường ông mang màu gì. Mẹ ngồi trả lời tất cả, đến cuối cùng mới hỏi ai đang cầm mấy thứ đồ ấy của ông.",
+      "zh-Hans": "我家人有一个习惯。母亲要打听别人的事时，总是先从小事问起。我若说某个人今天还没到家，她会先问人家吃了早饭没有、带没带外套，然后才问怎么还没来。当年父亲失联，头几天来家里跟她谈话的人也用这种办法。我记得他们坐着喝水，问秦先生最近有没有来过信，最后一次打电话说自己在哪儿，出门时背的是什么颜色的包。母亲坐着一一作答，直到最后才问他的那些东西如今在谁手里。",
+      "en": "My family had a habit. Whenever Mother needed to ask about someone, she began with the little things. If I told her a person hadn't come to the house that day, she would ask whether he had eaten breakfast or brought a coat before she asked why he hadn't arrived. In the first few days after we lost contact with Father, the people who came to talk to her used the same approach. I remember them sitting and drinking water, asking whether Mr Cairn had sent any letters recently, where he said he was the last time he called, and what colour his travelling bag had been. Mother sat there and answered every question. Only at the end did she ask who had those things of his now."
+    },
+    {
+      "vi": "Tôi biết lát nữa ông Lý sẽ đến. Tôi cũng biết mẹ tôi sẽ hỏi tối nay có cần làm bánh bao cho Lâm Dư không.",
+      "zh-Hans": "我知道李先生一会儿就会来。也知道母亲会问今晚要不要给林余做包子。",
+      "en": "I knew Mr Price would arrive shortly. I also knew Mother would ask whether she should make steamed buns for Miles Green that evening."
+    },
+    {
+      "vi": "Tiểu Khương chạy ra mua một ấm nước nóng mới. Nó tưởng khách đòi tiền hàng, còn ghé miệng hỏi tôi hôm nay cần nghỉ bán hay cứ mở cửa. Tôi bảo tạm thời cứ bán, có ai hỏi giá thì nói đợi tôi một lát.",
+      "zh-Hans": "小姜跑出去买了一壶新的热水。他还以为是客人来讨货款，悄悄凑过来问我要不要今天歇业，还是照常开门。我说暂且照常开，有人问价就让他等我一下。",
+      "en": "Young Drake ran out to buy a fresh flask of hot water. He thought a customer was coming to collect a payment and leaned over to ask whether we should close for the day or stay open. I told him to keep the shop open for the time being, and if anyone asked for a price, to tell them to wait for me a moment."
+    },
+    {
+      "vi": "Gần chín giờ, có hai người mặc thường phục đến. Ông Lý lớn tuổi hơn, người kia mang một cái sổ. Họ xem giấy tờ của cửa hàng, cho tôi biết phía nhà trọ đã báo sự việc từ sáng sớm. Trong phòng có giấy tờ tùy thân, ảnh, một số đồ dùng và tờ phiếu do tôi viết.",
+      "zh-Hans": "将近九点，两个人穿着便衣来了。李先生年纪大些，另一个人带着一本笔记本。他们看了店铺的证件，告诉我旅店一早就报了案。房里有身份证件、照片、一些随身物品，还有我写的那张单据。",
+      "en": "At nearly nine o'clock, two men in plain clothes arrived. Mr Price was the older of the two; the other man carried a notebook. They inspected the shop's documents and told me that the lodging house had reported the matter early that morning. In the room were identification papers, photographs, some personal effects, and the receipt I had written."
+    },
+    {
+      "vi": "Ông lấy bản chép thông tin trên phiếu cho tôi đối chiếu. Tôi mở sổ, chỉ đúng liên lưu.",
+      "zh-Hans": "他拿出单据上信息的抄件让我核对。我翻开登记本，指给他看留存的一联。",
+      "en": "He took out a transcription of the information on the receipt for me to check. I opened the ledger and pointed out the retained copy."
+    },
+    {
+      "vi": "\"Anh ấy đem một cái gương đồng tới, vỡ làm ba mảnh.\"",
+      "zh-Hans": "“他拿来一面铜镜，碎成了三块。”",
+      "en": "\"He brought in a bronze mirror, broken into three pieces.\""
+    },
+    {
+      "vi": "\"Anh cho biết hẹn hôm nay để làm gì.\"",
+      "zh-Hans": "“请您说说，约好今天见面是做什么的。”",
+      "en": "\"Could you tell us what you arranged to meet about today?\""
+    },
+    {
+      "vi": "\"Tôi xem tình trạng gương rồi hai bên mới bàn tiếp. Anh ấy cũng nói tìm được vài thứ đồ của bố tôi.\"",
+      "zh-Hans": "“我要先看镜子的状况，然后我们再商量下一步。他还说找到了我父亲的一些东西。”",
+      "en": "\"I was going to look at the condition of the mirror first, then we'd discuss what to do next. He also said he'd found some things belonging to my father.\""
+    },
+    {
+      "vi": "\"Bố anh tên gì?\"",
+      "zh-Hans": "“您父亲叫什么名字？”",
+      "en": "\"What's your father's name?\""
+    },
+    {
+      "vi": "\"Tần Chí Viễn. Mất tích năm 1989.\"",
+      "zh-Hans": "“秦志远。一九八九年失踪了。”",
+      "en": "\"Vincent Cairn. He went missing in 1989.\""
+    },
+    {
+      "vi": "Ông Lý nhìn người đang ghi chép, đợi người ấy viết xong mới hỏi tiếp.",
+      "zh-Hans": "李先生看向正在记录的人，等他写完了才接着问。",
+      "en": "Mr Price looked at the man taking notes and waited for him to finish writing before going on."
+    },
+    {
+      "vi": "\"Lâm Dư và anh biết nhau lâu chưa?\"",
+      "zh-Hans": "“您和林余认识很久了吗？”",
+      "en": "\"Have you known Miles Green for a long time?\""
+    },
+    {
+      "vi": "Tôi nói hồi nhỏ anh ấy từng sống cùng nhà tôi.",
+      "zh-Hans": "我说他小时候在我家住过。",
+      "en": "I said he had lived with my family as a child."
+    },
+    {
+      "vi": "\"Vậy anh biết gia đình anh ấy ở đâu không?\"",
+      "zh-Hans": "“那么您知道他的家人住在哪儿吗？”",
+      "en": "\"Then do you know where his relatives live?\""
+    },
+    {
+      "vi": "\"Phải hỏi mẹ tôi. Bà biết rõ hơn.\"",
+      "zh-Hans": "“得问我母亲。她比我清楚。”",
+      "en": "\"We'd have to ask my mother. She knows better than I do.\""
+    },
+    {
+      "vi": "Tôi kể những việc hôm Lâm Dư tới, kể cả lần có người lạ hỏi mua gương. Ông Lý xin ghi lại số điện thoại người mua và hỏi tôi đã bán hay giao gương cho người khác chưa. Tôi chỉ cái tủ, bảo đồ còn được giữ trong đó. Tôi đưa họ xem cái hộp và phiếu ghi tình trạng. Hai người ghi nhận nội dung, dặn tôi giữ nguyên đồ của khách đang nhận sửa, khi cần họ sẽ liên lạc.",
+      "zh-Hans": "我把林余来店那天的事说了一遍，包括陌生人来问买镜子的那一回。李先生请我把买主的电话号码给他记下来，又问我有没有已经把镜子卖掉或交给别人。我指着柜子，说东西还放在里面。我把盒子和记录镜子状况的单据拿给他们看。两人记下内容，嘱咐我把客人送来修的东西保持原样，需要时他们会再联系我。",
+      "en": "I told them everything that had happened on the day Miles Green came, including the stranger who had asked to buy the mirror. Mr Price requested the prospective buyer's phone number to note down and asked whether I had already sold the mirror or handed it to anyone else. I pointed at the cabinet and said the object was still in there. I showed them the box and the note recording its condition. The two men recorded the details, told me to keep the customer's item in the condition in which I had accepted it for repair, and said they would contact me if necessary."
+    },
+    {
+      "vi": "\"Anh ấy còn đem sáu tấm ảnh.\"",
+      "zh-Hans": "“他还带来了六张照片。”",
+      "en": "\"He also brought six photographs.\""
+    },
+    {
+      "vi": "Tôi lấy phong bì ảnh. Người đi cùng ông Lý hỏi ảnh có liên quan việc mất tích của cha tôi không.",
+      "zh-Hans": "我拿出装照片的信封。和李先生一起来的人问这些照片是不是和我父亲失踪的事有关。",
+      "en": "I took out the envelope of photographs. The man accompanying Mr Price asked whether the photographs were connected to my father's disappearance."
+    },
+    {
+      "vi": "\"Tôi chưa biết. Chữ đằng sau giống chữ bố tôi.\"",
+      "zh-Hans": "“还不知道。背面的字很像我父亲的笔迹。”",
+      "en": "\"I don't know yet. The writing on the back looks like my father's.\""
+    },
+    {
+      "vi": "Họ xem mặt sau, ghi thêm vào sổ rằng đây là ảnh cũ chưa xác định được nơi chụp. Tôi nói mình muốn giữ bản gốc, họ bảo trước mắt sẽ ghi nhận nội dung và nếu cần sử dụng về sau sẽ có yêu cầu rõ ràng.",
+      "zh-Hans": "他们看了照片背面，又在本子上记下，这是拍摄地点尚未确定的旧照片。我说想保留原件，他们表示眼下先记录内容，以后如果需要使用，会提出明确的要求。",
+      "en": "They looked at the backs and noted in their book that these were old photographs taken at locations not yet identified. I said I wanted to retain the originals. They said for now they would record the information, and if they needed the photographs later, they would make a clear request."
+    },
+    {
+      "vi": "Lúc ông Lý đứng lên, tôi hỏi anh Lâm có phải bị tai nạn không.",
+      "zh-Hans": "李先生站起身时，我问林余是不是出了什么意外。",
+      "en": "As Mr Price got up, I asked whether Miles Green had been in some kind of accident."
+    },
+    {
+      "vi": "Ông nói nguyên nhân vẫn đang được xác minh.",
+      "zh-Hans": "他说死因还在调查。",
+      "en": "He said the cause of death was still being established."
+    },
+    {
+      "vi": "\"Đêm qua anh ấy vẫn ở nhà trọ à?\"",
+      "zh-Hans": "“昨天晚上他还在旅店吗？”",
+      "en": "\"He was still at the lodging house last night?\""
+    },
+    {
+      "vi": "\"Có. Chúng tôi đã hỏi một số người. Anh có biết khoảng thời gian gần đây sức khỏe của anh ấy thế nào không?\"",
+      "zh-Hans": "“在。我们已经问过几个人了。您知道他最近身体状况怎么样吗？”",
+      "en": "\"Yes. We've spoken with several people. Do you know how his health had been recently?\""
+    },
+    {
+      "vi": "Tôi nhớ Lâm Dư lúc đứng dậy phải tì bàn tay vào mặt bàn. Anh nói ngủ trên xe nằm sai thế. Tôi kể đúng như vậy. Ông Lý hỏi còn gì khác thường không, tôi nói anh có một móng tay bị bầm. Đến lúc người kia hỏi bầm từ bao giờ, tôi mới nhận ra tôi chỉ gặp Lâm Dư có một buổi sáng.",
+      "zh-Hans": "我想起林余站起来时，得把手掌撑在桌面上。他说是在车里睡时姿势不对。我照实讲了。李先生问还有没有别的异常，我说他有一个指甲下面淤青了。另一个人问是什么时候淤青的，这时我才意识到，我只见过林余一个上午。",
+      "en": "I remembered that Miles Green had needed to brace his palm against the table when he got up. He had said he'd slept in an awkward position in the vehicle. I told them exactly that. Mr Price asked whether there had been anything else unusual, so I mentioned the bruise under one of Miles Green's fingernails. Only when the other man asked how long it had been bruised did I realize that I had seen Miles Green for just one morning."
+    },
+    {
+      "vi": "Hai người rời đi, để lại số liên lạc.",
+      "zh-Hans": "两人走了，留下一个联系电话。",
+      "en": "The two men left, leaving a contact number behind."
+    },
+    {
+      "vi": "Tôi gấp sổ, cất hộp gương về chỗ cũ. Tiểu Khương lấy cho tôi một cái khăn để lau tay. Nó ngồi đối diện, cũng chẳng ăn hết phần xôi còn lại. Một lát sau nó mới nói.",
+      "zh-Hans": "我合上登记本，把镜盒放回原处。小姜拿了一块毛巾给我擦手。他坐在我对面，剩下的糯米饭也没吃完。过了一会儿才开口。",
+      "en": "I closed the ledger and put the mirror box back where it had been. Young Drake brought me a cloth to wipe my hands. He sat opposite me, not finishing the remaining sticky rice either. A little while passed before he spoke."
+    },
+    {
+      "vi": "\"Chú cứ về nhà đi. Cháu trông hàng được.\"",
+      "zh-Hans": "“叔，您回家吧。店我能看。”",
+      "en": "\"Uncle, you should go home. I can look after the shop.\""
+    },
+    {
+      "vi": "Tôi gật đầu. Tôi có một cuộc gọi cần gọi.",
+      "zh-Hans": "我点点头。我还有一个电话要打。",
+      "en": "I nodded. There was a phone call I needed to make."
+    },
+    {
+      "vi": "Điện thoại nhà mẹ reo khá lâu. Khi bà nghe máy, phía sau có tiếng đũa va vào thành bát. Mẹ nói cháu cô hàng xóm vừa qua xin ăn, mẹ đang lấy cho nó một cái bánh.",
+      "zh-Hans": "母亲家里的电话响了很久。她接起来时，背景里传来筷子碰到碗沿的声音。母亲说邻居家的孩子刚跑过来讨吃的，她正给孩子拿一块饼。",
+      "en": "The phone at Mother's house rang for quite a while. When she answered, I could hear chopsticks knocking against the rim of a bowl in the background. Mother said the neighbour's child had just come over to ask for something to eat, and she was getting the child a cake."
+    },
+    {
+      "vi": "Tôi hỏi bà đang ở nhà à.",
+      "zh-Hans": "我问她在家吗。",
+      "en": "I asked if she was at home."
+    },
+    {
+      "vi": "\"Chứ còn ở đâu.\"",
+      "zh-Hans": "“不在家还能在哪儿。”",
+      "en": "\"Where else would I be?\""
+    },
+    {
+      "vi": "\"Mẹ đừng đi chợ nữa nhé. Con qua.\"",
+      "zh-Hans": "“妈，您别再去买菜了。我过去一趟。”",
+      "en": "\"Mum, don't go out shopping again. I'm coming over.\""
+    },
+    {
+      "vi": "\"Có chuyện gì mà phải qua?\"",
+      "zh-Hans": "“什么事还要跑一趟？”",
+      "en": "\"What is it that you need to come over for?\""
+    },
+    {
+      "vi": "\"Con có việc muốn hỏi mẹ.\"",
+      "zh-Hans": "“我有点事想问您。”",
+      "en": "\"There is something I want to ask you.\""
+    },
+    {
+      "vi": "Bà bảo mua giúp bà hai lạng thịt, lúc sáng bà định làm đậu phụ nhồi thịt mà quên mất chưa mua thịt. Tôi bảo được.",
+      "zh-Hans": "她说替她买两百克肉，早上本来想做肉馅豆腐，却忘了买肉。我答应了。",
+      "en": "She asked me to buy two hundred grams of meat for her. She had meant to make stuffed tofu that morning but had forgotten to buy the meat. I said I would."
+    },
+    {
+      "vi": "Tôi đạp xe qua chợ, mua hai lạng thịt như mẹ dặn. Người bán thái hơi quá, hỏi phần lẻ có lấy luôn không. Tôi nói lấy. Ông gói vào một cái túi màu đỏ, lấy cân treo lên, đọc tiền.",
+      "zh-Hans": "我骑车绕到菜市场，照母亲的吩咐买了两百克肉。卖肉的切多了一点，问我要不要把零头一块儿带上。我说带上。他用一个红塑料袋把肉装起来，挂到秤上，报了价钱。",
+      "en": "I cycled via the market and bought the amount of meat Mother had asked for. The butcher cut a little too much and asked whether I wanted to take the extra bit as well. I said I would. He wrapped the meat in a red bag, hung it on his scale, and told me the price."
+    },
+    {
+      "vi": "Tôi đem túi thịt về, đặt xuống bàn bếp. Mẹ từ phòng khách đi ra.",
+      "zh-Hans": "我把一袋肉带回家，放到厨房桌上。母亲从客厅出来。",
+      "en": "I brought the bag of meat home and set it on the kitchen table. Mother came out of the living room."
+    },
+    {
+      "vi": "\"Con gặp Lâm Dư rồi đấy à?\"",
+      "zh-Hans": "“你已经见过林余了？”",
+      "en": "\"You've seen Miles Green already?\""
+    },
+    {
+      "vi": "Tôi nhìn cái tạp dề bà đang đeo. Trên túi áo có mấy đường chỉ trắng, bên trong đựng chìa khóa tủ và một củ tỏi chưa bóc.",
+      "zh-Hans": "我看着她身上的围裙。围裙口袋上有几道白线，里面装着柜子的钥匙和一头还没剥的蒜。",
+      "en": "I looked at the apron she was wearing. A few lines of white stitching ran across its pocket, which held the cupboard key and an unpeeled bulb of garlic."
+    },
+    {
+      "vi": "\"Mẹ ngồi xuống đã.\"",
+      "zh-Hans": "“妈，您先坐下。”",
+      "en": "\"Mum, sit down first.\""
+    },
+    {
+      "vi": "Bà ngồi trên chiếc ghế con bên cửa bếp, ngẩng lên nhìn tôi.",
+      "zh-Hans": "她在厨房门边的小凳子上坐下来，仰头看着我。",
+      "en": "She sat on the little stool by the kitchen door and looked up at me."
+    },
+    {
+      "vi": "Tôi kể lại chuyện điện thoại buổi sáng, kể họ đã đến hỏi phiếu sửa gương, kể hiện giờ chưa rõ nguyên nhân anh ấy mất. Bà hỏi tên ông công an. Tôi đọc họ Lý, đưa số điện thoại cho bà nhìn.",
+      "zh-Hans": "我把早晨打电话的事讲了一遍，又说他们已经来问过修镜子的单据，现在还不知道他去世的原因。她问那位警察的姓名。我念出李这个姓，把电话号码递给她看。",
+      "en": "I told her about the morning's phone call, about their visit to ask about the mirror repair receipt, and that the cause of his death was still unknown. She asked for the police officer's name. I gave her the surname Price and showed her the telephone number."
+    },
+    {
+      "vi": "Bà nhìn dãy số chẳng bao lâu rồi đứng dậy, đi vào phòng tìm cái kính.",
+      "zh-Hans": "她看了号码没多久就站起来，进屋找眼镜去了。",
+      "en": "She studied the number for only a short time before she got up and went into her room to find her glasses."
+    },
+    {
+      "vi": "Sau một lúc, tôi nghe bà gọi bảo vào giúp bà tìm một quyển sổ địa chỉ.",
+      "zh-Hans": "过了一阵，我听见她叫我进去，帮她找一本通讯录。",
+      "en": "A little later, I heard her call for me to come in and help her find an address book."
+    },
+    {
+      "vi": "Cái sổ nằm dưới đáy ngăn kéo, cần nhấc mấy cuộn len ra mới lấy được. Mẹ mở ra, lật đến phần cuối. Hồi trước bà ghi địa chỉ họ hàng bên nhà Lâm, dãy số cũ đã bị gạch đi. Phía dưới có một dãy số mới do bà viết bằng bút chì. Tôi bấm thử, có người nhấc máy.",
+      "zh-Hans": "本子压在抽屉底下，要拿开几团毛线才取得出来。母亲打开本子，翻到最后一部分。她以前记过林家亲戚的地址，原先的那串号码已经划掉，下面有一串她用铅笔写的新号码。我试着拨过去，有人接了。",
+      "en": "The book was at the bottom of the drawer, beneath several balls of wool that we had to lift out to reach it. Mother opened the book and turned to the last section. She had recorded the addresses of the Green family's relatives years ago, and the old number had been crossed out. Underneath was a new number she had written in pencil. I tried dialling it, and someone picked up."
+    },
+    {
+      "vi": "Mẹ cầm điện thoại, hỏi có phải chị họ Lâm Dư không. Bà nói rất nhỏ, sau đấy nhờ người ở đầu kia ngồi xuống rồi mới nói tiếp.",
+      "zh-Hans": "母亲接过电话，问是不是林余的表姐。她说话很轻，随后请电话那头的人先坐下，才往下说。",
+      "en": "Mother took the phone and asked whether she was Miles Green's older female cousin. She spoke very softly, then asked the person on the other end to sit down before she went on."
+    },
+    {
+      "vi": "Tôi đi ra gian bếp, rửa túi thịt. Trong chậu có mấy củ khoai mẹ mới gọt, nước đã đục. Tôi đổ nước đi, đem cái thớt cũ bà thường dùng ra, tìm dao.",
+      "zh-Hans": "我走回厨房，把袋里的肉洗了。盆里有母亲刚削好的几只土豆，水已经浑了。我倒掉水，拿出她平时用的旧砧板，找了把刀。",
+      "en": "I went back to the kitchen and rinsed the meat from the bag. In the basin were several potatoes Mother had just peeled, and the water had turned cloudy. I poured it away, took out the old chopping board she normally used, and found a knife."
+    },
+    {
+      "vi": "Mẹ nói điện thoại khá lâu. Đến lúc bà ra ngoài, tôi đã xắt xong thịt, đem vào một cái đĩa. Bà nhìn đĩa thịt rồi nhìn tôi.",
+      "zh-Hans": "母亲讲了很久的电话。等她出来的时候，我已经切好了肉，盛在盘子里。她看了看盘里的肉，又看看我。",
+      "en": "Mother was on the phone for quite a long time. By the time she came out, I had chopped up the meat and put it on a plate. She looked at the meat on the plate, then at me."
+    },
+    {
+      "vi": "\"Thái nhỏ hơn một tí mới nhồi được con.\"",
+      "zh-Hans": "“再切碎一点才好塞进豆腐里，孩子。”",
+      "en": "\"It needs to be chopped a little finer to stuff into the tofu, son.\""
+    },
+    {
+      "vi": "Tôi đưa dao cho bà.",
+      "zh-Hans": "我把刀递给她。",
+      "en": "I handed her the knife."
+    },
+    {
+      "vi": "Bà nhấc đĩa thịt, đổ trở lại thớt. Nhát dao đầu tiên rơi xuống, một mẩu thịt văng lên cạnh bếp. Bà dừng lại, nhặt mẩu thịt, đặt lên thớt, nói như nói với chính mình.",
+      "zh-Hans": "她端起盘子，把肉倒回砧板。第一刀落下来，一小块肉飞到了灶边。她停下，把那块肉捡起来放回砧板，像是在自言自语地说。",
+      "en": "She lifted the plate and tipped the meat back onto the chopping board. At the first stroke of the knife, a small piece flew over to the edge of the stove. She stopped, picked it up and put it back on the board, speaking as if to herself."
+    },
+    {
+      "vi": "\"Hồi nhỏ nó thích ăn đậu phụ rán.\"",
+      "zh-Hans": "“他小时候喜欢吃煎豆腐。”",
+      "en": "\"He liked fried tofu when he was little.\""
+    },
+    {
+      "vi": "Tôi giúp bà đem những thứ còn để trên bếp dẹp sang bên.",
+      "zh-Hans": "我帮她把还放在灶上的东西挪到一边。",
+      "en": "I helped her move the things still on the stove over to one side."
+    },
+    {
+      "vi": "Trong ngày hôm đó, người chị họ Lâm Dư liên lạc lại, nói sẽ đến Tây An để phối hợp với cơ quan chức năng lo việc của anh. Mẹ bảo muốn gặp chủ nhà trọ để hỏi thăm anh sống ở đấy mấy ngày có thiếu thốn gì không. Tôi gọi ông Lý xin chỉ dẫn, sau khi được xác nhận có thể liên hệ người quản lý, tôi mới đưa mẹ đến khu nhà trọ.",
+      "zh-Hans": "当天，林余的那位表姐又联系了我们，说她会来西安配合有关部门料理林余的事。母亲说她想去见旅店老板，问问他在那里住的几天有没有缺什么。我给李先生打电话请示，确认可以联系旅店的管理人员之后，才带母亲过去。",
+      "en": "Later that day, Miles Green's cousin contacted us again. She said she would come to Xi'an to work with the relevant authorities on his affairs. Mother said she wanted to meet the lodging-house owner and ask whether he had lacked anything in the few days he stayed there. I called Mr Price for guidance and waited for confirmation that we could contact the manager before taking Mother to the lodging house."
+    },
+    {
+      "vi": "Đấy là một ngõ hẹp ở phía sau dãy cửa hàng. Bên ngoài treo biển phòng nghỉ theo ngày, phía dưới có một cái bảng viết giá bằng phấn. Người chủ trọ là một bà ngoài năm mươi, mặc áo hoa màu nâu, trên tay đeo cái vòng gỗ.",
+      "zh-Hans": "那里是商店后面的一条窄巷。外头挂着按日出租客房的招牌，下面有块用粉笔写着房价的板子。旅店老板是位五十多岁的女人，穿着棕色花衫，手上戴着一只木镯。",
+      "en": "It was a narrow alley behind a row of shops. Outside hung a sign advertising rooms by the day, with a board below showing the prices in chalk. The owner was a woman in her fifties, dressed in a brown floral top, with a wooden bangle on her wrist."
+    },
+    {
+      "vi": "Thấy chúng tôi, bà kéo hai ghế nhựa mời ngồi trong gian tiếp khách. Mẹ tự giới thiệu, bảo bà coi Lâm Dư như con trong nhà. Chủ trọ thở dài.",
+      "zh-Hans": "见我们来了，她拖了两把塑料椅，请我们在接待处坐下。母亲自我介绍了一番，说自己把林余当成家里的孩子看待。旅店老板叹了口气。",
+      "en": "On seeing us, she dragged over two plastic chairs and invited us to sit in the reception room. Mother introduced herself and said she regarded Miles Green as one of her own children. The landlady sighed."
+    },
+    {
+      "vi": "\"Nó ít nói lắm. Tiền phòng trả trước, cứ bảo còn ở ít hôm.\"",
+      "zh-Hans": "“他话很少。房钱都是先付的，总说还要再住几天。”",
+      "en": "\"He was very quiet. He paid for his room in advance and kept saying he would stay a few more days.\""
+    },
+    {
+      "vi": "\"Ăn uống thế nào hả chị?\" mẹ hỏi.",
+      "zh-Hans": "“那他吃得怎么样呢，大姐？”母亲问。",
+      "en": "\"What about his meals?\" Mother asked the woman."
+    },
+    {
+      "vi": "\"Thường qua quán ở đầu ngõ ăn. Tối hôm kia người bán cơm giao đồ tới, tôi còn trông thấy họ mang hai suất lên. Hỏi có ai ở cùng không, cậu ấy nói để tiếp khách.\"",
+      "zh-Hans": "“他经常去巷口那家店吃。前天晚上那家卖饭的送餐过来，我还看见他们拎了两份上楼。我问有没有别人跟他一起住，他说是招待客人的。”",
+      "en": "\"He usually ate at the shop at the end of the alley. The night before last, when the food shop delivered his meal, I even saw them carrying two portions upstairs. I asked if there was someone staying with him, and he said it was for a guest.\""
+    },
+    {
+      "vi": "Mẹ quay sang tôi.",
+      "zh-Hans": "母亲转头看向我。",
+      "en": "Mother turned to look at me."
+    },
+    {
+      "vi": "\"Anh ấy ở một mình à?\" tôi hỏi.",
+      "zh-Hans": "“他一个人住吗？”我问。",
+      "en": "\"He stayed alone?\" I asked."
+    },
+    {
+      "vi": "\"Đăng ký một mình. Đến sáng nay tôi bảo cô dọn phòng lên hỏi cậu ấy có lấy nước nóng không. Gõ mãi chẳng nghe tiếng, cô ấy xuống tìm tôi. Cửa bị khóa từ phía trong, gọi người cũng không đáp. Tôi sợ có chuyện mới báo công an.\"",
+      "zh-Hans": "“登记是一个人。今天早上我让打扫房间的姑娘上去问他要不要热水。敲了半天没动静，她下楼来找我。门从里面锁着，喊人也没人答应。我怕出了事，才报了警。”",
+      "en": "\"Only one person was registered. This morning I asked the girl who cleans the rooms to go upstairs and ask if he wanted hot water. She kept knocking but got no answer, so she came downstairs to find me. The door was locked from the inside, and nobody answered when we called. I was afraid something had happened, so I reported it to the police.\""
+    },
+    {
+      "vi": "\"Trong phòng có ai nữa không?\"",
+      "zh-Hans": "“房间里还有其他人吗？”",
+      "en": "\"Was there anyone else in the room?\""
+    },
+    {
+      "vi": "Bà lắc đầu.",
+      "zh-Hans": "她摇了摇头。",
+      "en": "She shook her head."
+    },
+    {
+      "vi": "\"Lúc người ta tới chỉ thấy một mình cậu ấy. Trên bàn còn hai bát cơm với hai đôi đũa. Thức ăn để lâu, nguội cả rồi.\"",
+      "zh-Hans": "“人过来的时候只发现他一个。桌上还有两碗饭和两双筷子。菜放得太久，都凉透了。”",
+      "en": "\"When they arrived, they found only him. There were still two bowls of rice and two pairs of chopsticks on the table. The food had been sitting there a long time and was quite cold.\""
+    },
+    {
+      "vi": "Tôi hỏi bà có thấy vị khách đến ăn cơm chưa.",
+      "zh-Hans": "我问她有没有看见那个来吃饭的客人。",
+      "en": "I asked whether she had seen the guest come for dinner."
+    },
+    {
+      "vi": "\"Tôi bán hàng ở dưới, ai đi đâu lên đâu tôi có nhìn hết được.\"",
+      "zh-Hans": "“我在下面做生意，谁上哪儿、往哪儿走，哪能全看得见。”",
+      "en": "\"I was running my business downstairs. How could I possibly see everybody going up or coming down?\""
+    },
+    {
+      "vi": "Bà nói xong, mở cái ngăn kéo dưới quầy lấy một tờ giấy ghi tiền nước, hỏi mẹ có phải người bên gia đình sẽ đến sau không. Mẹ nói đúng, cảm ơn bà rồi đứng lên.",
+      "zh-Hans": "她说完，打开柜台下面的抽屉，取出一张记水费的纸，问母亲林余的家人是不是随后会过来。母亲说是，谢谢她，然后站了起来。",
+      "en": "Having said that, she opened the drawer beneath the counter and took out a slip recording water charges, asking Mother if someone from Miles Green's family would arrive later. Mother said yes, thanked her, and stood up."
+    },
+    {
+      "vi": "Ở trước cửa có đặt một cái giá đựng dép. Trên tầng tôi nhìn thấy một hàng cửa đóng kín. Mẹ ngẩng lên nhìn theo, hỏi phòng của Lâm ở chỗ nào. Chủ trọ bảo hiện chưa tiện dẫn lên, mẹ đành thôi.",
+      "zh-Hans": "门前摆了一个拖鞋架。我抬头看见楼上一排紧闭的门。母亲也仰头望去，问林余的房间在哪一间。老板说眼下不方便领她上去，母亲只好作罢。",
+      "en": "A rack for slippers stood in front of the door. Upstairs I could see a row of closed doors. Mother looked up too and asked which one was Miles Green's room. The landlady said it was not convenient to take her up there at the moment, so Mother let it go."
+    },
+    {
+      "vi": "Bà lấy cái ví nhỏ ra, hỏi Lâm Dư còn thiếu tiền nước nóng hay tiền phòng không. Chủ trọ bảo anh đã trả rồi.",
+      "zh-Hans": "她掏出小钱包，问林余有没有欠下热水钱或房钱。旅店老板说他都付清了。",
+      "en": "She took out her little purse and asked if Miles Green owed anything for hot water or his room. The landlady said he had paid it all."
+    },
+    {
+      "vi": "Chúng tôi đi bộ về phía đầu ngõ. Chỗ bán cơm có một cái bàn dài đặt mấy chậu thức ăn đã ăn gần hết. Mẹ hỏi tôi có muốn ăn không. Tôi nói để về nhà ăn cũng được.",
+      "zh-Hans": "我们步行往巷口走。卖饭的地方摆着一张长桌，上面的几盆菜已经卖得差不多了。母亲问我想不想吃。我说回家吃也行。",
+      "en": "We walked towards the end of the alley. The food stall had several basins of nearly finished dishes set out on a long table. Mother asked if I wanted to eat. I said we could eat at home."
+    },
+    {
+      "vi": "Bà bảo còn thịt băm chưa nhồi hết.",
+      "zh-Hans": "她说还有些剁好的肉没塞进豆腐呢。",
+      "en": "She said there was still some minced meat left over that hadn't been stuffed into the tofu."
+    },
+    {
+      "vi": "Về nhà, mẹ đi tìm một cái áo khoác của cha. Bà mở tủ, nhấc từ dưới chồng khăn trải giường ra một cái áo màu xanh đen, bảo năm ngoái lúc Lâm Dư về, trời đổ tuyết, nó mượn của bố con cái áo này mặc ra ga. Đến mùa hè có người đem áo tới trả, còn gấp rất cẩn thận.",
+      "zh-Hans": "回到家，母亲去找父亲的一件外套。她打开柜子，从一摞床单下面抽出一件青黑色的衣服，说去年林余回来时下了雪，他借了你爸这件外套穿着去车站。到了夏天又有人把外套送回来，还叠得整整齐齐。",
+      "en": "Back home, Mother went to look for one of Father's coats. She opened the wardrobe, took a dark blue-black coat out from beneath a pile of sheets and said that when Miles Green had returned the previous year, it had snowed, and he had borrowed this coat of your father's to wear to the station. In the summer, somebody had brought the coat back, carefully folded."
+    },
+    {
+      "vi": "Tôi cầm áo treo lên cái mắc gỗ. Bên hông có một chỗ chỉ đã sổ.",
+      "zh-Hans": "我拿着衣服挂到木衣架上。侧面有一处线缝脱开了。",
+      "en": "I hung the coat on a wooden hanger. A seam had come undone along the side."
+    },
+    {
+      "vi": "Mẹ sờ đến chỗ ấy, bảo bố con gầy, mặc cái áo này thì vừa, Lâm Dư vai to hơn, cứ mặc vào là kéo căng chỗ nách.",
+      "zh-Hans": "母亲摸到那一处，说你爸瘦，穿这衣服正合适，林余肩宽一些，一穿上就把腋下撑得紧紧的。",
+      "en": "Mother felt the spot and said your father was thin and the coat fit him well, but Miles Green had broader shoulders and always pulled the fabric tight under the arms when he put it on."
+    },
+    {
+      "vi": "Bà lấy cái hộp bánh bằng sắt đựng kim chỉ, tìm một ống màu gần giống màu áo. Tôi kéo ghế đến ngồi cạnh. Bà luồn chỉ qua lỗ kim mãi không được, đưa cho tôi bảo xâu giúp. Sợi chỉ bị tước ở đầu, tôi phải cắt đi một đoạn ngắn.",
+      "zh-Hans": "她拿出装针线的铁皮饼干盒，找了一轴颜色和衣服差不多的线。我拉过一把椅子，坐在她旁边。她怎么也穿不上针，把针递给我，要我替她穿。线头散了，我只好剪掉一小截。",
+      "en": "She got out the tin biscuit box that held her sewing kit and found a spool of thread close to the colour of the coat. I pulled up a chair and sat beside her. She couldn't get the thread through the needle's eye, so she handed it to me to thread for her. The end was frayed, and I had to cut a short length off."
+    },
+    {
+      "vi": "Mẹ khâu được vài mũi thì hỏi tôi lúc gặp Lâm Dư, anh ấy có bảo lần này sẽ ở Tây An bao lâu không.",
+      "zh-Hans": "母亲缝了几针，问我见到林余的时候，他有没有说这次要在西安待多久。",
+      "en": "Mother took a few stitches, then asked whether Miles Green had told me when I saw him how long he intended to stay in Xi'an this time."
+    },
+    {
+      "vi": "\"Anh ấy bảo chưa biết.\"",
+      "zh-Hans": "“他说还不知道。”",
+      "en": "\"He said he didn't know yet.\""
+    },
+    {
+      "vi": "\"Thế còn ở đâu nữa?\"",
+      "zh-Hans": "“那还住过哪儿吗？”",
+      "en": "\"Had he been staying anywhere else?\""
+    },
+    {
+      "vi": "\"Chỗ trọ bên ấy thôi mẹ.\"",
+      "zh-Hans": "“就住那边的旅店，妈。”",
+      "en": "\"Just the lodging house over there, Mum.\""
+    },
+    {
+      "vi": "Bà kéo hai mép vải sát vào nhau. Lúc thắt nút, bà làm rơi cái đê xuống đất. Tôi cúi xuống nhặt. Sau cùng chiếc áo được khâu xong, mẹ bảo tôi gấp lại, để lên trên chồng khăn thay vì nhét xuống dưới.",
+      "zh-Hans": "她把两片布拉拢到一起。打结时，顶针掉到了地上。我弯腰捡起来。终于把衣服缝好后，母亲让我叠起来放到那摞床单上面，而不是塞在下面。",
+      "en": "She drew the two edges of the fabric together. As she tied the knot, her thimble fell to the floor. I bent down and picked it up. When the coat had finally been mended, Mother asked me to fold it and place it on top of the pile of sheets rather than tuck it underneath."
+    },
+    {
+      "vi": "\"Để lát nữa mẹ giặt.\"",
+      "zh-Hans": "“一会儿妈拿去洗。”",
+      "en": "\"I'll wash it in a little while.\""
+    },
+    {
+      "vi": "Những ngày sau, người chị họ của Lâm đến. Mẹ phụ giúp những việc trong khả năng, tôi đi theo khi có người nhờ, không phải việc gì cũng đến tay mình. Sau khi các thủ tục cần thiết hoàn tất, gia đình lo việc tiễn anh.",
+      "zh-Hans": "接下来的几天，林余的表姐到了。母亲帮着做了一些力所能及的事，我也有人叫才跟着去，并不是每件事都要经我的手。必要的手续办完之后，家人为他料理了送别的事。",
+      "en": "In the following days, Miles Green's cousin arrived. Mother helped with what she could, and I went along whenever someone asked me to; not everything had to pass through my hands. Once the necessary formalities had been completed, the family made arrangements to bid him farewell."
+    },
+    {
+      "vi": "Hôm ấy trời u ám. Mẹ mang một cái túi nhỏ có mấy bức ảnh của Lâm. Bà đưa một tấm cho người chị họ, bảo đây là ảnh chụp hồi nó cùng con trai tôi tốt nghiệp, chị giữ lấy.",
+      "zh-Hans": "那天天色阴沉。母亲拿了一个小袋子，里面装着林余的几张照片。她递了一张给他的表姐，说这是他跟我儿子毕业时拍的照片，您收着吧。",
+      "en": "The sky was overcast that day. Mother brought a small bag containing several photographs of Miles Green. She gave one to his cousin, saying, \"This is from when he graduated alongside my son. Please keep it.\""
+    },
+    {
+      "vi": "Người chị nhìn ảnh một lúc, đặt bàn tay lên vai tôi.",
+      "zh-Hans": "表姐看了一会儿照片，把手搭在我肩上。",
+      "en": "His cousin studied the picture for a while, then placed a hand on my shoulder."
+    },
+    {
+      "vi": "\"Cậu là Tiểu Sơn đấy à.\"",
+      "zh-Hans": "“你就是小山啊。”",
+      "en": "\"So you're Little Pete.\""
+    },
+    {
+      "vi": "Tôi gật đầu.",
+      "zh-Hans": "我点点头。",
+      "en": "I nodded."
+    },
+    {
+      "vi": "\"Nó nhắc cậu nhiều lắm. Lâu lắm rồi tôi cũng chẳng nghe nó kể chuyện hồi nhỏ.\"",
+      "zh-Hans": "“他常常提起你。好长时间了，我也没听他讲小时候的事了。”",
+      "en": "\"He spoke about you a lot. It's been a long time since I heard him talk about his childhood, either.\""
+    },
+    {
+      "vi": "Tôi muốn hỏi chị anh đã kể gì. Lời ra khỏi miệng lại là, chị có cần tôi giúp cầm túi không.",
+      "zh-Hans": "我想问她，林余都讲过什么。说出口的却是，大姐，要不要我帮您提袋子？",
+      "en": "I wanted to ask her what Miles Green had told her. Instead, what came out of my mouth was, \"Would you like me to carry your bag?\""
+    },
+    {
+      "vi": "Trên đường về, mẹ ghé vào cửa hàng bán màn cửa, mua một cuộn chỉ trắng. Bà nói cái quần của tôi ở đầu gối vừa sắp rách, về đưa bà vá cho.",
+      "zh-Hans": "回家的路上，母亲进了一家卖窗帘的店，买了一轴白线。她说我裤子膝盖那儿快破了，回家拿来给她补上。",
+      "en": "On our way home, Mother stopped at a curtain shop and bought a spool of white thread. She said the knee of my trousers was just about to tear; I should give them to her to mend when we got back."
+    },
+    {
+      "vi": "Tôi bảo con tự làm được.",
+      "zh-Hans": "我说自己能补。",
+      "en": "I said I could do it myself."
+    },
+    {
+      "vi": "Bà đặt cuộn chỉ vào tay tôi, bảo thế thì mang về đi. Ra khỏi cửa hàng rồi bà còn quay lại hỏi người bán cuộn chỉ có phai màu khi ngâm nước nóng không.",
+      "zh-Hans": "她把线轴放进我手里，说那你就拿回去吧。出了店，她又回头去问卖东西的人，线在热水里泡会不会掉色。",
+      "en": "She placed the spool in my hand and told me to take it home, then. Even after leaving the shop, she turned back to ask the seller whether the thread would lose its colour if soaked in hot water."
+    },
+    {
+      "vi": "Tối ấy tôi lấy tấm ảnh mình đeo đồng hồ mới ra. Lâm Dư vẫn đứng bên cạnh, tay cầm tờ giấy. Tôi nhìn hồi lâu cái bàn tay cầm giấy ấy.",
+      "zh-Hans": "那天晚上，我把那张自己戴着新手表的照片拿出来。林余依然站在我旁边，手里拿着一张纸。我盯着那只拿纸的手看了很久。",
+      "en": "That evening, I took out the photograph of me wearing the new watch. Miles Green was still standing beside me, holding a slip of paper. I looked for a long time at the hand that held it."
+    },
+    {
+      "vi": "Tôi còn nợ anh một câu trả lời về chiếc gương.",
+      "zh-Hans": "关于那面镜子，我还欠他一个答复。",
+      "en": "I still owed him an answer about the mirror."
+    }
+  ]
+}

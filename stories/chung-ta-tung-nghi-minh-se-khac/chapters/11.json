@@ -1,0 +1,474 @@
+{
+  "story_title": "Chúng Ta Từng Nghĩ Mình Sẽ Khác",
+  "story_title_zh-Hans": "我们曾以为自己会不一样",
+  "story_title_en": "We Once Thought We Would Be Different",
+  "volume": 1,
+  "volume_title": "Những cuộc đời đáng mơ ước",
+  "volume_title_zh-Hans": "令人向往的人生",
+  "volume_title_en": "Lives Worth Dreaming Of",
+  "chapter": 11,
+  "chapter_title": {
+    "vi": "Người luôn trả tiền",
+    "zh-Hans": "总是付钱的人",
+    "en": "The One Who Always Pays"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trần Minh Viễn hẹn Lâm Dư Thành ăn trưa vào một ngày thứ tư, sau khi biết hai công ty cách nhau không quá xa.",
+      "zh-Hans": "知道两家公司相距不远之后，陈明远约林余成一个星期三中午一起吃饭。",
+      "en": "After learning that their companies weren't very far apart, Nathaniel Gray arranged to have lunch with Alexander Ward on a Wednesday."
+    },
+    {
+      "vi": "Anh gọi điện trước, hỏi Thành có bao nhiêu thời gian. Thành nói một tiếng, nếu ăn ở gần thì đủ. Viễn gửi địa chỉ quán mới mở dưới một tòa nhà, nhắn tới đó được thì báo. Anh đã thử quán một lần với đồng nghiệp, món ăn lên nhanh, có thể đặt chỗ.",
+      "zh-Hans": "他提前打电话问余成有多少时间。余成说一个小时，如果在附近吃就够了。明远把一家新开的楼下餐馆的地址发给他，让他到了说一声。他曾和同事去过一次，上菜快，还可以预约座位。",
+      "en": "He called beforehand to ask how much time Alex had. Alex said an hour, which was enough if they ate nearby. Nate sent him the address of a newly opened restaurant beneath a building and asked him to let him know when he got there. He'd tried the restaurant once with colleagues. The food came quickly and they took reservations."
+    },
+    {
+      "vi": "Lúc mười hai giờ, anh đóng máy, nói với Khánh mình ra ngoài ăn. Khánh hỏi chiều có họp không. Anh đáp hai giờ, tệp dữ liệu nếu hoàn thành thì để vào thư mục chung chứ không cần đợi anh. Anh xách áo khoác đi ra.",
+      "zh-Hans": "中午十二点，明远关了电脑，告诉陶庆自己出去吃饭。陶庆问下午开不开会。他说两点开，数据文件如果做好了就放到共享文件夹，不用等他。他拿起外套出门。",
+      "en": "At noon he closed his computer and told Felix he was going out for lunch. Felix asked if there was a meeting in the afternoon. Nate said two o'clock, and that if the data file was ready, he should put it in the shared folder rather than waiting. He picked up his coat and went out."
+    },
+    {
+      "vi": "Thành đã tới trước, ngồi ở chiếc bàn sát cửa. Trước mặt có một cốc nước. Viễn nhìn bạn, thấy lâu rồi không gặp riêng hắn trong giờ trưa. Từ đám cưới tới nay họ có nhắn vài lần, phần lớn nói chuyện nhóm thiếu người. Hôm Tiểu Vũ với Thành đi ăn, anh đang họp, đến lúc xong cả hai đã về.",
+      "zh-Hans": "余成已经先到了，坐在靠门的桌旁，面前放着一杯水。明远看着朋友，想起很久没单独和他在午休时见过面了。婚礼以来他们联系过几次，多半是说聚会人凑不齐的事。小雨和余成出去吃饭那天，他正在开会，等结束时两人已经回去了。",
+      "en": "Alex had arrived first and was sitting at a table by the door, with a glass of water in front of him. Looking at his friend, Nate realized they hadn't met one-on-one at lunchtime for ages. Since the wedding they'd exchanged a few messages, mostly about being unable to get the whole group together. When Amelia and Alex had gone out to eat, Nate had been in a meeting; by the time it ended, both of them had gone home."
+    },
+    {
+      "vi": "Viễn ngồi xuống, gọi nhân viên đưa thực đơn. Thành hỏi mày có rảnh không, nếu đang bận thì ăn ở gần công ty mày cũng được. Anh bảo đây đã gần rồi. Anh chọn hai phần cơm, thêm một đĩa rau, hỏi Thành có ghét món gì không.",
+      "zh-Hans": "明远坐下，请服务员拿菜单。余成问他有没有空，要是忙，在他公司附近吃也行。明远说这儿已经很近了。他挑了两份饭，又加一盘青菜，问余成有什么不吃的。",
+      "en": "Nate sat down and asked the server for a menu. Alex asked if he really had time; if he was busy, they could eat closer to his office. Nate said they were already nearby. He chose two meals and a plate of vegetables and asked whether there was anything Alex disliked."
+    },
+    {
+      "vi": "\"Không.\"",
+      "zh-Hans": "“没有。”",
+      "en": "“No.”"
+    },
+    {
+      "vi": "\"Thế ăn cái này.\"",
+      "zh-Hans": "“那就吃这个。”",
+      "en": "“Let's have this, then.”"
+    },
+    {
+      "vi": "Anh đưa thực đơn lại cho nhân viên. Thành mở điện thoại, uống nước. Viễn hỏi công ty dạo này có nhiều dự án không.",
+      "zh-Hans": "他把菜单还给服务员。余成打开手机，喝了口水。明远问他公司最近项目多不多。",
+      "en": "He handed the menu back to the server. Alex checked his phone and drank some water. Nate asked whether his company had many projects lately."
+    },
+    {
+      "vi": "\"Cũng đều.\"",
+      "zh-Hans": "“还算稳定。”",
+      "en": "“Fairly steady.”"
+    },
+    {
+      "vi": "\"Mày vẫn phụ trách nội dung?\"",
+      "zh-Hans": "“你还是负责文案？”",
+      "en": "“Still in charge of content?”"
+    },
+    {
+      "vi": "\"Ừ.\"",
+      "zh-Hans": "“嗯。”",
+      "en": "“Yeah.”"
+    },
+    {
+      "vi": "\"Có muốn làm quản lý không?\"",
+      "zh-Hans": "“想不想做管理？”",
+      "en": "“Do you want to go into management?”"
+    },
+    {
+      "vi": "Thành nhìn anh, cười.",
+      "zh-Hans": "余成看着他笑了。",
+      "en": "Alex looked at him and smiled."
+    },
+    {
+      "vi": "\"Tao đến ăn mà.\"",
+      "zh-Hans": "“我是来吃饭的啊。”",
+      "en": "“I came here for lunch.”"
+    },
+    {
+      "vi": "Viễn cũng cười, nói hỏi bình thường thôi. Anh kể chỗ mình sắp chạy một chương trình mới, kế hoạch nay đã rõ hơn, bộ phận khác có thể hỗ trợ một phần. Có mấy vị trí đang tuyển. Anh từng nghĩ công việc Thành làm có thể chuyển qua mảng sản phẩm hoặc quản trị nội dung, tùy năng lực. Thành nghe, hỏi hiện tại mày phụ trách bao nhiêu người. Anh trả lời, rồi kể một chút về việc đang phân bổ.",
+      "zh-Hans": "明远也笑了，说自己随便问问。他讲起自己那边很快要做一项新活动，方案如今清晰了不少，其他部门也可以分担一部分。他们还在招聘几个岗位。他曾想过，余成现在的工作可以往产品或者内容管理方面转，具体要看能力。余成听着，问他现在管多少个人。明远回答了，又谈了一点手头的工作安排。",
+      "en": "Nate laughed too and said he was just asking. He explained that his company would soon launch a new initiative, the plans were clearer now and another department could help with part of the work. There were a few vacancies as well. He'd previously thought Alex's work might translate into a product or content management role, depending on his abilities. Alex listened and asked how many people Nate was currently responsible for. Nate answered and told him a little about how he was allocating the work."
+    },
+    {
+      "vi": "\"Mày định tuyển tao à?\"",
+      "zh-Hans": "“你打算招我啊？”",
+      "en": "“Planning to hire me?”"
+    },
+    {
+      "vi": "\"Không. Tao hỏi xem mày muốn làm gì thôi.\"",
+      "zh-Hans": "“不是。我就是想问问你想做什么。”",
+      "en": "“No. Just wondering what you want to do.”"
+    },
+    {
+      "vi": "Thành nói chưa muốn đổi việc. Viễn bảo không cần đổi ngay, nhưng cũng nên có một kế hoạch vài năm. Đến tuổi này làm chuyên môn thì phải tính xem sẽ đi sâu tới đâu, nếu muốn thu nhập tăng thì cũng phải có đường.",
+      "zh-Hans": "余成说还不想换工作。明远说不必马上换，但总应该有个几年的规划。到了这个年龄，做专业工作就得考虑自己要钻研到什么程度，想增加收入也得有个方向。",
+      "en": "Alex said he didn't want to change jobs yet. Nate said he needn't do it immediately, but ought to have a plan for the next few years. At their age, if he was pursuing a specialist career, he needed to think about how far he'd develop his expertise, and if he wanted his income to rise he'd need a path toward that too."
+    },
+    {
+      "vi": "Thành gật đầu. Hình như hắn không quan tâm mấy.",
+      "zh-Hans": "余成点点头。他好像没太在意。",
+      "en": "Alex nodded. He didn't seem particularly interested."
+    },
+    {
+      "vi": "Viễn định hỏi mức lương hiện tại, rồi nhớ câu đó có thể hơi riêng, thôi. Anh hỏi Thành có thường đi làm cuối tuần không. Hắn nói có lúc, không phải lúc nào cũng thế. Viễn bảo nên ghi lại thời gian, nếu không có phụ cấp thì nói với quản lý. Thành đáp công ty hắn đôi khi có ngày bù, vấn đề là người phụ trách khách hàng hay nhắn lúc không đúng giờ. Viễn nói chỗ nào cũng có, người làm lâu biết chỗ nào nên ưu tiên.",
+      "zh-Hans": "明远原想问余成现在的工资，又想起那可能有点私密，算了。他问余成是不是经常周末还上班。余成说有时会，并非总是这样。明远说应该记下时间，没有补贴的话就跟管理人员提。余成说公司有时会给补休日，问题是负责客户的人总在不合适的时间发消息。明远说哪里都有这种事，做久了的人会知道该怎么安排优先顺序。",
+      "en": "Nate meant to ask his current salary but thought that might be a little personal and let it go. He asked if Alex often worked weekends. Sometimes, Alex said, though not always. Nate advised him to keep a record of the hours and speak to his manager if there was no additional pay. Alex said his company sometimes gave time off in lieu; the trouble was the client contact's habit of messaging at the wrong times. Nate said that happened everywhere, and people with experience knew what to prioritize."
+    },
+    {
+      "vi": "Anh thấy mình đang nói giảng giải giống khi hướng dẫn người mới.",
+      "zh-Hans": "他发觉自己说起话来像在指导新员工。",
+      "en": "He realized he was explaining things the way he did when training someone new."
+    },
+    {
+      "vi": "Người phục vụ mang cơm tới. Viễn dịch điện thoại, nhường chỗ đặt đĩa rau. Thành lấy đũa gắp một miếng, bảo món này ngon hơn quán gần công ty nó. Viễn nói muốn thì cuối tuần qua ăn cũng được, chỗ này buổi tối khá đông. Thành hỏi mày có hay ăn ở đây không. Anh tính rồi nói lần thứ hai.",
+      "zh-Hans": "服务员端来饭菜。明远把手机挪开给菜盘让地方。余成拿筷子夹了一口，说这家比他们公司附近那家好吃。明远说如果喜欢，周末也可以过来吃，这儿晚上挺热闹。余成问他常不常来这里吃。明远算了算，说第二次。",
+      "en": "The server brought their meals. Nate moved his phone to make room for the plate of vegetables. Alex took a bite and said it was better than the place near his office. Nate said he could come here on the weekend if he liked, and that it was quite busy at night. Alex asked whether he ate there often. Nate counted and said it was his second time."
+    },
+    {
+      "vi": "\"Thế mày toàn ăn ở đâu?\"",
+      "zh-Hans": "“那你平常都在哪儿吃？”",
+      "en": "“Where do you usually eat, then?”"
+    },
+    {
+      "vi": "\"Ở công ty. Hoặc về gọi đồ.\"",
+      "zh-Hans": "“公司。或者回去叫外卖。”",
+      "en": "“At work. Or I order something when I get home.”"
+    },
+    {
+      "vi": "\"Không nấu nữa à?\"",
+      "zh-Hans": "“不做饭了？”",
+      "en": "“Don't you cook anymore?”"
+    },
+    {
+      "vi": "Viễn nhớ hồi đại học có thời gian mình hay nấu mì bằng cái nồi nhỏ ở ký túc. Thành thỉnh thoảng lên phòng anh, đem theo mấy quả trứng, Bình mang rau từ nhà về. Họ bị người quản lý ký túc nhắc vì phòng có mùi thức ăn. Anh kể lại, hỏi Thành còn nhớ cái nồi bị cháy đáy không.",
+      "zh-Hans": "明远记得大学里有一阵自己常用宿舍里那口小锅煮面。余成偶尔上他宿舍来，带几个鸡蛋，嘉平从家里拿青菜。后来宿舍管理员因为房里有饭菜的味道说过他们。他讲起这事，问余成还记不记得那口烧煳了底的锅。",
+      "en": "Nate remembered that for a while at university he'd often made noodles in a little dormitory pot. Alex sometimes came up to his room with eggs, and Ben brought greens from home. The dormitory manager had reprimanded them because the room smelled of food. He recalled the incident and asked if Alex remembered the pot with the burned bottom."
+    },
+    {
+      "vi": "Thành bảo nhớ, hôm ấy Viễn nhất định nói đã ngâm nước là sạch, ngâm cả đêm vẫn phải lấy miếng rửa chà.",
+      "zh-Hans": "余成说记得，那天明远坚持说泡泡水就干净了，结果泡了一整晚，还得用洗碗海绵使劲擦。",
+      "en": "Alex said he remembered. Nate had insisted that soaking it would get it clean, but even after an entire night of soaking they'd had to scrub it with a scouring pad."
+    },
+    {
+      "vi": "\"Hồi đó tao còn định mua nồi tốt hơn để nấu.\"",
+      "zh-Hans": "“那会儿我还想买口好一点的锅做饭。”",
+      "en": "“I was going to buy a better pot to cook with back then.”"
+    },
+    {
+      "vi": "\"Giờ mua được rồi.\"",
+      "zh-Hans": "“现在买得起了。”",
+      "en": "“Now you can afford one.”"
+    },
+    {
+      "vi": "\"Ừ. Có nồi mà không nấu.\"",
+      "zh-Hans": "“嗯。有锅也不做饭。”",
+      "en": "“Yeah. Got pots and don't cook.”"
+    },
+    {
+      "vi": "Cả hai cười.",
+      "zh-Hans": "两个人都笑了。",
+      "en": "They both laughed."
+    },
+    {
+      "vi": "Đĩa rau ăn gần hết. Viễn rót thêm nước cho bạn. Anh hỏi Bình dạo này có liên lạc không. Thành nói thỉnh thoảng thấy nhắn trong nhóm. Viễn bảo hôm trước anh từng hỏi Bình có muốn gửi hồ sơ để giới thiệu không, hắn nói đang tự tìm. Anh nghĩ có thể hắn muốn đổi sang việc tốt hơn. Thành đáp nếu hắn cần sẽ nhờ thôi, đừng thúc.",
+      "zh-Hans": "青菜吃得差不多了。明远给朋友又倒了些水，问最近有没有和平联系。余成说偶尔看见他在群里发消息。明远说前些天自己问过嘉平要不要把简历发过来帮忙推荐，他说正自己找。明远想可能嘉平是想换个更好的工作。余成回答说他如果需要会找人的，别催。",
+      "en": "The vegetables were almost finished. Nate poured his friend more water and asked if he'd heard from Ben lately. Alex said he'd occasionally seen his messages in the group. Nate said he'd asked Ben the other day if he wanted to send over his résumé for a referral, but he'd said he was looking himself. Nate thought he might be seeking a better job. Alex replied that if he needed anything he'd ask, and not to push him."
+    },
+    {
+      "vi": "Viễn nói tất nhiên không thúc. Anh chỉ nghĩ nếu có người giới thiệu thì đỡ mất thời gian. Ngày trước anh cũng từng được một anh khóa trên báo tin có vị trí đang tuyển. Sau đó anh tự phỏng vấn, được nhận, đâu có gì xấu. Thành gật đầu.",
+      "zh-Hans": "明远说当然不催。他只是觉得有个人介绍就能少浪费时间。从前他也曾得到一个高年级学长的消息，说有个岗位正在招聘。后来他自己去面试，被录用了，这有什么不好。余成点点头。",
+      "en": "Nate said of course he wouldn't push. He just thought a referral might save time. Someone a year ahead of him had once let him know about a vacancy. He'd gone through the interview himself and gotten the job, so what was wrong with that? Alex nodded."
+    },
+    {
+      "vi": "\"Thì mày nghĩ thế, nhưng người ta có thể nghĩ khác.\"",
+      "zh-Hans": "“你是这么想的，可别人可能想得不一样。”",
+      "en": "“That's how you see it, but someone else might see it differently.”"
+    },
+    {
+      "vi": "\"Khác gì?\"",
+      "zh-Hans": "“怎么不一样？”",
+      "en": "“Differently how?”"
+    },
+    {
+      "vi": "\"Có thể nó muốn tự tìm.\"",
+      "zh-Hans": "“也许他想自己找。”",
+      "en": "“Maybe he wants to find something himself.”"
+    },
+    {
+      "vi": "Viễn im một lát, hỏi thế tao làm sao biết khi nào nó cần. Thành đáp nếu cần nó sẽ nói, còn không cứ gặp nhau hỏi ăn cơm chưa chẳng được à.",
+      "zh-Hans": "明远沉默了一阵，问那我怎么知道他什么时候需要帮忙。余成说需要的话他会讲，不需要就见面问问吃饭没有，不也挺好吗。",
+      "en": "Nate was silent for a moment and asked how else he was supposed to know when Ben needed him. Alex said that if he needed help, he'd say; otherwise why couldn't they just meet and ask whether he'd eaten?"
+    },
+    {
+      "vi": "Anh cười, bảo nghe như mày đang dạy tao làm người.",
+      "zh-Hans": "明远笑了，说听起来像你在教我做人。",
+      "en": "Nate laughed, saying it sounded as though Alex was teaching him how to be a person."
+    },
+    {
+      "vi": "Thành lắc đầu.",
+      "zh-Hans": "余成摇了摇头。",
+      "en": "Alex shook his head."
+    },
+    {
+      "vi": "\"Không. Tao chỉ muốn ăn cơm.\"",
+      "zh-Hans": "“不是。我就想吃个饭。”",
+      "en": "“No. I just want to eat lunch.”"
+    },
+    {
+      "vi": "Viễn nhìn mặt bạn. Hắn không có vẻ đùa. Anh lấy đũa, gắp một miếng rau, nhai một lúc. Từ đầu bữa tới giờ, anh hỏi Thành công việc, lương, khả năng thăng tiến, rồi hỏi Bình có cần tìm việc không. Anh đã tới đúng giờ, còn chủ động tắt một số thông báo không cần. Anh thật sự muốn gặp bạn, nhưng lúc nghĩ tới một người lâu ngày chưa gặp, anh không nghĩ ra nhiều câu khác ngoài công việc.",
+      "zh-Hans": "明远看着朋友的脸。余成似乎没有开玩笑。他拿起筷子，夹了一口青菜，嚼了一会儿。从吃饭开始，他问了余成的工作、工资和晋升可能，又问嘉平是不是要找工作。他准时赴约，还主动关掉了若干不必要的通知。他的确想见朋友，可一想到久未见面的人，除了工作，他又想不出多少别的可以问。",
+      "en": "Nate looked at his friend's face. Alex didn't seem to be joking. He took up his chopsticks, picked up a bite of vegetables and chewed for a while. Since the meal began, he'd asked Alex about work, pay and promotion prospects, then asked whether Ben needed to find a job. He'd come on time and even deliberately turned off several unnecessary notifications. He genuinely wanted to see his friend, but when he thought about someone he hadn't met for a long time, he couldn't think of many questions beyond work."
+    },
+    {
+      "vi": "Anh hỏi Thành ở nhà cuối tuần làm gì.",
+      "zh-Hans": "他问余成周末在家做什么。",
+      "en": "He asked Alex what he did at home on weekends."
+    },
+    {
+      "vi": "\"Tuần trước về ăn cơm với bố mẹ.\"",
+      "zh-Hans": "“上星期回家陪爸妈吃了顿饭。”",
+      "en": "“Last week I went home and ate with my parents.”"
+    },
+    {
+      "vi": "\"Rồi sao?\"",
+      "zh-Hans": "“然后呢？”",
+      "en": "“And then?”"
+    },
+    {
+      "vi": "\"Ăn xong về.\"",
+      "zh-Hans": "“吃完饭就回来了。”",
+      "en": "“Came back after eating.”"
+    },
+    {
+      "vi": "\"Không đi đâu?\"",
+      "zh-Hans": "“没去别的地方？”",
+      "en": "“Didn't go anywhere else?”"
+    },
+    {
+      "vi": "\"Không.\"",
+      "zh-Hans": "“没有。”",
+      "en": "“No.”"
+    },
+    {
+      "vi": "Viễn cười, hỏi mày sống chán thế. Thành nói ừ, cũng chán thật.",
+      "zh-Hans": "明远笑着问你这日子过得也太无聊了吧。余成说嗯，确实挺无聊。",
+      "en": "Nate laughed and asked how he could live such a boring life. Alex said, yeah, it really was quite boring."
+    },
+    {
+      "vi": "Câu nói nghe nhẹ đến mức Viễn tưởng hắn đùa, nhưng sau đó Thành chỉ cúi ăn tiếp. Anh nhớ ở đám cưới, lúc cả nhóm hỏi dạo này có khỏe không, Thành nói vẫn tốt. Hôm nay hắn cũng nói việc làm đều, không định đổi. Vậy điều gì khiến hắn chán?",
+      "zh-Hans": "那话说得那么轻松，明远原以为他在开玩笑，可余成随后只是低头继续吃饭。他记得在婚礼上，大家问近来过得好不好，余成说挺好的。今天又说工作稳定，没有换工作的打算。那他为什么会觉得无聊？",
+      "en": "The remark sounded so casual that Nate thought he was joking, but Alex merely lowered his head and kept eating. Nate remembered how, at the wedding, when the group asked if he was doing well, Alex said everything was fine. Today he'd also said work was steady and he didn't intend to change jobs. So what was making him bored?"
+    },
+    {
+      "vi": "Viễn muốn hỏi, nhưng lại nghĩ có khi bạn chỉ nói về một cuối tuần bình thường. Ai chẳng có ngày không muốn làm gì. Anh hỏi mày có dự định đi đâu không, sắp tới có kỳ nghỉ, nếu cùng rảnh có thể đi ngắn ngày. Thành nói chưa biết, lúc nào có thì tính.",
+      "zh-Hans": "明远想问，又想朋友也许只是在讲一个普通的周末。谁没有过不想干任何事的日子？他问余成有没有打算去哪里，过段时间有个假期，如果俩人都空的话可以短途游玩。余成说还不知道，到时再算。",
+      "en": "Nate wanted to ask, but thought his friend might simply be talking about an ordinary weekend. Who didn't have days when they wanted to do nothing? He asked whether Alex planned to go anywhere. A holiday was coming up and they could take a short trip if they were both free. Alex said he didn't know yet; they'd see when the time came."
+    },
+    {
+      "vi": "Viễn lấy điện thoại, định mở lịch. Thành nhìn, cười.",
+      "zh-Hans": "明远拿出手机，想查看日历。余成看看他，笑了。",
+      "en": "Nate took out his phone, intending to open his calendar. Alex looked at him and smiled."
+    },
+    {
+      "vi": "\"Thôi, mày còn phải đi làm.\"",
+      "zh-Hans": "“算了，你还要上班呢。”",
+      "en": "“Leave it. You've still got work.”"
+    },
+    {
+      "vi": "Anh cũng cười, úp máy xuống. Anh thấy hết giờ ăn còn mười lăm phút. Anh có thể ở thêm một chút, nhưng Thành phải quay về công ty. Viễn hỏi muốn uống cà phê không, Thành nói hôm nay uống trà rồi. Anh gọi thêm một ấm trà, người phục vụ bảo ấm này còn nước, có thể thêm nóng.",
+      "zh-Hans": "明远也笑了，把手机倒扣在桌上。他看时间，离午休结束还有十五分钟。他自己可以多待一会儿，但余成得回公司。明远问他要不要喝咖啡。余成说今天喝过茶了。明远又叫了一壶茶，服务员说这壶还有水，可以加热水。",
+      "en": "He laughed too and put his phone face down. There were fifteen minutes left before lunch break ended. He could stay a little longer, but Alex had to get back to his office. Nate asked whether he wanted coffee. Alex said he'd had tea that day. Nate ordered another pot of tea, but the server said there was still tea in this one and they could top it up with hot water."
+    },
+    {
+      "vi": "Họ ngồi một lúc. Ngoài cửa có người đi qua kéo xe hàng, bánh xe kêu cạch cạch vì nền gạch không đều. Thành chỉ về phía một hàng bán hoa ở vỉa hè, nói mới mở à. Viễn nhìn, bảo hình như lâu rồi, anh đi qua thường không để ý.",
+      "zh-Hans": "他们又坐了一阵。门外有人拉着货车经过，车轮在不平整的地砖上咔嗒作响。余成指着人行道上一家卖花的摊位，问是不是新开的。明远看了一眼，说好像早就有了，平常路过总不太注意。",
+      "en": "They sat awhile. Outside, someone passed pulling a handcart, its wheels clattering on the uneven tiles. Alex pointed to a flower vendor on the pavement and asked if it was new. Nate looked and said he thought it had been there quite a while; when he passed it he usually didn't pay attention."
+    },
+    {
+      "vi": "Thành kể khi trước đi làm ở nơi khác, gần nhà có một người bán bánh sáng. Hắn mua đều đến mức người bán nhìn mặt biết phải lấy món nào. Khi chuyển về, hắn còn định ghé chào, nhưng lúc đi qua quán đã đóng. Viễn nghe, hỏi chỗ ấy giờ còn bán không. Thành bảo không biết.",
+      "zh-Hans": "余成说以前在别处工作时，家附近有个卖早饭糕点的摊主。他买得太固定，摊主一看见他的脸，就知道要拿哪样了。后来搬走时，他本想过去道个别，却发现自己经过时店已经关门。明远听了，问那地方现在还卖不卖。余成说不知道。",
+      "en": "Alex recalled that when he'd worked somewhere else, there had been someone selling breakfast cakes near his home. He'd bought such regular orders that the vendor knew which one to hand him just by seeing his face. When he moved away, he'd meant to stop by and say goodbye, but the stall was closed when he passed. Nate asked whether the place still sold anything. Alex said he didn't know."
+    },
+    {
+      "vi": "Anh kể về sân cầu mình lâu rồi chưa đi. Thành hỏi vợt hỏng à. Anh nói không, cứ bận. Hắn hỏi mày còn mua suất chơi không, anh bảo bạn bè đặt, tới thì chia tiền. Thành nói hôm nào thử đi một buổi xem. Anh định trả lời tuần nào rảnh sẽ đi, rồi nhận ra câu ấy chẳng khác gì những lần trước. Anh cười, nói ừ, để xem hôm nào có người thiếu suất.",
+      "zh-Hans": "明远讲起自己许久没去过的羽毛球场。余成问球拍坏了？他说没有，就是老忙。余成问你还订场吗？他说朋友订，去了再分摊费用。余成说改天试着去打一次吧。明远正打算说哪周有空就去，忽然意识到这话和以前说过的没什么两样。他笑了笑，说好啊，看看哪天少一个人。",
+      "en": "Nate told him about the badminton court he hadn't been to in ages. Alex asked whether his racket had broken. No, Nate said, he'd just been busy. Alex asked whether he still booked sessions. His friends did, he said, and he'd split the cost if he turned up. Alex suggested he try going one day. Nate was about to say he'd go whenever he had a free week, then realized the reply was no different from what he'd always said before. He smiled and said yes, he'd see when they were a player short."
+    },
+    {
+      "vi": "Trong lúc người phục vụ thêm nước, Viễn nhìn chiếc áo khoác Thành treo ở ghế. Anh hỏi có phải áo mới không. Thành nói cũ, mua từ năm kia. Viễn kể hồi mới chuyển sang quản lý, anh mua một cái áo đắt hơn bình thường, muốn mặc khi gặp khách. Sau đó có lần đi công tác, anh bỏ quên ở phòng khách sạn, gọi điện mới tìm lại được. Lúc người ta gửi qua bưu điện, phí gửi không đáng bao nhiêu, anh lại nghĩ sao mình có thể mất công như thế chỉ vì một cái áo.",
+      "zh-Hans": "服务员加水时，明远看见余成挂在椅背上的外套。他问是不是新衣服。余成说旧的，前年买的。明远说自己刚转去做管理时，曾买了一件比平常贵的外套，想在见客户时穿。后来出差把它落在酒店房间里，打电话才找回来。人家用邮政寄给他，邮费其实没多少，他却想自己怎么能为了区区一件外套费那么大工夫。",
+      "en": "While the server was topping up their pot, Nate looked at Alex's coat hanging on the chair. He asked whether it was new. Alex said it was old, bought the year before last. Nate told him about buying a more expensive coat than usual when he'd first moved into management, intending to wear it to client meetings. On one business trip he'd left it in his hotel room and only recovered it after calling. When they sent it by post, the postage was negligible, yet he'd wondered how he could have gone to so much trouble over one coat."
+    },
+    {
+      "vi": "Thành hỏi thế bây giờ mày còn mặc không.",
+      "zh-Hans": "余成问他现在还穿不穿。",
+      "en": "Alex asked if he still wore it."
+    },
+    {
+      "vi": "\"Có. Đắt mà.\"",
+      "zh-Hans": "“穿啊。贵呢。”",
+      "en": "“Of course. It was expensive.”"
+    },
+    {
+      "vi": "Hắn cười, nói vậy mới đáng.",
+      "zh-Hans": "余成笑了，说这样才值。",
+      "en": "He laughed and said that made it worthwhile."
+    },
+    {
+      "vi": "Viễn nhớ ngày trước, khi xin việc, cả anh và Thành từng mượn nhau đồ. Hắn có một cái cà vạt màu xám, anh mượn để phỏng vấn đợt đầu. Đeo vào không biết thắt, phải nhờ một người phòng bên. Hôm đó buổi phỏng vấn không thành. Anh đi về trong trời nóng, cà vạt tuột ra, hắn nhìn thấy cười mãi, nói công ty không nhận thì ít ra trả cà vạt đúng giờ.",
+      "zh-Hans": "明远想起从前找工作的时候，自己和成都曾借过对方的东西。余成有条灰色领带，明远第一次面试时借来用，戴上却不会打结，要去请隔壁房间的人帮忙。那天面试没成功。他在大热天回去，领带松垮地滑落下来，成见了笑个不停，说公司不录用你，至少领带要按时还啊。",
+      "en": "Nate remembered how he and Alex had once borrowed things from each other when they were job hunting. Alex owned a gray tie, and Nate borrowed it for his first round of interviews. Once he'd put it on, he didn't know how to tie it and had to ask someone in the next room. The interview hadn't worked out. As he arrived home in the heat, his tie came loose. Alex saw it and couldn't stop laughing, telling him that even if the company didn't take him, he could at least return the tie on time."
+    },
+    {
+      "vi": "Sau khi được nhận vào công ty hiện tại, anh tự mua cái khác. Anh vẫn giữ cái cũ trong một ngăn tủ nhỏ, không phải của Thành, hắn đã lấy lại rồi. Anh đã từng nhìn cái cà vạt mình mua, nghĩ sau này khi đi gặp khách không phải mượn đồ nữa.",
+      "zh-Hans": "进了现在的公司后，明远给自己买了另一条。他还把那条旧领带留在衣柜的小格子里，并不是余成的那条，余成的早就还了。他以前曾看着自己买来的领带想，以后去见客户，就不必再借东西了。",
+      "en": "After joining his current company, Nate had bought himself another tie. He still kept that old tie in a small wardrobe compartment. It wasn't Alex's; his friend had taken his back long ago. Nate had once looked at the tie he'd bought and thought that from now on, when he went to meet clients, he wouldn't need to borrow clothes."
+    },
+    {
+      "vi": "Bây giờ anh có mấy cái, thường không đeo. Công ty cho phép mặc tự do, chỉ lúc dự một số sự kiện mới cần chỉnh tề. Hôm đám cưới Ninh anh cũng đeo một cái, đứng trong phòng tiệc lâu, đến lúc ra xe tháo ngay vì nóng. Anh nhắc chuyện cà vạt, hỏi Thành còn giữ không. Hắn nói có lẽ bỏ rồi, lâu quá không dùng. Viễn bảo mất kỷ vật rồi. Hắn nói kỷ vật của mày mà sao bắt tao giữ.",
+      "zh-Hans": "现在他有好几条领带，却常常不戴。公司允许穿着自由，只有出席某些活动时才要整齐正式。若宁结婚那天他也戴了一条，在宴会厅里站了很久，一到车里就因为热而马上解下来。他提起领带，问余成还留着没有。余成说大概扔了，太久没用。明远说纪念品没了。余成说那是你的纪念品，为什么叫我替你留？",
+      "en": "Now he owned a few ties and normally didn't wear one. The company allowed casual dress, requiring something smarter only for certain events. He'd worn a tie to Nell's wedding and spent a long time standing in the banquet hall, then removed it as soon as he got into his car because of the heat. He brought the subject up and asked Alex if he still had his. Alex said he'd probably thrown it out, since he hadn't used it in years. Nate said their memento was gone. Alex asked why he was supposed to keep Nate's memento for him."
+    },
+    {
+      "vi": "Anh cười to, người phục vụ đi ngang cũng nhìn sang.",
+      "zh-Hans": "明远放声大笑，经过的服务员都朝他看了一眼。",
+      "en": "Nate laughed so loudly that a passing server glanced over."
+    },
+    {
+      "vi": "Anh nhớ cảm giác trước đây gặp nhau thường có nhiều chuyện ngốc nghếch như thế để kể. Không có ai cần tư vấn nghề nghiệp. Họ từng cãi nhau ở quán cơm vì ai đó gọi một đĩa thịt quá nhỏ, từng ngồi ở sân nghe Bình nói chuyện về người nhà, từng chạy tới giúp Vũ chuyển một tập áp phích mà cô làm rơi khỏi cái túi. Anh cảm thấy mình hồi ấy không giỏi hơn bây giờ, nhưng có nhiều thứ để kể hơn.",
+      "zh-Hans": "他想起从前见面时总有很多这样傻乎乎的故事可讲。没有人需要职业建议。他们曾在饭馆为了谁点了一份太小的肉而争吵，曾坐在院子里听嘉平谈家里的事，也曾跑去帮小雨搬她从袋子里掉出来的一沓海报。他觉得那时候的自己并不比现在厉害，可有更多话可说。",
+      "en": "He remembered how meeting up in the past had always provided so many silly stories like that to tell. No one needed career counseling. They had argued at a restaurant over somebody ordering far too small a plate of meat, sat in a courtyard listening to Ben talk about his family, and rushed over to help Millie carry a bundle of posters that had fallen out of her bag. He didn't think he had been more capable then than he was now, but he'd had more things to talk about."
+    },
+    {
+      "vi": "Anh hỏi Thành có còn gặp thầy phụ trách hoạt động sinh viên không. Hắn nói không, có lần thấy thầy đăng ảnh ở trường, thầy đã bạc tóc nhiều. Viễn nói hôm nào có dịp về thăm. Hắn bảo nếu có dịp.",
+      "zh-Hans": "他问余成还见不见以前负责学生活动的老师。余成说没有，有一次看到老师发在学校拍的照片，头发已经白了很多。明远说改天有机会回去看看吧。余成说如果有机会。",
+      "en": "He asked Alex whether he ever saw the teacher who'd been responsible for student activities. Alex said no; once he'd seen a photo the teacher had posted at the university, and his hair was much grayer. Nate said they should pay him a visit if they had the chance. Alex said, if they had the chance."
+    },
+    {
+      "vi": "Anh nhận ra lại thêm một câu không có ngày.",
+      "zh-Hans": "明远意识到这又是一句没有日期的话。",
+      "en": "Nate realized they'd come out with yet another sentence without a date attached."
+    },
+    {
+      "vi": "Thành đưa tay xoay cốc, nói hôm trước hắn mua một quyển sách quay phim cũ, còn chưa đọc nhiều. Viễn hỏi có định làm gì mới không. Hắn nói chỉ mua vì thích thử xem, chưa biết. Anh định bảo có thể phát triển thành một kênh nội dung riêng, nếu đều đặn sau này còn có nguồn thu. Anh đã thấy không ít người có công việc như vậy. Có người làm khá tốt, có người mất nhiều công rồi bỏ. Nếu Thành dùng khả năng sẵn có, anh nghĩ hắn cũng có thể làm được.",
+      "zh-Hans": "余成伸手转着杯子，说前些天买了本关于摄影的旧书，还没怎么看。明远问是不是打算做什么新项目。余成说只是觉得想试试看，还不知道。明远想告诉他可以发展成一个自己的内容频道，坚持运营以后还能有收益。他认识不少做这种工作的人，有些做得不错，也有些费了很多工夫又放弃了。他觉得余成利用现有的能力也可能做得到。",
+      "en": "Alex reached out to turn his glass in his hand and said he'd bought an old book about filmmaking the other day but hadn't read much of it yet. Nate asked whether he was planning to do something new. Alex said he'd just felt like looking into it, he didn't know yet. Nate was tempted to suggest developing a content channel of his own, which if kept up consistently might eventually provide income. He'd seen quite a few people doing that sort of work. Some were doing very well and others had put in considerable effort before giving up. If Alex used his existing skills, Nate thought he could do it too."
+    },
+    {
+      "vi": "Anh chưa nói thì Thành hỏi:",
+      "zh-Hans": "他还没开口，余成就问：",
+      "en": "Before he could speak, Alex asked,"
+    },
+    {
+      "vi": "\"Mày có cái gì thích làm mà không cần tính được lợi gì không?\"",
+      "zh-Hans": "“你有没有什么喜欢做的事，不需要盘算能有什么好处？”",
+      "en": "“Is there anything you enjoy doing without having to work out what you'll get from it?”"
+    },
+    {
+      "vi": "Viễn nói chơi cầu.",
+      "zh-Hans": "明远说打羽毛球。",
+      "en": "Nate said badminton."
+    },
+    {
+      "vi": "\"Vậy cứ chơi cầu đi.\"",
+      "zh-Hans": "“那就打球好了。”",
+      "en": "“Then just play badminton.”"
+    },
+    {
+      "vi": "Anh nhìn bạn, không biết câu đó có phải đang trả lời điều anh chưa nói không. Anh đáp đúng, có lý. Sau đó anh lại nghĩ nếu muốn chơi cầu thường xuyên thì phải sắp xếp, nếu không kế hoạch nào cũng bị việc chiếm. Anh định nói về cách phân bổ giờ, nhưng thấy Thành đang nhìn ra đường, anh thôi.",
+      "zh-Hans": "明远看着朋友，不知道这句话是不是在回答自己没说出口的事。他说对啊，有道理。随后他又想到，如果想经常打球，就得安排时间，不然什么计划都会被工作占据。他本想谈谈怎样分配时间，却见余成正望着街上，就作罢了。",
+      "en": "He looked at his friend, unsure whether the remark was an answer to what he hadn't said. He replied that yes, it made sense. Then he thought that if he wanted to play regularly, he'd have to arrange his schedule, otherwise work would swallow up any plan. He meant to talk about allocating his time, but saw Alex looking out at the street and dropped it."
+    },
+    {
+      "vi": "Nhân viên tới hỏi hai người có gọi thêm món không. Viễn nói không, cảm ơn. Anh nhớ tới câu hỏi của Thành. Anh thích chơi cầu vì mỗi lần đánh trượt người khác cười, đánh trúng cũng cười. Chẳng ai cần ghi số liệu xem tháng này anh tiến bộ mấy phần trăm. Hồi mới chơi anh còn mua một cái đồng hồ để đo bước chân và thời gian tập, dùng được một lúc thì bỏ, vì cứ nhìn màn hình lại quên nhìn quả cầu.",
+      "zh-Hans": "服务员来问还需不需要加菜。明远说不用，谢谢。他想起余成的问题。他喜欢打羽毛球，因为每次打空，别人笑，打中了也笑。没人需要记数据，算他这一个月进步了百分之几。刚开始打时他还买过一块手表计步和计算运动时间，用了一小段时间就不用了，因为一直盯着屏幕会忘了看球。",
+      "en": "The server came to ask whether they'd like anything else. No, Nate said, thank you. He remembered Alex's question. He liked badminton because when he missed a shot, the others laughed, and when he landed one, they laughed too. Nobody needed to keep data on the percentage he'd improved that month. When he'd first started he'd bought a watch to count his steps and time his exercise, but abandoned it after a while because looking at the screen made him forget to watch the shuttlecock."
+    },
+    {
+      "vi": "Anh nhấc cốc lên uống. Nước đã nhạt. Anh nói nếu hôm nào đi chơi thì tao rủ mày, nhưng chưa biết mày đánh được không. Thành đáp chắc thua đều. Viễn bảo thua thì tốt, đội kia dễ vui.",
+      "zh-Hans": "他举杯喝了一口，茶已经很淡了。他说哪天去打就叫你，不过不知道你会不会打。余成说大概一直输。明远说输挺好，对面的人更容易开心。",
+      "en": "He raised his cup and drank. The tea was weak now. He said if he went sometime he'd invite Alex, though he didn't know whether his friend could play. Alex answered that he'd probably keep losing. Nate said losing was good; the opposing team would have more fun."
+    },
+    {
+      "vi": "Cả hai cười, đứng dậy.",
+      "zh-Hans": "两人笑着站起来。",
+      "en": "Both laughed and got to their feet."
+    },
+    {
+      "vi": "Lúc đứng lên thanh toán, Thành lấy điện thoại ra. Viễn đã quét mã trước, cất máy.",
+      "zh-Hans": "起身付账时，余成拿出手机，明远已经先扫了收款码，把手机收了起来。",
+      "en": "As they got up to pay, Alex took out his phone, but Nate had already scanned the payment code and put his phone away."
+    },
+    {
+      "vi": "\"Lần này tao trả.\"",
+      "zh-Hans": "“这次我付。”",
+      "en": "“This one's on me.”"
+    },
+    {
+      "vi": "\"Mỗi người một phần đi.\"",
+      "zh-Hans": "“一人一份吧。”",
+      "en": "“Let's each pay our share.”"
+    },
+    {
+      "vi": "\"Thôi. Có bao nhiêu.\"",
+      "zh-Hans": "“算了。没多少钱。”",
+      "en": "“Come on. It isn't much.”"
+    },
+    {
+      "vi": "Thành nhìn anh, nói lần sau để tao trả. Viễn bảo được, rồi đi ra cửa. Anh thực lòng không thấy số tiền bữa cơm đáng để chia nhỏ. Từ lúc có thu nhập tốt hơn, anh thích trả cho bạn, cảm giác như ít ra mình có thể đem điều gì tới cuộc gặp. Trước đây khi còn sinh viên, đôi khi người khác mời anh vì lương làm thêm chưa về. Bây giờ anh đủ tiền, việc đó khiến anh vui.",
+      "zh-Hans": "余成看着他，说下次让我来。明远说好，随后朝门口走去。他是真心觉得一顿饭钱不值得细分。从收入变高以后，他就喜欢请朋友吃饭，觉得自己至少能为聚会带来点什么。以前做学生时，有时候别人请他，是因为兼职的工资还没到账。如今他有足够的钱，这件事让他高兴。",
+      "en": "Alex looked at him and said to let him pay next time. Nate agreed and headed for the door. He genuinely didn't think the cost of lunch was worth dividing up. Since he'd started earning more, he'd liked treating friends, feeling that he could at least bring something to a meeting. Back when they were students, sometimes others had paid for him because his part-time wages hadn't come through. Now he had enough money, and being able to do that made him happy."
+    },
+    {
+      "vi": "Hai người đứng ở ngã tư. Thành phải đi về phía ga, Viễn đi bộ thêm vài trăm mét là tới công ty. Anh hỏi hôm nào gặp lại, Thành nói khi rảnh nhắn. Anh bảo được.",
+      "zh-Hans": "两人站在十字路口。余成得朝车站方向走，明远再步行几百米就到公司。他问哪天再见，余成说有空就发消息。他说好。",
+      "en": "The two of them stood at the intersection. Alex had to head toward the station, while Nate had only a few hundred meters to walk to his office. He asked when they'd meet again. Alex said to message when they were free. Nate said okay."
+    },
+    {
+      "vi": "Trên đường quay lại, Viễn mở ứng dụng, thấy bên nhóm có một số phản hồi về công việc, Khánh đã gửi bản dữ liệu theo yêu cầu. Anh bấm vào xem, nhận thấy một dòng có thể sai. Anh định gọi ngay, nhìn giờ còn chưa hết giờ nghỉ, bèn viết tin nhắn để lúc hai giờ gửi. Anh cất máy.",
+      "zh-Hans": "回公司路上，明远打开应用，看到群里有一些工作反馈，陶庆已按要求发送数据。他点开看了看，发现一行可能有错。他正打算马上打电话，看看时间，午休还没结束，便写好一条消息，准备两点再发。他收起手机。",
+      "en": "On his way back, Nate opened the app and saw some work feedback in the team chat. Felix had sent the data as requested. He opened the file and noticed a line that might be wrong. He was about to call immediately, but checked the time and realized lunch break wasn't over, so he drafted a message to send at two. He put away the phone."
+    },
+    {
+      "vi": "Ở sảnh công ty, quầy cà phê có một cô nhân viên đang gói bánh cho khách. Anh nhớ Thành không uống cà phê, nghĩ lần sau gặp nên chọn nơi khác, không nhất thiết phải chỗ gần công ty anh. Anh định nhắn hỏi bạn thích quán nào, sau đó lại nghĩ hôm nay vừa gặp xong, chẳng cần lập lịch ngay.",
+      "zh-Hans": "公司大厅的咖啡柜台，一个女员工正在给客人打包糕点。他想起余成没喝咖啡，觉得下次见面时应该选个别处，不一定非要自己公司附近的地方。他想发条消息问朋友喜欢哪个店，随后又觉得今天刚见过，不必马上订下时间。",
+      "en": "In the company lobby, an employee at the coffee counter was wrapping a customer's cake. Nate remembered that Alex hadn't had coffee and thought next time they met, they ought to choose somewhere else, not necessarily near his own office. He meant to message his friend and ask which places he liked, then thought they'd just seen each other and didn't need to schedule anything straightaway."
+    },
+    {
+      "vi": "Anh lên tầng, lấy bánh ngọt mua thêm cho mấy người ở nhóm. Khánh thấy anh, hỏi bữa trưa với bạn có ngon không. Anh nói ngon, rồi đưa túi bánh qua. Cậu cảm ơn, hỏi anh có muốn xem dữ liệu không. Anh bảo hai giờ họp, trước đó nghỉ đi.",
+      "zh-Hans": "他上楼，把另外买给小组几个成员的糕点拿出来。陶庆看见他，问和朋友吃的午饭好不好吃。他说挺好，然后把一袋糕点递过去。陶庆道谢，问要不要看看数据。他说两点开会，在那之前先休息。",
+      "en": "He went upstairs and took out the extra pastries he'd bought for some members of his team. Felix saw him and asked whether he'd enjoyed lunch with his friend. He said it was good and handed over the bag of pastries. Felix thanked him and asked if he wanted to look at the data. Nate told him there was a meeting at two and to rest until then."
+    },
+    {
+      "vi": "Về bàn làm việc, Viễn nhìn lịch. Có một khoảng chưa xếp vào tối thứ năm. Anh mở nhóm cầu, thấy Cảnh vừa gửi thông báo có sân tối ấy, thiếu một người. Anh gõ muốn tham gia. Đúng lúc đó, ông Tào nhắn hỏi tối thứ năm có thể tham dự cuộc gọi với đối tác không.",
+      "zh-Hans": "回到办公桌边，明远看着日历。星期四晚上有个时间段还没安排。他打开羽毛球群，看到景文刚发通知说那天晚上有场地，还差一个人。他打字说想去参加。恰在这时，曹先生发来消息，问星期四晚上能不能参加与合作伙伴的通话。",
+      "en": "Back at his desk, Nate looked at his calendar. There was an unscheduled period on Thursday evening. He opened the badminton group and saw that Reid had just posted a notice saying they'd booked a court that night and were one player short. He typed that he'd like to join. Just then Mr. Mason messaged asking if he could take part in a call with a partner on Thursday evening."
+    },
+    {
+      "vi": "Anh nhìn hai cuộc trò chuyện.",
+      "zh-Hans": "他看着两个聊天窗口。",
+      "en": "He looked at the two conversations."
+    },
+    {
+      "vi": "Cuộc gọi của đối tác đã được lên dự kiến khoảng tám giờ. Sân cầu bắt đầu bảy giờ rưỡi. Anh có thể đi một lúc rồi ra ngoài nghe, hoặc nhờ người khác thay, nhưng dự án mới anh vẫn là đầu mối. Anh trả lời ông Tào được, rồi xóa câu chưa gửi trong nhóm cầu.",
+      "zh-Hans": "合作方的电话预计八点左右开始。球场预约七点半开始。他可以去打一会儿再出去接电话，或者让别人替自己参加，但新项目的联络人仍是他。他回复曹先生说可以，随后删掉了羽毛球群里还没发出去的那句话。",
+      "en": "The partner call was provisionally set for around eight. The badminton session started at half past seven. He could play for a bit and step outside for the call, or ask someone else to join in his place, but he was still the new project's point of contact. He replied to Mr. Mason that he could attend, then deleted the unsent message in the badminton group."
+    },
+    {
+      "vi": "Khánh đi qua hỏi có ai muốn thêm trà không. Anh nói cho anh một cốc.",
+      "zh-Hans": "陶庆走过来问有没有人想再喝点茶。他说给他来一杯。",
+      "en": "Felix walked past asking whether anyone wanted more tea. Nate asked for a cup."
+    },
+    {
+      "vi": "Trên bàn còn một mẩu giấy Khánh ghi tên một quán ăn, bảo lần sau cả nhóm thử. Anh nhấc giấy, đặt dưới chân màn hình để không mất. Có những việc rất ít tốn thời gian, như đi ăn một bữa, anh vẫn có thể làm được nếu nhớ. Anh mở lịch cuộc họp, kiểm lại tên những người phải tham dự.",
+      "zh-Hans": "桌上还有陶庆写着一家饭馆名字的小纸条，说下次整个小组可以去试试。他拿起纸条压到屏幕底座下面，免得弄丢。有些事情并不费多少时间，比如吃顿饭，只要记得，他还是办得到的。他打开会议日程，核对必须参加的人名。",
+      "en": "On his desk was still a slip of paper on which Felix had written the name of a restaurant, suggesting the team try it next time. Nate picked up the paper and put it beneath the base of his monitor so it wouldn't get lost. There were things that took very little time, like having a meal, which he could still manage if only he remembered. He opened the meeting schedule and checked the names of those who had to attend."
+    },
+    {
+      "vi": "Anh ngồi chờ cốc trà Khánh vừa hứa, nhìn vào màn hình máy tính. Bữa trưa vừa rồi đã hết. Trong lịch, phần tối thứ năm không còn trống nữa.",
+      "zh-Hans": "他坐在那里等陶庆方才答应的茶，望着电脑屏幕。刚才那顿午饭已经结束了。日历上，星期四晚上的位置也不再空着。",
+      "en": "He sat waiting for the tea Felix had just promised him, looking at his computer screen. Lunch was over. On his calendar, Thursday evening was no longer blank either."
+    }
+  ]
+}

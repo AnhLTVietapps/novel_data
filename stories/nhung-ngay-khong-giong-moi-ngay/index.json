@@ -1,0 +1,467 @@
+{
+  "story_id": "nhung-ngay-khong-giong-moi-ngay",
+  "story_title": "Những Ngày Không Giống Mọi Ngày",
+  "volume": 1,
+  "volume_title": "Những điều xảy ra giữa cuộc đời",
+  "story_status": "ongoing",
+  "volume_draft_status": "completed",
+  "edition": "long",
+  "planned_volume_chapters": 20,
+  "planned_chapters": null,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "vi",
+    "zh-Hans",
+    "en"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "vi_words": 57010,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Một giờ ngoài chiếc đồng hồ",
+      "vi_words": 2869,
+      "file": "chapters/1.json",
+      "title_vi": "Một giờ ngoài chiếc đồng hồ",
+      "title_zh-Hans": "时钟之外的一小时",
+      "title_en": "An Hour Outside the Clock",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một giờ ngoài chiếc đồng hồ",
+        "zh-Hans": "时钟之外的一小时",
+        "en": "An Hour Outside the Clock"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Lá thư gửi đến một căn nhà đã mất",
+      "vi_words": 2863,
+      "file": "chapters/2.json",
+      "title_vi": "Lá thư gửi đến một căn nhà đã mất",
+      "title_zh-Hans": "寄往一座消失的房子的信",
+      "title_en": "A Letter to a House That Was Gone",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Lá thư gửi đến một căn nhà đã mất",
+        "zh-Hans": "寄往一座消失的房子的信",
+        "en": "A Letter to a House That Was Gone"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Cái bóng đi làm trước chủ",
+      "vi_words": 2846,
+      "file": "chapters/3.json",
+      "title_vi": "Cái bóng đi làm trước chủ",
+      "title_zh-Hans": "先主人一步去上班的影子",
+      "title_en": "The Shadow That Went to Work Ahead of Its Owner",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Cái bóng đi làm trước chủ",
+        "zh-Hans": "先主人一步去上班的影子",
+        "en": "The Shadow That Went to Work Ahead of Its Owner"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Cây hoa không biết giữ bí mật",
+      "vi_words": 2841,
+      "file": "chapters/4.json",
+      "title_vi": "Cây hoa không biết giữ bí mật",
+      "title_zh-Hans": "不会保守秘密的花",
+      "title_en": "The Flower That Could Not Keep a Secret",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Cây hoa không biết giữ bí mật",
+        "zh-Hans": "不会保守秘密的花",
+        "en": "The Flower That Could Not Keep a Secret"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Người đàn ông mất tiếng bước chân",
+      "vi_words": 2870,
+      "file": "chapters/5.json",
+      "title_vi": "Người đàn ông mất tiếng bước chân",
+      "title_zh-Hans": "失去脚步声的男人",
+      "title_en": "The Man Who Lost the Sound of His Footsteps",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người đàn ông mất tiếng bước chân",
+        "zh-Hans": "失去脚步声的男人",
+        "en": "The Man Who Lost the Sound of His Footsteps"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Chiếc áo vừa với mọi người",
+      "vi_words": 2870,
+      "file": "chapters/6.json",
+      "title_vi": "Chiếc áo vừa với mọi người",
+      "title_zh-Hans": "适合每个人的外套",
+      "title_en": "The Jacket That Fit Everyone",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chiếc áo vừa với mọi người",
+        "zh-Hans": "适合每个人的外套",
+        "en": "The Jacket That Fit Everyone"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Căn phòng giữa hai tầng",
+      "vi_words": 2876,
+      "file": "chapters/7.json",
+      "title_vi": "Căn phòng giữa hai tầng",
+      "title_zh-Hans": "两个楼层之间的房间",
+      "title_en": "The Room Between Two Floors",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Căn phòng giữa hai tầng",
+        "zh-Hans": "两个楼层之间的房间",
+        "en": "The Room Between Two Floors"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Ngày con phố không nhận tiền",
+      "vi_words": 2827,
+      "file": "chapters/8.json",
+      "title_vi": "Ngày con phố không nhận tiền",
+      "title_zh-Hans": "街道不收钱的那一天",
+      "title_en": "The Day the Street Would Not Accept Money",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ngày con phố không nhận tiền",
+        "zh-Hans": "街道不收钱的那一天",
+        "en": "The Day the Street Would Not Accept Money"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Buổi sáng mẹ trẻ lại",
+      "vi_words": 2845,
+      "file": "chapters/9.json",
+      "title_vi": "Buổi sáng mẹ trẻ lại",
+      "title_zh-Hans": "妈妈重返青春的早晨",
+      "title_en": "The Morning Mother Became Young Again",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Buổi sáng mẹ trẻ lại",
+        "zh-Hans": "妈妈重返青春的早晨",
+        "en": "The Morning Mother Became Young Again"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Bức ảnh thiếu chỗ cho một người",
+      "vi_words": 2850,
+      "file": "chapters/10.json",
+      "title_vi": "Bức ảnh thiếu chỗ cho một người",
+      "title_zh-Hans": "少了一个人的照片",
+      "title_en": "The Photograph with No Room for One Person",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bức ảnh thiếu chỗ cho một người",
+        "zh-Hans": "少了一个人的照片",
+        "en": "The Photograph with No Room for One Person"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Bưu kiện nặng bằng một câu chưa nói",
+      "vi_words": 2832,
+      "file": "chapters/11.json",
+      "title_vi": "Bưu kiện nặng bằng một câu chưa nói",
+      "title_zh-Hans": "和一句未说出口的话一样沉的包裹",
+      "title_en": "A Parcel as Heavy as Something Left Unsaid",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bưu kiện nặng bằng một câu chưa nói",
+        "zh-Hans": "和一句未说出口的话一样沉的包裹",
+        "en": "A Parcel as Heavy as Something Left Unsaid"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Thị trấn đón mặt trời hai lần",
+      "vi_words": 2835,
+      "file": "chapters/12.json",
+      "title_vi": "Thị trấn đón mặt trời hai lần",
+      "title_zh-Hans": "两次迎接太阳的小镇",
+      "title_en": "The Town That Welcomed the Sun Twice",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Thị trấn đón mặt trời hai lần",
+        "zh-Hans": "两次迎接太阳的小镇",
+        "en": "The Town That Welcomed the Sun Twice"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Những giấc mơ còn trên tấm ga",
+      "vi_words": 2841,
+      "file": "chapters/13.json",
+      "title_vi": "Những giấc mơ còn trên tấm ga",
+      "title_zh-Hans": "留在床单上的梦",
+      "title_en": "The Dreams Left on the Sheets",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Những giấc mơ còn trên tấm ga",
+        "zh-Hans": "留在床单上的梦",
+        "en": "The Dreams Left on the Sheets"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Người thợ sửa một tiếng cót két",
+      "vi_words": 2828,
+      "file": "chapters/14.json",
+      "title_vi": "Người thợ sửa một tiếng cót két",
+      "title_zh-Hans": "修理一声吱呀的木匠",
+      "title_en": "The Carpenter Who Repaired a Creak",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người thợ sửa một tiếng cót két",
+        "zh-Hans": "修理一声吱呀的木匠",
+        "en": "The Carpenter Who Repaired a Creak"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Tiếng vỗ tay trong nhà hát trống",
+      "vi_words": 2867,
+      "file": "chapters/15.json",
+      "title_vi": "Tiếng vỗ tay trong nhà hát trống",
+      "title_zh-Hans": "空剧院里的掌声",
+      "title_en": "Applause in the Empty Theater",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Tiếng vỗ tay trong nhà hát trống",
+        "zh-Hans": "空剧院里的掌声",
+        "en": "Applause in the Empty Theater"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Chiếc ghế nhìn ra một biển khác",
+      "vi_words": 2866,
+      "file": "chapters/16.json",
+      "title_vi": "Chiếc ghế nhìn ra một biển khác",
+      "title_zh-Hans": "望向另一片海的长椅",
+      "title_en": "The Bench Looking Out on Another Sea",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chiếc ghế nhìn ra một biển khác",
+        "zh-Hans": "望向另一片海的长椅",
+        "en": "The Bench Looking Out on Another Sea"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Ngọn đèn cần người ngắm",
+      "vi_words": 2844,
+      "file": "chapters/17.json",
+      "title_vi": "Ngọn đèn cần người ngắm",
+      "title_zh-Hans": "需要人注视的灯",
+      "title_en": "The Lamp That Needed Someone to Look at It",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ngọn đèn cần người ngắm",
+        "zh-Hans": "需要人注视的灯",
+        "en": "The Lamp That Needed Someone to Look at It"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Bữa tiệc sinh nhật không có chủ",
+      "vi_words": 2835,
+      "file": "chapters/18.json",
+      "title_vi": "Bữa tiệc sinh nhật không có chủ",
+      "title_zh-Hans": "没有寿星的生日聚会",
+      "title_en": "The Birthday Party with No Guest of Honor",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bữa tiệc sinh nhật không có chủ",
+        "zh-Hans": "没有寿星的生日聚会",
+        "en": "The Birthday Party with No Guest of Honor"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Cơn mưa trên chuyến xe số 12",
+      "vi_words": 2833,
+      "file": "chapters/19.json",
+      "title_vi": "Cơn mưa trên chuyến xe số 12",
+      "title_zh-Hans": "十二路公交车上的雨",
+      "title_en": "Rain on the Route 12 Bus",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Cơn mưa trên chuyến xe số 12",
+        "zh-Hans": "十二路公交车上的雨",
+        "en": "Rain on the Route 12 Bus"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Những tin tức không lên bản tin",
+      "vi_words": 2872,
+      "file": "chapters/20.json",
+      "title_vi": "Những tin tức không lên bản tin",
+      "title_zh-Hans": "没有登上新闻简报的消息",
+      "title_en": "The News That Never Made the Bulletin",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Những tin tức không lên bản tin",
+        "zh-Hans": "没有登上新闻简报的消息",
+        "en": "The News That Never Made the Bulletin"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T02:31:40Z"
+    }
+  ],
+  "completed_translation_chapters": 20,
+  "story_title_zh_Hans": "不寻常的日子",
+  "story_title_en": "Days Unlike Any Other",
+  "volume_title_zh_Hans": "发生在生活中的事",
+  "volume_title_en": "Things That Happen in Life"
+}

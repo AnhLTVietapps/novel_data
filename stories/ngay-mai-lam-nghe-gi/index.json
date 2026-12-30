@@ -1,0 +1,467 @@
+{
+  "story_id": "ngay-mai-lam-nghe-gi",
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "story_status": "ongoing",
+  "volume_draft_status": "completed",
+  "edition": "long",
+  "planned_volume_chapters": 20,
+  "planned_chapters": null,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "vi",
+    "zh-Hans",
+    "en"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "vi_words": 57645,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Một ngày làm xong ba ngày",
+      "vi_words": 2877,
+      "file": "chapters/1.json",
+      "title_vi": "Một ngày làm xong ba ngày",
+      "title_zh-Hans": "一天做完三天的工作",
+      "title_en": "Three Days’ Work in One Day",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một ngày làm xong ba ngày",
+        "zh-Hans": "一天做完三天的工作",
+        "en": "Three Days’ Work in One Day"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Bảng năng suất",
+      "vi_words": 2815,
+      "file": "chapters/2.json",
+      "title_vi": "Bảng năng suất",
+      "title_zh-Hans": "生产率表",
+      "title_en": "The Productivity Table",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bảng năng suất",
+        "zh-Hans": "生产率表",
+        "en": "The Productivity Table"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Người khách không muốn nói với máy",
+      "vi_words": 2847,
+      "file": "chapters/3.json",
+      "title_vi": "Người khách không muốn nói với máy",
+      "title_zh-Hans": "不想和机器说话的客户",
+      "title_en": "The Customer Who Didn't Want to Talk to a Machine",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người khách không muốn nói với máy",
+        "zh-Hans": "不想和机器说话的客户",
+        "en": "The Customer Who Didn't Want to Talk to a Machine"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Giá của một bản thiết kế",
+      "vi_words": 2858,
+      "file": "chapters/4.json",
+      "title_vi": "Giá của một bản thiết kế",
+      "title_zh-Hans": "一份设计的价格",
+      "title_en": "The Price of a Design",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Giá của một bản thiết kế",
+        "zh-Hans": "一份设计的价格",
+        "en": "The Price of a Design"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Danh sách không ai muốn mở",
+      "vi_words": 2856,
+      "file": "chapters/5.json",
+      "title_vi": "Danh sách không ai muốn mở",
+      "title_zh-Hans": "谁也不愿打开的名单",
+      "title_en": "The List No One Wants to Open",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Danh sách không ai muốn mở",
+        "zh-Hans": "谁也不愿打开的名单",
+        "en": "The List No One Wants to Open"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Ngày bảng tên biến mất",
+      "vi_words": 2895,
+      "file": "chapters/6.json",
+      "title_vi": "Ngày bảng tên biến mất",
+      "title_zh-Hans": "工牌消失的那一天",
+      "title_en": "The Day the Name Badges Disappeared",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ngày bảng tên biến mất",
+        "zh-Hans": "工牌消失的那一天",
+        "en": "The Day the Name Badges Disappeared"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Buổi sáng thứ Hai",
+      "vi_words": 2857,
+      "file": "chapters/7.json",
+      "title_vi": "Buổi sáng thứ Hai",
+      "title_zh-Hans": "星期一早晨",
+      "title_en": "Monday Morning",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Buổi sáng thứ Hai",
+        "zh-Hans": "星期一早晨",
+        "en": "Monday Morning"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Nộp lại hồ sơ",
+      "vi_words": 2826,
+      "file": "chapters/8.json",
+      "title_vi": "Nộp lại hồ sơ",
+      "title_zh-Hans": "重新投递简历",
+      "title_en": "Applying Again",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Nộp lại hồ sơ",
+        "zh-Hans": "重新投递简历",
+        "en": "Applying Again"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Doanh nghiệp có một nhân viên",
+      "vi_words": 2954,
+      "file": "chapters/9.json",
+      "title_vi": "Doanh nghiệp có một nhân viên",
+      "title_zh-Hans": "只有一名员工的企业",
+      "title_en": "A One-Person Business",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Doanh nghiệp có một nhân viên",
+        "zh-Hans": "只有一名员工的企业",
+        "en": "A One-Person Business"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Nghề mới có tên gì?",
+      "vi_words": 2879,
+      "file": "chapters/10.json",
+      "title_vi": "Nghề mới có tên gì?",
+      "title_zh-Hans": "新职业叫什么？",
+      "title_en": "What Is This New Profession Called?",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Nghề mới có tên gì?",
+        "zh-Hans": "新职业叫什么？",
+        "en": "What Is This New Profession Called?"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Khi người ta trả tiền cho sự hiện diện",
+      "vi_words": 2981,
+      "file": "chapters/11.json",
+      "title_vi": "Khi người ta trả tiền cho sự hiện diện",
+      "title_zh-Hans": "当人们为陪伴付费",
+      "title_en": "When People Pay for Presence",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Khi người ta trả tiền cho sự hiện diện",
+        "zh-Hans": "当人们为陪伴付费",
+        "en": "When People Pay for Presence"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Đôi bàn tay không biết làm việc",
+      "vi_words": 2855,
+      "file": "chapters/12.json",
+      "title_vi": "Đôi bàn tay không biết làm việc",
+      "title_zh-Hans": "不懂干活的双手",
+      "title_en": "Hands That Do Not Know How to Work",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Đôi bàn tay không biết làm việc",
+        "zh-Hans": "不懂干活的双手",
+        "en": "Hands That Do Not Know How to Work"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Tấm phiếu học nghề",
+      "vi_words": 2974,
+      "file": "chapters/13.json",
+      "title_vi": "Tấm phiếu học nghề",
+      "title_zh-Hans": "职业培训券",
+      "title_en": "The Vocational Training Voucher",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Tấm phiếu học nghề",
+        "zh-Hans": "职业培训券",
+        "en": "The Vocational Training Voucher"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Người môi giới hy vọng",
+      "vi_words": 2894,
+      "file": "chapters/14.json",
+      "title_vi": "Người môi giới hy vọng",
+      "title_zh-Hans": "希望的中介",
+      "title_en": "The Broker of Hope",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người môi giới hy vọng",
+        "zh-Hans": "希望的中介",
+        "en": "The Broker of Hope"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Người kiếm được tiền từ cuộc khủng hoảng",
+      "vi_words": 2897,
+      "file": "chapters/15.json",
+      "title_vi": "Người kiếm được tiền từ cuộc khủng hoảng",
+      "title_zh-Hans": "从危机中赚钱的人",
+      "title_en": "The Man Who Made Money from the Crisis",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người kiếm được tiền từ cuộc khủng hoảng",
+        "zh-Hans": "从危机中赚钱的人",
+        "en": "The Man Who Made Money from the Crisis"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Một nửa giá cũ",
+      "vi_words": 2846,
+      "file": "chapters/16.json",
+      "title_vi": "Một nửa giá cũ",
+      "title_zh-Hans": "从前价格的一半",
+      "title_en": "Half the Old Price",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một nửa giá cũ",
+        "zh-Hans": "从前价格的一半",
+        "en": "Half the Old Price"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Ba mô hình cho một vấn đề",
+      "vi_words": 2836,
+      "file": "chapters/17.json",
+      "title_vi": "Ba mô hình cho một vấn đề",
+      "title_zh-Hans": "一个问题的三种模式",
+      "title_en": "Three Models for One Problem",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ba mô hình cho một vấn đề",
+        "zh-Hans": "一个问题的三种模式",
+        "en": "Three Models for One Problem"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Lần thứ hai bị thay thế",
+      "vi_words": 2922,
+      "file": "chapters/18.json",
+      "title_vi": "Lần thứ hai bị thay thế",
+      "title_zh-Hans": "第二次被取代",
+      "title_en": "Replaced a Second Time",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Lần thứ hai bị thay thế",
+        "zh-Hans": "第二次被取代",
+        "en": "Replaced a Second Time"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Bữa ăn của tám người",
+      "vi_words": 2891,
+      "file": "chapters/19.json",
+      "title_vi": "Bữa ăn của tám người",
+      "title_zh-Hans": "八个人的晚餐",
+      "title_en": "Dinner for Eight",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bữa ăn của tám người",
+        "zh-Hans": "八个人的晚餐",
+        "en": "Dinner for Eight"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Ngày mai làm nghề gì?",
+      "vi_words": 2885,
+      "file": "chapters/20.json",
+      "title_vi": "Ngày mai làm nghề gì?",
+      "title_zh-Hans": "明天做什么工作？",
+      "title_en": "What Will We Do for Work Tomorrow?",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ngày mai làm nghề gì?",
+        "zh-Hans": "明天做什么工作？",
+        "en": "What Will We Do for Work Tomorrow?"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T16:28:42Z"
+    }
+  ],
+  "completed_translation_chapters": 20,
+  "story_title_zh_Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume_title_zh_Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared"
+}

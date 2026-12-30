@@ -1,0 +1,194 @@
+{
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "chapter": 10,
+  "chapter_title": {
+    "zh-Hans": "第10章 — 依旧亮着灯的城市",
+    "en": "Chapter 10 — The City Where the Lights Still Shine",
+    "vi": "Chương 10 — Thành phố vẫn sáng đèn"
+  },
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trường nghề Minh Tân có ba dãy nhà mà từ sân có thể nhìn thấy. Một dãy cửa sổ đóng kín, ở phần tầng dưới một dãy khác, người ta kê nhiều thứ máy chưa biết dùng để làm gì dựa sát tường. Dãy còn lại có mái che dựng bằng những tấm tôn lấy từ các nơi khác nhau, phía dưới là bàn thao tác. Trên cánh cửa gần chỗ Viễn Hành dừng có một tấm biển cũ, còn đọc được chữ \"điện\"; dòng viết bên dưới đã đổi thành nơi nhận và sửa thiết bị.",
+      "zh-Hans": "从明新城职业学校的院子里，可以看见三排建筑。一排的窗户关得严严实实，另一排楼的底层靠墙摆着许多不知用途的机器。剩下的一排架设了一个用各处找来的铁皮搭成的棚子，下面是工作台。远行号停靠点附近的一扇门上挂着旧牌子，还能读出一个“电”字；下面的字已经改成设备接收和维修处。",
+      "en": "Three rows of buildings at Mingxin's vocational school were visible from the yard. One had its windows shut tight. On the lower floor of another, various machines of unknown purpose had been set against the wall. The remaining row had a shelter erected from corrugated metal sheets gathered from different places, with workbenches underneath. An old sign hung on a door near Farwalker's parking spot; the character for “electricity” was still legible, and the line below it had been changed to Equipment Reception and Repair."
+    },
+    {
+      "vi": "Lục Viễn đang tháo mấy cái túi khỏi vị trí cố định thì nghe ngoài xe có người hỏi đoàn từ Trạm Đông tới phải không. Bắc Sơn bước xuống tiếp. Trước mặt ông là một người đàn ông tóc đã ngả bạc ở thái dương, áo khoác có nhiều túi, tay cầm một đoạn dây bọc cách điện. Người ấy tự giới thiệu tên Lê Văn Hội. Ông vừa nhận tin đoàn đã vào sân từ người phụ trách điểm đón ở cầu, muốn xem chiếc xe mà họ báo tới bằng vô tuyến. Phần việc của ông là sửa điện và phụ trách một số thiết bị thông tin ở trường. Ông đề nghị trước hết giữ xe ở đúng chỗ đã đỗ, nơi này đủ để người làm việc trong sân đi vòng qua.",
+      "zh-Hans": "陆远正把几个袋子从固定位置解下来，听见车外有人问他们是不是东站来的队伍。北山下车迎接。他面前站着一个鬓角已经花白的男人，外衣上有许多口袋，手里拿着一段包着绝缘层的线。那人自我介绍叫黎文会。他刚从桥头接待点负责人那里收到队伍进入院子的消息，想看看他们通过无线电通报到来的那辆车。他的工作是维修电器，负责学校的一些通信设备。他请大家先把车留在目前的停车位置，这里有足够空间让院里工作的人绕过去。",
+      "en": "Elias West was unfastening a few bags from their secured positions when he heard someone outside ask whether they were the team from East Station. Conrad stepped down to greet him. Before him stood a man whose hair had grayed at the temples, wearing a coat with many pockets and holding a length of insulated wire. He introduced himself as Walter Hill. He had just received news from the head of the reception point at the bridge that the team had entered the yard and wanted to see the truck they had announced over the radio. His work involved electrical repairs and looking after some of the school's communications equipment. He asked them to keep the truck where it was parked for now, since there was enough space here for people working in the yard to go around it."
+    },
+    {
+      "vi": "Lục Viễn nhận ra giọng ông. Nó không hoàn toàn giống giọng nghe qua sóng vì các âm cuối không còn bị nhiễu. Cậu hỏi có phải ông đã trả lời lời gọi từ phía ngoài Bạch Thủy không.",
+      "zh-Hans": "陆远认出了他的声音。那声音与无线电里听见的并不完全一样，因为词尾的发音不再受到干扰。他问是不是黎文会回复了从白水桥外侧传来的呼叫。",
+      "en": "Elias West recognized his voice. It did not sound quite the same as it had over the radio, because the endings of his words were no longer obscured by interference. Elias West asked whether he had answered their call from the outside end of Baishui Bridge."
+    },
+    {
+      "vi": "— Phải, phần lớn tôi ngồi ở phòng máy. Người đứng ở cầu là người khác. Tiếng cậu nghe có rõ không?",
+      "zh-Hans": "——是，大部分时间我都坐在机房里。站在桥头的是另一个人。你听得清楚吗？",
+      "en": "“Yes, I sat in the radio room most of the time. Someone else was out on the bridge. Could you hear clearly?”"
+    },
+    {
+      "vi": "Cậu nói nhiều lúc chỉ nhận ra một hai từ, sau khi thấy đèn thì tốt hơn. Ông Hội lắc đầu, nói cả phía ông cũng phải nghe lại mấy lần mới chắc người bên kia đang báo gì. Có đoạn tưởng đã nhận được yêu cầu cho xe chạy mà thực ra đoàn đang nói tiếp tục chờ. Nếu không có những lần xác nhận lặp lại, ông không dám chuyển một mệnh lệnh như thế tới người ở đầu cầu.",
+      "zh-Hans": "他说很多时候只能听出一两个词，看到灯之后好了些。黎文会摇摇头，说他们这边也得听好几遍，才能确定对方在报告什么。有一段他们以为接到了让车出发的要求，实际上勘察队说的是继续等待。如果没有反复确认，他根本不敢把那样一道命令传给桥头的人。",
+      "en": "He said there were many occasions when he could only make out a word or two, and it had improved after they saw the light. Walter shook his head and said that on his side, too, they had to listen several times to be certain what the others were reporting. At one point they had thought they had received a request for the truck to proceed when the team was actually saying to keep waiting. Without repeated confirmation, he would not have dared relay such an instruction to the people at the bridgehead."
+    },
+    {
+      "vi": "Phương Cảnh hỏi có thể xem chỗ đặt bộ phát không. Ông Hội nhìn Bắc Sơn, bảo được, nhưng trước hết để đoàn ổn định và biết những nơi nào có thể vào. Ông nhắc phòng máy còn dùng cho các công việc thường ngày, có khi đang nhận lịch phân phối hoặc báo việc sửa đường từ người khác, nên nếu xem thiết bị thì phải đợi một lúc. Phương Cảnh đáp họ không cần kiểm tra ngay.",
+      "zh-Hans": "方景问能否看看发射机的安放地点。黎文会看了看北山，说可以，不过先让队伍安顿下来，弄清哪些地方能够进入。他提醒大家，机房还要处理日常事务，有时正在接收物资配发日程或别人发来的修路通知，所以要看设备的话就得等一会儿。方景回答说，他们不急着马上检查。",
+      "en": "Felix Ford asked whether they could see where the transmitter was installed. Walter looked at Conrad and said they could, but first the team should settle in and learn which areas they were permitted to enter. He reminded them that the radio room still served routine purposes; sometimes it received distribution schedules or reports from others about road repairs, so if they wanted to look at the equipment, they would have to wait a while. Felix Ford answered that there was no need to examine it immediately."
+    },
+    {
+      "vi": "Ở góc sân có một bàn trống dưới mái che được bố trí cho đoàn. Người phụ trách tiếp nhận chuyển đến một ít nước dùng theo suất, ghi lại số người nhận. Tống Ninh hỏi về nguồn nước và cách đun. Sau khi nghe giải thích rằng nước ở đây được thu, xử lý qua các bể của thành phố, cô đề nghị đoàn tiếp tục sử dụng nước mang theo cho tới khi quy trình kiểm tra và những giới hạn dùng chung được thống nhất. Không phải nghi rằng người đón họ định cho thứ không an toàn, mà vì nguồn của Trạm Đông đã có dữ liệu theo dõi, còn cả hai phía đều thận trọng. Người mang nước bảo không sao, các suất nước có thể được ghi lại để dùng khi cần sau đó.",
+      "zh-Hans": "院子一角的棚子下有张空桌子，安排给勘察队使用。接待负责人送来少量按份额提供的用水，记下领取人数。宋宁询问水源和煮水方式。听说这里的水经过收集，并在城市的水池中处理后，她建议勘察队继续使用所带的水，直到双方就检验流程和共用的限制作出约定。这不是怀疑接待人员想给他们不安全的东西，而是东站的水源已经有监测数据，双方都保持了谨慎。送水的人说没关系，水的份额可以登记起来，等以后需要再用。",
+      "en": "An empty table under a shelter in the corner of the yard had been allocated to the survey team. The reception officer brought over a little water in rations and recorded how many people received it. Nora Vale asked about the water's source and how it was boiled. On hearing that water here was collected and treated in the city's tanks, she suggested that the team continue using the water they had brought until inspection procedures and limits on shared use were agreed upon. It was not that she suspected their hosts intended to give them something unsafe; rather, East Station's source already had monitoring data, and both sides were being cautious. The person bringing the water said that was fine; the rations could be recorded for later use if required."
+    },
+    {
+      "vi": "Lục Viễn ngồi xuống, quan sát một chỗ cắm điện trên tường. Ở Trạm Đông có những khu vực dùng điện khá đều, cũng có thời điểm phải tuân lịch phân phối. Cậu biết nếu ở xưởng may của mẹ không có điện thì một số máy dừng, người ta phải chuyển sang việc làm bằng tay. Tại đây, cậu chưa nghe tiếng động cơ chạy liên tục. Các thiết bị hoạt động rồi im theo những quãng ngắn. Khi Đại Dũng hỏi có thể dùng điện của trường để kiểm tra vài vật trên xe không, ông Hội nói cần biết chúng dùng bao nhiêu, vì điện ở trường không dành cho riêng xưởng và không thể lấy tùy tiện.",
+      "zh-Hans": "陆远坐下来，观察墙上的一个插座。东站有些地方用电相当稳定，也有时候需要遵守配给日程。他知道，如果母亲的缝纫作坊没有电，有些机器就会停下，人们只能转去做手工活。在这里，他还没有听到发动机持续运转的声音。设备工作一阵，又安静下来，反复经历短暂的间隔。大勇问能不能用学校的电检查车上的几样东西时，黎文会说需要先知道用电量，因为学校的电力不是专供维修车间的，不能随意使用。",
+      "en": "Elias West sat down and studied an electrical socket in the wall. Some parts of East Station had a fairly regular power supply, while at other times they had to follow rationing schedules. He knew that when his mother's sewing workshop lost power, certain machines stopped and people had to shift to manual work. Here, he had not heard motors running continuously. Equipment operated and then fell silent at short intervals. When Victor asked whether he could use the school's electricity to inspect several items on the truck, Walter explained that he would need to know how much they consumed, because the school's supply was not reserved for the repair shop alone and could not be drawn at will."
+    },
+    {
+      "vi": "Một người từ phòng sửa máy mang ra chiếc đèn đã tháo phần chụp, hỏi ông Hội xem giúp trước khi hết giờ điện. Chiếc đèn có dây nối được bọc khá nhiều lớp. Ông Hội đặt đoạn dây đang cầm xuống, xem chiếc đèn, hỏi lần gần nhất nó sáng ở đâu. Người kia nói ở một lối đi cạnh khu nhà kính, đến tối hôm qua thì chập chờn rồi tắt, đã thử đổi chỗ cắm nhưng không có kết quả.",
+      "zh-Hans": "一个人从机修室拿出一盏拆掉灯罩的灯，请黎文会在供电时间结束之前帮忙看看。这盏灯的接线包了许多层。黎文会放下手里那段线，查看灯具，询问它最后一次正常点亮是在什么地方。对方说在温室区旁的一条通道上，昨天晚上闪闪烁烁，随后熄灭，已经试过更换插座，但没有用。",
+      "en": "Someone from the machine repair room brought out a lamp that had had its shade removed and asked Walter to look at it before the electricity period ended. The lamp's wire connection was wrapped in quite a number of layers. Walter set down the length of wire he was holding, examined the lamp, and asked where it had last worked. The other person said it had been on a walkway near the greenhouse area. Last night it had flickered and gone out; they had tried another socket without success."
+    },
+    {
+      "vi": "Lục Viễn thấy hai người nói chuyện mà không cần đi tìm thêm dụng cụ. Ông Hội chọn những thứ có sẵn trên bàn, kiểm tra khi đèn chưa nối điện, xem lại phần nào đã từng bị sửa. Một đoạn nối cũ bị lỏng. Ông hỏi người mang đèn có thể đợi thêm chút không, rồi tìm vật thay thế ở hộp chi tiết tháo từ đồ đã hỏng. Đại Dũng đi ngang, nhìn thấy ông đang phân loại mấy đầu nối, dừng lại hỏi kích cỡ. Hai người trao đổi về những thứ có thể tận dụng được. Đại Dũng không lấy một linh kiện của đoàn ra ngay, chỉ giúp ông Hội kiểm tra trong đống có sẵn thứ nào phù hợp hơn và giữ cái đèn khỏi lăn xuống nền khi ông làm việc.",
+      "zh-Hans": "陆远看到两人边说边做，不必再去寻找工具。黎文会从桌上现成的东西里挑选工具，在灯还未通电时进行检查，重新查看哪些部分以前修过。一个旧接头松动了。他问送灯的人能不能再等一会儿，然后在装着从坏设备上拆下的零件的盒子里寻找替换件。大勇路过，见他正在给几个接头分类，便停下来询问尺寸。两人交流哪些东西可以再利用。大勇没有立即从勘察队的物资中拿出零件，只帮黎文会检查现成的零件堆里哪个更合适，并在他工作时扶住灯，不让它滚到地上。",
+      "en": "Elias West saw the two of them talk without needing to search for more tools. Walter selected what he needed from those already on the table, checked the lamp while it was still disconnected from power, and examined which parts had been repaired before. One old connection was loose. He asked the person who had brought the lamp if he could wait a little longer, then looked for a replacement in a box of parts stripped from broken equipment. Victor passed by, saw him sorting connectors, and stopped to ask about their dimensions. They discussed which items could be salvaged. Victor did not immediately take out a spare part from the team's stock; he only helped Walter find a more suitable item among the available parts and kept the lamp from rolling off onto the floor as the man worked."
+    },
+    {
+      "vi": "Ít lâu sau, chiếc đèn được thử ở chỗ của xưởng, dưới sự theo dõi của người phụ trách. Ánh sáng lên đều. Người đã đem đèn tới cầm nó, hỏi tối nay có mang đến lối đi được không. Ông Hội dặn đem cho người phụ trách khu ấy kiểm tra vị trí lắp và dây trước khi dùng. Ông đặt món chi tiết đã bỏ ra vào một hộp riêng, bảo giữ lại để lần sau phân loại.",
+      "zh-Hans": "没过多久，灯就在维修间的供电位置接受了测试，由负责人在一旁监看。灯光稳定地亮起来。送灯的人拿着它，问今晚能不能带到那条通道上使用。黎文会嘱咐他先拿给该区域负责人检查安装位置和线路，然后才能用。他把换下来的旧零件放入另一个盒子，叫人留着以后再分类。",
+      "en": "A little later, the lamp was tested at the workshop's power point while the person in charge watched. Its light came on steadily. The person who had brought it took the lamp and asked whether it could be put on the walkway that evening. Walter instructed him to take it to the person responsible for that area, who should inspect the mounting position and wiring before use. He placed the removed component in a separate box and told them to keep it for sorting next time."
+    },
+    {
+      "vi": "Lục Viễn nhìn cái hộp có đủ thứ vật nhỏ không còn nguyên vẹn. Ở Trạm Đông cậu cũng từng thấy những chiếc hộp như vậy, đôi khi nhiều món được giữ không phải vì biết cách dùng, mà vì tới lúc cần thì chẳng thể kiếm được món khác. Cậu hỏi Hội bộ vô tuyến dùng để liên lạc ra ngoài đã có từ lâu chưa.",
+      "zh-Hans": "陆远看着那个装满不完整的小物件的盒子。他在东站也见过这样的盒子，有时把许多东西留下，并非知道怎样利用它们，而是到了需要的时候再也找不到别的替代品。他问黎文会，用来和外界联络的无线电设备是不是已经有很多年了。",
+      "en": "Elias West looked at the box filled with all sorts of small objects that were no longer intact. He had seen boxes like that at East Station as well. Sometimes things were kept not because anyone knew how to use them, but because when something was needed, nothing else could be found. He asked Walter whether the radio equipment for contacting the outside had been around for a long time."
+    },
+    {
+      "vi": "— Trước đây có mấy bộ. Sau này một số hỏng. Cái đang dùng ở đây chúng tôi sửa nhiều lần, cột phát trên mái cũng phải sửa. Mấy thứ cũ giờ hiếm lắm, không có thì tìm chỗ khác lấy tạm hoặc bỏ bớt chức năng không cần. Trước hôm nhận trả lời của Trạm Đông, tôi đã gọi nhiều lượt chẳng có ai nghe.",
+      "zh-Hans": "——以前有好几套，后来坏了几套。现在这里用的这套设备我们修过很多次，屋顶上的发射天线塔也得修。老零件现在很少见了，要是没有，就从其他地方找来凑合用，或者去掉不需要的功能。收到东站的回答前，我已经试着呼叫过很多次，都没人听见。",
+      "en": "“There used to be several sets. Some broke later. We repaired the one in use here a number of times, and the transmitting mast on the roof needed fixing too. Those old parts are rare now; if we don't have them, we have to find substitutes elsewhere or dispense with unnecessary functions. Before receiving that reply from East Station, I had called out many times, without anyone hearing.”"
+    },
+    {
+      "vi": "Ông chỉ vào một cửa sổ ở tầng trên. Trên mái dãy nhà, có thể nhìn thấy một phần cột và một đoạn dây đi từ nó về phía phòng bên dưới. Lục Viễn nhớ khi ở Trạm Đông, người trực vô tuyến đã gọi cậu tới vì tín hiệu lạ được bắt lại vào buổi sáng. Thành phố vẫn phát những tiếng gọi ở đây, nhưng nhiều năm không lọt được đến nơi họ nghe.",
+      "zh-Hans": "他指向楼上的一扇窗。从那排建筑的屋顶上方，可以看到一部分天线塔，还有一段导线从塔上通往下面的房间。陆远想起在东站时，无线电值班员因为早上再次捕捉到异常信号而把他叫了过去。这座城市一直在这里发出呼叫，但多年来都没能抵达他们接收信号的地方。",
+      "en": "He pointed to a window on the upper floor. On the roof of the building, part of a mast and a wire leading down from it to the room below could be seen. Elias West remembered how, back at East Station, the radio operator had summoned him because the strange signal had been picked up again in the morning. The city had gone on sending out calls from here, but for years none had reached the place where they listened."
+    },
+    {
+      "vi": "Phương Cảnh hỏi ông đã ghi lại giờ gọi và giờ nhận được trả lời chưa. Ông Hội đáp có sổ ở phòng máy, không phải mọi thời điểm đều đầy đủ. Có lúc người khác trực, có khi nguồn điện gián đoạn, đôi khi họ đổi bộ phận nên điều kiện phát cũng thay đổi. Ông có thể cho xem phần liên quan sau khi người phụ trách cho phép. Phương Cảnh gật đầu. Ông không vội kết luận mười bảy năm im lặng do riêng thiết bị hỏng hay do quy luật cây cầu. Cả hai đều có khả năng ảnh hưởng, các sổ ghi giúp họ phân biệt được phần nào.",
+      "zh-Hans": "方景问他是否记下了呼叫和收到回答的时间。黎文会说机房有记录簿，但不是每个时刻的记录都完整。有时是其他人值班，有时供电中断；有时候他们换过零件，所以发射条件也有所变化。负责人准许后，他可以给大家看有关部分。方景点了点头。他没有急着认定十七年的沉默只是由于设备故障，或只是由于白水桥的规律。两者都有可能产生影响，而这些记录簿可以帮助他们在一定程度上分辨。",
+      "en": "Felix Ford asked whether he had recorded the calling times and the times at which replies were received. Walter answered that there were logs in the radio room, but the entries were not complete for every occasion. Sometimes someone else was on duty, sometimes the power supply was interrupted, and sometimes they changed components, altering the transmitting conditions. He could show them the relevant parts after the person in charge gave permission. Felix Ford nodded. He was in no hurry to conclude that the seventeen years of silence had been due solely to broken equipment or to the bridge's pattern. Both could have had an effect, and the records would help them distinguish them to some extent."
+    },
+    {
+      "vi": "Một đứa trẻ mang cái giỏ rỗng đi qua sân, nhìn Viễn Hành từ xa. Nó dừng cạnh một người lớn, hỏi đó có phải xe chở thuốc tới không. Người lớn bảo chưa biết, xe từ ngoài tới, giờ đi làm việc của mình trước. Nó tiếp tục đi tới chỗ mái che, gọi ông Hội, nói người ở khu trồng cây nhờ mang đèn về lúc nào sửa xong. Ông Hội bảo còn cần kiểm tra lắp đặt, giới thiệu đứa nhỏ tên An. Nó khoảng mười tuổi, phụ việc nhặt rau, mang những thứ nhẹ giữa nhà kính và chỗ nhận đồ. Cậu nghe nó hỏi ông Hội hôm nay có đủ điện tới tối không. Ông đáp phải chờ thông báo lịch, không hứa.",
+      "zh-Hans": "一个孩子提着空篮子经过院子，从远处望着远行号。他停在一个大人旁边，问那是不是来送药的车。大人说还不知道，那车是从外边来的，现在先忙自己的事。孩子继续走向棚子，喊黎文会，说种植区的人拜托他等灯修好后带回去。黎文会告诉他还得检查安装条件，并介绍这个孩子叫小安。小安大概十岁，帮忙捡菜，在温室和物品领取处之间运送轻便的东西。陆远听见小安问黎文会今天电能不能供到晚上。黎文会回答要等供电日程通知，没作保证。",
+      "en": "A child carrying an empty basket crossed the yard, looking at Farwalker from a distance. He stopped beside an adult and asked if it was a truck bringing medicine. The adult said they did not know yet; it had come from outside, and the child should get back to his own work for now. He continued to the shelter, called Walter, and said the people at the growing area had asked him to bring the lamp back when it was fixed. Walter said the installation still needed to be checked and introduced the child as Ben. He was around ten, helped pick vegetables, and carried light items between the greenhouse and the collection point. Elias West heard him ask Walter whether there would be enough electricity until evening today. Walter answered that they had to wait for the scheduling notice and made no promise."
+    },
+    {
+      "vi": "Tống Ninh muốn xem khu trồng cây trong phạm vi được phép. Người phụ trách tiếp nhận nói có thể đi cùng người của trường tới vị trí đã xác định, không tự vào các khu sản xuất hoặc đưa đồ chưa kiểm tra vào luống. Ông Hội nhờ An dẫn đường tới lối ngoài nhà kính, đồng thời gọi một người lớn đi cùng vì đứa bé còn có việc. An đi rất nhanh, hễ thấy người của đoàn không theo kịp thì dừng lại.",
+      "zh-Hans": "宋宁想在获准的范围内看看种植区。接待负责人说可以跟随学校的人去已确定的地点，但不能擅自进入生产区域，也不能把未经检查的物品带进种植畦。黎文会请小安给他们带路，到温室外的通道，同时又叫了一位大人陪同，因为孩子还有自己的活要做。小安走得很快，每当发现队员没有跟上就会停下来等。",
+      "en": "Nora Vale wanted to see the growing area within the permitted limits. The reception officer said they could accompany someone from the school to the designated point, but were not to enter production areas on their own or bring untested articles onto the beds. Walter asked Ben to lead the way to the path outside the greenhouse, while also calling an adult to go along because the boy still had work to do. Ben walked very quickly and stopped whenever the team members fell behind."
+    },
+    {
+      "vi": "Lục Viễn đi cùng Tống Ninh. Cậu nhìn qua những tấm kính không cùng kích thước, một vài phần mái được thay bằng vật liệu trong khác. Bên trong có nhiều luống cây theo từng hàng, ở cạnh là những thùng nước. Các tấm bảng nhỏ ghi tên giống và ngày xuống cây, có chỗ đánh dấu không dùng chung dụng cụ. Người phụ trách nói thành phố dựa một phần vào những khu trồng được quản lý như thế; nếu thu hoạch nhiều quá mức đã tính hoặc gặp một đợt cây hỏng, các suất sau sẽ bị ảnh hưởng. Tống Ninh hỏi về nguồn giống, chu kỳ và cách lựa phần cây có thể ăn. Những người ở đó trả lời các điều họ nắm rõ, còn chuyện cần xem sổ thì hẹn sau.",
+      "zh-Hans": "陆远跟着宋宁走。他透过尺寸各异的玻璃片向内望去，有些屋顶的部分已经换成其他透明材料。里面有一排排种植畦，旁边是水桶。小牌子上写着品种名称和种植日期，有些地方标明不得混用工具。负责人说城市的一部分食物来源依靠这样管理的种植区；如果采收超过计划，或者遇到一批作物损坏，后续的配给份额就会受到影响。宋宁询问种子来源、生长周期和如何选取可食用的部分。那儿的人回答了他们清楚知道的事情，需要查记录的则约好日后再谈。",
+      "en": "Elias West accompanied Nora Vale. He looked through panes of glass of different sizes; some sections of the roof had been replaced with other transparent material. Inside were many plant beds in rows, with water containers beside them. Small signs named the varieties and planting dates, and some indicated that tools were not to be shared. The person in charge said the city relied in part on growing areas managed this way; harvesting more than calculated, or suffering a crop failure, would affect subsequent rations. Nora Vale asked about seed sources, growing cycles, and how they selected edible parts. The people there answered what they knew for certain, deferring matters that required checking the records."
+    },
+    {
+      "vi": "Cô chỉ quan sát từ lối dành cho người ngoài, không lấy mẫu tự ý. Khi có một luống cây trông khác giống cô biết ở Trạm Đông, cô hỏi người phụ trách đã trồng lâu chưa. Họ nói cây ấy được giữ qua nhiều vụ, chưa có đủ tài liệu về các thay đổi từ thời trước. Tống Ninh muốn lần sau trao đổi cách kiểm tra và ghi giống, cô không kết luận cây đã thích nghi với điều gì chỉ dựa vào hình khác lạ.",
+      "zh-Hans": "她只从外来人员使用的通道上观察，没有擅自取样。看到一畦作物外形与她熟悉的东站品种不同时，她问负责人种植这种作物有多久了。对方说这种植物已经保留了许多茬，但关于它从以前到现在发生过哪些变化，资料还不够充分。宋宁希望以后交流检验和登记品种的方法；她并没有仅仅依据外形异常就断言植物已经适应了某种条件。",
+      "en": "She observed only from the path reserved for outsiders and took no samples on her own initiative. When she saw a bed of plants whose appearance differed from a variety she knew at East Station, she asked how long it had been cultivated. They said the plants had been kept through many growing seasons, but there was not enough documentation of changes since earlier times. Nora Vale wanted to discuss methods of testing and recording varieties on another occasion; she did not conclude that the plant had adapted to anything based solely on its unusual appearance."
+    },
+    {
+      "vi": "An đứng cạnh giỏ đồ, hỏi Lục Viễn bên ngoài có nhiều nhà kính như ở đây không. Cậu kể ở Trạm Đông có những khu trồng được quản lý chung và những luống nhỏ hơn. Cậu nói mẹ cậu làm ở xưởng may, không phải người trồng cây chính, nhưng cậu thường đi kiểm tra mẫu và thiết bị.",
+      "zh-Hans": "小安站在篮子旁边，问陆远外面是不是也有很多这样的温室。他说东站有统一管理的种植区和一些规模较小的种植畦，又告诉孩子，自己的母亲在缝纫作坊工作，并不主要从事种植，但他自己经常去检查样本和设备。",
+      "en": "Ben stood beside his basket and asked Elias West whether there were many greenhouses like these outside. Elias West told him there were centrally managed growing areas and smaller beds at East Station. He said that his mother worked at a sewing workshop and was not primarily a grower, but that he himself often went to inspect samples and equipment."
+    },
+    {
+      "vi": "— Anh có lái chiếc xe ngoài kia không?",
+      "zh-Hans": "——哥哥，你开外面那辆车吗？",
+      "en": "“Do you drive that truck out there?”"
+    },
+    {
+      "vi": "— Không phải anh lái. Chú Đại Dũng lái.",
+      "zh-Hans": "——不是我开的，是大勇叔叔开的。",
+      "en": "“I don't. Uncle Victor drives it.”"
+    },
+    {
+      "vi": "— Xe đó chạy được tới đâu?",
+      "zh-Hans": "——那辆车能开到哪里去？",
+      "en": "“How far can the truck go?”"
+    },
+    {
+      "vi": "Cậu nói chưa biết. Họ mất nhiều thời gian mới tới được đây, phải dừng ở một con đường bị lặp, rồi đợi ở cây cầu. An nghe chăm chú, hỏi nếu đi ra khỏi thành phố có nhìn thấy rất nhiều xe như thế không. Cậu lắc đầu, bảo ở Trạm Đông những chiếc xe dùng được không nhiều, phải chăm sóc cẩn thận mới chạy được xa.",
+      "zh-Hans": "他说还不知道。他们花了很长时间才来到这儿，曾不得不停在一条会循环的道路上，然后又在桥边等待。小安听得很认真，问走出城去是不是会看见很多这样的车。陆远摇摇头，说在东站能够使用的车辆并不多，必须细心保养才能开得远。",
+      "en": "He said he did not know yet. It had taken them a long time to get here; they had had to stop at a looping road and then wait at the bridge. Ben listened closely and asked whether he would see a lot of trucks like that if he went out of the city. Elias West shook his head and said there were not many usable trucks at East Station, and they had to be maintained carefully if they were to travel far."
+    },
+    {
+      "vi": "An không hỏi thêm về cây cầu. Nó thấy người lớn ra hiệu, vội đem giỏ đi sang chỗ nhận rau. Một người nhắc nó đừng xách quá nặng. Nó bớt một bó, đặt lại vào giỏ lớn rồi chạy đi.",
+      "zh-Hans": "小安没有再问桥的事情。他看见大人示意，便急忙提着篮子前往领取蔬菜的地方。有人提醒他不要提得太重。他取出一束菜放回大篮子，然后跑开了。",
+      "en": "Ben asked nothing further about the bridge. Seeing an adult signal to him, he hurried off with his basket to the vegetable collection area. Someone reminded him not to carry too much weight. He took out one bunch, placed it back in the larger basket, and ran off."
+    },
+    {
+      "vi": "Khi họ trở về sân, ánh sáng đã giảm. Có tiếng chuông ngắn từ dãy phòng làm việc, báo tới giờ nhận phần tiếp theo. Mấy bóng đèn phía dưới mái che lần lượt bật, nhưng cả sân không sáng hết. Ở một hành lang, cứ cách vài bóng mới có một bóng đang dùng. Ông Hội mang bản lịch điện tới, giải thích xưởng sửa được cấp phần giờ nhất định; nhà kính, lọc nước và những việc thiết yếu khác dùng theo lịch chung. Các căn nhà cũng có thời điểm dùng, tùy điều kiện. Đèn sửa xong buổi chiều sẽ đem trở lại lối cần nó, không phải vì bây giờ có thể lắp đèn khắp mọi nơi.",
+      "zh-Hans": "他们回到院子时，天色已经暗了些。从工作用房那排建筑传来短促的铃声，通知下一轮领取物资的时间到了。棚子下面的几盏灯陆续亮起，但并没有照亮整个院子。一条走廊里，每隔几只灯泡才有一只在使用。黎文会拿来供电日程表，解释维修车间有固定的供电时段；温室、净水和其他必要工作都按照共同的日程用电。住宅也有各自的用电时间，视条件而定。下午修好的那盏灯会被送到需要它的通道上，并不是因为现在各处都装得起灯。",
+      "en": "When they returned to the yard, the light had dimmed. A short bell sounded from the row of workrooms to announce the next ration collection period. Several lights beneath the shelter came on in succession, but the whole yard did not light up. In one corridor, only every few bulbs were in use. Walter brought over the power schedule and explained that the repair shop was allocated certain periods; the greenhouses, water filtration, and other essential work drew power according to the common schedule. Houses had their times of use too, depending on conditions. The lamp repaired that afternoon would be returned to the walkway that needed it, not because they could now install lamps everywhere."
+    },
+    {
+      "vi": "Một số người đợi gần chỗ xe hỏi tin tức ngoài thành phố, nhưng người phụ trách nhẹ nhàng phân luồng, nói đoàn vừa tới, sáng hôm sau hội đồng sẽ làm việc chính thức. Họ không tụ tập quanh xe. Một người đàn ông hỏi Bắc Sơn bên ngoài có sẵn muối không. Ông nói Trạm Đông có chút nguồn dự trữ và những người tìm cách duy trì nguồn cung, nhưng phải xem khả năng trao đổi thực tế, không thể hứa ngay. Người kia cúi đầu, nói ở chỗ họ dạo này phải tính kỹ. Bắc Sơn ghi vấn đề đó, không hỏi riêng ông ta số lượng dự trữ vì chuyện này cần trao đổi với người phụ trách.",
+      "zh-Hans": "几个人等在停车处附近，询问城市外面的消息，但负责人温和地引导他们分开站，解释勘察队刚到，次日上午议会才会正式开展工作。他们没有围在车旁。有个男人问北山外面有没有盐。他说东站有少量储备，也有人想办法维持供应，不过必须看看实际交换的可能性，不能马上承诺。对方低下头，说他们那里最近得精打细算。北山记录下这个问题，并未单独问那人储量，因为这件事需要与负责人交流。",
+      "en": "Some people waited near the parking spot and asked for news from outside the city, but the reception officer gently guided them into separate flows, explaining that the team had only just arrived and the council would meet with them officially the following morning. They did not gather around the truck. A man asked Conrad whether salt was available outside. He said East Station had a little in reserve and there were people working to maintain its supply, but they would have to look at the practical prospects for exchange and could make no promises there and then. The man lowered his head and said they had had to be careful with their supplies recently. Conrad noted the matter without asking the man how much was left in reserve, because it needed to be discussed with those in charge."
+    },
+    {
+      "vi": "Bữa ăn được mời ở một gian có bàn dài. Khách có thể dùng một phần được bố trí cho đoàn hoặc ăn thức ăn mang theo tại chỗ đã chỉ định. Họ thống nhất nhận những suất mà người tiếp nhận nói đã dành sẵn, không lấy thêm ngoài số người đã báo. Thanh Hà hỏi thành phần trước, Tống Ninh xem món rau và nguồn chuẩn bị, cả hai không biểu hiện coi món ăn của chủ nhà là thứ kém cỏi. Họ biết đây là nguồn lương thực có hạn.",
+      "zh-Hans": "大家被请到一个有长桌的房间吃饭。客人可以享用为勘察队安排的一份食物，或者在指定地点吃自己带来的食物。他们商定，领取接待人员所说的已经预留的份额，不拿超过申报人数的额外食物。清河事先询问了成分，宋宁看了菜肴和食物的准备来源，两人都没有表现出将主人的食物视为劣等之物的态度。她们知道这里的粮食供应有限。",
+      "en": "They were invited to eat in a room with long tables. Guests could take a portion allocated to the team or eat their food supplies at a designated spot. They agreed to accept the portions that had already been set aside, according to the reception staff, taking no more than the number of people they had reported. Clara asked about the ingredients beforehand, and Nora Vale examined the vegetable dish and how it had been prepared. Neither showed any sign of considering their hosts' food inferior. They knew this was a limited food supply."
+    },
+    {
+      "vi": "Lục Viễn nhận phần ăn, ngồi dưới một bóng đèn nhỏ. Cơm được thay một phần bằng củ, bên cạnh có rau và ít nước dùng. Cậu thấy người ngồi ở bàn bên kia ăn với vẻ rất bình thường, có người vừa ăn vừa tính mấy việc cần sửa ngày mai. Một đứa nhỏ nhặt miếng rau mình không thích sang một bên bát, lập tức bị nhắc ăn hết. Ông Hội hỏi Đại Dũng ở ngoài có sửa được loại máy cũ mà trường còn giữ không. Đại Dũng nói phải xem thật, nếu biết thì nói biết, không biết cũng phải tìm tài liệu. Hai người hẹn sau bữa đi nhìn một bộ phận, chỉ nhìn thôi, không tự tháo khi chưa hỏi người phụ trách.",
+      "zh-Hans": "陆远领了自己那份饭，坐在一盏小灯下面。米饭的一部分用块根类食物代替，旁边有蔬菜和一点汤汁。他看到坐在另一张桌旁的人很自然地吃着饭，有人一边吃一边盘算明天需要修理的几件东西。一个孩子把不喜欢的菜挑到碗的一边，立刻被提醒要吃完。黎文会问大勇，外边能不能修学校仍保有的那种旧机器。大勇说得实际看看才行，知道就说知道，不知道也得去查资料。两人约好饭后去看看一个部件，只观察，未询问负责人之前不自行拆卸。",
+      "en": "Elias West received his meal and sat beneath a small light. Part of the rice was replaced with root vegetables, and beside it were some greens and a little broth. He saw the people at the other table eating quite normally; someone was making a mental list of repairs for the following day while eating. A child picked a piece of vegetable he disliked to one side of his bowl and was immediately reminded to finish it. Walter asked Victor whether people outside could repair the kind of old machinery the school still had. Victor said he would have to actually look at it; if he knew, he would say so, and if he did not, he would have to find documentation. The two arranged to examine one component after the meal, but only to look at it, not to take it apart before consulting the person in charge."
+    },
+    {
+      "vi": "Trước khi rời gian ăn, họ đưa các vật dụng đã dùng tới chỗ nhận. Người dọn bàn đếm bát, ghi số suất còn nguyên, bảo phần uống còn đủ cho những người làm ca muộn. Tống Ninh hỏi lịch làm việc ở nhà kính ngày mai để không tới vào lúc người ta đang tập trung thu hoạch. An đi ngang mang một bó dây buộc đã dùng, nghe thấy liền khoe nó biết giờ, nhưng cô nhờ nó hỏi người phụ trách trước. Chuyện trao đổi có thể ảnh hưởng tới người đang làm việc, không thể chỉ dựa vào lời của một đứa trẻ.",
+      "zh-Hans": "离开饭厅之前，他们把用过的餐具送到回收处。收拾桌子的人数了碗，记下没动过的份数，说饮用的那部分还够上晚班的人喝。宋宁询问温室第二天的工作安排，以免在人们集中收获时前去。小安拿着一捆用过的绑绳经过，一听就夸自己知道时间，但她请孩子先去问负责人。交流可能会影响正在工作的人，不能只依据一个孩子的话作安排。",
+      "en": "Before leaving the dining area, they brought the items they had used to the collection point. The person clearing the tables counted bowls, recorded the number of untouched portions, and said there was enough left to drink for the late-shift workers. Nora Vale asked about the greenhouse's work schedule the following day so she would not arrive when everyone was concentrating on harvesting. Ben passed by carrying a bundle of used ties and boasted that he knew the time, but she asked him to inquire with the person in charge first. A visit and discussion could affect people at work, and they could not rely solely on a child's word."
+    },
+    {
+      "vi": "Thanh Hà ngồi cạnh người làm nhiệm vụ y tế lúc gần hết bữa, nhận lại phần trao đổi về giới hạn sinh hoạt ban đầu. Hai người thống nhất đoàn tự theo dõi sức khỏe trong đêm, nếu có người gặp biểu hiện lạ thì báo để phối hợp. Cô không yêu cầu cư dân giảm những biện pháp phòng ngừa đã đặt ra chỉ vì kiểm tra đoàn lúc đến không có kết quả đáng lo. Người kia kể có thời gian họ thiếu một vài loại thuốc, nhưng chưa muốn bàn nhu cầu cụ thể nếu hội đồng chưa kiểm kê. Thanh Hà bảo sẽ mang nhật ký dự trữ của đoàn tới buổi gặp khi được hỏi.",
+      "zh-Hans": "快吃完饭时，清河坐在值勤医务人员身旁，重新谈及最初的生活限制。两人商定队伍夜里自行监测健康状况；如果有人出现异常表现，应报告以便协调处理。她并没有只因为队伍抵达时的检查未发现令人担忧的结果，就要求居民放宽已经设定的预防措施。对方说他们有时缺少几种药品，但议会还没有清点存量之前不愿谈具体需求。清河说，如果会面上有人问起，她会带上队伍的储备日志。",
+      "en": "Near the end of the meal, Clara sat beside the medical attendant and went over the initial restrictions on daily activities again. They agreed that the team would monitor their own health during the night and report any unusual symptoms so the two sides could coordinate. She did not ask the residents to relax the precautions they had established just because nothing alarming had emerged from the team's examination on arrival. The other person said they had been short of certain medicines at times but did not want to discuss specific needs before the council had taken inventory. Clara said she would bring the team's reserve log to the meeting if asked."
+    },
+    {
+      "vi": "Cuối buổi, đại diện điểm tiếp nhận tới báo hội đồng đã nhận được thông tin đoàn vào thành phố. Họ muốn gặp tất cả vào sáng hôm sau tại nơi làm việc được chỉ định. Bắc Sơn xác nhận đủ tám người tham dự, trong đêm vẫn giữ Viễn Hành ở sân trường nghề và tuân thủ giới hạn tiếp cận đã thống nhất.",
+      "zh-Hans": "晚些时候，接待点代表前来通知他们，议会已经收到队伍进城的消息。议会希望次日上午在指定的办公地点与所有人见面。北山确认八人都会参加，夜里仍然将远行号停在职业学校院内，并遵守约定的通行限制。",
+      "en": "At the end of the evening, a representative from the reception point came to report that the council had received news of the team's entrance into the city. They wanted to meet all of them the following morning at the designated workplace. Conrad confirmed that all eight would attend, that Farwalker would remain in the vocational school yard overnight, and that they would comply with the agreed access restrictions."
+    },
+    {
+      "vi": "Lục Viễn trở lại xe lấy sổ. Nhìn qua sân, những dãy nhà chìm dần vào tối nhưng vài cửa sổ vẫn còn đèn. Từng người đi qua dưới những mái che, có người xách thùng, có người bê dụng cụ. Cậu từng tưởng một thành phố không gửi được tin ra ngoài trong mười bảy năm thì chỉ còn là một vùng bỏ hoang trên bản đồ.",
+      "zh-Hans": "陆远回到车上拿记录簿。他隔着院子望过去，一排排建筑逐渐融入暮色，但还有几扇窗亮着灯。一个又一个人走过棚子下面，有人提着桶，有人搬着工具。他曾经以为，一座十七年都没能把消息传到外边的城市，只可能是地图上一片荒废的区域。",
+      "en": "Elias West went back to the truck for his log. Looking across the yard, he saw the rows of buildings sinking gradually into darkness, yet lights still shone in a few windows. People passed beneath the shelters one by one, some carrying containers, some carrying tools. He had once thought any city unable to get news out for seventeen years could only be an abandoned area on the map."
+    },
+    {
+      "vi": "Ở Minh Tân, người ta vừa sửa xong một chiếc đèn và chuẩn bị đem nó tới một lối đi cần sáng. Những việc ấy vẫn tiếp tục cả khi cậu chưa biết ngày mai hội đồng sẽ nói gì.",
+      "zh-Hans": "而在明新城，人们刚修好了一盏灯，正准备把它送到一条需要光亮的通道上。即使他还不知道明天议会会说些什么，这些工作也一直在继续。",
+      "en": "Here in Mingxin, people had just repaired a lamp and were preparing to take it to a walkway that needed light. Those things continued even while he did not yet know what the council would say tomorrow."
+    }
+  ]
+}

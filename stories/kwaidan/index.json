@@ -1,0 +1,413 @@
+{
+  "story_id": "kwaidan",
+  "chapters": [
+    {
+      "chapter": 1,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE STORY OF MIMI-NASHI-HŌÏCHI",
+        "vi": "Chuyện Hōïchi không tai",
+        "zh-Hans": "无耳芳一的故事"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/1.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 2,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "OSHIDORI",
+        "vi": "Đôi uyên ương",
+        "zh-Hans": "鸳鸯"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/2.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 3,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE STORY OF O-TEI",
+        "vi": "Chuyện nàng O-Tei",
+        "zh-Hans": "阿贞的故事"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/3.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 4,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "UBAZAKURA",
+        "vi": "Cây anh đào của bà vú",
+        "zh-Hans": "乳母樱"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/4.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 5,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "DIPLOMACY",
+        "vi": "Thuật ứng đối",
+        "zh-Hans": "应对之术"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/5.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 6,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "OF A MIRROR AND A BELL",
+        "vi": "Chiếc gương và quả chuông",
+        "zh-Hans": "镜与钟"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/6.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 7,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "JIKININKI",
+        "vi": "Jikininki – Quỷ ăn xác người",
+        "zh-Hans": "食人鬼"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/7.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 8,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "MUJINA",
+        "vi": "Mujina – Yêu quái không mặt",
+        "zh-Hans": "貉"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/8.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 9,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "ROKURO-KUBI",
+        "vi": "Rokuro-Kubi – Yêu quái đầu bay",
+        "zh-Hans": "飞头蛮"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/9.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 10,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "A DEAD SECRET",
+        "vi": "Bí mật của người chết",
+        "zh-Hans": "死者的秘密"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/10.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 11,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "YUKI-ONNA",
+        "vi": "Tuyết nữ",
+        "zh-Hans": "雪女"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/11.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 12,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE STORY OF AOYAGI",
+        "vi": "Chuyện nàng Aoyagi",
+        "zh-Hans": "青柳的故事"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/12.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 13,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "JIU-ROKU-ZAKURA",
+        "vi": "Cây anh đào ngày mười sáu",
+        "zh-Hans": "十六日樱"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/13.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 14,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "THE DREAM OF AKINOSUKÉ",
+        "vi": "Giấc mộng của Akinosuké",
+        "zh-Hans": "秋之助之梦"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/14.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 15,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "RIKI-BAKA",
+        "vi": "Chàng ngốc Riki",
+        "zh-Hans": "傻子阿力"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/15.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 16,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "HI-MAWARI",
+        "vi": "Hoa hướng dương",
+        "zh-Hans": "向日葵"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/16.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 17,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "HŌRAI",
+        "vi": "Bồng Lai",
+        "zh-Hans": "蓬莱"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/17.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 18,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "BUTTERFLIES",
+        "vi": "Bướm",
+        "zh-Hans": "蝴蝶"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/18.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 19,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "MOSQUITOES",
+        "vi": "Muỗi",
+        "zh-Hans": "蚊子"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/19.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 20,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "ANTS",
+        "vi": "Kiến",
+        "zh-Hans": "蚂蚁"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/20.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 21,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "Notes",
+        "vi": "Chú thích",
+        "zh-Hans": "注释"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/21.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 22,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "A Note from the Digitizer",
+        "vi": "Vài lời của người số hóa",
+        "zh-Hans": "数字化整理者附言"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/22.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 23,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "INTRODUCTION",
+        "vi": "Lời giới thiệu",
+        "zh-Hans": "引言"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/23.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    },
+    {
+      "chapter": 24,
+      "volume": null,
+      "hui": null,
+      "chapter_title": {
+        "en": "Author’s Note",
+        "vi": "Lời tác giả",
+        "zh-Hans": "作者附言"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "file": "chapters/24.json",
+      "updated_at": "2026-12-17T16:49:18Z"
+    }
+  ]
+}

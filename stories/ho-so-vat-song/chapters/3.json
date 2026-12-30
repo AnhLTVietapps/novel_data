@@ -1,0 +1,369 @@
+{
+  "story_title": "Hồ Sơ Vật Sống",
+  "story_title_zh-Hans": "异生档案",
+  "story_title_en": "The Anomalous Life Archives",
+  "volume": 1,
+  "volume_title": "Căn Hộ Không Người",
+  "volume_title_zh-Hans": "无人公寓",
+  "volume_title_en": "The Unoccupied Apartment",
+  "chapter": 3,
+  "chapter_title": {
+    "vi": "Chương 3 — Căn hộ 704",
+    "zh-Hans": "第三章——704公寓",
+    "en": "Chapter 3 — Apartment 704"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Cảnh sát tới An Hòa lúc trời còn sáng. Một người trẻ mang họ Chu, người còn lại gần tuổi nghỉ hưu. Họ hỏi cư dân, kiểm tra lối thoát hiểm, xem camera trước khi mở căn hộ. Không có ai khả nghi đi qua tầng bảy vào lúc phát sinh tiếng động. Tuy vậy, hành lang có những vùng khuất và thang bộ không được ghi hình đầy đủ.",
+      "zh-Hans": "警察赶到安和时，天还亮着。一个年轻人姓周，另一个已经快到退休年龄。他们先向居民了解情况，检查疏散通道，查看监控录像，然后才打开公寓。出现响动的那个时段，没有可疑人员经过七楼。不过走廊有监控死角，楼梯间也没有被完整拍摄下来。",
+      "en": "The police arrived at Anhe while it was still light. One was a young man surnamed Price; the other was nearing retirement age. They questioned residents, checked the emergency exits and reviewed the CCTV footage before opening the apartment. No suspicious person had passed through the seventh floor around the time the sounds occurred. However, there were blind spots in the corridor, and the stairwell was not fully covered by cameras."
+    },
+    {
+      "vi": "Hai người tới phòng quản lý, yêu cầu ông Mã kể từng việc theo thứ tự. Ông Mã đang đứng trước một cái bảng ghi danh mục công việc sửa chữa. Ông đã in các phiếu phản ánh, lấy từ máy một đoạn video do người dân gửi và mang ra cuốn sổ bàn giao chìa khóa. Cái máy tính ở góc phòng vẫn mở một bảng thông tin chủ nhà. Ông mời cảnh sát uống nước. Giả bảo trước hết muốn xác nhận những căn hộ được nhắc tới nằm ở đâu.",
+      "zh-Hans": "两人来到物业管理处，让马先生按顺序把每件事讲清楚。马先生正站在一块列有维修项目的板子前。他已经把投诉单打印出来，从电脑上调出一段居民发来的视频，又拿出了钥匙交接登记簿。房间角落的电脑还开着业主信息表。他请警察喝水。贾说首先要确定提到的几户人家在哪儿。",
+      "en": "The two went to the management office and asked Mr. Mason to explain each event in chronological order. Mr. Mason was standing in front of a board listing repairs. He had printed out the complaint forms, retrieved a video sent in by a resident from the computer, and brought out the key handover ledger. The computer in the corner still displayed a table of owners' details. He offered the officers water. Webb said he wanted to establish the locations of the apartments mentioned first."
+    },
+    {
+      "vi": "Ông Mã lấy bút đỏ khoanh vào bản sơ đồ tầng điển hình, rồi lấy một tờ khác để vẽ những căn nào đã gọi tới. Chu yêu cầu ghi riêng từng người: ai nghe tận tai, ai xem clip sau đó. Bà Bành ở 604 nói đã nghe tiếng từ phía trên bếp. Người ở 805 kể tiếng trẻ con nghe rõ bên chỗ máy giặt. Hai khiếu nại sáng nay tới từ căn 502 và 605; một nhà mô tả tiếng gõ, nhà kia nghe câu mắng trẻ con. Họ chưa chắc nguồn âm có cùng vị trí.",
+      "zh-Hans": "马先生用红笔在标准层平面图上画了个圈，又拿出一张纸，标出哪些住户打过电话来。周要求把每个人分开记录：谁亲耳听到的，谁是后来看的视频。604的彭女士说她听到声音从厨房上方传来。805的住户说洗衣机附近听小孩子的声音听得很清楚。今天早上两起投诉分别来自502和605；一户描述的是敲击声，另一户听到一句责骂孩子的话。他们还不确定那些声音是否来自同一个位置。",
+      "en": "Mr. Mason circled a spot on the typical floor plan with a red pen, then took another sheet and marked which apartments had called. Price asked that each person be recorded separately: who had heard the sounds firsthand, and who had seen the clip afterwards. Mrs. Dunn from 604 said she had heard a sound from above the kitchen. The resident of 805 said the child's voice was especially clear near the washing machine. The two complaints that morning came from units 502 and 605: one household reported knocking, while the other had heard a child being scolded. They were not yet sure the sounds originated at the same location."
+    },
+    {
+      "vi": "— Có ai trông thấy người ra vào căn 704 chưa? — Chu hỏi.",
+      "zh-Hans": "周问：“有没有人看见过谁进出704？”",
+      "en": "\"Has anyone actually seen a person entering or leaving apartment 704?\" Price asked."
+    },
+    {
+      "vi": "— Chưa có.",
+      "zh-Hans": "“还没有。”",
+      "en": "\"Not yet.\""
+    },
+    {
+      "vi": "— Có biết nguyên nhân người bảo vệ sợ không?",
+      "zh-Hans": "“知道保安为什么害怕吗？”",
+      "en": "\"Do we know what frightened the security guard?\""
+    },
+    {
+      "vi": "Ông Mã nhìn xuống sổ. Ông nói Lưu Phúc đã nghe tiếng người quen. Chu nhờ ông xin phép cung cấp số của con gái ông Lưu để hẹn gặp. Ông Mã nghe xong mới kể rõ rằng người quen là vợ ông ấy, đã mất. Giả không bình luận, chỉ yêu cầu ghi nguyên lời của nhân chứng thay vì viết \"gặp ma\". Bản báo cáo đầu tiên phải đủ cho người ở đơn vị khác hiểu ngay cả khi không gặp những người đã kể.",
+      "zh-Hans": "马先生低头看着登记簿，说刘福听到了一个熟人的声音。周请他征得刘先生女儿的许可，提供她的电话号码，好安排见面。马先生听完才明确说那个熟人是刘先生已经去世的妻子。贾没有发表评论，只要求把目击者的原话记下来，不要写成“撞鬼”。第一份报告必须让别的单位的人即使没见过那些叙述者，也能读懂。",
+      "en": "Mr. Mason looked down at his ledger. He said Paul Bell had heard the voice of someone he knew. Price asked him to obtain permission to provide Mr. Bell's daughter's number, so they could arrange a meeting. Only then did Mr. Mason explain that the familiar person was the guard's late wife. Webb made no comment, merely asking that they record the witness's exact words instead of writing \"encountered a ghost.\" The initial report had to be intelligible to people in another unit even if they had never met those who gave the accounts."
+    },
+    {
+      "vi": "Họ tra camera dưới quầy trực. Máy ghi hình đã cũ, một số màn hình chậm vài giây so với thời gian thực. Chu yêu cầu xác định độ lệch đồng hồ để khi đối chiếu với tin nhắn cư dân không nhầm. Anh xuất đúng các khoảng ghi hình liên quan, giữ bản gốc làm căn cứ. Camera tầng bảy hướng về phía thang máy; trên một cạnh hình chỉ có thể thấy một phần hành lang. Ai đi thang bộ có thể không qua trước ống kính. Chu ghi rõ giới hạn.",
+      "zh-Hans": "他们调取了值班台下面的监控。录像设备已经很旧，有几个画面比实际时间慢几秒。周要求确定时钟的偏差，以免对照居民的消息时弄混。他导出了准确的相关时段录像，保留原始数据作为依据。七楼的摄像头朝向电梯，在画面的一侧只能看见部分走廊。从楼梯走的人有可能完全不经过镜头前方。周明确记录了这些限制。",
+      "en": "They accessed the CCTV system at the duty desk. The recording equipment was old and some displays lagged several seconds behind real time. Price asked for the clock discrepancy to be determined so there would be no mix-up when comparing the footage with residents' messages. He exported the relevant time ranges precisely, retaining the original recordings as the basis for comparison. The camera on the seventh floor faced the lift; only part of the corridor was visible at one edge of the frame. Someone taking the stairs might never pass in front of the lens. Price made a clear note of those limitations."
+    },
+    {
+      "vi": "Sau đó hai người cùng ông Mã lên tầng bảy. Ở nhà 702 có người đang phơi khăn trên giá có bánh xe. Chị chủ nhà nhận ra ông Mã, hỏi có phải tìm ai làm ồn đêm qua không. Chu mời chị kể lại nếu từng nghe. Chị mang dép ra tới cửa, nói bản thân đeo tai nghe khi tập thể dục, chồng thường đi làm khuya, không nghe rõ. Chị còn tưởng đoạn âm thanh hàng xóm gửi chỉ là video ở chỗ khác.",
+      "zh-Hans": "随后两人和马先生一道上了七楼。702有人正把毛巾晾在一个带轮子的架子上。女主人认出马先生，问是不是来找昨晚吵闹的人。周请她把听到的事情讲一讲。她穿着拖鞋走到门口，说自己锻炼时戴着耳机，丈夫经常工作到很晚，没听清什么。她还一直以为邻居发来的那段声音只是别处拍的视频。",
+      "en": "The two then went up to the seventh floor with Mr. Mason. Someone in apartment 702 was hanging towels on a wheeled rack. The woman of the house recognized Mr. Mason and asked if they had come to find whoever had been making noise the previous night. Price invited her to describe anything she had heard. She came to the door in her slippers and said she wore headphones while exercising and that her husband often worked late, so they had not heard anything clearly. She had even assumed the sound in the clip a neighbour sent was just from a video recorded somewhere else."
+    },
+    {
+      "vi": "Giả đi dọc hành lang, nhắc Chu chụp ảnh vị trí cửa của từng nhà trước khi vào. Sau khi ông Mã xác nhận đơn vị đang quản lý căn theo hồ sơ gửi chìa, họ ghi nhận cuộc kiểm tra có mặt người quản lý.",
+      "zh-Hans": "贾顺着走廊走了一遍，提醒周进去之前拍下各户门的位置。马先生根据寄存钥匙的记录，确认公寓目前由物业管理方负责后，他们记录了有管理人员在场的检查。",
+      "en": "Webb walked along the corridor, reminding Price to photograph the positions of the apartment doors before entering. After Mr. Mason confirmed from the key custody records that their management unit was currently responsible for the apartment, they documented the inspection with the property manager present."
+    },
+    {
+      "vi": "Chu Dật cúi người trước cửa chính.",
+      "zh-Hans": "周逸在大门前弯下腰。",
+      "en": "Owen Price bent down in front of the entrance door."
+    },
+    {
+      "vi": "— Khóa không có dấu cạy. Ban quản lý giữ bao nhiêu chìa?",
+      "zh-Hans": "“锁上没有撬动痕迹。物业保管了几把钥匙？”",
+      "en": "\"The lock shows no sign of forcing. How many keys do you keep?\""
+    },
+    {
+      "vi": "— Một chìa ở đây, hai chìa chắc gia đình chủ nhà cầm.",
+      "zh-Hans": "“我们这里有一把，另外两把应该在业主家人手里。”",
+      "en": "\"One here. I believe the owner's family has the other two.\""
+    },
+    {
+      "vi": "— Liên hệ họ chưa?",
+      "zh-Hans": "“联系过他们了吗？”",
+      "en": "\"Have you contacted them?\""
+    },
+    {
+      "vi": "— Theo địa chỉ liên lạc cũ, một ông ở nước ngoài, một bà ở tỉnh khác. Không biết bây giờ họ đang đâu. Tôi gọi mãi không ai nghe.",
+      "zh-Hans": "“按以前的联系方式，一位先生在国外，一位女士在外省。不知道他们现在在哪里。我打了很多次电话，都没人接。”",
+      "en": "\"According to the old contact details, one man is abroad and a woman lives in another province. I don't know where they are now. I've called over and over. Neither has answered.\""
+    },
+    {
+      "vi": "Căn hộ có hai phòng ngủ và một phòng khách nhỏ. Cửa bếp bị tháo từ trước. Cảnh sát tìm thấy một chiếc cốc giấy dưới bồn, hai vỏ gói bánh quy và một mảnh khăn lau bát màu đỏ. Người quản lý khẳng định mấy hôm trước không có chiếc cốc. Nhưng ông chưa chụp ảnh đầy đủ, lời khẳng định ấy không thể dùng làm bằng chứng.",
+      "zh-Hans": "公寓有两间卧室和一间小客厅，厨房门早已卸掉。警察在水槽下面发现一个纸杯、两个饼干包装袋和一块红色擦碗布。物业经理肯定几天前还没有那个纸杯。但是他没有拍过充分的照片，因此这项说法无法当作证据。",
+      "en": "The apartment had two bedrooms and a small living room. The kitchen door had been removed previously. Under the sink, the officers found a paper cup, two biscuit wrappers, and a piece of red dishcloth. The property manager insisted the cup hadn't been there a few days ago. However, he had not taken enough photographs, and his assertion could not be used as evidence."
+    },
+    {
+      "vi": "Giả đứng ở phòng khách, nhìn những vết ẩm phía chân tường. Ông hỏi người quản lý có thể có nhân viên ăn uống khi vào kiểm tra lần trước không. Ông Mã bảo không cho phép, nhưng ông không theo sát mọi nhân viên. Có vài người từng vào vì hộ dân báo rò nước. Chu hỏi có lưu danh sách họ không. Ông Mã nói để gọi công ty bảo trì, họ giữ phiếu công việc riêng.",
+      "zh-Hans": "贾站在客厅里，望着墙脚的水渍。他问上次进来检查时有没有可能是工作人员在里面吃了东西。马先生说他们不准这么做，但他没有盯着每个工作人员。曾有几个人进来，因为住户报告了漏水。周问有没有保存他们的名单。马先生说得打电话问维修公司，他们会另外保存工作单。",
+      "en": "Webb stood in the living room and looked at the damp marks at the base of the wall. He asked whether the employees might have eaten something while conducting the last inspection. Mr. Mason said it was not permitted, but he had not supervised every employee closely. A few people had come in previously because residents had reported a leak. Price asked whether he had kept a list of those people. Mr. Mason said he would call the maintenance company, since they kept their own work orders."
+    },
+    {
+      "vi": "Ở đầu một vỏ bánh quy có vết rách nham nhở, bao nilon nhăn lại dính chút bụi. Chiếc cốc giấy không mới, đáy lõm vào một phía. Chu chụp toàn bộ cụm vật trước khi động tới. Anh đã học từ người đồng nghiệp rằng khi chưa biết vật có liên quan vụ việc không, điều quan trọng là biết mình tìm được nó ở đâu. Anh không ghi suy đoán rằng có trẻ con ăn bánh, cũng không vội chuyển vỏ bánh đi xét nghiệm. Hiện tại chỉ là đồ vật chưa xác định người để lại.",
+      "zh-Hans": "其中一个饼干袋的一头撕得参差不齐，塑料包装皱巴巴的，沾了一点灰尘。纸杯也不是新的，杯底有一边凹了下去。周在触动任何东西前，拍下了这组物品的原貌。他曾跟同事学过，当还不知道某件物品是否与事件有关时，重要的是知道自己在什么地方发现了它。他既没有写下有孩子在这里吃饼干的推测，也没有急着把包装送去化验。目前它们仅仅是一些尚未查明由谁遗留的物品。",
+      "en": "One end of a biscuit wrapper had been torn raggedly; the plastic packaging was wrinkled and bore a little dust. The paper cup was not new, and its bottom was indented on one side. Price photographed the whole group of items before touching them. He had learned from a colleague that when an item's relevance to a case was unknown, the important thing was to establish where it had been found. He wrote no conjecture about a child having eaten biscuits, and did not rush to send the wrappers for testing. For now they were just objects left behind by somebody not yet identified."
+    },
+    {
+      "vi": "Cạnh bồn có một cuộn băng dính đã lão hóa, một cái chạn gỗ rỗng. Tường bếp bị cháy đen một khoảnh nhỏ, mặt sau tủ đồ bạc màu. Ông Mã bảo hồi ấy gia đình chủ nhà thu dọn thứ có thể mang đi. Mấy đồ cồng kềnh chưa bán vẫn để đó. Mùi bên trong không giống một chỗ có người sống lâu ngày; nó là mùi ẩm, gỗ mục và tủ đóng kín.",
+      "zh-Hans": "水槽旁边有一卷已经老化的胶带和一个空木碗柜。厨房墙壁上一小块地方被烧黑了，橱柜背面已经褪色。马先生说当时业主家把能带走的东西都收拾走了，几个笨重、还没卖掉的东西就留在那里。里面的气味不像长期有人居住的地方，而是潮湿、腐木和关严的柜子混合起来的气味。",
+      "en": "Near the sink were a roll of deteriorated adhesive tape and an empty wooden dish cabinet. A small patch of the kitchen wall was blackened by fire, and the back of a storage cabinet was discoloured. Mr. Mason said the owner's family had cleared out everything they could take away at the time. Some bulky items they had not sold were still there. Inside, the smell was unlike a place where someone had been living for a long time; it smelled of damp, rotten wood and cabinets kept tightly shut."
+    },
+    {
+      "vi": "Trong lúc Chu kiểm tra căn bếp, một tiếng trẻ con rất ngắn lọt vào bếp. Chu tưởng ở tầng tám có đứa nào ngã, anh quay ra hỏi. Ông Mã bảo ngay phía trên là nhà đang để trống sửa chữa, còn các hộ khác phải kiểm tra mới biết. Giả đứng yên một lát, nghe không thấy tiếng khóc tiếp theo. Ông bảo Chu ghi nhận, chưa cần kết luận tầng nào. Sau đó ông xem các cửa sổ và ban công.",
+      "zh-Hans": "周正在检查厨房时，一个极短的孩子声音传进了厨房。周以为是八楼有孩子摔倒了，转过身来询问。马先生说正上方那一户空着等维修，别的住户要查过之后才知道。贾站着听了一会儿，没有听到接下来的哭声，让周先记录下来，不用判断是哪一层楼。随后他检查了窗户和阳台。",
+      "en": "While Price was inspecting the kitchen, a very brief child's voice reached the room. Price thought a child on the eighth floor had fallen down. He turned to ask about it. Mr. Mason said the apartment directly above was vacant pending repairs, and that the other apartments would have to be checked before he could say. Webb stood still for a little while and heard no further crying. He told Price to record the occurrence without concluding which floor it came from, then inspected the windows and balcony."
+    },
+    {
+      "vi": "Chu Dật gói từng vật vào túi. Anh ngồi xổm trước vách bếp. Lớp sơn có nhiều đường rạn chạy lên trần, phần chân vách được che bằng một nẹp gỗ đã phồng. Anh chạm vào mặt tường. Có những rung động nhỏ, không liên tục.",
+      "zh-Hans": "周逸把每件物品分别装袋。他在厨房墙板前蹲下。漆面有许多裂纹一直延伸到天花板，墙脚被一条已经膨胀的木板条盖住了。他伸手触碰墙面，觉得有细小的、并不持续的震动。",
+      "en": "Owen Price placed each object in a separate bag. He crouched before the kitchen partition. Numerous cracks in the paint ran upwards to the ceiling, and the base of the partition was covered by a swollen strip of wooden trim. He touched the wall. There were slight, intermittent vibrations."
+    },
+    {
+      "vi": "— Đường ống còn nước à?",
+      "zh-Hans": "“水管里还有水吗？”",
+      "en": "\"Is there still water in the pipes?\""
+    },
+    {
+      "vi": "Người quản lý gọi thợ. Sau một hồi truyền lời qua điện thoại, họ biết đường cấp nước riêng đã khóa, nhưng ống thoát chính vẫn đi qua hộp kỹ thuật của căn 704, nối các tầng trong khối nhà. Chu chụp ảnh hốc kiểm tra. Anh tìm đúng số của đơn vị vận hành và yêu cầu cử người xuống vào hôm sau.",
+      "zh-Hans": "物业经理给工人打电话。几经电话转述，他们了解到这套房的独立供水管已经关了，但主排水管仍从704的管井经过，连着这栋楼的各层。周拍下了检修口的照片。他找到正确的运营单位号码，要求第二天派人过来。",
+      "en": "The manager phoned the maintenance workers. After a round of information relayed over the phone, they learned that the apartment's separate water supply had been shut off, but the main drain still passed through the service shaft of 704 and linked the building's storeys. Price photographed the inspection opening. He found the correct number for the operating company and asked them to send someone the following day."
+    },
+    {
+      "vi": "Chu lấy một tờ giấy ghi lại những điểm có khả năng truyền âm. Tường ngoài là kết cấu cứng, vách gần bếp có phần rỗng, trên nóc tủ còn khoảng trống dẫn tới trần giả. Tòa nhà sửa chữa nhiều lần nên sơ đồ ở ban quản lý có thể chỉ phản ánh bố trí ban đầu. Họ không tự tháo bất kỳ tấm che nào. Nếu có người ở bên trong, hoặc có nguy cơ kết cấu không an toàn, việc tháo bừa có thể làm tình hình phức tạp hơn.",
+      "zh-Hans": "周拿了一张纸，记下可能传声的位置。外墙是坚实结构，厨房附近的墙板有一段是中空的，柜顶还有一处空隙连到吊顶。楼房多次维修，物业的图纸可能只反映最初的布局。他们没有擅自拆任何盖板。假如有人在里面，或者存在结构不安全的风险，随便拆动都可能使情况更加复杂。",
+      "en": "Price took a sheet of paper and listed possible sound transmission points. The outside walls were solid structural elements, the partition near the kitchen had a hollow section, and above the cabinet a gap led to the false ceiling. Since the building had undergone repairs many times, the property office's plans might only reflect its initial layout. They did not remove any cover panels themselves. If someone was inside, or if there was any risk that the structure was unsafe, tearing things open indiscriminately might complicate matters."
+    },
+    {
+      "vi": "Ông Mã đi cạnh Chu, nói có khi đường ống bị lỏng. Mấy năm nay họ sửa chỗ nào hỏng chỗ đó, có linh kiện mới không tìm được đúng kích thước cũ. Chu hỏi các căn lân cận có dùng đường ống chung như nhau không. Quản lý bảo theo ông nhớ, mỗi nửa khối nhà có một dãy ống, nhưng cần gọi kỹ thuật xác nhận vì ở tầng thấp có đoạn đổi hướng.",
+      "zh-Hans": "马先生走在周旁边，说也有可能是哪根管子松动了。这几年都是哪里坏了修哪里，有些新配件找不到跟原来尺寸完全相同的。周问邻近各户的共用管线是否都一样。经理说据他记得，半栋楼共用一排管线，不过得让技术人员确认，因为低楼层有一段管道改变过方向。",
+      "en": "Mr. Mason walked beside Price and suggested that a pipe might be loose. Over the past few years they had repaired things as and when they broke, and sometimes new parts of exactly the same dimensions as the old ones could not be found. Price asked whether all the neighbouring apartments shared the same pipe arrangement. The manager said that as he recalled, each half of the building had one run of pipes, but that technical staff would have to confirm it because a section at the lower levels changed direction."
+    },
+    {
+      "vi": "Chu chụp thêm ảnh công tơ, đề nghị người quản lý gửi biên bản của nhân viên điện lực hôm trước. Việc căn hộ không có điện riêng chỉ cho thấy không dùng nguồn cấp như nhà có người sinh hoạt bình thường. Thiết bị chạy pin, nguồn cấp ngoài, khách tới ngắn hạn hoặc đơn thuần âm thanh truyền qua tường đều chưa bị loại trừ. Anh viết vào sổ những khả năng đó.",
+      "zh-Hans": "周又补拍了电表照片，请物业经理把前几天电力公司工作人员的记录发给他。房间没有独立电源，只能说明它并没有用电像平常有人生活的住户那样。电池供电的装置、外接电源、短暂停留的访客，或者仅仅是声音经墙体传播，这些都还没被排除。他把这些可能性写在本子上。",
+      "en": "Price took additional photographs of the electricity meter and asked the property manager for the report made by the electric company's staff the other day. The lack of a separate electricity supply to the apartment indicated only that it was not drawing power the way a normally occupied home would. Battery-operated devices, an external power source, a visitor's short stay, or simply sound transmitted through the walls had not been ruled out. He wrote all those possibilities in his notebook."
+    },
+    {
+      "vi": "— Anh Giả, bên mình có từng gặp trường hợp người khác đặt loa dọa cư dân chưa?",
+      "zh-Hans": "“贾哥，咱们这儿以前遇到过别人放音箱吓唬住户的情况吗？”",
+      "en": "\"Webb, have we ever had cases of people planting speakers to frighten residents?\""
+    },
+    {
+      "vi": "— Vài lần. Chủ nhà đòi khách chuyển đi không đúng quy định, trẻ con nghịch, hàng xóm tranh chấp. Đừng có vội làm thành vụ án to. Nhưng trước hết xem kỹ.",
+      "zh-Hans": "“有过几次。业主不按规定要求租客搬走，小孩子胡闹，还有邻里纠纷。别急着把事情弄成大案子，但得先查仔细。”",
+      "en": "\"A few. Landlords trying to get tenants to move out against the rules, children playing pranks, quarrels between neighbours. Don't be so quick to turn it into a major case. But look into it properly first.\""
+    },
+    {
+      "vi": "Chu gật đầu, tự nhắc đó là công việc của mình.",
+      "zh-Hans": "周点点头，提醒自己那正是自己的工作。",
+      "en": "Price nodded, reminding himself that this was precisely his work."
+    },
+    {
+      "vi": "Trên đường ra, anh dừng trước cửa phòng ngủ. Tiếng điện thoại rung phát ra phía sau tủ quần áo. Hai cảnh sát nhìn nhau, lập tức kéo chiếc tủ nhẹ ra khỏi tường.",
+      "zh-Hans": "出去的路上，他在卧室门前停下来。衣柜后方传来一阵手机震动声。两个警察对视了一眼，立刻轻轻把衣柜挪离墙壁。",
+      "en": "On his way out, he stopped in front of the bedroom door. The sound of a phone vibrating came from behind the wardrobe. The officers exchanged glances, then immediately shifted the wardrobe gently away from the wall."
+    },
+    {
+      "vi": "Không có điện thoại nào.",
+      "zh-Hans": "什么手机都没有。",
+      "en": "There was no phone."
+    },
+    {
+      "vi": "Tiếng rung lặp lại một lần. Chu nhìn xuống chiếc máy trong túi áo mình, màn hình tắt. Người đồng nghiệp gọi anh lùi ra phòng khách.",
+      "zh-Hans": "震动声又响了一次。周低头看自己上衣口袋里的手机，屏幕暗着。同事叫他退回客厅。",
+      "en": "The vibrating sound came again. Price looked down at the phone in his shirt pocket; its screen was dark. His colleague called for him to step back into the living room."
+    },
+    {
+      "vi": "— Trước tiên đóng căn này lại.",
+      "zh-Hans": "“先把这套房封起来。”",
+      "en": "\"Let's seal this apartment first.\""
+    },
+    {
+      "vi": "Họ niêm phong cửa theo biên bản, dặn bảo vệ không tự mở cửa, rồi chuẩn bị đi gặp Lưu Phúc. Khi xe chạy ra khỏi khu nhà, Chu nhận một thông báo từ người quản lý: cư dân căn 805 nói tiếng trẻ con vừa xuất hiện trong phòng giặt, ngay sau khi cảnh sát đi.",
+      "zh-Hans": "他们按记录程序封门，嘱咐保安不得自行开门，然后准备去见刘福。车刚驶出小区，周就收到物业经理的通知：805的居民说孩子的声音刚才又出现在洗衣房，正好是在警察离开之后。",
+      "en": "They sealed the door in accordance with the inspection record, told the guard not to open it himself, and prepared to visit Paul Bell. As their car pulled out of the estate, Price received a message from the property manager: the resident of 805 said a child's voice had just appeared in the laundry room, immediately after the police left."
+    },
+    {
+      "vi": "Họ đến nhà con gái Lưu Phúc. Cửa mở, người vợ trẻ của một gia đình đang thu quần áo trẻ con vào nhà nhường đường cho cảnh sát. Chu xin cô cho phép ghi lời trình bày, giải thích cha cô có thể nghỉ bất kỳ lúc nào. Lưu Phúc đã bình tĩnh hơn. Ông mặc một chiếc áo khoác mượn của con rể, trông không vừa vai. Trên bàn có cốc nước và một cái điện thoại cũ vẫn cắm sạc.",
+      "zh-Hans": "他们来到刘福女儿家。门开了，一个年轻的家庭主妇正把孩子们的衣服收进屋，看见警察便让出路来。周请她同意他们记录陈述，解释说她父亲随时可以休息。刘福已经镇静了些，穿着从女婿那里借来的一件外套，看起来肩部不太合身。桌上放着一杯水，还有一部仍插着充电线的旧手机。",
+      "en": "They arrived at Paul Bell's daughter's home. The door opened, and a young wife who was gathering the children's clothes and bringing them indoors moved aside for the officers. Price asked her permission to take a statement, explaining that her father could take a break at any time. Paul Bell was calmer now. He wore a coat borrowed from his son-in-law, which fitted poorly around the shoulders. On the table were a cup of water and an old phone still plugged into its charger."
+    },
+    {
+      "vi": "Giả hỏi những câu rất ngắn, về việc ông nhận tin nhắn, lên thang máy, đứng ở cửa, có lần nào mở cửa hay không. Lưu không nói ngay tới tên vợ. Ông kể tiếng nước rót trước, tiếng thìa, rồi cuối cùng mới nói câu nghe được. Chu ghi đúng từ ông dùng, hỏi có nhìn thấy ai không. Ông bảo không.",
+      "zh-Hans": "贾问的问题都很短，关于他收到消息、上电梯、站在门口的经过，以及有没有哪一次开过门。刘福没有立刻说出亡妻的姓名。他先讲了倒水声，接着是勺子声，最后才讲自己听见的那句话。周按他使用的字词原样记录，又问他有没有看见什么人。他说没有。",
+      "en": "Webb's questions were very brief, concerning Bell's receipt of the message, his taking the lift and standing at the doorway, and whether he had opened the door on any occasion. Bell did not immediately mention his wife's name. He first described the sound of water being poured, then the sound of a spoon, and finally what he had heard someone say. Price noted the exact terms he used and asked whether he had seen anyone. He said he had not."
+    },
+    {
+      "vi": "Lưu Hân xen vào:",
+      "zh-Hans": "刘欣插了一句：",
+      "en": "Amy Bell interjected:"
+    },
+    {
+      "vi": "— Cha cháu trước đây mở nhiều đoạn thoại của mẹ ở chỗ làm. Không biết có liên quan không.",
+      "zh-Hans": "“我爸以前上班时播放过很多我妈的语音。不知道跟这事有没有关系。”",
+      "en": "\"My father used to play my mother's voice messages a lot while at work. I don't know if that has anything to do with it.\""
+    },
+    {
+      "vi": "Giả cảm ơn cô đã nói rõ. Ông hỏi Lưu Phúc có nghĩ âm thanh đó từ điện thoại mình không. Ông Lưu bảo lúc ấy máy ở trong túi, nhưng sau đó ông lấy ra chỉ thấy thông báo giờ. Ông không thể chắc máy không phát trước khi lấy ra vì quá hoảng. Chu ghi lại điểm này. Anh không yêu cầu mở và phát các đoạn thoại riêng tư ngay trước mặt họ. Chừng nào cần đối chiếu, họ sẽ nói rõ mục đích.",
+      "zh-Hans": "贾感谢她把这件事说清楚了。他问刘福觉得那个声音会不会是自己的手机发出来的。刘先生说那时手机在兜里，后来拿出来只看到了时间通知。他当时太惊慌，无法确定拿出手机之前它有没有播放过声音。周记下了这一点。他没有要求刘福当着他们的面打开并播放那些私人语音。如果需要进行比对，他们会明确说明用途。",
+      "en": "Webb thanked her for clarifying that. He asked Paul Bell whether he thought the sound might have come from his own phone. Mr. Bell said it was in his pocket at the time; when he took it out afterwards, he had only seen a time notification. He was too frightened to be sure the phone had not played something before he took it out. Price noted the point. He did not ask Bell to open and play those private voice messages in front of them. If they needed to compare them, they would explain exactly why."
+    },
+    {
+      "vi": "Sau khi ra khỏi chung cư nhà cô Lưu, Giả dẫn Chu qua một quán hoành thánh. Trời còn sáng. Ông bảo mua một phần đem về đồn, có thể lúc về không kịp giờ cơm. Chu nói nếu thấy vợ mình trong căn bỏ trống, ông sẽ thế nào. Giả đậy nắp hộp, nhìn anh.",
+      "zh-Hans": "离开刘小姐所在的公寓楼以后，贾带周去了家馄饨店。外头天还亮着。贾说买一份带回派出所，回去时可能赶不上饭点。周问，如果贾在那间空房里看见自己妻子，会是什么样子。贾合上饭盒盖，看着他。",
+      "en": "After leaving Ms. Bell's apartment block, Webb took Price past a wonton shop. It was still daylight. He said he would buy a portion to take back to the station, as he might miss the regular dinner time. Price asked what Webb would do if he saw his own wife in the vacant apartment. Webb put the lid on his takeaway box and looked at him."
+    },
+    {
+      "vi": "— Vợ tôi còn sống. Cậu đừng hỏi tôi câu đấy.",
+      "zh-Hans": "“我老婆还活着呢。你别问我这种话。”",
+      "en": "\"My wife is still alive. Don't ask me that.\""
+    },
+    {
+      "vi": "Chu bật cười, xin lỗi. Giả không giận. Ông lấy hóa đơn để trong túi áo rồi nói thêm:",
+      "zh-Hans": "周笑出了声，向他道歉。贾也没生气。他把小票揣进上衣口袋，又补充道：",
+      "en": "Price burst out laughing and apologized. Webb wasn't angry. He put the receipt in his shirt pocket and added:"
+    },
+    {
+      "vi": "— Người ta nghe một tiếng, chưa chắc biết vì sao mình nghe. Mình phải tìm được cái đã phát ra tiếng ấy, không phải tìm cách chứng minh người đó bịa.",
+      "zh-Hans": "“人家听到一个声音，未必知道自己为什么会听到。咱们得找到发出这个声音的东西，而不是想办法证明人家在撒谎。”",
+      "en": "\"When people hear a sound, they don't necessarily know why they've heard it. Our job is to find what produced that sound, not to find some way of proving they made it up.\""
+    },
+    {
+      "vi": "Chu để lời ấy trong đầu khi trở lại đồn.",
+      "zh-Hans": "周回到派出所时，还把这句话记在心里。",
+      "en": "Price kept those words in mind when he went back to the station."
+    },
+    {
+      "vi": "Người thanh niên không nhập chuyện đó vào nhóm đùa của đơn vị. Anh đã từng gửi một clip camera bị lỗi, bị đồng nghiệp trêu cả tuần. Lần này anh soạn báo cáo riêng, đính kèm các đoạn thu âm gốc và ảnh hiện trường, gửi lãnh đạo.",
+      "zh-Hans": "年轻人没有把这事发进单位开玩笑的群。他以前曾发过一段出了故障的监控视频，让同事取笑了整整一星期。这次他另写了份报告，附上原始录音和现场照片，发给了领导。",
+      "en": "The young man did not post the incident in his unit's group chat for jokes. He had once sent a clip from a faulty security camera and had been teased about it by colleagues for a whole week. This time he drew up a separate report, attached the original recordings and scene photographs, and sent it to his superior."
+    },
+    {
+      "vi": "Anh nhập ảnh vào hồ sơ, nối chúng với những ghi chú có thời gian. Đoạn của Bành Lâm và đoạn của căn 805 có một phần âm thanh tương tự nhau. Anh không nói chúng giống hoàn toàn vì chỉ nghe qua loa máy tính, cũng chưa nhận được dữ liệu gốc của mọi người. Khi một đồng nghiệp ghé xem anh đang làm gì, anh bảo vụ khiếu nại tiếng ồn. Người kia mời anh xuống ăn cơm. Chu nói đợi vài phút rồi vẫn ngồi lại, muốn gửi báo cáo trước.",
+      "zh-Hans": "他把照片录进案卷，和记有时间的笔记关联起来。彭林提供的录音和805的录音有一部分声音相似。他没说两者完全一样，因为自己仅通过电脑扬声器听过，也还没拿到每个人的原始数据。有同事走过来问他在做什么，他说是一起噪声投诉。对方请他下楼吃饭。周说再等几分钟，仍坐在原处，想把报告先发出去。",
+      "en": "He imported the photographs into the case file, connecting them with his time-stamped notes. Part of the sound in Iris Dunn's recording was similar to part of the recording from 805. He did not say they were identical, since he had only listened through computer speakers and had not yet obtained everyone's original data. When a colleague came by to see what he was doing, he said it was a noise complaint. The colleague invited him to go downstairs for dinner. Price told him to give him a few minutes and stayed where he was, wanting to send the report first."
+    },
+    {
+      "vi": "Lãnh đạo đọc xong gọi điện xác nhận một số chi tiết. Anh trả lời rằng nhà trống không chứng minh sự xuất hiện của sinh vật hay hiện tượng siêu nhiên, nhưng là nơi có nhiều báo cáo độc lập. Lãnh đạo hỏi còn tiếng rung trong phòng ngủ thì sao. Chu kể cả Giả cũng nghe và đã cùng kiểm tra tủ. Ông bảo anh lập phụ lục bổ sung lời khai của Giả, rồi hỏi có ai ở trong căn sau khi họ rời đi không. Anh xác nhận đã niêm phong và giao quản lý theo dõi.",
+      "zh-Hans": "领导看完后打来电话，确认了几个细节。他答复，空房并不能证明有生物或超自然现象出现，但确实是有多项独立报告指向的地方。领导问卧室里的震动声是怎么回事。周说贾也听到了，两人还一起检查了衣柜。领导让他做附录，补上贾的陈述，又问他们离开后是否还有人在房里。周确认已经封门，并交物业监管。",
+      "en": "His superior called after reading it to confirm some details. He answered that a vacant apartment did not prove the presence of a creature or supernatural phenomenon, but was a location where there had been several independent reports. His superior asked about the vibrating sound inside the bedroom. Price explained that Webb had heard it too, and they had checked the wardrobe together. His superior told him to prepare a supplement with Webb's statement, then asked whether anyone had been inside the apartment after their departure. Price confirmed that it had been sealed and management had been put in charge of watching it."
+    },
+    {
+      "vi": "Chu tưởng sẽ được giao quay lại cùng kỹ thuật viên vào sáng mai. Anh in báo cáo, lần lượt gọi cho ông Mã và Lưu Hân báo đã nhận thông tin, dặn họ nếu có tình huống khẩn cấp thì gọi đồn ngay, không tự vào căn hộ. Ông Mã đáp được, còn cô Lưu hỏi liệu có liên hệ lại với ông Lưu trong đêm không. Chu nói không cần.",
+      "zh-Hans": "周以为第二天早晨会派自己再带技术人员过去。他打印了报告，先后给马先生和刘欣打电话，告诉他们已收到相关信息，嘱咐若出现紧急情况立即打电话给派出所，不要自行进那套房。马先生答应了，刘小姐问夜里他们还会不会联系刘先生。周说不用。",
+      "en": "Price figured he would be assigned to return with the technicians the next morning. He printed out the report and called Mr. Mason and Amy Bell in turn, letting them know the information had been received and telling them to call the station immediately in an emergency rather than going into the apartment themselves. Mr. Mason agreed, while Ms. Bell asked whether they would need to contact Mr. Bell again during the night. Price said they would not."
+    },
+    {
+      "vi": "Anh ăn nửa hộp hoành thánh đã nguội. Phần còn lại để sang bên, vì có người gõ cửa phòng làm việc.",
+      "zh-Hans": "他吃了半盒已经凉了的馄饨。剩下的先放到一旁，因为有人敲了办公室的门。",
+      "en": "He ate half a box of the wontons, which had gone cold. He set the rest aside because somebody knocked on the office door."
+    },
+    {
+      "vi": "Đến bảy giờ tối, cấp trên gọi anh vào phòng.",
+      "zh-Hans": "到了晚上七点，上级叫他进办公室。",
+      "en": "At seven that evening, his superior called him into the office."
+    },
+    {
+      "vi": "Trên bàn có hai cốc trà và một người đàn ông mặc sơ mi màu sẫm. Người ấy giới thiệu tên Hàn Chính, đưa giấy giới thiệu có chữ ký của cơ quan cấp thành phố. Chu chưa từng nghe tên đơn vị ghi ở đầu văn bản.",
+      "zh-Hans": "桌上放着两杯茶，旁边坐着个穿深色衬衫的男人。那人自称韩正，出示了一封由市级机关签署的介绍信。周从未听说过文书抬头上的那个单位。",
+      "en": "On the desk were two cups of tea and a man in a dark shirt was sitting beside them. He introduced himself as Alan Burke and produced a letter of introduction signed by a municipal authority. Price had never heard of the unit listed at the top of the document."
+    },
+    {
+      "vi": "Hàn không hỏi anh có tin vào ma không. Ông hỏi tiếng rung cách mặt đất bao nhiêu, vật tìm dưới bồn có vết ướt không, sau lúc kéo tủ thì âm thanh có thay đổi vị trí không.",
+      "zh-Hans": "韩没有问他信不信鬼。他问震动声离地面多高，水槽下找到的东西有无潮湿痕迹，以及移动衣柜后声音的位置有没有变化。",
+      "en": "Burke did not ask him whether he believed in ghosts. He asked how far above the floor the vibration had been, whether the objects found under the sink showed signs of dampness, and whether the position of the sound had changed after the wardrobe was pulled away."
+    },
+    {
+      "vi": "Chu nhớ tới một chi tiết.",
+      "zh-Hans": "周想起一个细节。",
+      "en": "Price remembered a detail."
+    },
+    {
+      "vi": "— Khi chúng tôi vào bếp, có tiếng trẻ con hét ở tầng trên. Tôi đã hỏi người quản lý. Ông ấy bảo căn trên không có trẻ.",
+      "zh-Hans": "“我们进厨房时，听到楼上传来小孩子尖叫的声音。我问过物业经理，他说上面那户没有孩子。”",
+      "en": "\"When we went into the kitchen, there was a child's scream from upstairs. I asked the property manager. He said there were no children in the apartment above.\""
+    },
+    {
+      "vi": "Hàn nhìn anh.",
+      "zh-Hans": "韩看着他。",
+      "en": "Burke looked at him."
+    },
+    {
+      "vi": "— Anh có nghe tận tai không?",
+      "zh-Hans": "“你亲耳听见了？”",
+      "en": "\"You heard it yourself?\""
+    },
+    {
+      "vi": "— Có. Tôi không biết chính xác tầng nào.",
+      "zh-Hans": "“是的。具体是哪个楼层，我不知道。”",
+      "en": "\"Yes. I don't know which floor exactly.\""
+    },
+    {
+      "vi": "— Được. Ghi như thế, đừng ghi là ở tầng tám.",
+      "zh-Hans": "“好。就这么记，别写成是八楼。”",
+      "en": "\"Good. Record it that way. Don't write that it was the eighth floor.\""
+    },
+    {
+      "vi": "Người đàn ông ấy không hề có vẻ gấp. Ông lật từng bức ảnh, đặc biệt giữ lâu ở ảnh đường ống. Ông hỏi Chu có thể tiếp cận bản vẽ chi tiết hiện trạng không. Chu cho biết quản lý chỉ có bản tầng điển hình, thợ sẽ tới kiểm tra sau. Hàn lấy bút ghi một số điện thoại, đề nghị đơn vị giữ người báo tin và nguồn dữ liệu liên lạc trong hồ sơ, không chuyển video sang các nhóm không liên quan.",
+      "zh-Hans": "那个男人一点也不急。他把每张照片都翻过来看，尤其把管线的照片留在手里看了很久。他问周是否能拿到反映详细现状的图纸。周说物业只有标准层平面图，维修人员晚些才会来检查。韩用笔记下一串号码，请他们把报告人的信息和原始数据的联系方式留在案卷里，不要把视频转到无关的群里。",
+      "en": "The man was in no hurry. He leafed through the photographs one by one, spending a particularly long time over those of the pipes. He asked whether Price could access a detailed as-built plan. Price said management had only the typical floor plan, and the maintenance staff were coming to inspect later. Burke wrote down a telephone number and asked his unit to retain the identities of the people who reported events and contact details for the data sources in the file, rather than forwarding the videos to unrelated group chats."
+    },
+    {
+      "vi": "Chu hỏi ông từ cơ quan hình sự thành phố phải không.",
+      "zh-Hans": "周问他是不是市刑侦那边的人。",
+      "en": "Price asked if he was from the municipal criminal investigation department."
+    },
+    {
+      "vi": "— Cục Điều tra Sự vụ Đặc biệt. Chúng tôi có nhiệm vụ hỗ trợ khi vụ việc có những dấu hiệu khó xác định.",
+      "zh-Hans": "“特别事务调查局。遇到难以确定其性质的迹象时，我们有协助处理的职责。”",
+      "en": "\"Special Affairs Investigation Bureau. It's our duty to provide assistance when an incident presents signs that are difficult to identify.\""
+    },
+    {
+      "vi": "Chu nhìn cấp trên. Người này gật đầu, xác nhận đã nhận thông báo phối hợp. Hàn không đòi họ bàn giao hết hồ sơ, chỉ nói phần tiếp theo sẽ cần làm cùng đồn khu phố trong phạm vi phân công. Ông hỏi tên người bảo vệ một lần nữa, hỏi người này hiện có cần bảo vệ hay hỗ trợ gì không. Chu báo đã được con đón về.",
+      "zh-Hans": "周望向自己的上级。上级点点头，确认已经收到配合工作的通知。韩没有要求把整个案卷都移交给他们，只说接下来的部分需要在分工范围内与街区派出所共同办理。他又问了一遍保安的姓名，问这人现在是否需要什么保护或帮助。周报告说他已经被女儿接回去了。",
+      "en": "Price looked at his superior. The latter nodded and confirmed they had received notice of the cooperative work. Burke did not demand that the whole file be turned over to them, saying only that they would need to work with the local police station on the next stage within the scope of their assignments. He asked for the guard's name once more and whether the man presently required any protection or support. Price reported that his daughter had taken him home."
+    },
+    {
+      "vi": "Anh muốn hỏi ông từng gặp trường hợp như thế này chưa. Nhưng trước khi hỏi, anh nhìn thấy Hàn dùng ngón cái giữ mép bức ảnh căn bếp, không động đậy trong vài giây. Ông đặt tấm hình xuống rồi kéo cái cốc về phía mình. Trà đã nguội.",
+      "zh-Hans": "周想问韩以前遇没遇到过这种情况。但在开口之前，他看见韩用拇指按着厨房照片的一边，几秒钟一动不动。韩放下照片，把杯子拉向自己。茶已经凉了。",
+      "en": "He wanted to ask whether Burke had encountered cases like this before. Before he could, however, he saw Burke hold the edge of the kitchen photograph with his thumb, motionless for a few seconds. He put the photograph down and drew his cup towards himself. The tea had gone cold."
+    },
+    {
+      "vi": "— Còn chuyện nào anh thấy lạ nhưng chưa ghi không?",
+      "zh-Hans": "“还有什么事是你觉得奇怪，却还没有记下来的？”",
+      "en": "\"Anything else you thought was odd but haven't recorded?\""
+    },
+    {
+      "vi": "Chu nhìn lại sổ. Anh nhớ mùi tủ ẩm, cảm giác đầu ngón tay khi chạm tường. Anh bảo không biết cảm giác đó là rung động của ống nước hay thứ gì khác; nó không đều. Hàn bảo anh thêm chi tiết đúng mức độ chắc chắn, đừng làm nó rõ hơn trí nhớ thực tế.",
+      "zh-Hans": "周又看了一遍笔记。他想起潮湿柜子的气味，还有指尖触到墙面的感觉。他说自己不知道那种感觉是水管的震动还是别的什么；震动是不均匀的。韩让他按自己实际能确定的程度补充这个细节，不要把它写得比记忆还清晰。",
+      "en": "Price looked over his notebook again. He remembered the smell of the damp cabinets and the sensation in his fingertips when he touched the wall. He said he did not know whether the sensation was a water pipe vibrating or something else; it was irregular. Burke told him to add that detail at precisely his actual level of certainty, and not make it clearer on paper than it was in his memory."
+    },
+    {
+      "vi": "Hàn xin bản sao báo cáo và dặn giữ nguyên bản gốc. Khi đứng lên, ông hỏi Chu đã ăn tối chưa. Chu bảo mới ăn qua loa.",
+      "zh-Hans": "韩要了一份报告副本，提醒他们保留原件。他起身时问周吃晚饭了没有。周说刚才胡乱吃了点儿。",
+      "en": "Burke requested a copy of the report and reminded them to retain the original. As he stood up, he asked Price whether he had eaten dinner yet. Price said he'd had a little something."
+    },
+    {
+      "vi": "— Về ăn đi. Ngày mai nếu cần, chúng tôi sẽ gọi anh hỗ trợ.",
+      "zh-Hans": "“回去吃饭吧。明天有需要的话，我们会叫你协助。”",
+      "en": "\"Go home and eat. If we need your assistance tomorrow, we'll call you.\""
+    },
+    {
+      "vi": "Hàn xuống bãi xe. Ngoài cửa kính, mấy cửa hàng đối diện đang thu mái bạt. Ông bật máy liên lạc, nói với người ở đầu kia:",
+      "zh-Hans": "韩下到停车场。玻璃门外，对面几家商店正在收遮雨棚。他打开通讯设备，对另一端的人说：",
+      "en": "Burke went down to the car park. Beyond the glass doors, several shops opposite were taking down their awnings. He turned on his communications device and told the person on the other end:"
+    },
+    {
+      "vi": "— Có hiện tượng âm thanh lặp, ít nhất ba vị trí. Chưa biết phạm vi. Xin điều đội ba.",
+      "zh-Hans": "“出现重复声响的现象，至少有三个位置。范围不详。申请调派第三队。”",
+      "en": "\"Repetitive acoustic phenomenon, at least three locations. Extent unknown. Request deployment of Team Three.\""
+    },
+    {
+      "vi": "Ông tắt máy, ngồi yên một lúc. Hồi lâu sau, ông mới nổ máy.",
+      "zh-Hans": "他关掉设备，静静坐了一会儿。过了很久，他才发动汽车。",
+      "en": "He switched off the device and sat quietly for some time. Only after a long while did he start the engine."
+    }
+  ]
+}

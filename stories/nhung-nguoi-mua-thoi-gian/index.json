@@ -1,0 +1,125 @@
+{
+  "story_id": "nhung-nguoi-mua-thoi-gian",
+  "story_title": {
+    "zh-Hans": "购买时间的人",
+    "en": "The People Who Buy Time",
+    "vi": "Những Người Mua Thời Gian"
+  },
+  "cover_image": null,
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "planned_chapters": null,
+  "opening_batch_target": 5,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第一章——四点二十分",
+        "en": "Chapter 1 – Four Twenty",
+        "vi": "Chương 1 – Bốn giờ hai mươi"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2932,
+      "en_words": 2805,
+      "zh_hans_characters": 3667,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第二章——204室的午后",
+        "en": "Chapter 2 – An Afternoon in Apartment 204",
+        "vi": "Chương 2 – Buổi chiều trong căn hộ 204"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2812,
+      "en_words": 2833,
+      "zh_hans_characters": 3626,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第三章——一张不存在的桌子",
+        "en": "Chapter 3 – A Desk That Did Not Exist",
+        "vi": "Chương 3 – Một cái bàn không có thật"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2804,
+      "en_words": 2768,
+      "zh_hans_characters": 3671,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第四章——代签的人",
+        "en": "Chapter 4 – The One Who Signed for Others",
+        "vi": "Chương 4 – Người ký thay"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2947,
+      "en_words": 2702,
+      "zh_hans_characters": 3760,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第五章——那些已经办结的档案",
+        "en": "Chapter 5 – The Files Marked Complete",
+        "vi": "Chương 5 – Những hồ sơ đã xong"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2914,
+      "en_words": 2806,
+      "zh_hans_characters": 3847,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:40:36Z"
+    }
+  ],
+  "completed_draft_chapters": 5,
+  "opening_batch_status": "completed",
+  "vi_words": 14409,
+  "source_draft_chapters": 5,
+  "translated_chapters": 5
+}

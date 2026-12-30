@@ -1,0 +1,34 @@
+{
+  "chapter": 56,
+  "volume": null,
+  "hui": null,
+  "chapter_title": {
+    "en": "BIOGRAPHICAL",
+    "vi": "Tiểu sử tác giả",
+    "zh-Hans": "作者小传"
+  },
+  "translation_style": "Literary Korean folk tales",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "en": "Im Bang was born in 1640, the son of a provincial governor. He was very bright as a boy and from earliest years fond of study, becoming a great scholar. He matriculated first in his class in 1660, and graduated in 1663. He was a disciple of Song Si-yol, one of Korea’s first writers. In 1719, when he was in his eightieth year, he became governor of Seoul, and held as well the office of secretary of the Cabinet. In the year 1721 he got into difficulties over the choice of the Heir Apparent, and in 1722, on account of a part he played in a disturbance in the government, he was exiled to North Korea, where he died.",
+      "vi": "Im Bang sinh năm 1640, con một vị quan đầu tỉnh. Thuở nhỏ ông rất thông minh, sớm ham học, sau trở thành một học giả uyên bác. Năm 1660 ông đỗ đầu kỳ thi sơ tuyển, năm 1663 đỗ đại khoa. Ông là học trò của Song Si-yol, một trong những bậc văn hào hàng đầu Triều Tiên. Năm 1719, bước sang tuổi tám mươi, ông làm quan đứng đầu phủ Seoul, kiêm chức thư ký nội các. Năm 1721, ông gặp rắc rối vì việc chọn người nối ngôi. Năm 1722, do có can dự vào một vụ biến động trong triều, ông bị đày lên miền bắc Triều Tiên và mất tại đó.",
+      "zh-Hans": "任埅生于1640年，父亲是一道监司。他自幼聪颖好学，后来成为一代硕儒。1660年初试名列第一，1663年登科。他师从朝鲜第一流的文章大家宋时烈。1719年，他年届八旬，出任汉城府尹，兼内阁书记。1721年因立储一事陷入困境，1722年又因卷入朝廷的一场变乱，被放逐到朝鲜北部，卒于流放地。"
+    },
+    {
+      "en": "(From Kuk-cho In-mul-chi, “Korea’s Record of Famous Men.”)",
+      "vi": "(Trích Kuk-cho In-mul-chi, “Sách chép danh nhân Triều Tiên”.)",
+      "zh-Hans": "(引自《国朝人物志》，即《朝鲜名人录》。)"
+    },
+    {
+      "en": "Yi Ryuk lived in the reign of King Se-jo, matriculated in 1459, and graduated first in his class in 1564. He was a man of many offices and many distinctions in the way of literary excellence.",
+      "vi": "Yi Ryuk sống dưới triều vua Se-jo, đỗ kỳ thi sơ tuyển năm 1459, đến năm 1564 đỗ đầu đại khoa. Ông từng giữ nhiều chức vụ, lại nhiều phen được vinh danh về tài văn chương.",
+      "zh-Hans": "李陆生活在世祖朝，1459年通过初试，1564年以第一名登科。他历任多种官职，又因文才出众，屡获殊荣。"
+    },
+    {
+      "en": "“Korea’s Record of Famous Men.”",
+      "vi": "“Sách chép danh nhân Triều Tiên”.",
+      "zh-Hans": "《朝鲜名人录》。"
+    }
+  ]
+}

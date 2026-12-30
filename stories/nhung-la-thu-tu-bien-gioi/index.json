@@ -1,0 +1,125 @@
+{
+  "story_id": "nhung-la-thu-tu-bien-gioi",
+  "story_title": {
+    "vi": "Những Lá Thư Từ Biên Giới",
+    "zh-Hans": "来自边境的信",
+    "en": "Letters from the Border"
+  },
+  "cover_image": null,
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "planned_chapters": null,
+  "opening_batch_target": 5,
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hans": "第1章　第二年的寒季",
+        "en": "Chapter 1 — The Cold Season of the Second Year",
+        "vi": "Chương 1 – Mùa lạnh năm thứ hai"
+      },
+      "file": "chapters/1.json",
+      "vi_words": 2842,
+      "en_words": 2985,
+      "zh_hans_characters": 3774,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:50:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hans": "第2章　没有写在纸上的话",
+        "en": "Chapter 2 — The Things Left Unwritten",
+        "vi": "Chương 2 – Những điều không viết trên giấy"
+      },
+      "file": "chapters/2.json",
+      "vi_words": 2833,
+      "en_words": 3145,
+      "zh_hans_characters": 3814,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:50:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hans": "第3章　锯木厂外的李树",
+        "en": "Chapter 3 — The Plum Tree Outside the Sawmill",
+        "vi": "Chương 3 – Cây mận ngoài xưởng cưa"
+      },
+      "file": "chapters/3.json",
+      "vi_words": 2816,
+      "en_words": 3120,
+      "zh_hans_characters": 3810,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:50:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hans": "第4章　有记录显示仍在那里的人",
+        "en": "Chapter 4 — The Person Recorded as Still Being There",
+        "vi": "Chương 4 – Người được ghi nhận còn ở đó"
+      },
+      "file": "chapters/4.json",
+      "vi_words": 2849,
+      "en_words": 3044,
+      "zh_hans_characters": 3628,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:50:42Z"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hans": "第5章　一个请求的地址",
+        "en": "Chapter 5 — The Address of a Request",
+        "vi": "Chương 5 – Địa chỉ của một lời nhờ"
+      },
+      "file": "chapters/5.json",
+      "vi_words": 2881,
+      "en_words": 3126,
+      "zh_hans_characters": 3787,
+      "languages": [
+        "zh-Hans",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-28T06:50:42Z"
+    }
+  ],
+  "completed_draft_chapters": 5,
+  "opening_batch_status": "completed",
+  "vi_words": 14221,
+  "source_draft_chapters": 5,
+  "translated_chapters": 5
+}

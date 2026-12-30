@@ -1,0 +1,467 @@
+{
+  "story_id": "chung-ta-tung-nghi-minh-se-khac",
+  "story_title": "Chúng Ta Từng Nghĩ Mình Sẽ Khác",
+  "volume": 1,
+  "volume_title": "Những cuộc đời đáng mơ ước",
+  "story_status": "ongoing",
+  "planned_chapters": 60,
+  "planned_volume_chapters": 20,
+  "completed_draft_chapters": 20,
+  "languages": [
+    "vi",
+    "zh-Hans",
+    "en"
+  ],
+  "translation_status": "completed",
+  "cover_image": null,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Chương 1 – Bàn số bảy",
+      "vi_words": 2800,
+      "file": "chapters/1.json",
+      "title_vi": "Bàn số bảy",
+      "title_zh-Hans": "七号桌",
+      "title_en": "Table Seven",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bàn số bảy",
+        "zh-Hans": "七号桌",
+        "en": "Table Seven"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 2,
+      "title": "Chương 2 – Chiếc váy đã trả tiền",
+      "vi_words": 2811,
+      "file": "chapters/2.json",
+      "title_vi": "Chiếc váy đã trả tiền",
+      "title_zh-Hans": "已付过钱的婚纱",
+      "title_en": "The Dress Already Paid For",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chiếc váy đã trả tiền",
+        "zh-Hans": "已付过钱的婚纱",
+        "en": "The Dress Already Paid For"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 3,
+      "title": "Chương 3 – Tệp cuối cùng",
+      "vi_words": 2819,
+      "file": "chapters/3.json",
+      "title_vi": "Tệp cuối cùng",
+      "title_zh-Hans": "最终文件",
+      "title_en": "The Final File",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Tệp cuối cùng",
+        "zh-Hans": "最终文件",
+        "en": "The Final File"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 4,
+      "title": "Chương 4 – Điện thoại đặt úp",
+      "vi_words": 2814,
+      "file": "chapters/4.json",
+      "title_vi": "Điện thoại đặt úp",
+      "title_zh-Hans": "扣在桌上的手机",
+      "title_en": "The Phone Face Down",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Điện thoại đặt úp",
+        "zh-Hans": "扣在桌上的手机",
+        "en": "The Phone Face Down"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 5,
+      "title": "Chương 5 – Chưa chuyển công ty",
+      "vi_words": 2801,
+      "file": "chapters/5.json",
+      "title_vi": "Chưa chuyển công ty",
+      "title_zh-Hans": "还没换公司",
+      "title_en": "Haven’t Changed Companies Yet",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chưa chuyển công ty",
+        "zh-Hans": "还没换公司",
+        "en": "Haven’t Changed Companies Yet"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 6,
+      "title": "Chương 6 – Bản sửa thứ tám",
+      "vi_words": 2800,
+      "file": "chapters/6.json",
+      "title_vi": "Bản sửa thứ tám",
+      "title_zh-Hans": "第八版修改稿",
+      "title_en": "The Eighth Revision",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bản sửa thứ tám",
+        "zh-Hans": "第八版修改稿",
+        "en": "The Eighth Revision"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 7,
+      "title": "Chương 7 – Hai chiếc vé",
+      "vi_words": 2804,
+      "file": "chapters/7.json",
+      "title_vi": "Hai chiếc vé",
+      "title_zh-Hans": "两张票",
+      "title_en": "Two Tickets",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Hai chiếc vé",
+        "zh-Hans": "两张票",
+        "en": "Two Tickets"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 8,
+      "title": "Chương 8 – Chỗ đặt cái bàn",
+      "vi_words": 2800,
+      "file": "chapters/8.json",
+      "title_vi": "Chỗ đặt cái bàn",
+      "title_zh-Hans": "书桌摆放的位置",
+      "title_en": "Where the Desk Goes",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chỗ đặt cái bàn",
+        "zh-Hans": "书桌摆放的位置",
+        "en": "Where the Desk Goes"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 9,
+      "title": "Chương 9 – Bữa tối không đủ người",
+      "vi_words": 2804,
+      "file": "chapters/9.json",
+      "title_vi": "Bữa tối không đủ người",
+      "title_zh-Hans": "没能到齐的晚餐",
+      "title_en": "Dinner Without the Whole Group",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bữa tối không đủ người",
+        "zh-Hans": "没能到齐的晚餐",
+        "en": "Dinner Without the Whole Group"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 10,
+      "title": "Chương 10 – Mười sáu ứng viên",
+      "vi_words": 2800,
+      "file": "chapters/10.json",
+      "title_vi": "Mười sáu ứng viên",
+      "title_zh-Hans": "十六位应聘者",
+      "title_en": "Sixteen Applicants",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Mười sáu ứng viên",
+        "zh-Hans": "十六位应聘者",
+        "en": "Sixteen Applicants"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 11,
+      "title": "Chương 11 – Người luôn trả tiền",
+      "vi_words": 2800,
+      "file": "chapters/11.json",
+      "title_vi": "Người luôn trả tiền",
+      "title_zh-Hans": "总是付钱的人",
+      "title_en": "The One Who Always Pays",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người luôn trả tiền",
+        "zh-Hans": "总是付钱的人",
+        "en": "The One Who Always Pays"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 12,
+      "title": "Chương 12 – Tháng thứ ba chưa thanh toán",
+      "vi_words": 2800,
+      "file": "chapters/12.json",
+      "title_vi": "Tháng thứ ba chưa thanh toán",
+      "title_zh-Hans": "第三个月仍未付款",
+      "title_en": "The Third Month Without Payment",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Tháng thứ ba chưa thanh toán",
+        "zh-Hans": "第三个月仍未付款",
+        "en": "The Third Month Without Payment"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 13,
+      "title": "Chương 13 – Chỉ số yêu thích",
+      "vi_words": 2800,
+      "file": "chapters/13.json",
+      "title_vi": "Chỉ số yêu thích",
+      "title_zh-Hans": "点赞指标",
+      "title_en": "The Like Count",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Chỉ số yêu thích",
+        "zh-Hans": "点赞指标",
+        "en": "The Like Count"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 14,
+      "title": "Chương 14 – Ngày về nhà ngoại",
+      "vi_words": 2800,
+      "file": "chapters/14.json",
+      "title_vi": "Ngày về nhà ngoại",
+      "title_zh-Hans": "回娘家的日子",
+      "title_en": "A Day at Her Parents’ Home",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Ngày về nhà ngoại",
+        "zh-Hans": "回娘家的日子",
+        "en": "A Day at Her Parents’ Home"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 15,
+      "title": "Chương 15 – Một buổi sáng ở quê",
+      "vi_words": 2800,
+      "file": "chapters/15.json",
+      "title_vi": "Một buổi sáng ở quê",
+      "title_zh-Hans": "故乡的一个早晨",
+      "title_en": "A Morning in the Hometown",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Một buổi sáng ở quê",
+        "zh-Hans": "故乡的一个早晨",
+        "en": "A Morning in the Hometown"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 16,
+      "title": "Chương 16 – Người thay ca",
+      "vi_words": 2800,
+      "file": "chapters/16.json",
+      "title_vi": "Người thay ca",
+      "title_zh-Hans": "替班的人",
+      "title_en": "The Person Covering the Shift",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Người thay ca",
+        "zh-Hans": "替班的人",
+        "en": "The Person Covering the Shift"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 17,
+      "title": "Chương 17 – Tấm áp phích cũ",
+      "vi_words": 2800,
+      "file": "chapters/17.json",
+      "title_vi": "Tấm áp phích cũ",
+      "title_zh-Hans": "旧海报",
+      "title_en": "The Old Poster",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Tấm áp phích cũ",
+        "zh-Hans": "旧海报",
+        "en": "The Old Poster"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 18,
+      "title": "Chương 18 – Không cần quà",
+      "vi_words": 2805,
+      "file": "chapters/18.json",
+      "title_vi": "Không cần quà",
+      "title_zh-Hans": "不需要礼物",
+      "title_en": "No Need for Gifts",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Không cần quà",
+        "zh-Hans": "不需要礼物",
+        "en": "No Need for Gifts"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 19,
+      "title": "Chương 19 – Tiền ăn sáng",
+      "vi_words": 2802,
+      "file": "chapters/19.json",
+      "title_vi": "Tiền ăn sáng",
+      "title_zh-Hans": "早餐钱",
+      "title_en": "Breakfast Money",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Tiền ăn sáng",
+        "zh-Hans": "早餐钱",
+        "en": "Breakfast Money"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    },
+    {
+      "chapter": 20,
+      "title": "Chương 20 – Bức ảnh có năm người",
+      "vi_words": 2800,
+      "file": "chapters/20.json",
+      "title_vi": "Bức ảnh có năm người",
+      "title_zh-Hans": "有五个人的照片",
+      "title_en": "A Photograph of Five People",
+      "volume": 1,
+      "hui": null,
+      "chapter_title": {
+        "vi": "Bức ảnh có năm người",
+        "zh-Hans": "有五个人的照片",
+        "en": "A Photograph of Five People"
+      },
+      "languages": [
+        "vi",
+        "zh-Hans",
+        "en"
+      ],
+      "updated_at": "2026-12-27T10:00:08Z"
+    }
+  ],
+  "vi_words": 56060,
+  "edition": "long",
+  "volume_draft_status": "completed",
+  "completed_translation_chapters": 20,
+  "story_title_zh_Hans": "我们曾以为自己会不一样",
+  "story_title_en": "We Once Thought We Would Be Different",
+  "volume_title_zh_Hans": "令人向往的人生",
+  "volume_title_en": "Lives Worth Dreaming Of"
+}

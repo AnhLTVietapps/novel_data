@@ -1,0 +1,277 @@
+{
+  "story_id": "trents-last-case",
+  "chapters": [
+    {
+      "volume": null,
+      "chapter": 1,
+      "hui": null,
+      "chapter_title": {
+        "en": "Bad News",
+        "vi": "Tin dữ",
+        "zh-Hans": "噩耗"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/1.json"
+    },
+    {
+      "volume": null,
+      "chapter": 2,
+      "hui": null,
+      "chapter_title": {
+        "en": "Knocking the Town Endways",
+        "vi": "Làm cả thành phố đảo điên",
+        "zh-Hans": "轰动全城"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/2.json"
+    },
+    {
+      "volume": null,
+      "chapter": 3,
+      "hui": null,
+      "chapter_title": {
+        "en": "Breakfast",
+        "vi": "Bữa điểm tâm",
+        "zh-Hans": "早餐"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/3.json"
+    },
+    {
+      "volume": null,
+      "chapter": 4,
+      "hui": null,
+      "chapter_title": {
+        "en": "Handcuffs in the Air",
+        "vi": "Còng tay lơ lửng",
+        "zh-Hans": "悬在空中的手铐"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/4.json"
+    },
+    {
+      "volume": null,
+      "chapter": 5,
+      "hui": null,
+      "chapter_title": {
+        "en": "Poking About",
+        "vi": "Lục tìm manh mối",
+        "zh-Hans": "四处查探"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/5.json"
+    },
+    {
+      "volume": null,
+      "chapter": 6,
+      "hui": null,
+      "chapter_title": {
+        "en": "Mr. Bunner on the Case",
+        "vi": "Bunner bàn về vụ án",
+        "zh-Hans": "邦纳先生谈案情"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/6.json"
+    },
+    {
+      "volume": null,
+      "chapter": 7,
+      "hui": null,
+      "chapter_title": {
+        "en": "The Lady in Black",
+        "vi": "Người phụ nữ áo đen",
+        "zh-Hans": "黑衣女士"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/7.json"
+    },
+    {
+      "volume": null,
+      "chapter": 8,
+      "hui": null,
+      "chapter_title": {
+        "en": "The Inquest",
+        "vi": "Cuộc điều tra nguyên nhân tử vong",
+        "zh-Hans": "死因研讯"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/8.json"
+    },
+    {
+      "volume": null,
+      "chapter": 9,
+      "hui": null,
+      "chapter_title": {
+        "en": "A Hot Scent",
+        "vi": "Manh mối nóng hổi",
+        "zh-Hans": "新线索"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/9.json"
+    },
+    {
+      "volume": null,
+      "chapter": 10,
+      "hui": null,
+      "chapter_title": {
+        "en": "The Wife of Dives",
+        "vi": "Vợ người phú hộ",
+        "zh-Hans": "财主之妻"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/10.json"
+    },
+    {
+      "volume": null,
+      "chapter": 11,
+      "hui": null,
+      "chapter_title": {
+        "en": "Hitherto Unpublished",
+        "vi": "Chưa từng công bố",
+        "zh-Hans": "从未发表"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/11.json"
+    },
+    {
+      "volume": null,
+      "chapter": 12,
+      "hui": null,
+      "chapter_title": {
+        "en": "Evil Days",
+        "vi": "Những ngày đen tối",
+        "zh-Hans": "苦日子"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/12.json"
+    },
+    {
+      "volume": null,
+      "chapter": 13,
+      "hui": null,
+      "chapter_title": {
+        "en": "Eruption",
+        "vi": "Bùng nổ",
+        "zh-Hans": "爆发"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/13.json"
+    },
+    {
+      "volume": null,
+      "chapter": 14,
+      "hui": null,
+      "chapter_title": {
+        "en": "Writing a Letter",
+        "vi": "Viết thư",
+        "zh-Hans": "写信"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/14.json"
+    },
+    {
+      "volume": null,
+      "chapter": 15,
+      "hui": null,
+      "chapter_title": {
+        "en": "Double Cunning",
+        "vi": "Mưu chồng lên mưu",
+        "zh-Hans": "计中计"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/15.json"
+    },
+    {
+      "volume": null,
+      "chapter": 16,
+      "hui": null,
+      "chapter_title": {
+        "en": "The Last Straw",
+        "vi": "Giọt nước tràn ly",
+        "zh-Hans": "最后一根稻草"
+      },
+      "languages": [
+        "en",
+        "vi",
+        "zh-Hans"
+      ],
+      "updated_at": "2026-12-17T15:45:15Z",
+      "file": "chapters/16.json"
+    }
+  ]
+}

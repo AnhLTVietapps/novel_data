@@ -1,0 +1,364 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 3,
+  "chapter_title": {
+    "vi": "Người khách không muốn nói với máy",
+    "zh-Hans": "不想和机器说话的客户",
+    "en": "The Customer Who Didn't Want to Talk to a Machine"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Nhi có thói quen viết giờ phải rời văn phòng vào góc trên bên phải của cuốn sổ. Hôm nay cô viết năm giờ hai mươi. Từ chỗ làm tới trường của Mi phải đi qua một đoạn đường thường bị ùn vào cuối buổi chiều. Con bé chín tuổi biết tự mang cặp xuống cổng nhưng không được phép tự về nhà. Cô đã hẹn với một người hàng xóm rằng nếu có hôm không tới kịp, cô sẽ gọi trước.",
+      "zh-Hans": "可儿习惯把自己必须离开办公室的时间写在记事本的右上角。今天她写的是五点二十。从单位到小米的学校，要经过一段傍晚经常堵车的路。九岁的小姑娘已经会自己背着书包走到校门口，却不可以独自回家。她和一位邻居约好了，哪天如果赶不及，就提前打电话。",
+      "en": "Mia had a habit of writing the time she had to leave the office in the upper right corner of her notebook. Today she wrote five twenty. The journey from work to Millie's school took her along a stretch of road that was often congested late in the afternoon. The nine-year-old could carry her schoolbag down to the gate by herself, but was not allowed to go home alone. Mia had arranged with a neighbour to call ahead if there was ever a day she couldn't get there in time."
+    },
+    {
+      "vi": "Cuốn sổ ấy không dùng để ghi thông tin khách. Những gì cần cho công việc đều nằm trong hệ thống được công ty cấp. Nhi chỉ ghi việc của mình, giờ đón con, hôm nào mua gạo, hôm nào gửi tiền ăn ở trường. Cô còn để một khoảng trống ở dưới cùng cho những thứ Mi dặn rồi đến sáng lại quên mất.",
+      "zh-Hans": "那本记事本不是用来记录客户信息的。工作所需的所有资料都保存在公司配备的系统里。可儿只记自己的事情、几点接孩子、哪天买米、哪天交学校的伙食费。她在最下面还留了个空白的地方，记下小米嘱咐过她、第二天早上却会忘得一干二净的事情。",
+      "en": "The notebook wasn't for recording customer information. Everything necessary for work was in the system provided by the company. Mia noted only her own tasks, the time to collect her child, the days to buy rice and the days to pay for school meals. She also left room at the bottom for the things Millie asked her to remember and would have completely forgotten about by morning."
+    },
+    {
+      "vi": "Lúc tám giờ, Nhi tới bàn, thấy một chồng yêu cầu đã được trợ lý chăm sóc khách hàng sắp xếp theo các nhóm. Những việc đơn giản như tìm hướng dẫn đổi địa chỉ liên hệ, xác định xem tính năng nào có trong gói dịch vụ hoặc hướng dẫn xuất bản sao hồ sơ thường được máy trả lời trước. Nhân viên nhận các yêu cầu còn sót hoặc những trường hợp được đưa lên vì cần xác nhận. Nhi đã dùng qua một số phiên bản hỗ trợ tự động, nhưng công cụ lần này có thể tìm các tài liệu liên quan tốt hơn, hiểu câu nói thiếu dấu hoặc câu hỏi bị ngắt giữa chừng.",
+      "zh-Hans": "上午八点，可儿来到桌前，看见一批请求已经由客服助手分好类。诸如查找更改联系地址的指南、确认某个服务套餐包含什么功能，或者指导客户导出一份档案副本之类的简单问题，一般先由机器回答。员工接手剩下的请求，或因需要确认而升级的情况。可儿以前也用过几个版本的自动化支持工具，但这一次的工具能更好地找到相关文档，理解缺少声调符号的文字或只说了一半的问题。",
+      "en": "At eight o'clock, Mia arrived at her desk to find a stack of requests already sorted into groups by the customer service assistant. Simple matters such as locating instructions to change a contact address, identifying which features were included in a service package or helping someone export a copy of a record were generally answered by the machine first. Staff picked up the unresolved requests or cases escalated because they required confirmation. Mia had used several previous versions of automated support, but the latest tool was better at finding relevant documents and understanding text written without diacritics or questions cut off halfway through."
+    },
+    {
+      "vi": "Một khách hỏi chỗ xem danh sách đơn hàng chưa xử lý. Máy chỉ đúng các bước trong phiên bản phần mềm họ đang dùng. Người ấy gửi một chữ cảm ơn rồi cuộc trò chuyện tự đóng. Nhi nhìn qua, thấy không cần bổ sung gì. Trước đây cô phải mở đúng tài liệu, kiểm tra phiên bản và gõ vài câu; cuối ngày có khi chỉ còn nhớ mình đã trả lời rất nhiều người mà không biết ai còn gặp khó khăn gì.",
+      "zh-Hans": "一位客户询问在哪里查看尚未处理的订单列表。机器准确说明了适用于客户所用软件版本的操作步骤。对方发了一个“谢谢”，对话便自动关闭。可儿看了一遍，发现没有需要补充的地方。过去她得找到正确的文档，核对版本，再敲上几句话；有时忙到一天结束，只记得自己回复过很多人，却不知道里头还有哪些人遇到了困难。",
+      "en": "A customer asked where to see the list of unprocessed orders. The machine gave the correct steps for the software version they were using. The person sent a quick thank-you and the conversation closed automatically. Mia glanced through it and saw no need to add anything. Previously, she would have had to open the correct document, verify the version and type several sentences. At the end of the day, all she could sometimes remember was responding to a great many people, with no idea which of them might still be struggling."
+    },
+    {
+      "vi": "Đến khoảng mười giờ, cô nghe tiếng một nhân viên bên cạnh gọi.",
+      "zh-Hans": "十点左右，她听见旁边一位员工叫她。",
+      "en": "At around ten, she heard an employee beside her call out."
+    },
+    {
+      "vi": "— Chị Nhi, chị nghe giúp em được không? Khách này cứ bảo muốn gặp người thật. Gọi từ danh sách chờ lên ba lần rồi.",
+      "zh-Hans": "——可儿姐，你能帮我听一下吗？这位客户老说想找真人。已经从等待队列里接进来三次了。",
+      "en": "\"Mia, can you listen to this for me? This customer keeps asking for a real person. We've pulled him from the waiting list three times already.\""
+    },
+    {
+      "vi": "Nhi nhận chuyển tiếp cuộc trò chuyện. Trên màn hình, lịch sử hiển thị nhiều câu hỏi gần giống nhau. Người khách có tài khoản quản lý của một cửa hàng vật tư, đang tìm một hồ sơ giao nhận. Hệ thống trả lời rằng hồ sơ ở trạng thái đã ghi nhận, sau đó hướng dẫn khách mở danh sách chính thức. Khách nói danh sách có hai cái. Máy giải thích rằng những hồ sơ cùng tên có thể được phân biệt bằng mã hồ sơ và khuyên khách kiểm tra lại người thực hiện. Khách lại hỏi có phải hàng đã đi hai lần không. Máy nhắc rằng trạng thái đã ghi nhận không đồng nghĩa đã hoàn tất giao hàng.",
+      "zh-Hans": "可儿接过转来的对话。屏幕上，历史记录显示许多相似的问题。客户有一家物资商店的管理账户，正在查找一条配送交接记录。系统回复说该记录状态为已登记，然后指导客户打开正式列表。客户说列表里有两条。机器解释，同名的记录可以通过记录编号来区分，并建议他核查操作人员。客户又问是不是货已经送出两次了。机器提醒，已登记的状态并不等于配送已经完成。",
+      "en": "Mia took the transferred conversation. The history on her screen displayed a number of almost identical questions. The customer had a manager's account for a supplies shop and was looking for a delivery record. The system replied that the record's status was registered, then directed him to open the official list. The customer said the list had two entries. The machine explained that records with the same name could be distinguished by their record IDs and advised him to check who had processed them. The customer asked again whether the goods had been dispatched twice. The machine reminded him that a registered status did not mean delivery had been completed."
+    },
+    {
+      "vi": "Nhi đeo tai nghe, chào người ở đầu bên kia.",
+      "zh-Hans": "可儿戴上耳机，向电话那端的人问好。",
+      "en": "Mia put on her headphones and greeted the person at the other end."
+    },
+    {
+      "vi": "— Tôi không muốn hỏi máy nữa — ông khách nói, chưa đợi cô giới thiệu hết. — Cô là người thật phải không?",
+      "zh-Hans": "——我不想再问机器了。——男客户没等她介绍完便说道，——你是真人，对吧？",
+      "en": "\"I don't want to ask the machine anymore,\" the customer said, before she'd finished introducing herself. \"You're a real person, aren't you?\""
+    },
+    {
+      "vi": "— Vâng, em là Nhi. Em nhận được cuộc gọi của bác rồi.",
+      "zh-Hans": "——是的，我叫可儿。我已经接到您的电话了。",
+      "en": "\"Yes, I'm Mia. I've got your call now.\""
+    },
+    {
+      "vi": "— Tôi nói từ sáng. Nó cứ bảo tôi có hai hồ sơ thì nhìn mã. Tôi biết nhìn mã chứ!",
+      "zh-Hans": "——我从早上就说这件事了。它老是告诉我有两条记录就去看编号。我当然知道怎么看编号！",
+      "en": "\"I've been trying to explain all morning. It keeps telling me that if I've got two records, I should look at the IDs. I know perfectly well how to read the IDs!\""
+    },
+    {
+      "vi": "Nhi đợi ông nói hết. Cô hỏi ông đang ngồi trước màn hình quản lý hay ở kho hàng. Ông bảo đang ở cửa hàng, có một chiếc máy tính và một điện thoại. Sáng nay nhân viên kho báo thấy hai mục giao nhận giống nhau, sợ viết nhầm giấy cho tài xế. Ông mở ứng dụng để hỏi thì được chuyển đi tìm mã hồ sơ.",
+      "zh-Hans": "可儿等他说完，问他现在是在管理系统的屏幕前，还是在仓库。男人说他在店里，有一台电脑和一部手机。今天早上，仓库员工报告有两条相似的配送记录，担心给司机填错单子。他打开应用求助，结果被引导去找记录编号。",
+      "en": "Mia waited until he was finished and asked whether he was sitting at the management screen or in the warehouse. He said he was at his shop with a computer and a phone. That morning the warehouse staff had reported seeing two similar delivery entries and worried that they might fill out the wrong paperwork for the driver. He'd opened the app to ask about it and had been sent to look for the record IDs."
+    },
+    {
+      "vi": "— Bác có nhìn thấy ở cạnh tên mỗi mục có một dòng trạng thái không ạ?",
+      "zh-Hans": "——您看得到每条记录名称旁边的状态栏吗？",
+      "en": "\"Can you see a status next to the name of each entry?\""
+    },
+    {
+      "vi": "— Có. Một cái bảo ghi nhận, một cái bảo chờ. Hôm qua chỉ thấy một cái thôi.",
+      "zh-Hans": "——有。一条显示已登记，另一条显示等待中。昨天我只看见一条。",
+      "en": "\"Yes. One says registered, the other says pending. There was only one yesterday.\""
+    },
+    {
+      "vi": "Nhi xin phép ông để mở phần tra cứu mà cô được quyền xem. Cô xác nhận khách đã xác thực trong hệ thống, sau đó dùng mã hồ sơ ông đọc qua đường hỗ trợ. Cả hai mục quả thật có tên gần giống, thời gian tạo cách nhau ít phút. Một mục được tạo từ biểu mẫu giao nhận, một mục từ lần đồng bộ tiếp theo của dịch vụ bên ngoài. Cô chưa thể kết luận hai mục ấy cùng dẫn tới hai lượt giao hàng.",
+      "zh-Hans": "可儿征得他的同意，打开自己有权查看的查询界面。她确认客户已经通过系统验证，随后使用客户在客服渠道报出的记录编号。两条记录的名称果然很相似，创建时间只差几分钟。一条由配送表单创建，一条来自外部服务的下一次同步。她尚不能断定两条记录是不是会导致两次配送。",
+      "en": "Mia asked his permission to open the enquiry screen that she had access to. She verified that the customer had been authenticated in the system, then used the record IDs he read out over the support channel. The two items did indeed have similar names and had been created minutes apart. One was created from a delivery form, the other from a subsequent synchronisation with an external service. She couldn't yet conclude that both records would result in separate deliveries."
+    },
+    {
+      "vi": "— Bây giờ tôi xóa một cái được không?",
+      "zh-Hans": "——那我现在能删掉一条吗？",
+      "en": "\"Can I delete one now, then?\""
+    },
+    {
+      "vi": "— Bác đừng xóa vội. Em đang kiểm tra xem mỗi cái bên kia đã nhận đến đâu. Nếu một cái đã được chuyển sang kho thì xóa ở đây chưa chắc là cách xử lý đúng.",
+      "zh-Hans": "——您先别急着删。我正在核对另一部门收到每条记录后处理到什么程度了。如果其中一条已经转到仓库，在这里删除不一定是正确的处理方法。",
+      "en": "\"Don't delete anything just yet. I'm checking how far each one has been received at the other end. If one has already been passed to the warehouse, deleting it here might not be the right way to handle it.\""
+    },
+    {
+      "vi": "Ông thở mạnh vào máy. Nhi kéo bàn phím lại gần. Cô liên hệ đội vận hành bằng một yêu cầu nội bộ, gửi những mã cần kiểm tra trong kênh được phép. Người ở đội ấy xác nhận mới chỉ có một lượt được tiếp nhận để chuẩn bị, còn hồ sơ thứ hai nằm ở hàng chờ, chưa chuyển thành một yêu cầu kho độc lập. Tuy nhiên phải xác định nguyên nhân trùng trước khi cập nhật hoặc cho phép khách can thiệp.",
+      "zh-Hans": "电话里传来男人粗重的呼吸声。可儿把键盘拉近。她通过内部请求联系运营团队，在允许使用的渠道里发送需要核查的几个编号。那边的工作人员确认，目前只收到一次备货任务，第二条记录还在等待队列中，尚未转成独立的仓库请求。不过，在更新记录或允许客户介入之前，必须确定出现重复的原因。",
+      "en": "He exhaled audibly into the phone. Mia pulled her keyboard closer. She contacted operations through an internal request, sending the necessary IDs through the authorised channel. Someone on that team confirmed that only one batch had been accepted for preparation and that the second record was still queued, not yet converted into a separate warehouse request. However, the cause of the duplication had to be established before updating anything or allowing the customer to intervene."
+    },
+    {
+      "vi": "Nhi thông báo theo từng phần.",
+      "zh-Hans": "可儿把情况分成几部分告诉他。",
+      "en": "Mia communicated the findings in stages."
+    },
+    {
+      "vi": "— Trước hết, đội kho kiểm tra mới thấy có một lượt chuẩn bị. Hồ sơ còn lại vẫn đang chờ. Để tránh phát sinh thêm việc, bác nhờ nhân viên giữ nguyên mục đang chờ giúp em.",
+      "zh-Hans": "——首先，仓库团队刚检查过，目前只有一次备货。另一条记录还在等待。为了避免产生额外的工作，请您先让员工保持等待中的那条记录不动。",
+      "en": "\"First, the warehouse team has checked and found just one preparation request. The other record is still pending. To avoid creating extra work, please ask your staff to leave the pending entry as it is.\""
+    },
+    {
+      "vi": "— Thế cái đang chờ ấy để làm gì?",
+      "zh-Hans": "——那条在等待的记录到底有什么用？",
+      "en": "\"Then what's that pending entry for?\""
+    },
+    {
+      "vi": "— Em chưa xác định được vì sao nó xuất hiện. Em sẽ chuyển nhóm phụ trách kiểm tra tiếp. Hiện giờ điều cần làm là tránh cho bên bác chuẩn bị hàng thêm một lần.",
+      "zh-Hans": "——我还没有确认它为什么会出现。我会转给负责的小组继续核查。目前要做的是避免您那边再准备一批货。",
+      "en": "\"I haven't determined why it appeared yet. I'll transfer it to the responsible team to investigate. What's important right now is preventing your side from preparing the goods a second time.\""
+    },
+    {
+      "vi": "Ông khách gọi sang hỏi nhân viên. Nhi nghe tiếng mở cửa, tiếng một người ở xa nói thứ hàng cần lấy nằm gần lối ngoài. Cô ngồi đợi. Một lúc sau ông quay lại, giọng nhỏ hơn.",
+      "zh-Hans": "男人转身喊话问自己的员工。可儿听见开门声，又听见远处有人说要取的货放在靠近外面通道的地方。她坐在那里等。一会儿后，男人又回到电话边，声音比先前小了些。",
+      "en": "The customer called out to a member of staff. Mia heard a door open, then someone in the distance saying the goods to be collected were near the outside passage. She sat and waited. A short while later he returned to the call, speaking more quietly."
+    },
+    {
+      "vi": "— Tôi nói họ để nguyên rồi. Vậy cô bảo người bên kia kiểm tra nhanh hộ.",
+      "zh-Hans": "——我让他们不动了。那你请另一边的人帮忙尽快检查。",
+      "en": "\"I've told them to leave it alone. Now could you ask your other team to check it quickly?\""
+    },
+    {
+      "vi": "— Vâng. Em gửi bác mã yêu cầu, có cập nhật em sẽ báo lại trong hệ thống. Nếu tình trạng ở kho thay đổi, bác cứ báo vào cuộc trò chuyện này.",
+      "zh-Hans": "——好的。我把请求编号发给您，有更新会通过系统通知您。如果仓库的情况有变化，您直接在这个对话里告诉我们就好。",
+      "en": "\"Certainly. I'll send you the request ID and give you an update in the system when we have one. If anything changes in your warehouse, please let us know in this conversation.\""
+    },
+    {
+      "vi": "— Cô ghi cho tôi câu lúc nãy ấy. Là chưa có hai lượt chuẩn bị.",
+      "zh-Hans": "——你把刚才那句话给我写下来。就是还没有两次备货那句。",
+      "en": "\"Write down what you just told me, would you? That there haven't been two preparation requests.\""
+    },
+    {
+      "vi": "— Em sẽ ghi rõ thời điểm kiểm tra và kết quả lúc này, để bác gửi bộ phận kho nếu cần.",
+      "zh-Hans": "——我会写明检查的时间和目前的结果，您有需要可以发给仓库部门。",
+      "en": "\"I'll record the time of the check and the current result clearly, so you can pass it to your warehouse if you need to.\""
+    },
+    {
+      "vi": "Cô tóm tắt ngắn, không khẳng định vấn đề đã được xử lý dứt điểm. Ông tìm thấy bản ghi, đọc một lượt. Khi sắp cúp máy, ông hỏi cô sẽ làm ở đây tới mấy giờ.",
+      "zh-Hans": "她简短地概括了情况，没有断言问题已彻底解决。男人找到记录，读了一遍。快挂电话的时候，他问她今天要在这里工作到几点。",
+      "en": "She wrote a brief summary without claiming that the problem had been definitively resolved. He located the record and read it through. Just before ending the call, he asked how late she would be working there today."
+    },
+    {
+      "vi": "— Em có lịch hôm nay tới hết buổi chiều. Nếu lúc đó chưa xong, yêu cầu vẫn được bàn giao tiếp, bác không cần kể lại từ đầu đâu.",
+      "zh-Hans": "——我今天的班是到下午下班。如果那时还没结束，请求会继续交接下去，您不用从头再讲一遍。",
+      "en": "\"My shift lasts to the end of the afternoon today. If it's not resolved by then, your request will be handed over. You won't have to explain everything from the beginning.\""
+    },
+    {
+      "vi": "Ông bảo được rồi, cảm ơn cô. Cuộc gọi mất gần nửa giờ. Ngoài thời gian nói chuyện còn có một quãng chờ đội vận hành phản hồi, Nhi không tranh thủ nhận cuộc gọi khác vì sợ bỏ lỡ lúc khách quay lại. Cô nhập kết quả, đính kèm phần chuyển tiếp rồi nhấc một cốc nước uống. Chiếc ghế bên cạnh đã trống, người nhân viên ban sáng vừa đi ăn trưa.",
+      "zh-Hans": "男人说行了，向她道谢。这通电话用了将近半个小时。除了交谈时间，还有一段等待运营团队答复的时间，可儿不敢趁机接其他电话，怕错过客户重新回到电话边的时候。她录入结果，附上转交部分的记录，端起水杯喝了一口。旁边的座位已经空了，早上那位员工刚去吃午饭。",
+      "en": "The man said all right and thanked her. The call had taken almost half an hour. Aside from talking, there had been a period of waiting for the operations team's response, and Mia hadn't taken another call in case she missed the customer coming back. She entered the result, attached the escalation notes and took a drink of water. The chair next to her was empty now; the employee from the morning had just gone to lunch."
+    },
+    {
+      "vi": "Việt tới tìm cô ngay sau đó. Anh phụ trách thiết kế các màn hình của sản phẩm, đôi khi ngồi dự những buổi thử nghiệm với người dùng để xem họ làm gì khi gặp lỗi. Hôm nọ, Khải đã hẹn một buổi quan sát luồng hỗ trợ mới, nhưng nhóm chưa chọn được trường hợp cụ thể.",
+      "zh-Hans": "随后卓越很快来找她。他负责设计产品界面，有时会参加用户测试，观察用户遇到错误时的行为。前些天，明凯已经约了一场观察新客服流程的活动，但小组尚未选出一个具体案例。",
+      "en": "Evan came to find her shortly afterwards. He was responsible for designing the product's screens and sometimes sat in on user tests to see what people did when they encountered an error. The other day, Alex had arranged to observe the new support flow, but the team hadn't yet picked a specific case."
+    },
+    {
+      "vi": "— Em nghe nói chị vừa nhận một cuộc khó. Có thể xin phép xem lại phần diễn biến không, để em biết người ta bấm ở đâu trước khi gọi?",
+      "zh-Hans": "——我听说你刚接了个很难的电话。能不能请你给我看看事情的经过，让我知道客户打电话之前都点了哪些地方？",
+      "en": "\"I heard you just handled a difficult call. Could I look back through what happened, so I can see where the customer clicked before calling?\""
+    },
+    {
+      "vi": "Nhi mở bản ghi cuộc trò chuyện trong phạm vi cả hai được phép xem. Việt kéo ghế tới, đọc lần lượt từng câu trả lời tự động.",
+      "zh-Hans": "可儿打开两人都有权查看的对话记录。卓越把椅子拉过来，一条一条阅读自动回复。",
+      "en": "Mia opened the conversation log within the scope both of them were authorised to see. Evan pulled up a chair and read each automated reply in turn."
+    },
+    {
+      "vi": "— Cái này nó đâu có nói sai hoàn toàn.",
+      "zh-Hans": "——这些回复也并不是完全错的。",
+      "en": "\"None of this is entirely wrong.\""
+    },
+    {
+      "vi": "— Ừ, nó trả lời đúng theo hướng dẫn. Nhưng ông ấy hỏi một chuyện khác.",
+      "zh-Hans": "——嗯，确实是按照说明回答的。但那位客户问的是另一件事。",
+      "en": "\"Yes, it replied correctly according to the instructions. But that customer was asking something else.\""
+    },
+    {
+      "vi": "Việt rê con trỏ đến câu \"có phải hàng đã đi hai lần không\".",
+      "zh-Hans": "卓越把光标移到“是不是货送出了两次”这句话上。",
+      "en": "Evan moved the cursor to the question of whether the goods had been dispatched twice."
+    },
+    {
+      "vi": "— Máy không có quyền kiểm tra bên kho nhỉ?",
+      "zh-Hans": "——机器没权限核查仓库那头的情况，对吧？",
+      "en": "\"The machine doesn't have access to check the warehouse side, does it?\""
+    },
+    {
+      "vi": "— Nó chỉ biết các trạng thái hồ sơ mà khách thấy. Không biết tình trạng chuẩn bị hàng thật. Nó cũng không được quyền yêu cầu người bên kho dừng việc. Đấy là lý do phải có một người xác nhận.",
+      "zh-Hans": "——只知道客户看得到的记录状态，不知道实际备货情况。也无权要求仓库人员停下手中的工作。这就是为什么必须有个人来确认。",
+      "en": "\"It only knows the record statuses the customer can see, not the real state of preparation. And it doesn't have the authority to ask warehouse staff to stop any work. That's why someone needs to confirm it.\""
+    },
+    {
+      "vi": "— Thế mà mình lại để nó hỏi tiếp là bác đã phân biệt mã chưa.",
+      "zh-Hans": "——可我们却让它继续问客户，您有没有分清编号。",
+      "en": "\"Yet here we've got it asking him again if he's distinguished between the IDs.\""
+    },
+    {
+      "vi": "Nhi cười.",
+      "zh-Hans": "可儿笑了。",
+      "en": "Mia smiled."
+    },
+    {
+      "vi": "— Hỏi xong nó tưởng khách chưa biết cách xem. Ông ấy thì biết rồi, chỉ đang lo xe đi hai lần.",
+      "zh-Hans": "——问完以后，它以为客户还不会查看编号。可人家已经会看了，只是担心车会跑两趟。",
+      "en": "\"The way it was asking, it thought the customer didn't know how to view them. He knew how; he was worried about the vehicle making two trips.\""
+    },
+    {
+      "vi": "Việt mở màn hình thử nghiệm. Anh đang nghiên cứu cách giúp người dùng quay lại lịch sử cuộc trò chuyện khi họ đã nhấn một lần vào trợ lý. Anh nhận thấy nút để liên hệ nhân viên phải đi qua mấy mục. Trong phần giải thích của dự án, nhóm từng lo nếu nút ấy đặt ngay trên đầu, khách sẽ bấm trước cả khi đọc hướng dẫn. Một số việc rất đơn giản sẽ lại đổ về nhân viên.",
+      "zh-Hans": "卓越打开测试界面。他正在研究用户点过助手入口以后，如何更容易回到对话历史。他注意到联系人工客服的按钮得经过好几个选项才能找到。项目说明中，小组曾担心，要是把按钮直接放在顶部，客户可能连指南都没读就点进去，一些非常简单的工作又会涌向员工。",
+      "en": "Evan opened the test interface. He was examining how to help users find their way back to the conversation history after opening the assistant. He noticed that the contact-staff button was several menu items deep. In the project notes, the team had previously worried that if the button appeared directly at the top, customers would click it before reading the guidance and a number of very simple tasks would be sent back to staff."
+    },
+    {
+      "vi": "— Chị có bao giờ gặp khách vừa mở đã muốn gặp người luôn không?",
+      "zh-Hans": "——你有没有遇见那种一打开就想找真人的客户？",
+      "en": "\"Do you ever encounter customers who open it and immediately want a real person?\""
+    },
+    {
+      "vi": "— Nhiều. Có người không quen dùng máy, có người vội. Nhưng cũng có người hỏi hai lần là hiểu, làm được luôn.",
+      "zh-Hans": "——很多。有些不习惯用机器，有些赶时间。但也有人问两次就明白了，能自己做了。",
+      "en": "\"Lots. Some aren't used to machines and some are in a hurry. But there are also people who understand after asking twice and can do it themselves.\""
+    },
+    {
+      "vi": "— Em nghĩ nếu nó không xác định được phần cần kiểm tra hoặc khách nói rõ đang cần người, phải có đường ra. Không nên cứ bắt chọn nhóm câu hỏi lại.",
+      "zh-Hans": "——我觉得，如果助手无法确定需要检查的内容，或者客户已经明确要找人，就得给他们一个出口。不应该老让人重新选择问题类别。",
+      "en": "\"I think that if it can't identify the thing that needs checking, or the customer clearly says they need a person, there should be a way out. We shouldn't keep making them select the question category again.\""
+    },
+    {
+      "vi": "— Được. Nhưng lúc chuyển nhớ gửi cả nội dung đã hỏi. Khách cũ ghét nhất kể lại chuyện hai ba lần.",
+      "zh-Hans": "——行。不过转接时记得把已经询问的内容都发过去。老客户最讨厌同样的事讲两三遍。",
+      "en": "\"Okay. But remember to send the contents of what they've already asked when you transfer them. Regular customers hate explaining the same thing two or three times.\""
+    },
+    {
+      "vi": "Trong lần thử đầu, Việt còn muốn xem khách thường nhấn vào biểu tượng nào để quay lại. Anh nhận ra biểu tượng thông báo chưa đọc và biểu tượng mở cuộc trò chuyện nằm sát nhau, trên một màn hình hẹp chúng gần như chạm vào nhau. Nhi nói có người từng mở nhầm cả buổi rồi tưởng tin của mình đã mất.",
+      "zh-Hans": "第一次试验中，卓越还想观察客户通常会点哪个图标返回。他发现未读通知图标和打开对话的图标挨得很近，在窄屏上几乎碰在一起。可儿说以前有人整整一个工作时段都点错了，以为自己的消息丢失了。",
+      "en": "In the first test, Evan also wanted to see which icon customers normally tapped to go back. He noticed that the unread notification icon and the open-conversation icon were side by side and practically touching on a narrow screen. Mia said one customer had kept opening the wrong one for an entire session and thought their messages had disappeared."
+    },
+    {
+      "vi": "Việt lấy một cuốn sổ nhỏ ghi. Anh muốn thử phương án hiển thị nút chuyển nhân viên trong những trường hợp câu trả lời không đủ căn cứ giải quyết hoặc người dùng chủ động không muốn tiếp tục với trợ lý. Phần mô tả cần làm rõ thời gian chờ; nếu phải đợi người có quyền kiểm tra, hệ thống có thể tạo yêu cầu để khách quay lại sau.",
+      "zh-Hans": "卓越拿了个小本子记下来。他想试一种方案：当回答缺乏足够依据、不能解决问题，或者用户主动表示不愿继续使用助手时，就显示转接人工客服的按钮。说明需要写清等待时间；如果要等有权限的人核查，系统可以创建请求，让客户晚些时候再回来。",
+      "en": "Evan took a small notebook and made a note. He wanted to test an option that displayed a staff-transfer button in cases where the answer lacked grounds for resolving the problem or the user actively chose not to continue with the assistant. The description needed to explain the waiting time; if they had to wait for someone authorised to do the checking, the system could create a request for the customer to return to later."
+    },
+    {
+      "vi": "Nhi dẫn anh qua khu bàn có người phụ trách thử luồng. Họ cùng chạy vài tình huống giả. Có một khách muốn đổi địa chỉ liên hệ, trợ lý đưa hướng dẫn đầy đủ để khách tự làm. Một người khác muốn xác định nhân viên nào vừa thay đổi trạng thái nhưng thông tin chỉ có thể được truy xuất bởi nhóm có quyền. Việt thử để nút hỗ trợ hiện ra sau câu giải thích. Anh nhận ra nếu đặt dòng chữ quá nhỏ thì ở trên điện thoại rất dễ bỏ qua.",
+      "zh-Hans": "可儿带他前往流程测试负责人的办公区，两人一起运行了几个模拟场景。一个客户想更改联系地址，助手给出了完整指南，客户可以自己处理。另一个客户想确认刚刚是哪位员工修改了状态，但信息只能由有权限的小组查询。卓越尝试在说明之后显示客服按钮。他意识到，要是文字放得太小，在手机上很容易被忽略。",
+      "en": "Mia took him over to the desks where the flow testing was being handled, and together they ran a few dummy scenarios. One customer wanted to change a contact address, and the assistant gave full instructions for the customer to do it unaided. Another wanted to identify which employee had just changed a status, but that information could only be retrieved by an authorised team. Evan tried showing the support button after the explanation. He realised that if the text was too small, it was easy to miss on a phone."
+    },
+    {
+      "vi": "Buổi chiều, họ mang bản ghi theo vào phòng họp. Khải đang mở mục tiêu triển khai trợ lý cho nhóm. Mục tiêu lần này không chỉ là số lượt xử lý nhanh. Ban điều hành yêu cầu giảm số câu hỏi phải chuyển tới con người trong khi vẫn giữ chất lượng. Các đơn vị cũng được yêu cầu nêu trường hợp bắt buộc cần người thật hoặc phát sinh sai sót để cập nhật phương thức xử lý.",
+      "zh-Hans": "下午，两人拿着记录进了会议室。明凯正在查看小组的助手应用目标。这一次的目标不只是快速处理的次数。管理层要求在保持服务质量的同时，减少必须转接给人工的问题数量。各单位也需要指出必须由真人处理的情况，或出现的问题，以更新处理方式。",
+      "en": "In the afternoon, they took their notes into the meeting room. Alex was looking at the team's assistant rollout objectives. This time the objective wasn't simply the number of requests dealt with quickly. Management had asked them to reduce the number of questions that had to be transferred to people while maintaining quality. Units were also expected to identify cases where human assistance was essential or errors arose, so handling methods could be updated."
+    },
+    {
+      "vi": "Một trưởng nhóm bên hỗ trợ giải thích rằng những câu hỏi đơn giản vốn chiếm rất nhiều thời gian. Nếu máy xử lý tốt, người có kinh nghiệm sẽ có thêm thời gian cho khách gặp sự cố phức tạp. Nhi đồng ý. Cô nghĩ tới những hôm mình vừa nói dở với một khách vừa phải nhận thêm mấy cuộc gọi chỉ hỏi chỗ tìm hóa đơn.",
+      "zh-Hans": "客服的一位组长解释说，简单问题原本就占去了大量时间。如果机器处理得好，有经验的人员就能花更多时间服务遇到复杂故障的客户。可儿同意。她想起那些日子，自己跟一个客户谈到一半，又得接几个只是询问在哪里找发票的电话。",
+      "en": "A support team leader explained that straightforward questions had always taken up a great deal of time. If the machine dealt with them well, experienced staff would have more time for customers facing complicated incidents. Mia agreed. She thought of the days when she was halfway through talking to one customer and had to take several more calls merely asking where to find an invoice."
+    },
+    {
+      "vi": "Việt trình bày bản thử. Khi thấy nút chuyển hiện ra rõ hơn, một người trong phòng hỏi.",
+      "zh-Hans": "卓越展示试验版本。看到转接按钮更加明显，屋里有个人问道：",
+      "en": "Evan presented the trial version. On seeing the transfer button displayed more clearly, someone in the room asked:"
+    },
+    {
+      "vi": "— Nếu làm như vậy, tỷ lệ khách chọn người thật tăng thì sao?",
+      "zh-Hans": "——要是这样做，客户选择人工客服的比例增加了怎么办？",
+      "en": "\"What if doing this increases the proportion of customers choosing a real person?\""
+    },
+    {
+      "vi": "— Cần thử để biết — Việt nói. — Hiện em thấy có người cứ quay lại cùng một chỗ, không đi tiếp được. Một lượt chuyển đúng lúc có thể giảm nhiều lượt thất bại.",
+      "zh-Hans": "——得试过才知道。——卓越说，——目前我看到有些人反复回到同一个地方，无法继续。及时的一次转接可能减少许多次失败。",
+      "en": "\"We'd have to test it to see,\" Evan said. \"Right now I've seen people keep returning to the same spot without making progress. One well-timed transfer could eliminate numerous failed attempts.\""
+    },
+    {
+      "vi": "Người kia hỏi có thể giữ nút ở một mức nhất định rồi để máy thử thêm cách trả lời không. Nhi đề nghị phân biệt những câu hỏi có thể làm rõ bằng thông tin mới và những câu hỏi mà máy chưa có quyền tra cứu. Nếu chưa có quyền thì việc bắt khách nói lại cũng không giúp thêm gì.",
+      "zh-Hans": "那人又问，能不能把按钮保持在一定的层级，然后让机器再尝试其他回答方式。可儿建议把可以用新信息澄清的问题和机器没有查询权限的问题分开。如果机器根本没有权限，那么让客户把问题重新说一遍也不会带来什么帮助。",
+      "en": "The person asked whether they could keep the button at a certain level and let the machine try an additional response. Mia suggested distinguishing between questions that could be clarified with new information and those that the machine did not have authority to investigate. If the authorisation was absent, asking the customer to repeat themselves would not help."
+    },
+    {
+      "vi": "Cuộc họp chưa chốt bản thiết kế. Họ sẽ mô phỏng thêm và xin xác nhận các chỉ số đánh giá. Khải dặn trong thời gian đó cứ áp dụng quy trình cũ, đừng tự thay đổi thông tin hiển thị cho khách đang dùng. Việt cất sổ rồi hỏi Nhi buổi sau có ngồi cùng anh thử trên điện thoại được không.",
+      "zh-Hans": "会议没有最终确定设计方案。他们会增加模拟测试，再请人确认评估指标。明凯提醒大家，在这段时间继续使用原有流程，不要擅自改动现有客户界面上显示的信息。卓越收起记事本，问可儿下一次能不能跟他一起在手机上测试。",
+      "en": "The meeting didn't finalise the design. They would run more simulations and seek approval of the evaluation metrics. Alex reminded them to keep using the old process in the meantime and not change the information displayed to existing customers without authorisation. Evan put away his notebook and asked Mia if she could test it on a phone with him next time."
+    },
+    {
+      "vi": "Trở về bàn, Nhi nhận được tin đội vận hành đã xác minh nguyên nhân hồ sơ thứ hai trong tình huống ban sáng và phối hợp với đơn vị phụ trách. Bên kia có hướng xử lý được ghi rõ, trạng thái cập nhật, xác nhận không có yêu cầu chuẩn bị hàng thứ hai. Cô nhắn cho khách kiểm tra lại, nhấn mạnh những gì đã được xác nhận và những gì không còn phải làm. Ông trả lời bằng một bức ảnh chụp góc màn hình có mã yêu cầu đã được che những thông tin không liên quan, kèm một câu cảm ơn. Cô đóng vụ việc.",
+      "zh-Hans": "回到办公桌，可儿收到消息，运营团队已经核实早上那个案例中第二条记录的产生原因，并和负责单位进行了协调。处理方向已经明确记录，状态已经更新，也确认了没有第二次备货请求。可儿发消息请客户重新检查，强调哪些情况已经确认、哪些事已经不必再做。男人回复了一张截取屏幕局部、显示请求编号且遮盖了无关信息的图片，还附了一句感谢。可儿关闭了这件事的工单。",
+      "en": "Back at her desk, Mia received word that the operations team had verified the cause of the second record in the morning's case and coordinated with the responsible unit. They had documented the resolution, updated the status and confirmed there was no second preparation request. She messaged the customer to check again, emphasising what had been verified and what no longer needed to be done. He responded with an image of a corner of his screen showing the request ID with unrelated information masked, accompanied by a thank-you. She closed the case."
+    },
+    {
+      "vi": "Trên bảng theo dõi, chuyện của ông chỉ hiện thành một lượt chuyển nhân viên và một yêu cầu hoàn tất. Cô biết số lượt ấy không có vấn đề gì nếu được nhìn cùng bối cảnh. Nhưng nếu đem so với những khách tự tìm được chỗ xem đơn hàng, vụ việc của ông có thời gian xử lý lâu hơn nhiều. Phần dễ nhìn nhất trên bảng có lẽ cũng là phần ít nói được vì sao.",
+      "zh-Hans": "在追踪面板上，他的事只显示为一次人工转接和一条已完成的请求。可儿知道，如果与背景情况一同查看，这些次数本身没有问题。但如果和那些自行找到订单列表的客户相比，他的案例处理时间长得多。也许整个面板上最容易看清的那部分，恰恰最不能说明原因。",
+      "en": "On the tracking dashboard, his case appeared only as one transfer to an employee and one completed request. Mia knew those counts posed no problem if considered alongside their context. But compared with customers who found their way to the order list on their own, his case had taken much longer to resolve. Perhaps the clearest figures on the dashboard were also the ones least able to explain why."
+    },
+    {
+      "vi": "Một thông báo hiện lên nhắc nhân viên kiểm tra mức đạt mục tiêu trong tuần. Nhi bấm vào, ghi chú vụ việc cần được xem theo nhóm phức tạp. Rồi cô kéo cuốn sổ lại, giật mình vì đã hơn năm giờ. Cô gửi nốt một tin nhắn bàn giao, tắt máy đúng lúc Việt đi ngang qua.",
+      "zh-Hans": "一条通知弹出来，提醒员工查看本周目标的达成情况。可儿点进去，做了一个备注，说明这起事件需要按复杂情况归类查看。随后她拉过记事本，突然发现已经过了五点。她发完最后一条交接消息，关了电脑，正好卓越从旁边经过。",
+      "en": "A notification popped up reminding staff to check progress on the week's targets. Mia clicked it and added a note that the case should be viewed in the complex group. Then she pulled her notebook over and was startled to find it was past five. She sent one last handover message and turned off the computer just as Evan walked past."
+    },
+    {
+      "vi": "— Chị về à? Hôm nay em định nhờ chị xem lại bản nhỏ trên điện thoại đấy.",
+      "zh-Hans": "——你下班啦？我今天还打算请你看看手机上的小版本呢。",
+      "en": "\"Leaving already? I was going to ask you to look at the small-screen version on my phone today.\""
+    },
+    {
+      "vi": "— Mai nhé, chị đón con.",
+      "zh-Hans": "——明天吧，我得接孩子。",
+      "en": "\"Tomorrow. I have to collect my daughter.\""
+    },
+    {
+      "vi": "Anh giơ tay ra hiệu đã hiểu. Nhi đi xuống, tới trường đúng lúc cổng bắt đầu vắng. Mi chạy ra, cầm tờ giấy cô giáo phát, khoe đã được chọn trực nhật cùng bạn thân vào thứ sáu. Cô hỏi con làm gì khi trực nhật. Con bé nói lau bảng, xếp ghế và kiểm tra xem có bạn nào quên hộp bút.",
+      "zh-Hans": "他举起手表示明白。可儿下楼，赶到学校时，校门口的人刚开始变少。小米跑过来，拿着老师发的纸，兴奋地说自己被选中星期五和好朋友一起值日。可儿问女儿值日时要做什么。小姑娘说要擦黑板、整理椅子，还要检查有没有同学忘拿文具盒。",
+      "en": "He raised a hand to show he understood. Mia went downstairs and reached the school just as the gate was beginning to empty. Millie came running out holding a sheet her teacher had given her, proudly announcing she had been chosen to do classroom duty with her best friend on Friday. Mia asked what she had to do when on duty. Her daughter said they would clean the board, arrange the chairs and check whether anyone had left their pencil case behind."
+    },
+    {
+      "vi": "Trên đường về, Mi hỏi mẹ hôm nay đã nói chuyện với nhiều người không.",
+      "zh-Hans": "回家的路上，小米问妈妈今天和很多人说话了吗。",
+      "en": "On the way home, Millie asked if her mother had talked to a lot of people that day."
+    },
+    {
+      "vi": "— Cũng khá nhiều. Có một bác lo hàng của bác bị giao hai lần.",
+      "zh-Hans": "——还挺多的。有一位叔叔担心自己的货被送两次。",
+      "en": "\"Quite a few. There was a man worried that his goods would be delivered twice.\""
+    },
+    {
+      "vi": "— Thế mẹ tìm được cho bác chưa?",
+      "zh-Hans": "——那妈妈帮叔叔查到了吗？",
+      "en": "\"Did you find it out for him?\""
+    },
+    {
+      "vi": "— Tìm được chỗ cần kiểm tra rồi, người khác giúp mẹ xem nốt.",
+      "zh-Hans": "——找到要查的地方了，又有别的人帮妈妈把剩下的检查完。",
+      "en": "\"I found out where to check, and other people helped me do the rest of the checking.\""
+    },
+    {
+      "vi": "Mi gật đầu, nhìn ra đường. Cô bé chưa nghe nói đến các mục tiêu mới của bộ phận, cũng không hỏi mẹ mất bao lâu mới giải quyết việc đó. Nó chỉ mải kể chuyện một bạn cùng bàn làm mất thước nhưng máy chiếu trong lớp lại không bị hỏng như hôm qua.",
+      "zh-Hans": "小米点点头，望向外面的路。小姑娘还没听说过部门的新目标，也没问妈妈花了多久才解决那件事。她只顾着说起同桌丢了尺子，而教室的投影仪没有像昨天一样坏掉。",
+      "en": "Millie nodded and looked out at the road. She hadn't heard about the department's new targets and didn't ask how long it had taken her mother to resolve the matter. She was busy telling her how the child who sat beside her had lost a ruler, but the projector in their classroom hadn't broken like it had yesterday."
+    },
+    {
+      "vi": "Nhi lắng nghe, thỉnh thoảng nhắc con đi sát vào phía mình. Cô vẫn thích những lúc xử lý được một việc khó. Giờ cô còn có thể giúp người đang cần mà không phải ngắt quãng vì những câu hỏi giản đơn. Chỉ có điều cô chưa biết, khi đến lúc đếm những việc đã làm, người ta sẽ dành chỗ nào cho những cuộc gọi như của ông khách ban sáng.",
+      "zh-Hans": "可儿认真听着，不时提醒女儿靠近自己走。她还是喜欢解决难题的时候。如今她帮助真正有需要的人还可以不被那些简单问题打断。只是她还不知道，到了清点已经完成的工作的时候，人们会把早上那位客户那样的电话放在哪个位置。",
+      "en": "Mia listened, occasionally telling her daughter to walk closer to her side. She still liked the feeling of resolving a difficult matter. Now she could also help people who truly needed assistance without being interrupted by simple questions. The only thing she didn't know was where people would make room for calls like the one from that morning's customer when it came time to count the work that had been done."
+    },
+    {
+      "vi": "Ở nhà, Mi lấy hộp bút ra, nhờ mẹ giúp tìm một cục tẩy đã rơi xuống đáy cặp. Nhi cúi xuống, lấy từng quyển sách và một chiếc khăn đã dùng từ buổi trưa. Mi bảo chắc mẹ tìm nhanh hơn nó. Cô đưa cục tẩy cho con rồi xếp lại đồ vào cặp, để sáng mai hai mẹ con không phải đi tìm nữa.",
+      "zh-Hans": "回到家里，小米拿出文具盒，请妈妈帮忙找一块掉进书包底下的橡皮。可儿弯下腰，一本一本拿出书，又取出了一块中午用过的手帕。小米说妈妈找起来肯定比自己快。她把橡皮递给女儿，然后重新把东西放回书包里，省得母女俩明天早上还得找一遍。",
+      "en": "At home, Millie took out her pencil case and asked her mother to help find an eraser that had fallen to the bottom of her bag. Mia bent down and took out the books one by one, along with a handkerchief that had been used at lunchtime. Millie said her mother would probably be quicker at finding it than she was. Mia handed her the eraser and put everything back into the bag so neither of them would have to search for it again the following morning."
+    }
+  ]
+}

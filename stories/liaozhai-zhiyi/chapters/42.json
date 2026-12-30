@@ -1,0 +1,19 @@
+{
+  "volume": 1,
+  "chapter": 42,
+  "hui": null,
+  "chapter_title": {
+    "zh-Hant": "蛇癖",
+    "en": "A Taste for Snakes",
+    "vi": "Tật mê ăn rắn"
+  },
+  "translation_style": "Modern Literary English",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "zh-Hant": "王蒲令之僕呂奉寧，性嗜蛇。每得小蛇，則全吞之如啖蔥狀；大者以刀寸寸斷之，始掬以食。嚼之錚錚，血水沾頤。且善嗅，嚐隔牆聞蛇香，急奔牆外，果得蛇盈尺。時無佩刀，先齧其頭，尾尚蜿蜒於口際。",
+      "en": "Lü Fengning, servant to Magistrate Wang of Pu, had a passion for snakes. Whenever he got hold of a small one he swallowed it whole as casually as if it were a scallion. A big one he first cut into inch-long pieces, then scooped them up by the handful to eat. He crunched away noisily, bloody juices running down his chin. He had a fine nose too. Once he caught the delicious scent of snake through a wall. He dashed round to the other side and sure enough caught one a full foot long. Having no knife with him, he bit into the head first. The tail was still wriggling at the corner of his mouth.",
+      "vi": "Lã Phụng Ninh, người hầu của quan huyện họ Vương ở Bồ, vốn nghiện ăn rắn. Gặp rắn nhỏ, hắn nuốt sống nguyên con như ăn hành. Con lớn thì lấy dao cắt từng khúc một tấc, rồi vốc lên ăn. Hắn nhai rau ráu, máu loãng ướt đẫm cằm. Mũi hắn lại thính. Có lần cách một bức tường mà ngửi thấy mùi rắn thơm, vội chạy ra ngoài tường, quả bắt được con rắn dài đến một thước. Bấy giờ không mang dao bên mình, hắn cắn đầu ăn trước, đuôi rắn vẫn còn ngoằn ngoèo bên mép."
+    }
+  ]
+}

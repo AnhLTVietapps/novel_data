@@ -1,0 +1,289 @@
+{
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "chapter": 2,
+  "chapter_title": {
+    "zh-Hans": "第2章 — 清晨的信号",
+    "en": "Chapter 2 — The Morning Signal",
+    "vi": "Chương 2 — Tín hiệu buổi sáng"
+  },
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Trần Bắc Sơn đang ở phía nhà kho khi Lục Viễn chạy tới. Ông ngồi bên một cái bàn thấp, xem lại phiếu phân công cho mấy người đi kiểm tra vùng gần trạm ngày mai. Nghe tin phòng vô tuyến gọi, ông đậy nắp bút, lấy áo khoác treo trên lưng ghế, bảo cậu cứ đi trước.",
+      "zh-Hans": "陆远跑来的时候，陈北山正在仓库那头。他坐在一张矮桌旁，查看分派几个人明天去检查东站周边区域的单子。听说无线电室来叫他，他盖好笔帽，拿起椅背上的外衣，叫陆远先过去。",
+      "en": "Conrad Ridge was over by the storehouse when Elias West came running. He was sitting at a low table, reviewing the assignments for several people who were to inspect the area near the station the next day. Hearing that the radio room had called, he capped his pen, took the coat from the back of his chair, and told Elias West to go ahead."
+    },
+    {
+      "vi": "Hai người đến nơi đã có ba nhân viên trực đứng quanh máy. Người ngồi ở bộ thu vừa vặn lại núm, lấy tai nghe xuống cho Bắc Sơn nghe phần âm cuối. Có tiếng lạo xạo kéo dài, xen giữa là ba âm tiết ngắn, rồi tiếng nhiễu trở lại như lúc đầu.",
+      "zh-Hans": "两人到时，已有三名值班人员围在机器旁。坐在接收机前的人刚重新调了旋钮，摘下耳机让北山听最后那段声音。一阵持续的沙沙声中夹着三个短促的音节，随后又恢复成最初的干扰声。",
+      "en": "When they arrived, three radio operators were already gathered around the equipment. The one at the receiver had just adjusted the dial and took off his headphones to let Conrad hear the last sound. There was a prolonged crackle interrupted by three short syllables, then the interference returned to its original state."
+    },
+    {
+      "vi": "— Các anh thu ở tần số nào? — Bắc Sơn hỏi.",
+      "zh-Hans": "——你们是在哪个频率收到的？——北山问。",
+      "en": "“What frequency did you receive it on?” Conrad asked."
+    },
+    {
+      "vi": "Người trực chỉ trên tờ sổ đặt bên bàn. Anh đã ghi giờ bắt đầu, máy thu, hướng anten, mức tín hiệu. Phần nghe được rất ít, chưa chắc có phải tiếng người nói. Anh còn định để qua lượt trực sau, nhưng có mấy lần tưởng nghe thấy cách người ta xưng tên một trạm. Lục Viễn đứng phía sau, chép lại những phần cậu được yêu cầu.",
+      "zh-Hans": "值班员指着桌旁的簿子。他已记下开始时间、接收机、天线方向和信号强度。听到的内容很少，还不能肯定是不是人在说话。他本来还打算等到下一班值班，但有几次似乎听到有人在报某个站点的名字。陆远站在后面，把要求记录的部分抄下来。",
+      "en": "The operator pointed to the notebook beside the table. He had recorded the starting time, receiver, antenna direction, and signal strength. Very little was audible, and he could not be sure it was human speech. He had originally intended to leave it until the next shift, but several times he thought he heard someone identifying a station. Elias West stood behind him, copying down the information he was asked to record."
+    },
+    {
+      "vi": "Họ đợi thêm. Không có tiếng nào rõ hơn xuất hiện. Bắc Sơn giao người trực ghi nhận nếu tín hiệu trở lại, không đổi thiết bị khi chưa ghi trạng thái cũ. Ông bảo Lục Viễn hôm nay về nhà, sáng mai tới đây sớm, mang sổ và phần bản đồ cũ của phía tây từ phòng khảo sát.",
+      "zh-Hans": "他们继续等了一会儿，没有再出现更清楚的声音。北山交代值班员，如果信号重新出现就做好记录，未记下设备原始状态之前不要更换设备。他让陆远今天先回家，明早早点过来，从勘察室带上记录簿和西边区域的旧地图。",
+      "en": "They waited a little longer. No clearer sound appeared. Conrad told the operator to record the signal if it returned and not to change the equipment before recording its previous state. He told Elias West to go home for the day and come back early the next morning, bringing the log and the old maps of the western region from the survey room."
+    },
+    {
+      "vi": "Cậu thấy mớ rau trong túi đã héo bớt, mới nhớ mẹ còn đợi mình.",
+      "zh-Hans": "他发现袋里的那把菜已经有些蔫了，这才想起母亲还在等他。",
+      "en": "He noticed that the greens in his bag had wilted a little, and only then remembered that his mother was waiting."
+    },
+    {
+      "vi": "Đêm ấy bà đun nồi canh củ cải. Cậu kể phòng trực có một tín hiệu không rõ ở hướng xa, nói họ chưa biết là ai. Mẹ bảo trước đây ở một khu có nhiều phương tiện qua đường, cứ nghe tiếng radio nhiễu là có người nhầm với tin của khu khác. Cậu hỏi bà có nhớ đài nào hay phát chứ. Bà nói thời ấy đài nhiều, nhưng lâu rồi không còn nhớ giờ phát từng chương trình. Bà đặt một cái bát xuống bàn, hỏi ngày mai cậu có được ăn sáng ở nhà không.",
+      "zh-Hans": "那天晚上，她煮了一锅萝卜汤。他说值班室收到了一个来自远处的不明信号，还不知道是谁。母亲说，以前在车辆往来很多的地方，每当听到收音机里的干扰，就有人把它误认成别的地区的消息。他问她是否还记得哪些电台经常播音。她说那时电台很多，但那么久了，已经不记得各节目的播出时间。她把一个碗放到桌上，问明天他能不能在家吃早饭。",
+      "en": "That evening she made a pot of radish soup. He told her the radio room had picked up an unclear signal from a distant direction and that they did not know who it was. His mother said that in places where many vehicles had once passed, people would mistake radio interference for news from somewhere else. He asked if she remembered any stations that broadcast regularly. She said there had been many stations then, but after so long she no longer remembered when each program aired. She set a bowl on the table and asked whether he would have breakfast at home the next morning."
+    },
+    {
+      "vi": "— Con tới phòng vô tuyến sớm. Mẹ để lại cho con ít cơm nguội cũng được.",
+      "zh-Hans": "——我得早点去无线电室。您给我留点冷饭也行。",
+      "en": "“I have to get to the radio room early. You can leave me some cold rice.”"
+    },
+    {
+      "vi": "Bà cất phần cơm vào hộp, đợi cậu rửa bát rồi giục đi ngủ. Cậu nằm nghe những tiếng sắt nhỏ va vào nhau ngoài sân, có người thu dọn xe kéo sau ca. Trên trần nhà còn một vết nước thấm chưa được sơn. Cậu muốn biết người ở đầu bên kia là ai, họ đang ở đâu, nhưng những âm chưa rõ không đủ để trả lời câu nào. Cậu ngủ được một giấc, tỉnh khi ngoài cửa sổ vẫn còn tối.",
+      "zh-Hans": "她把饭装进盒子里，等他洗完碗便催他去睡觉。他躺着听院外细碎的铁器碰撞声，有人在下班后收拾手推车。天花板上还有一块没刷漆的渗水痕迹。他想知道另一头是什么人，他们在哪里，可那些听不清的音节不足以回答任何一个问题。他睡了一觉，醒来时窗外仍是一片黑暗。",
+      "en": "She packed the rice into a container, waited for him to wash the dishes, then urged him to go to bed. He lay listening to small metallic clinks in the yard as someone put away a handcart after their shift. A water stain on the ceiling had not yet been painted over. He wanted to know who was on the other end and where they were, but the indistinct sounds could not answer either question. He slept for a while and woke while it was still dark outside."
+    },
+    {
+      "vi": "Sáng hôm sau phòng vô tuyến mở đèn từ sớm. Người trực mới đang nhận bàn giao từ người đã gọi Bắc Sơn hôm qua. Hai người thay phiên kiểm lại cuốn sổ ghi tín hiệu. Trong góc, một chiếc đồng hồ treo tường có kim phút hơi lệch so với đồng hồ đặt cạnh bàn. Lục Viễn mang hai tấm bản đồ đã gấp từ phòng khảo sát tới, hỏi ông Sơn đâu. Người trực bảo ông ở phía anten, lát nữa xuống.",
+      "zh-Hans": "第二天一早，无线电室就亮了灯。新来的值班员正和昨天叫北山过来的那人交接。两人轮流核对信号记录簿。角落里，墙上钟表的分针与桌旁的钟略有偏差。陆远从勘察室拿来两张折好的地图，问陈队在哪里。值班员说他在天线那边，一会儿就下来。",
+      "en": "The radio room had its lights on early the next morning. The new operator was taking over from the one who had called Conrad the day before. They took turns checking the signal log. In the corner, the minute hand of the wall clock differed slightly from the clock beside the table. Elias West brought two folded maps from the survey room and asked where Ridge was. The operator said he was by the antenna and would come down shortly."
+    },
+    {
+      "vi": "Cậu ngồi vào phần ghế trống, đặt cuốn sổ bên cạnh, đợi tới lượt có thể nghe. Tần số đã được dò lại gần mức ghi hôm qua. Trong khoảng đầu chỉ có tiếng thở đều đều của nhiễu. Cậu nghe một người ở vị trí phía sau thử liên lạc với đội kiểm tra gần trạm bằng máy khác. Hai thiết bị đặt cách nhau, các lần phát được ghi để tránh nhầm với tín hiệu ngoài.",
+      "zh-Hans": "他坐到空椅上，把记录簿放在身旁，等待可以监听的时刻。频率已经重新调到与昨天记录的数值相近。起初只有干扰声均匀地起伏，仿佛呼吸一般。他听见后方有人用另一台机器试着联系在东站附近巡查的队伍。两台设备分开放置，每次发射都有记录，以免与外部信号混淆。",
+      "en": "He sat in an empty chair, set the log beside him, and waited for an opportunity to listen. The frequency had been tuned back to nearly the reading recorded the day before. At first there was only the steady breathing sound of interference. He heard someone behind him try to contact a team inspecting the station's surroundings using a different radio. The two devices were kept apart, and each transmission was recorded to avoid mistaking it for an outside signal."
+    },
+    {
+      "vi": "Đến lúc ánh sáng lọt qua cửa phòng, loa rè lên một tiếng, sau đó có người nói.",
+      "zh-Hans": "等光线从门口透进来时，扬声器突然发出一声杂响，随后有人开口说话。",
+      "en": "By the time light entered through the doorway, the speaker gave a burst of static, and then someone spoke."
+    },
+    {
+      "vi": "— ...Tân... có nơi nào... thu...",
+      "zh-Hans": "——……新……有没有地方……收到……",
+      "en": "“…xin… is there anywhere… receiving…”"
+    },
+    {
+      "vi": "Người trực giơ tay bảo im. Bắc Sơn từ hành lang bước vào, đứng sau lưng anh ấy. Không ai hỏi ngay nghe thấy tên gì. Họ nhìn người bên bàn ghi lại từng chữ phân biệt được. Một lúc sau tiếng nói trở lại.",
+      "zh-Hans": "值班员举手示意安静。北山从走廊进来，站在他身后。没人急着问听到了什么名字。大家看着桌旁的人把能分辨的字逐一记下来。过了一会儿，声音又出现了。",
+      "en": "The operator raised a hand for silence. Conrad entered from the corridor and stood behind him. Nobody immediately asked what name they had heard. They watched the person at the desk write down each word he could distinguish. After a while the voice returned."
+    },
+    {
+      "vi": "— ...Minh Tân... gọi phía ngoài... nghe rõ xin trả lời...",
+      "zh-Hans": "——……明新……呼叫外面……听清请回答……",
+      "en": "“…Mingxin… calling outside… please respond if you can hear us…”"
+    },
+    {
+      "vi": "Lục Viễn nghe được tên Minh Tân. Cậu đã nhìn thấy nó trên bản đồ nhiều lần. Chỗ ấy được đánh dấu bằng một cụm phố và một ký hiệu bên tuyến quốc lộ chạy về phía tây. Cậu chưa từng thấy hình ảnh nào của thành phố từ sau những năm đầu Giao Thoa.",
+      "zh-Hans": "陆远听清了明新这个名字。他在地图上见过许多次。那里标着一片街区和一处符号，位于通往西边的国道沿线。交汇发生后的最初几年以后，他从未见过那座城市的任何影像。",
+      "en": "Elias West caught the name Mingxin. He had seen it on the map many times. It was marked by a cluster of streets and a symbol on the national highway running west. He had never seen any images of the city dating from after the first years following the Convergence."
+    },
+    {
+      "vi": "Bắc Sơn cúi xuống cạnh máy.",
+      "zh-Hans": "北山俯身靠近机器。",
+      "en": "Conrad bent down beside the radio."
+    },
+    {
+      "vi": "— Đề nghị phát câu hỏi theo phương thức liên lạc thông thường. Chỉ xưng trạm, hỏi nơi phát và người giữ máy.",
+      "zh-Hans": "——按通常的联络方式发问。只报站名，问发射地点和操作机器的人。",
+      "en": "“Transmit a question using the usual contact procedure. Identify only our station, and ask where the signal is being sent from and who is operating the radio.”"
+    },
+    {
+      "vi": "Người trực làm theo, đọc tên Trạm Đông, hỏi phía kia có phải đang ở Minh Tân hay không. Đáp lại là một âm rè rất cao, tiếng nói đứt giữa hai câu. Một lát sau họ nghe được chữ \"phải\". Người ở đầu bên kia đọc thêm vài từ ngắn, nhưng nửa sau bị cắt bởi tiếng sột soạt.",
+      "zh-Hans": "值班员照做，报出东站的名字，询问对方是否在明新。回答是一阵尖锐的干扰声，话音在两句话之间断掉。过了一会儿，他们听见一个“是”字。另一头的人又说了几个短词，后半截却被沙沙声切断。",
+      "en": "The operator did as instructed, identified East Station, and asked if the people on the other end were in Mingxin. A high-pitched burst of static answered, with the voice breaking between two sentences. A little later they heard the word “yes.” The person on the other end said a few more short words, but the second half was cut off by rustling interference."
+    },
+    {
+      "vi": "Bắc Sơn yêu cầu lặp bốn câu ngắn, mỗi câu một thông tin. Người trực hỏi tên nơi, khu vực đặt bộ phát, có người đang trao đổi trực tiếp hay không, phía đó có thể tiếp tục liên lạc sau lúc tín hiệu mất không. Ông nhắc không cung cấp thêm thông tin về Trạm Đông, nhất là đường tiếp cận và dự trữ hàng, khi chưa biết người đang nghe có đúng là người ở thành phố ấy.",
+      "zh-Hans": "北山要求把四个简短的问题再问一遍，每个问题只问一项信息。值班员询问地点名称、发射机所在区域、是否有人正在实时通话，以及信号中断后能不能继续联络。北山提醒，在弄清收听者是否确实身处那座城市之前，不要透露东站的更多信息，尤其不要透露进站路线和物资储备。",
+      "en": "Conrad asked him to repeat four short questions, each seeking one piece of information. The operator asked the name of the place, the area where the transmitter was located, whether someone was communicating live, and whether they could continue contacting one another after the signal vanished. Conrad reminded him not to provide further information about East Station, particularly its approach routes and reserves, until they knew whether the listener really was in that city."
+    },
+    {
+      "vi": "Lục Viễn chép câu hỏi thành từng dòng. Mỗi khi nghe được một cụm rõ, cậu đánh dấu ở bên phải giờ đọc từ đồng hồ cơ cạnh bàn. Một người khác ghi thêm trạng thái máy và sự thay đổi của tín hiệu. Chỗ nào đứt hẳn, hai người để trống. Họ không tự đoán người nói đã dùng từ gì.",
+      "zh-Hans": "陆远将问题逐行抄下。每听清一组词，他就在桌边机械钟表所读时间的右侧做个标记。另一个人补记机器状态和信号变化。彻底中断的地方，两人都留空，不去猜测说话者用的是哪个词。",
+      "en": "Elias West copied each question onto a separate line. Whenever he heard a clear phrase, he marked it to the right of the time read from the mechanical clock beside the desk. Another person recorded the equipment status and changes in the signal. Where the speech dropped out completely, the two left blanks. They did not guess which words the speaker had used."
+    },
+    {
+      "vi": "— ...trường nghề... mái... cột phát...",
+      "zh-Hans": "——……职业学校……屋顶……发射塔……",
+      "en": "“…vocational school… roof… transmission mast…”"
+    },
+    {
+      "vi": "Người trực ngẩng lên. Anh đề nghị bên kia cho biết tên cũ của trường, đọc từng nhóm từ riêng.",
+      "zh-Hans": "值班员抬起头。他请对方告知学校的旧名，每组词分开读。",
+      "en": "The operator looked up. He asked the other side for the school's old name, reading each group of words separately."
+    },
+    {
+      "vi": "— ...cơ... điện... gần đường vòng... Minh Tân...",
+      "zh-Hans": "——……机……电……环路附近……明新……",
+      "en": "“…mechanical… electrical… near the ring road… Mingxin…”"
+    },
+    {
+      "vi": "Âm thanh lại mất. Lục Viễn mở bản đồ. Trên đó gần khu Minh Tân có một ký hiệu trường dạy nghề, nằm cạnh một đường nhánh đổ ra quốc lộ. Phần tên công trình được in rất nhỏ. Cậu lấy kính lúp đặt lên tờ giấy, xem ký hiệu có thực sự nằm bên một đoạn đường vòng hay không.",
+      "zh-Hans": "声音又消失了。陆远展开地图。明新附近有一处职业学校的符号，位于一条通向国道的支路旁。建筑名称印得很小。他拿来放大镜，仔细查看符号是否确实位于一段环路旁。",
+      "en": "The sound vanished again. Elias West unfolded the map. Near Mingxin was a symbol for a vocational school beside a branch road leading onto the national highway. The name of the building was printed in tiny letters. He placed a magnifying glass over the paper to see whether the symbol really stood near a section of ring road."
+    },
+    {
+      "vi": "Bắc Sơn nhìn tấm bản đồ và chỉ cho cậu bản thứ hai, bảo tìm ký hiệu tương ứng. Đây là bản cũ dùng cho việc bố trí hạ tầng, không phải bản khảo sát gần đây. Trường nghề được ghi ở cả hai, tên có cách rút gọn khác nhau. Một người biết bản đồ cũ có thể đọc đúng chi tiết ấy. Nó có giá trị đối chiếu, không đủ để xác định nguồn tín hiệu.",
+      "zh-Hans": "北山看了看地图，又指着第二张让他找出对应的符号。那是过去用于基础设施规划的地图，并非近期测绘成果。两张地图上都标出了职业学校，只是名称的缩写方式不同。熟悉旧地图的人也可能说对那个细节。它可以用于核对，却不足以确认信号来源。",
+      "en": "Conrad examined the map and indicated the second one, telling him to find the corresponding symbol. This was an old infrastructure planning map, not a recent survey. The vocational school appeared on both, its name abbreviated differently. Anyone familiar with the old maps could have given that detail correctly. It was useful corroboration but not enough to identify the source of the signal."
+    },
+    {
+      "vi": "Cả phòng đợi thêm. Người trực thử gọi lại theo cùng cách hỏi, chỉ thu được một câu nghe như nói rằng máy mới sửa xong. Có một từ giống \"mái\", một câu lửng về \"phía này\". Rồi tín hiệu biến mất.",
+      "zh-Hans": "整屋人继续等待。值班员按同样的方式再次呼叫，只收到一句听起来像是在说机器刚修好。有一个词像是“屋顶”，还有一句没说完的“这一边”。然后信号消失了。",
+      "en": "The whole room waited longer. The operator called again using the same questions, receiving only a sentence that sounded like a statement that the equipment had just been repaired. There was a word resembling “roof,” and an unfinished phrase about “this side.” Then the signal vanished."
+    },
+    {
+      "vi": "Phương Cảnh tới khi loa đã trở lại trạng thái bình thường. Ông nhìn các ghi chú trước, hỏi những từ nào cả hai người cùng nghe, từ nào chỉ một người nhận ra. Lục Viễn đưa sổ cho ông xem, nói từ \"Minh Tân\" rõ nhất ở lần thứ hai, chữ \"trường nghề\" nghe được hai lần, còn một số đoạn là cách người trực diễn giải. Phương Cảnh khoanh riêng các từ có độ chắc chắn cao.",
+      "zh-Hans": "方景到达时，扬声器已恢复正常状态。他先查看笔记，问哪些词两个人都听到了，哪些只有一人辨认出来。陆远把记录簿给他看，说“明新”第二次听得最清楚，“职业学校”听到两次，其余一些片段是值班员的解释。方景将可信度高的词单独圈起来。",
+      "en": "Felix Ford arrived when the speaker had returned to its normal state. He looked at the notes first and asked which words both listeners had heard and which only one person had recognized. Elias West showed him the log and said “Mingxin” had been clearest the second time, that “vocational school” had been heard twice, and that some other fragments were the operator's interpretations. Felix Ford circled the words with high certainty separately."
+    },
+    {
+      "vi": "— Không ghép thành câu hoàn chỉnh, nhất là khi chưa có bản ghi được nghe lại ở trạng thái tốt.",
+      "zh-Hans": "——不要拼成完整句子，尤其还没有能够在良好状态下重新听取的录音。",
+      "en": "“Don't join them into complete sentences, particularly before we have a recording we can listen to again under good conditions.”"
+    },
+    {
+      "vi": "Người trực có ghi dữ liệu âm thanh. Ông đề nghị lưu nguyên dữ liệu, cả phần nhiễu, để người khác có thể kiểm tra độc lập. Ông còn hỏi máy thu dùng nguồn gì, trước lúc tín hiệu vào có thay đổi nguồn điện hoặc người trực đổi thiết lập không. Người trực bảo mọi thứ đang trong ca bình thường. Ông ghi nhận, không gạt đi khả năng một người ở nơi khác phát lại tín hiệu cũ hoặc một thiết bị còn hoạt động theo chế độ định kỳ.",
+      "zh-Hans": "值班员录下了音频。方景建议保留原始数据，包括干扰部分，以便他人独立检查。他又问接收机用的是什么电源，信号进入之前是否换过供电，或值班员有没有调整设置。值班员说一切都按正常轮班进行。他做了记录，没有排除某人在其他地方重播旧信号，或某台设备仍在定时运行的可能。",
+      "en": "The operator had recorded the audio. Felix Ford suggested preserving the original data, including the interference, so someone else could inspect it independently. He also asked what powered the receiver and if there had been any changes to the power supply or operator settings before the signal arrived. The operator said everything had been proceeding normally for the shift. Felix Ford noted this, not dismissing the possibility that someone elsewhere was replaying an old signal or that equipment was still operating on a timed cycle."
+    },
+    {
+      "vi": "Bắc Sơn lấy tờ bản đồ trải rộng trên bàn bên cạnh. Minh Tân nằm cách Trạm Đông chừng tám mươi cây số theo quốc lộ cũ. Ông dùng bút đặt một dấu nhỏ ở vị trí cổng của Trạm Đông, rồi chỉ đoạn đường họ đã có kết quả khảo sát ở vùng ổn định. Phần còn lại đi qua những chỗ đã lâu không có thông tin đầy đủ.",
+      "zh-Hans": "北山将地图铺在旁边的桌上。按旧国道计算，明新距东站约八十公里。他用笔在东站大门的位置画了个小记号，随后指出稳定区内已经有勘察结果的路段。余下路段经过很久没有完整信息的地方。",
+      "en": "Conrad spread the map across the neighboring table. Mingxin was about eighty kilometers from East Station along the old national highway. With his pen he marked the station gate, then indicated the stretch of road within the stable zone for which they already had survey results. The rest passed through places about which they had lacked complete information for a long time."
+    },
+    {
+      "vi": "— Trước kia từ đây tới đó mất một buổi không? — Lục Viễn hỏi.",
+      "zh-Hans": "——以前从这里到那里要半天吗？——陆远问。",
+      "en": "“Did it used to take half a day to get there?” Elias West asked."
+    },
+    {
+      "vi": "— Nếu đường tốt, không cần một buổi.",
+      "zh-Hans": "——路好的话，用不了半天。",
+      "en": "“Not half a day if the road was good.”"
+    },
+    {
+      "vi": "— Vậy mười bảy năm trước sao mình không tìm đến?",
+      "zh-Hans": "——那十七年前为什么没去找呢？",
+      "en": "“Then why didn't we go looking seventeen years ago?”"
+    },
+    {
+      "vi": "Bắc Sơn nói những năm đầu có người đã cố đi theo nhiều tuyến, thu được nhiều kết quả khác nhau. Chặng có thể đi tới hôm ấy không nhất thiết đi được hôm sau. Mười bảy năm là thời gian từ lúc nhận tin liên lạc cuối cùng có thể xác nhận được từ Minh Tân, không phải thời gian mọi người bỏ mặc không tìm. Một vài ghi chép chỉ đi tới những vùng nằm giữa đường. Không có xác nhận nào về chuyến tới được thành phố.",
+      "zh-Hans": "北山说，最初几年曾经有人试过多条路线，得到各种不同的结果。当天能走到的地方，次日未必还能到。十七年是距最后一次能够确认的明新联络消息过去的时间，并不是大家放任不管、没有寻找的时间。有些记录只到达半途的区域。没有任何一趟抵达城市的行程得到确认。",
+      "en": "Conrad said that in the first few years people had tried many routes, obtaining widely varying results. A stretch they could reach that day was not necessarily reachable the next day. Seventeen years was the time since the last verifiable communication from Mingxin, not a period during which everyone had abandoned the search. Some records only covered regions along the way. No journey reaching the city itself had been confirmed."
+    },
+    {
+      "vi": "Ông từng gặp người sống trước Giao Thoa, biết đường ấy khi nào đi được, ở mỗi mùa có đoạn nào dễ ngập. Nhưng tri thức như vậy không đủ với những biến đổi sau này. Trạm Đông cũng từng nhận lời nhắn từ một nơi xưng tên Minh Tân, sau khi kiểm tra người gửi thì mới biết họ rời thành phố từ trước lúc mất liên lạc. Người ấy ở một nơi khác. Vì thế không thể chỉ dựa vào cái tên.",
+      "zh-Hans": "他曾遇见在交汇前生活过的人，知道从前那条路什么时候能走、不同季节哪里容易积水。但这类知识不足以应对后来的变化。东站也曾收到一个自称明新的地方传来的消息；核实发送者之后才知道，此人在失联前已经离开城市。他人在别处。因此不能单凭名字判断。",
+      "en": "He had met people who had lived before the Convergence and knew when the road had been passable and which stretches flooded in different seasons. But such knowledge was not enough for the changes that came later. East Station had once received a message from a place claiming to be Mingxin; after checking the sender, they found that the person had left the city before contact was lost. He was somewhere else. That was why they could not rely on the name alone."
+    },
+    {
+      "vi": "Lục Viễn chuyển những thông tin đã ghi sang tờ báo cáo tạm. Cậu không quen những mã liên lạc cũ. Người phụ trách vô tuyến ra tủ lấy một cuốn sổ có bìa đã thay, trên gáy còn nhãn mã khí tượng. Một thời gian trước, nhiều địa điểm có bộ phận gửi thông báo thời tiết của khu vực mình. Ngay cả sau Giao Thoa, có những nơi còn dùng quy ước ấy để xác nhận tin. Nếu phía kia là người từng làm việc với thiết bị liên lạc ở Minh Tân, có thể họ vẫn biết mã cũ.",
+      "zh-Hans": "陆远把已记录的信息转抄到临时报告上。他不熟悉旧联络代码。无线电负责人从柜子里取出一本换过封皮的簿子，书脊仍贴着气象代码标签。过去一段时期，许多地点都有部门发送当地的天气通报。甚至交汇之后，还有些地方使用这套约定确认消息。如果对方曾经在明新操作通信设备，也许仍知道旧代码。",
+      "en": "Elias West transferred the recorded information to a preliminary report. He was unfamiliar with the old communication codes. The radio supervisor fetched a rebound notebook from a cabinet, still bearing a meteorological code label on the spine. At one time many places had departments that sent out regional weather reports. Even after the Convergence, some places still used that convention to authenticate messages. If someone on the other end had once worked with communication equipment in Mingxin, they might still know the old code."
+    },
+    {
+      "vi": "Phương Cảnh đề nghị chỉ hỏi phía kia bằng một phần thông tin không hoàn chỉnh, không đưa đáp án ở ngay trong câu hỏi. Người trực chọn một câu về nhóm mã của trạm khí tượng cũ, ghi giờ phát và chờ. Lần này âm thanh đến yếu hơn. Có vẻ người ở bên kia đã chuyển vị trí máy hoặc tín hiệu bất ổn. Họ nghe một phần nhóm chữ và số, yêu cầu đọc lại. Ở lần sau mới ghép đủ các thành phần.",
+      "zh-Hans": "方景建议只用一部分不完整的信息提问，不要把答案放进问题里。值班员选了一个有关旧气象站代码组的问题，记下发射时间并等待。这一次声音更微弱。似乎对面的人移动过机器，或者信号变得不稳定了。他们听到部分字母和数字组合，要求再念一遍。下一次才凑齐所有组成部分。",
+      "en": "Felix Ford suggested asking with only a partial piece of information, without supplying the answer in the question. The operator selected a question about the old weather station's code group, recorded the transmission time, and waited. This time the sound came through more faintly. Either someone on the other end seemed to have moved the equipment or the signal was unstable. They heard part of a group of letters and numbers and asked for a repetition. Only on the next try did they obtain all the components."
+    },
+    {
+      "vi": "Người quản lý sổ tra đúng dòng ghi danh mục Minh Tân. Mã phù hợp với tài liệu cũ của khu vực thành phố.",
+      "zh-Hans": "簿册管理员查到明新目录对应的那一行。代码和该城区的旧资料一致。",
+      "en": "The custodian of the register found the exact entry for Mingxin. The code matched the old documentation for the city area."
+    },
+    {
+      "vi": "Ông không mừng ngay, hỏi có thể ai từng giữ sổ ấy ở một chỗ khác không. Bắc Sơn nói đương nhiên. Nhưng khi kết hợp mã với những chi tiết khu trường nghề và phần trao đổi thực hiện theo câu hỏi của họ, khả năng đây chỉ là đoạn phát tự động đã giảm. Một người từng ở thành phố vẫn có thể biết mã và trả lời từ nơi khác. Họ phải xác định địa điểm vật lý bằng cách khác.",
+      "zh-Hans": "他没马上高兴，而是问有没有可能过去保管过那本簿子的人在其他地方。北山说当然有可能。不过，将代码与职业学校区域的细节以及针对他们提问进行的交流联系起来看，这只是一段自动播放的可能性已经降低。曾在明新生活的人还是可能知道代码，并从其他地方回答。他们必须通过别的办法确定实际地点。",
+      "en": "He did not immediately rejoice, asking instead whether someone who had once kept that register might now be elsewhere. Conrad said of course it was possible. However, when the code was combined with details about the vocational school area and the exchange in response to their questions, the likelihood that it was merely an automatic transmission had diminished. Someone who had once lived in the city could still know the code and respond from somewhere else. They would have to establish the physical location in another way."
+    },
+    {
+      "vi": "Trước lúc tín hiệu tắt thêm một lần nữa, họ hỏi nhóm ở đầu bên kia đang thiếu thứ gì và có thể cung cấp thông tin nào về đường đến nơi đó không. Người bên kia nói vài từ đứt quãng, có chữ \"muối\", \"thuốc\" và \"cầu\". Sau gần một phút, chỉ còn tiếng tạp âm. Người trực lặp câu hỏi về thời gian có thể liên lạc lại, không nghe được lời đáp.",
+      "zh-Hans": "信号再次中断前，他们询问另一头的队伍缺乏什么，能否提供到当地的道路信息。对方断断续续说了几个词，其中有“盐”“药”和“桥”。将近一分钟后，只剩下杂音了。值班员重复询问何时可以重新联络，却听不到答复。",
+      "en": "Before the signal died again, they asked the group on the other end what they lacked and what they could tell them about the route there. The person on the other end spoke a few broken words, among them “salt,” “medicine,” and “bridge.” After almost a minute, only noise remained. The operator repeated his question about when contact could resume, but heard no reply."
+    },
+    {
+      "vi": "Đã gần trưa. Bắc Sơn nhờ bộ phận vô tuyến tiếp tục trực, không phát đi những lời hứa rằng đoàn sẽ tới. Ông bảo Lục Viễn đem bản đồ và bản ghi sang phòng của hội đồng. Họ phải thảo luận xem liệu có đủ căn cứ mở một chuyến khảo sát với nhiệm vụ xác minh không.",
+      "zh-Hans": "这时已近中午。北山请无线电部门继续值班，不要发出队伍一定会到达的承诺。他叫陆远把地图和记录送到议会的房间。他们必须讨论，现有依据是否足以派出一次以核实情况为目的的勘察任务。",
+      "en": "It was almost noon. Conrad asked the radio department to continue monitoring and not transmit promises that the team would arrive. He told Elias West to take the maps and records to the council room. They needed to discuss whether there was sufficient evidence to authorize a survey expedition with verification as its objective."
+    },
+    {
+      "vi": "Trong phòng họp, mấy người của hội đồng vừa kết thúc công việc phân bổ vật tư cho nhà kính. Trên bàn còn những bảng dự trữ theo nhóm hàng, số giấy đề nghị sửa chữa khu lọc nước chưa giải quyết xong. Bắc Sơn trình bày diễn biến nghe được, nói rõ những điểm phù hợp với tài liệu cũ và những điểm còn thiếu. Ông đặt tờ bản đồ quốc lộ xuống cạnh bản cập nhật đường quanh Trạm Đông.",
+      "zh-Hans": "会议室里，几位议会成员刚结束温室物资分配工作。桌上还放着分门别类的储备表和几份尚未解决的净水区维修申请。北山讲述了听到信号的经过，明确指出与旧资料相符及仍然缺失的内容。他把国道图放在东站周边道路的更新版地图旁边。",
+      "en": "In the meeting room, several council members had just finished allocating greenhouse supplies. Still on the table were inventory sheets by commodity group and several unresolved requests to repair the filtration area. Conrad described the sequence of events surrounding the signal, making clear which points matched old documentation and which were still missing. He placed the national highway map beside the updated map of roads around East Station."
+    },
+    {
+      "vi": "Một người hỏi nếu đúng là Minh Tân thì thành phố có những gì. Người khác đáp chưa biết. Không thể dựa vào tên của thành phố cũ mà giả định họ còn kho thuốc, phương tiện và nhà xưởng. Nếu có người sống, họ có thể đang gặp khó khăn. Nếu chưa phải thành phố, người phát sóng vẫn có thể là một nhóm đang cần liên lạc. Vấn đề đầu tiên là xác định họ ở đâu.",
+      "zh-Hans": "一个人问如果确实是明新，城里有什么。另一个说还不知道。不能仅凭旧城的名字，就假定那里还有药品仓库、车辆和厂房。如果有人活着，他们可能正在遭遇困难。如果不是那座城市，发信者也可能是一群需要联络的人。首先要确定他们在哪里。",
+      "en": "One person asked what was in the city if it really was Mingxin. Another replied that they did not know. They could not assume on the basis of the old city's name that it still had medical stores, vehicles, and workshops. If people were alive there, they might be experiencing hardship. If it was not the city, the broadcasters could still be a group in need of contact. The first question was to locate them."
+    },
+    {
+      "vi": "Hứa Đại Dũng được gọi tới để đánh giá có thể chuẩn bị xe ra sao. Anh đề nghị dùng Viễn Hành, một xe duy nhất, đủ chỗ cho đội khảo sát và vật dụng cần thiết. Một chuyến đường trên bản đồ dài tám mươi cây số không thể chỉ tính nhiên liệu theo từng ấy. Phải cân nhắc tìm đường vòng và giữ phần dự trữ cho lượt về. Khi mức còn lại không đủ để đảm bảo quay lại, đội dừng nhiệm vụ, kể cả chưa gặp người bên kia.",
+      "zh-Hans": "许大勇被叫来评估车辆能如何准备。他建议只用一辆远行号，足以容纳勘察队和必要物品。地图上八十公里的道路不能只按这个距离算燃料。必须考虑绕路，并保留返程的储备。当剩余燃料不足以保证返回时，队伍就得停止任务，即使还没见到对方。",
+      "en": "Victor Hale was called in to assess vehicle preparations. He proposed using Farwalker alone, one vehicle with enough space for the survey team and essential gear. A route of eighty kilometers on the map could not have its fuel calculated on that distance alone. They had to allow for detours and reserve fuel for the return trip. When the remaining amount could no longer guarantee their return, they would end the mission even if they had not met the people on the other end."
+    },
+    {
+      "vi": "Một người ở hội đồng lo nếu đội mang thuốc, vật tư đi trao đổi rồi không tìm thấy thành phố thì sẽ ảnh hưởng việc dự trữ ở trạm. Tô Thanh Hà, được mời tới sau đó, đề nghị mang thuốc cấp cứu và trang bị cho chuyến khảo sát đúng nhu cầu trước, không lập chuyến chuyên chở hàng viện trợ khi chưa xác nhận được đầu nhận. Nếu gặp họ, đội cần xác minh tình trạng sức khỏe, nhu cầu, khả năng liên lạc để chuẩn bị lượt sau. Đồ dự trữ không phải để giải quyết mọi nhu cầu của một nơi chưa biết quy mô.",
+      "zh-Hans": "一名议会成员担心，队伍带上药品和物资去交换，却找不到城市，会影响站内储备。随后受邀前来的苏清河建议先按勘察需要携带急救药品和装备，在尚未确认接收方时不要组织专门运送援助物资的行程。如果遇到他们，队伍应核实其健康状况、需求及联络能力，为下一次行动做准备。储备物资不是用来满足一个规模未知地点的所有需求的。",
+      "en": "One council member worried that taking medicine and supplies to trade, then failing to find the city, would affect the station's reserves. Clara Brook, who was invited in afterward, suggested taking first-aid medicine and equipment appropriate to the expedition's immediate needs rather than arranging an aid transport before the recipient was confirmed. If they met those people, the team would need to establish their health situation, requirements, and communication capabilities to prepare the next trip. Reserves could not be used to meet every need of a place whose size was unknown."
+    },
+    {
+      "vi": "Có người muốn gửi thêm phương tiện dự phòng. Bắc Sơn lắc đầu, nói nếu chưa biết đường có đi được thì thêm một xe không giải quyết được vấn đề; Trạm Đông vẫn cần phương tiện cho các công việc ở nhà. Họ chỉ xin phép lấy tám người, một xe, làm nhiệm vụ khảo sát tuyến, xác minh địa điểm và thiết lập liên hệ nếu điều kiện cho phép. Đi tới chỗ mà bản đồ không còn phù hợp phải dừng đánh giá, có quyền tự quyết quay đầu nếu xuất hiện nguy cơ.",
+      "zh-Hans": "有人想再派一辆备用车。北山摇头，说在还不知道道路能不能通行时，多一辆车并不能解决问题；东站在本地的工作也需要车辆。他们只申请八个人、一辆车，执行路线勘察、地点验证，并在条件允许时建立联系的任务。遇到地图不再适用的地点，必须停下评估，出现危险时有权自行决定返回。",
+      "en": "Someone wanted to send an additional backup vehicle. Conrad shook his head. An extra truck would not solve the problem if they did not know whether the road was passable, and East Station still needed vehicles for its work at home. They were requesting only eight people and one vehicle to survey the route, verify the location, and establish contact if conditions permitted. At any point where the map was no longer applicable, they would stop to assess it and have the authority to turn back on their own judgment if danger arose."
+    },
+    {
+      "vi": "Lục Viễn ngồi ở cuối bàn, ghi lại từng điều kiện. Cậu muốn hỏi khi nào chuyến đi xuất phát, nhưng chờ Bắc Sơn hoàn thành phần trả lời về điều kiện liên lạc và kế hoạch quay về. Ông đề nghị trạm cử người giữ liên lạc theo lịch, ghi lại các tín hiệu khác từ phía Minh Tân. Nếu đội không nhận được tín hiệu ngoài vùng đã khảo sát, sẽ xử lý theo quy định đã có, không đánh cược bằng cách đi thêm chỉ để tìm được một máy phát.",
+      "zh-Hans": "陆远坐在桌尾，记下每一项条件。他想问什么时候出发，却等北山说完关于联络条件和返回计划的答复。北山建议东站按时段安排人保持联络，记录明新传来的其他信号。如果队伍在已勘察地区以外接收不到信号，就按现有规程处理，不能为了找到一台发射机而冒险继续前进。",
+      "en": "Elias West sat at the end of the table and recorded each condition. He wanted to ask when they would depart, but waited until Conrad finished answering about contact conditions and the return plan. Conrad suggested that the station assign people to maintain contact according to a schedule and record other signals from Mingxin. If the team received no signal outside the surveyed area, it would follow existing procedures rather than gamble by going farther just to locate a transmitter."
+    },
+    {
+      "vi": "Cuộc họp kéo dài hơn dự kiến. Một số người đi dự khi chưa ăn trưa, sau cùng có người mang nước và phần bánh còn lại lên. Hội đồng thống nhất cho chuẩn bị nhiệm vụ khảo sát có điều kiện. Phải kiểm tải, kiểm thiết bị, tiết kiệm lượng hàng cấp, có danh sách người, liên hệ vô tuyến và quyền quay đầu được ghi rõ. Tin chưa xác minh sẽ không được công bố thành việc đã nối lại liên lạc thành công với Minh Tân.",
+      "zh-Hans": "会议比预想的长。有些人来时还没吃午饭，后来有人送上水和剩下的饼。议会一致同意筹备一次有条件的勘察任务。必须检查载重和设备，节省配发物资，明确记录人员名单、无线电联络及返程决定权。未经证实的消息不会被公布成已经成功恢复与明新的联系。",
+      "en": "The meeting lasted longer than expected. Some people had come without eating lunch, and eventually someone brought up water and the remaining flatbread. The council agreed to prepare a conditional survey mission. The load and equipment had to be checked, supplies used sparingly, and the crew list, radio contact arrangements, and authority to turn back clearly recorded. Unverified news would not be announced as a successful restoration of contact with Mingxin."
+    },
+    {
+      "vi": "Khi các giấy tờ được chuyển đi, Lục Viễn gấp bản đồ quốc lộ. Cậu nhìn chấm mực in ở cuối tuyến đường, lần đầu thấy nó không chỉ là một ký hiệu dùng khi học cách đọc bản đồ.",
+      "zh-Hans": "文件传出去后，陆远折好国道地图。他看着路尽头印出来的那个墨点，第一次觉得它不只是学习读图时用的一个符号。",
+      "en": "When the papers had been sent on, Elias West folded the highway map. Looking at the printed dot at the end of the route, he felt for the first time that it was more than a symbol used when learning to read maps."
+    },
+    {
+      "vi": "Bắc Sơn đưa cậu một tờ giấy phân công, bảo từ chiều chuẩn bị cùng mọi người. Cậu sẽ đi với tư cách trợ lý khảo sát, chịu trách nhiệm ghi nhận và giữ các sổ đối chiếu. Cậu nhận giấy bằng hai tay, hỏi khi nào đội đi.",
+      "zh-Hans": "北山递给他一张任务分派单，叫他从下午起和大家一起准备。他将担任勘察助理，负责记录情况和保管对照簿。他双手接过单子，问什么时候出发。",
+      "en": "Conrad handed him an assignment sheet and told him to begin preparations with the others that afternoon. He would go as a survey assistant, responsible for recording observations and keeping the comparison logs. He received the sheet with both hands and asked when the team would leave."
+    },
+    {
+      "vi": "— Sáng mai, nếu không có gì phát sinh trong lúc chuẩn bị.",
+      "zh-Hans": "——明天早上，如果准备期间没出现什么问题的话。",
+      "en": "“Tomorrow morning, if nothing comes up during preparations.”"
+    },
+    {
+      "vi": "Cậu định gọi cho mẹ ngay, nhưng ông bảo trước hết qua kho, xác nhận dụng cụ theo danh sách. Bà vẫn đang làm ở xưởng may. Cậu nghĩ mình có thể gặp bà lúc tan ca.",
+      "zh-Hans": "他本想立刻给母亲打电话，北山却叫他先去仓库按清单核实工具。母亲还在缝纫作坊上班。他想可以等她下班时再去见她。",
+      "en": "He was about to call his mother immediately, but Conrad told him to go to the storehouse first and verify the tools against the list. She was still working at the sewing workshop. He thought he could meet her when she finished her shift."
+    }
+  ]
+}

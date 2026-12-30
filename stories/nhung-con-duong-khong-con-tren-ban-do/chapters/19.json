@@ -1,0 +1,249 @@
+{
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "chapter": 19,
+  "chapter_title": {
+    "zh-Hans": "第19章 — 第一辆运输车",
+    "en": "Chapter 19 — The First Delivery Truck",
+    "vi": "Chương 19 — Chuyến xe đầu tiên"
+  },
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Khi Viễn Hành về tới Trạm Đông, Lục Viễn không nhận ra ngay mảnh vải đang phơi ở đầu con đường dẫn vào cổng. Tấm vải trước chuyến đi có màu xanh, nay đã được thay bằng một mảnh màu vàng đã bạc. Người thợ làm nhiệm vụ sửa biển chỉ đường đi vội ra, vẫy họ chậm lại rồi chỉ vào một hố đào bên vệ đường. Đó là chỗ thợ ống nước đang sửa, chưa kịp lấp. Đại Dũng tránh hố, càu nhàu rằng họ đi xa gặp bao nhiêu thứ, về đến nhà suýt nữa mắc bánh vào đường của mình.",
+      "zh-Hans": "远行号回到东站时，陆远没有立刻认出通往大门那条路尽头晒着的布片。出行以前，那块布是绿色的，如今已换成一块褪色的黄布。负责修路牌的工人匆匆跑出来，挥手让他们慢下来，指了指路边挖出的一个坑。那是管道工正在维修、尚未来得及填上的地方。大勇避开坑，嘟囔说，他们走远路遇见那么多怪东西，回到家却差点把车轮陷在自己的路上。",
+      "en": "When Farwalker reached East Station, Elias West did not immediately recognize the piece of cloth hanging out to dry at the start of the approach to the gate. Before the expedition it had been green; it had now been replaced with a faded yellow one. The worker responsible for repairing road signs hurried out, waved them down, and pointed to a hole dug by the roadside. It was where the pipe workers were making repairs and had not yet filled the excavation. Victor steered around it, grumbling that after all the things they encountered on the road, they had nearly caught a wheel on their own street back home."
+    },
+    {
+      "vi": "Qua cổng, chiếc xe được đưa tới khu kiểm tra trước khi vào sân máy. Người của trạm hỏi từng thành viên, đối chiếu những ghi chép mà Thanh Hà mang về. Họ không vây lấy xe, một phần vì còn có những chuyến chuyển vật tư khác đang chờ. Viễn ngồi nhìn qua ô kính, thấy một người đàn ông đặt lại thúng của mình lên chiếc xe đẩy, đứng tránh bên lề.",
+      "zh-Hans": "过了大门，车辆先被送进检查区，再进入机修场。东站的人逐一询问各名队员，核对清河带回的记录。他们没有围住车辆，部分原因是还有其他运送物资的车次在等候。陆远坐着透过玻璃看见一个男人把自己的筐重新放回手推车上，然后站到路旁让出通道。",
+      "en": "Once through the gate, the truck was taken to the inspection area before entering the machine yard. Station personnel questioned each member and cross-checked the notes Clara had brought back. They did not crowd around the truck, partly because other supply deliveries were waiting. Elias West watched through the glass as a man placed his basket back onto a handcart and stood aside at the roadside."
+    },
+    {
+      "vi": "Tống Ninh chỉ cho người nhận mẫu những hộp đóng riêng từ Minh Tân. Cô có sổ ghi xuất xứ và điều kiện giữ mẫu. Không hộp nào được đặt cạnh chỗ chứa thực phẩm của trạm trước khi kiểm tra. Một nhân viên muốn mở gói hạt xem cho biết, cô yêu cầu mang cả hộp vào nơi làm việc thích hợp. Họ tranh luận một lát về ai chịu trách nhiệm giữ chìa khóa. Cuối cùng hai người cùng đi theo xe đẩy vào phòng nhận mẫu.",
+      "zh-Hans": "宋宁给接收样品的人指出从明新带回、分别包装的盒子。她带着记录样品来源和保存条件的簿册。检查前，任何盒子都不能放在东站的食品储藏区旁。一名工作人员想打开种子包看看，她要求先把整只盒子带到适合操作的地方。他们就谁负责保管钥匙争论了一会儿。最后两人跟着推车一起进入样品接收室。",
+      "en": "Nora Vale showed the sample receiver the separately packed boxes from Mingxin. She had a log recording sample origins and storage conditions. No box was to be placed next to the station's food stores before inspection. An employee wanted to open a seed packet to have a look; she asked for the entire box to be taken to a suitable workspace. They debated for a while over who would keep the key. Eventually both followed the trolley into the sample reception room."
+    },
+    {
+      "vi": "Viễn mang túi thư tới bàn tạm trong nhà kiểm soát. Nhân viên phụ trách hồ sơ là một người cậu biết mặt, vốn hay sang xưởng may sửa lại gáy những cuốn danh bạ bị bung. Bà kiểm số tập, nhờ cậu đọc lại nơi lấy và ngày bàn giao. Một số người ghi địa chỉ cũ ở những nơi Trạm Đông không có hồ sơ. Bà nói sẽ bắt đầu từ danh sách dân đã đăng ký ở trạm, nhưng cần thời gian để tra xem ai đã chuyển đi đâu.",
+      "zh-Hans": "陆远把装信的袋子送到检查站的临时桌旁。档案管理员是他认识的一张面孔，她常到缝纫作坊修那些书脊散开的名录。她清点了信件的沓数，请他重新念一遍领取地点和交接日期。有些人写的旧地址是东站没有档案的地方。她说会先从东站已登记的居民名册查起，但需要时间确定谁迁到哪里去了。",
+      "en": "Elias West carried the bag of letters to the temporary table in the inspection building. The records officer was someone he knew by sight, a woman who often went to the sewing workshop to mend directory spines that had come apart. She counted the bundles and asked him to read the collection location and handover date again. Some had listed old addresses in places for which East Station had no records. She said she would start with the register of station residents, though it would take time to trace who had moved where."
+    },
+    {
+      "vi": "— Có thư nào cho nhà cậu không? — bà hỏi.",
+      "zh-Hans": "——有寄给你家的信吗？——她问。",
+      "en": "“Any letters for your family?” she asked."
+    },
+    {
+      "vi": "— Không ạ. Cháu sẽ về.",
+      "zh-Hans": "——没有。我会回家的。",
+      "en": "“No. I'll go home.”"
+    },
+    {
+      "vi": "Bà nhìn ra sân xe.",
+      "zh-Hans": "她朝停车场看去。",
+      "en": "She looked out at the vehicle yard."
+    },
+    {
+      "vi": "— Hôm qua người ở xưởng đã hỏi tôi tin về đoàn. Họ đều biết các cậu còn sống rồi.",
+      "zh-Hans": "——昨天作坊的人还来问我你们的消息。他们都知道你们还活着了。",
+      "en": "“People at the workshop were asking me about the expedition yesterday. They all know you're alive now.”"
+    },
+    {
+      "vi": "Viễn đi ra ngoài, đứng dưới mái hiên một lúc. Cậu nhìn về con đường tới xưởng, nhận ra mình đã hình dung cảnh về nhà từ hôm ở Minh Tân. Nhưng Bắc Sơn đang chuẩn bị cuộc họp báo cáo đầu tiên, còn phải có người bày bản đồ. Cậu xin phép chạy về nhà sau khi hoàn tất bàn giao. Ông bảo cậu ăn cái gì trước, trong lúc chờ phía hội đồng cử đủ người sang.",
+      "zh-Hans": "陆远走出去，在屋檐下站了一会儿。他朝通向作坊的路看去，意识到自己从还在明新那天起，就已经想象过回家的情形。然而北山正在筹备第一次汇报会，还需要有人帮忙铺开地图。他请示能否在交接完毕后跑回家一趟。北山叫他先吃点东西，等待议会安排齐人员过来。",
+      "en": "Elias West went out and stood under the porch for a while. He looked toward the road to the workshop and realized he had been imagining his homecoming since the day he was in Mingxin. But Conrad was preparing their first briefing, and someone still needed to lay out the maps. He asked permission to run home after finishing the handover. Conrad told him to eat something first while they waited for the council to send everyone over."
+    },
+    {
+      "vi": "Đại Dũng đưa xe vào xưởng. Công việc ở đó bắt đầu giống hệt những buổi sáng trước chuyến đi: thợ kiểm dầu, xem lốp, soi các chỗ va đập, thử chốt các giá đỡ. Anh đưa sổ sửa chữa cho người tiếp nhận, chỉ riêng cái đệm đã thay và dây chằng mới. Không có một hỏng hóc nào đủ để đình chỉ xe, nhưng có nhiều thứ cần làm trước khi cho nó đi nữa. Thợ trưởng đi một vòng, nhìn đám bùn bám ở dưới bậc rồi nhắc phải kiểm tra trước khi rửa hết để không mất các dấu vết có ích.",
+      "zh-Hans": "大勇把车开进作坊。那里的工作开始得和出行前那些早晨一模一样：工人检查油料、查看轮胎、察看碰撞痕迹、试用支架锁扣。他把维修簿交给接手的人，特意指出换过的衬垫和新的绑带。没有任何故障严重到需要停用车辆，但再次出发前还有很多事要做。工头绕车一圈，看了看台阶下面沾着的泥，提醒在洗干净前先检查，免得弄掉有用的痕迹。",
+      "en": "Victor brought the vehicle into the workshop. Work there began exactly as it had on the mornings before departure: mechanics checked oil, examined the tires and impact marks, and tested the latches on the brackets. He handed the repair log to the person receiving it, specifically pointing out the replaced pad and new securing strap. There was no fault serious enough to take the truck out of service, but many things needed doing before it could leave again. The head mechanic walked around it, looked at the mud beneath the step, and reminded them to inspect before washing it all away so no useful traces were lost."
+    },
+    {
+      "vi": "Phương Cảnh, Tiểu Vũ và Bắc Sơn họp với hội đồng trong một gian phòng vốn dùng làm nơi kiểm kê lương thực. Viễn ngồi cạnh bảng, được giao đưa các phiếu đo theo thứ tự. Họ báo cáo mốc 37, lối tránh, tình trạng cầu, điều kiện pha nối Minh Tân và thời điểm chuyến trở về. Phương Cảnh phân biệt rõ những điều thấy được và những giả thuyết. Khi một thành viên hội đồng hỏi sau khi mở cầu Minh Tân có nằm lại chỗ cũ không, ông trả lời rằng họ không có căn cứ để nói vậy. Việc tới được thành phố trong một pha nhất định không làm thay đổi việc các vùng ngoài phố dịch chuyển theo những quy luật chưa hiểu hết.",
+      "zh-Hans": "方景、小雨和北山在一间原本用于清点粮食的房间里与议会开会。陆远坐在板子旁，负责按顺序递上各张测量单。他们汇报了三十七公里路标、绕行路线、桥的状态、连接明新时的相位条件以及返回的时间。方景明确区分了观察结果与假设。有位议会成员问，桥打开以后，明新是不是会留在原来的位置。他回答说没有依据得出这种结论。能够在某个相位到达城市，并不会改变外侧区域仍按尚未完全理解的规律发生位移的事实。",
+      "en": "Felix Ford, Iris, and Conrad met with the council in a room once used to inventory food. Elias West sat beside the board, assigned to present the survey sheets in order. They reported on marker 37, the detour, the condition of the bridge, the phase conditions connecting it to Mingxin, and the timing of the return journey. Felix Ford drew a clear distinction between observed facts and hypotheses. When a council member asked whether Mingxin would remain in its old location after the bridge was opened, he replied that they had no grounds for saying so. Reaching the city in a particular phase did not change the fact that areas on the outskirts shifted according to patterns not yet completely understood."
+    },
+    {
+      "vi": "Có người nhắc khoảng tám mươi cây số trên bản đồ cũ. Tiểu Vũ trải tờ sơ đồ đã đánh dấu những đoạn bị biến đổi, nói khoảng cách ấy vẫn có giá trị để biết vị trí trước Giao Thoa, không thể dùng nguyên xi để dự trù hành trình. Mốc đường, thời gian chờ và đường lánh an toàn mới là các mục cần cập nhật. Cô không đưa một con số giờ đi về cố định. Người phụ trách vận tải ghi vào sổ kế hoạch: để dự trữ cho cả trường hợp bỏ lượt tại cầu.",
+      "zh-Hans": "有人提起旧图上约八十公里的距离。小雨铺开标出了变化路段的地图，说这个距离对于了解交汇日前的位置仍然有价值，却不能原样用来预计旅程。道路标记、等待时间和安全绕行路线才是需要更新的项目。她没有给出固定的往返小时数。运输负责人在计划簿里记下：预留桥头取消通行时的储备。",
+      "en": "Someone mentioned the roughly eighty kilometers shown on the old map. Iris spread out the diagram marking the altered stretches and said that the distance was still valuable for understanding locations before the Convergence, but it could not be used unchanged for journey planning. Road markers, waiting times, and safe detours were what needed updating. She did not give a fixed number of hours for the round trip. The transport officer wrote in the planning log: keep reserves in case a bridge crossing is canceled."
+    },
+    {
+      "vi": "Cuộc họp chuyển sang danh sách hàng. Người của kho xác nhận có thể cấp một lượng muối, vật tư lọc nước, vật tư y tế và một số phụ tùng đã tìm được để trao đổi thử. Thanh Hà xem lại từng món được đưa ra. Có những thứ phải gạt khỏi danh sách vì dù còn dùng được ở trạm, họ không thể bảo đảm các điều kiện bảo quản trong hành trình chờ không xác định. Bà phụ trách kho đồng ý giữ lại. Bà nhắc chuyến đầu không được chất hết lượng dư của trạm lên xe để rồi hôm sau phòng y tế thiếu.",
+      "zh-Hans": "会议转入货物清单。仓库人员确认可以调出一定量的盐、净水物资、医用物资以及一些已经找到的零件进行试交换。清河逐一复核摆出的物品。有些东西得从清单划掉，因为它们即便在东站仍能使用，也不能保证在行程等待时间不确定的情况下维持保存条件。仓库女负责人同意留下这些东西。她提醒，第一趟不能把东站所有剩余物资都装上车，导致医务室次日短缺。",
+      "en": "The meeting moved on to the cargo list. Storehouse staff confirmed that they could provide a certain quantity of salt, water-filtration supplies, medical supplies, and some spare parts they had found for a trial exchange. Clara checked each item proposed. Some had to be dropped from the list because, although usable at the station, their storage conditions could not be guaranteed on a journey with uncertain waiting times. The woman responsible for the storehouse agreed to keep those behind. She reminded them that the first trip must not load all the station's surplus onto the truck and leave the medical room short the next day."
+    },
+    {
+      "vi": "Một người trong hội đồng muốn đưa theo đại diện thương mại. Bắc Sơn từ chối. Xe đã có đủ tám người và nhiệm vụ đầu vẫn là kiểm tra tuyến khứ hồi có tải. Nếu thành công, họ mới bàn tới một ca vận tải riêng với quy mô và người đi cụ thể. Người kia hỏi liệu việc để đoàn khảo sát giữ cả việc giao nhận có thiếu người đối chứng không.",
+      "zh-Hans": "一位议会成员想派一名贸易代表同行。北山拒绝了。车里已经有八个人，而第一项任务仍是检查有载重的往返路线。如果成功，他们才能商议独立的运输班次，确定规模和随车人员。对方问，如果把交接也交给勘察队负责，会不会缺少对证人员。",
+      "en": "A council member wanted to send a trade representative along. Conrad refused. The truck already held eight people, and the immediate task was still to test the round-trip route with a load. If that succeeded, they could discuss a separate transport shift with specific capacity and personnel. The man asked whether leaving the handover to the survey team too would mean lacking an independent witness."
+    },
+    {
+      "vi": "— Có tổ kho nhận ở hai đầu, có sổ ký — Bắc Sơn đáp. — Nếu anh muốn tự xem sổ thì tôi mang về. Chỗ trên xe hiện giờ là để người của đoàn làm việc.",
+      "zh-Hans": "——两头都有仓库接收小组，有签字簿。——北山回答。——如果你想亲自看记录，我会带回来。现在车里的位置是留给队员工作的。",
+      "en": "“There are storehouse receiving crews at both ends, and signed registers,” Conrad answered. “If you want to see the records yourself, I'll bring them back. The places in the truck are for our team to do its work right now.”"
+    },
+    {
+      "vi": "Người kia không nói gì thêm. Ông lấy bút gạch bớt một dòng trên kế hoạch.",
+      "zh-Hans": "对方没再说什么。他拿笔在计划上划掉了一行。",
+      "en": "The man said nothing further. He took a pen and crossed a line out of the plan."
+    },
+    {
+      "vi": "Viễn trở về xưởng may khi đã qua trưa. Mẹ cậu không ngồi ở máy như thường lệ. Bà đang đứng ở bàn cắt, giúp một người khác gấp những tấm vải vừa được vá nối. Cậu đứng ở cửa gọi. Bà ngẩng đầu, mất một lúc mới đặt tấm vải xuống. Rồi bà bước tới, nhìn nhanh mặt cậu, nhìn tay và áo của cậu.",
+      "zh-Hans": "过了中午，陆远回到缝纫作坊。母亲没有像平时那样坐在机器旁，而是站在裁剪台边，帮别人把刚补接过的布料折起来。他站在门口喊她。她抬起头，过了一会儿才把布放下。随后她走过来，迅速打量他的脸、手和身上的衣服。",
+      "en": "It was past noon when Elias West returned to the sewing workshop. His mother was not sitting at her machine as usual. She stood at the cutting table, helping someone fold pieces of fabric that had just been patched together. He stood in the doorway and called to her. She raised her head and took a moment to put the cloth down. Then she came over, quickly looking at his face, his hands, and his clothes."
+    },
+    {
+      "vi": "— Ăn cơm chưa?",
+      "zh-Hans": "——吃饭了吗？",
+      "en": "“Have you eaten?”"
+    },
+    {
+      "vi": "— Con ăn rồi.",
+      "zh-Hans": "——我吃了。",
+      "en": "“I have.”"
+    },
+    {
+      "vi": "— Ăn cái gì?",
+      "zh-Hans": "——吃了什么？",
+      "en": "“What did you eat?”"
+    },
+    {
+      "vi": "Cậu kể ra những thứ còn nhớ trong bữa trên đường. Bà không hỏi tiếp, chỉ bảo vào nhà thay áo, cái áo cậu đang mặc ám mùi xe. Một người làm cùng đưa cho cậu một cái ghế. Cậu ngồi xuống, nói mình chỉ được nghỉ một lúc, sắp còn một chuyến sang Minh Tân nếu xe và đường đạt yêu cầu. Mẹ cậu kéo cái ghế khác lại ngồi.",
+      "zh-Hans": "他把还记得的路上的饭食讲了一遍。她没有再问，只叫他进屋换件衣服，说他穿的这件全是车里的味道。一个同事给他端来椅子。他坐下，说自己只能休息一会儿，如果车和道路符合要求，很快还要再去一趟明新。母亲拉来另一把椅子坐下。",
+      "en": "He listed what he remembered eating on the road. She did not ask further, only told him to go inside and change his shirt, since the one he wore smelled of the truck. One of her coworkers brought him a chair. He sat down and said he could only rest a short while; there would soon be another trip to Mingxin if the truck and the road met the requirements. His mother pulled up another chair and sat down."
+    },
+    {
+      "vi": "— Vẫn sang cái nơi ấy?",
+      "zh-Hans": "——还去那个地方？",
+      "en": "“Back to that place?”"
+    },
+    {
+      "vi": "— Vâng. Có người đang chờ đồ bên mình.",
+      "zh-Hans": "——嗯。有人等着我们这边的东西。",
+      "en": "“Yes. People are waiting for supplies from us.”"
+    },
+    {
+      "vi": "Bà hỏi đường quay lại đã chắc chưa. Viễn nói không phải lúc nào cũng đi được, còn phải chờ cả hai đầu báo. Cậu kể cách thức họ theo dõi cầu, tránh những đoạn đường bị đổi. Bà nghe hết, sau đó bảo nếu không đủ điều kiện thì cứ quay về. Cậu nghĩ mẹ còn muốn dặn nhiều điều, nhưng có người gọi bà trở lại bàn cắt.",
+      "zh-Hans": "她问回去的路有没有把握了。陆远说并不是任何时候都能走，还得等两头报告。他讲起他们监测桥和避开变化路段的方法。她听完，说如果条件不够就回来。他觉得母亲还有许多话想叮嘱，却有人喊她回裁剪台去。",
+      "en": "She asked whether they were sure of the road back. Elias West said it was not passable at all times and they still had to wait for reports from both ends. He described how they monitored the bridge and avoided stretches of altered road. She listened to it all, then told him to turn back if the conditions were insufficient. He thought she wanted to give him much more advice, but someone called her back to the cutting table."
+    },
+    {
+      "vi": "Trước khi đi, cậu lấy một bộ đồ sạch. Mẹ đưa thêm một miếng vải có dây buộc để cậu gói quần áo bẩn. Bà cầm chiếc khăn đã cho cậu hôm trước, thấy mép khăn hơi xổ, liền lấy kéo cắt gọn chỉ thừa. Viễn ngồi đợi. Cậu chưa kể được cả về An, về các nhà kính và những lá thư. Cậu tự nhủ khi về lần nữa sẽ có nhiều thời gian hơn.",
+      "zh-Hans": "走之前，他取了一套干净衣服。母亲又给了他一块带绑绳的布，用来包脏衣服。她拿起前些天给他的毛巾，见边缘略有脱线，便用剪刀把多余的线剪整齐。陆远坐着等。他还没来得及讲小安、温室或那些信件。他告诉自己，下次回来的时候会有更多时间。",
+      "en": "Before leaving, he took a clean change of clothes. His mother gave him another piece of cloth with a tie to wrap his dirty clothes. She picked up the towel she had given him before and, seeing its edge a little frayed, trimmed the loose threads with scissors. Elias West sat waiting. He had not yet managed to tell her about Ben, the greenhouses, or the letters. He told himself he would have more time when he came home again."
+    },
+    {
+      "vi": "Đến hôm sau, việc kiểm tra xe hoàn tất. Nhiên liệu được bổ sung từ kho, lượng dự trữ tối thiểu cho đường về được ghi riêng, không nhập chung vào số có thể sử dụng tùy ý. Đại Dũng yêu cầu đồ nặng đặt đúng chỗ thấp, không chắn cửa, người phụ trách từng món tự chịu trách nhiệm bàn giao. Những thùng muối và vật tư được bọc theo điều kiện đường đi. Thanh Hà giữ hộp y tế cần theo dõi ở khoang trong. Tống Ninh cùng nhân viên kiểm mẫu xác nhận các thứ phía Minh Tân muốn nhận lại không gây ảnh hưởng đến lô hàng bên trạm.",
+      "zh-Hans": "第二天，车辆检查完毕。燃料由仓库补充，返程所需的最低储备量另行记录，不计入可自由使用的数量。大勇要求重物放在正确的低处，不得阻挡车门，每件物品由各自负责人交接。盐箱和物资按道路条件包装。清河把需要监控的医疗盒保存在内舱。宋宁和样品检查人员确认，明新方面想接收回去的东西不会影响东站的那批货物。",
+      "en": "The next day the vehicle inspection was complete. Fuel was replenished from the storehouse, with the minimum return reserve recorded separately rather than counted among the amounts available for discretionary use. Victor insisted that heavy items be placed in the proper low positions without blocking doors and that the person responsible for each piece handle its transfer. Crates of salt and supplies were wrapped to suit road conditions. Clara kept the medical box requiring monitoring in the inner compartment. Nora Vale and the sample inspectors verified that items Mingxin wanted to receive back would not affect the station's consignment."
+    },
+    {
+      "vi": "Viễn đối chiếu phiếu kê với các ký hiệu trên thùng. Có một thùng tự nhiên thiếu trong danh sách xe. Cậu đi tìm khắp sân, tưởng ai đã mang đi, cuối cùng thấy nó còn ở bàn cân. Nhân viên kho giải thích họ phải cân lại vì cách gói đã thay đổi. Cậu chờ người ấy cập nhật xong giấy mới khiêng cùng Đại Dũng lên xe.",
+      "zh-Hans": "陆远将清点单与箱上的标记核对。有一个箱子突然不在车辆清单上。他在院里到处找，以为已经被谁拿走了，最后发现箱子还在称量台上。仓库人员解释说，包装方式变了，必须重新称量。他等对方更新完单据，才和大勇一起把它抬上车。",
+      "en": "Elias West cross-checked the inventory sheets against the markings on the crates. One crate was suddenly missing from the vehicle list. He searched all over the yard, thinking someone had taken it away, and eventually discovered it still at the weighing table. A storehouse employee explained that it had to be weighed again because its packing had changed. He waited for the paperwork to be updated before carrying it onto the truck together with Victor."
+    },
+    {
+      "vi": "Ngoài sân, có mấy người hỏi khi nào có thể gửi thêm đồ riêng. Một người nghe tin thành phố có nhà kính, muốn đổi cả một gùi đồ sắt lấy giống rau. Tống Ninh bảo nhận mẫu và kết quả kiểm tra trước, không có cam kết đổi ngay. Viễn ghi tên người đó vào danh sách liên hệ ở trạm, không nhận gùi. Ông nhìn cậu với vẻ tiếc rẻ, sau đó cùng người phụ trách kho chuyển đồ đi.",
+      "zh-Hans": "院外，有几个人问什么时候可以多寄些私人东西。一人听说明新有温室，想拿整背篓铁器换菜种。宋宁说先接收样品和检查结果，不承诺立刻交换。陆远把那人的名字登记在东站的联络名单上，没有收背篓。那人遗憾地看着他，随后便和仓库负责人一道把东西搬走了。",
+      "en": "Outside the yard, some people asked when they could send personal goods. One man had heard the city had greenhouses and wanted to trade a whole basket of scrap iron for vegetable seeds. Nora Vale said they would receive samples and inspection results first, without any promise of an immediate exchange. Elias West wrote the man's name on the station contact list and did not take the basket. The man looked at him regretfully, then moved his things away with the storehouse supervisor."
+    },
+    {
+      "vi": "Khi Viễn Hành rời Trạm Đông, trong xe vẫn là tám người cũ. Không có ai đi ké, dù có một người đã đứng đợi ở cổng từ sớm để xin lên. Bắc Sơn xuống nói riêng với anh ta. Anh muốn tìm người nhà ở Minh Tân, đưa ra một tờ giấy ghi mấy cái tên. Ông nhận lời chuyển thông tin chứ không nhận người. Anh ta gấp mẩu giấy nhỏ hơn, trao cho Viễn. Chuyến xe đi ra cổng chậm hơn bình thường vì chỗ hố sửa ống nước vừa được lấp, mặt đường còn mềm.",
+      "zh-Hans": "远行号离开东站时，车里仍然是原来的八个人。没有任何人搭便车，尽管有个人早早等在大门口请求上车。北山下车跟他单独说了几句。那人想在明新寻找亲人，拿出写着几个姓名的纸。北山答应替他转交信息，却不收乘客。那人把纸条折得更小，交给陆远。因为维修水管挖的坑刚填上，路面还松软，车比平时更慢地驶出大门。",
+      "en": "When Farwalker left East Station, the same eight people remained aboard. No one was hitching a ride, although a man had been standing at the gate since early morning asking to go. Conrad got down to speak privately to him. The man wanted to look for relatives in Mingxin and produced a sheet bearing several names. Conrad agreed to pass on the information but not to take him along. The man folded the paper smaller and handed it to Elias West. The truck left the gate more slowly than usual because the hole excavated for pipe repairs had only just been filled and the road surface was still soft."
+    },
+    {
+      "vi": "Trên đường, Tiểu Vũ dùng bản ghi chuyến trước và báo cáo của tổ trực ngoài để cùng Đại Dũng đi qua những đoạn đã khảo sát. Họ dừng quan sát lối tránh ở mốc 37, không cho rằng lối ấy an toàn vĩnh viễn chỉ vì đã qua hai lần. Một phần biển đã nghiêng, Chu Mặc xuống dựng lại ở chỗ không cản đường. Viễn ghi chú lần kiểm tra mới. Đoàn không thử rẽ vào mặt đường cũ. Mục tiêu chuyến này là mang hàng tới Minh Tân, không phải làm thêm khảo sát thiếu chuẩn bị.",
+      "zh-Hans": "途中，小雨凭上一趟的记录和桥外值班组的报告，与大勇一起经过已经勘察的路段。他们在三十七公里路标的绕行处停车观察，并没有因为两次通过就认定那里永远安全。警示牌的一部分倾斜了，周默下车把它重新立在不妨碍交通的位置。陆远写下此次检查的注记。队伍没尝试转上旧路面。这趟的目标是把物资送到明新，而不是临时做缺乏准备的额外勘察。",
+      "en": "On the road, Iris used the previous trip's records and the outside watch crew's reports to guide Victor along the surveyed stretches. They stopped to observe the detour at marker 37, not assuming it was permanently safe just because they had passed twice. Part of the sign had tilted; Silas Gray got out and set it upright where it would not obstruct the road. Elias West made a note of the new inspection. The expedition did not try to turn onto the old surface. The aim of this journey was to deliver goods to Mingxin, not conduct extra surveys without preparation."
+    },
+    {
+      "vi": "Họ tới điểm trực phía ngoài cầu khi trời còn đủ sáng để dựng chỗ chờ. Tổ trực đưa báo cáo các lượt từ hôm Viễn Hành đi. Có một lượt không tiến hành do đầu bên kia không xác nhận kịp. Các lượt có đủ dữ liệu vẫn ủng hộ khoảng dự kiến sáu giờ, song độ chênh đã nhắc họ không được đi theo đồng hồ một cách máy móc. Phương Cảnh đọc bản ký nhận, tỏ ý hài lòng khi thấy người ghi không quy một lượt bỏ thành sự cố cầu.",
+      "zh-Hans": "他们到达桥外值班点时，天色尚亮，足以搭建等待场地。值班组递来远行号离开之后各个时段的报告。有一轮因对面没能及时确认而取消。记录充分的各轮仍支持预计约六小时的间隔，不过偏差也提醒他们不能机械地按照钟表行事。方景读过签收记录，对登记员没有把取消的一轮归为桥梁故障表示满意。",
+      "en": "They arrived at the watch point outside the bridge while there was still enough daylight to set up the waiting area. The watch crew handed them reports on the intervals since Farwalker had left. One crossing had not proceeded because the other end had failed to confirm in time. The intervals with sufficient data still supported the roughly six-hour estimate, but their variation reminded everyone not to follow the clock mechanically. Felix Ford read the signed record and expressed satisfaction that the recorder had not classified a canceled interval as a bridge malfunction."
+    },
+    {
+      "vi": "Xe đỗ lại. Người phụ trách tổ ngoài nhìn danh sách hàng, muốn biết phía bên kia đã sẵn sàng nhận chưa. Viễn không trả lời thay. Cậu đợi cho tới khi có thể gọi Minh Tân, chuyển danh mục và yêu cầu dọn lối. Khi nghe giọng bác Hội qua máy, cậu gọi tên ông. Bác Hội nhận ra ngay, hỏi liệu có mang theo linh kiện ông nhờ tìm không. Viễn bảo có một số thứ kho đã xác minh, nhưng phải chờ người nhận kiểm tra, đừng mở máy ra thay ngay.",
+      "zh-Hans": "车停了下来。外侧负责人看着货单，想知道对面是不是已经准备好接收。陆远没有替对方作答。他等到可以呼叫明新时，才传送目录并要求清理道路。听到无线电里黎文会的声音，他叫了对方的名字。黎文会立即认出了他，问有没有带上自己托他找的零件。陆远说有些东西仓库已经核实，不过得等接收方检验，别立刻把机器拆开换零件。",
+      "en": "The truck parked. The outside supervisor looked at the cargo list and wanted to know whether the other side was ready to receive it. Elias West did not answer on their behalf. He waited until they could call Mingxin, then transmitted the inventory and requested a cleared approach. When he heard Walter's voice over the set, he called his name. Walter recognized him immediately and asked if he had brought the components he had requested. Elias West said some items had been verified by the storehouse but would need to be checked by the receiver; he should not open his equipment up and replace anything just yet."
+    },
+    {
+      "vi": "Bác Hội cười trong loa.",
+      "zh-Hans": "黎文会在扬声器里笑了。",
+      "en": "Walter laughed over the speaker."
+    },
+    {
+      "vi": "— Tôi cũng có quýnh quáng đâu.",
+      "zh-Hans": "——我又没那么着急。",
+      "en": "“I'm not in that much of a rush.”"
+    },
+    {
+      "vi": "Sau đó ông quay sang nói với ai ở bên cạnh, tiếng đi xa dần. Người trực Minh Tân trả lời đã có người của kho, phòng y tế và hội đồng chờ ở bãi tiếp nhận. Hai đầu vẫn giữ trình tự kiểm tra cũ. Không có lời bảo cứ qua nhanh để người trong thành phố khỏi phải đợi.",
+      "zh-Hans": "随后他转头和旁边的人说话，声音越来越远。明新值班员回答，仓库、医务室和议会的人已经在接收区等候。两端仍保持旧的检查流程。没有任何人要求赶紧过去，免得城里的人等。",
+      "en": "Then he turned to speak to someone nearby and his voice receded. The Mingxin watchkeeper replied that representatives of the storehouse, medical room, and council were waiting at the receiving area. Both ends would maintain the earlier inspection procedure. There was no instruction to hurry across so the people in the city would not have to wait."
+    },
+    {
+      "vi": "Lượt đầu đoàn chờ hôm ấy không thích hợp vì điều kiện cùng xác nhận hết quá sớm. Viễn Hành vẫn đỗ. Đến lượt có đường nối thích hợp, các tổ xác nhận đường, đèn, vật thử và thời gian còn lại. Đại Dũng kiểm lại tầm nhìn. Bắc Sơn ra lệnh. Xe qua cầu theo các mốc đã thống nhất, không có sự cố, dừng sau vạch ở đầu Minh Tân để kiểm người và xe rồi mới vào thành phố.",
+      "zh-Hans": "队伍那天等候的第一轮并不适合通行，因为双方共同确认的条件太早结束了。远行号仍然停着。到了有合适连接道路的时段，两组人员确认道路、信号灯、测试物和剩余时间。大勇重新检查可见范围，北山下令出发。车辆依照已经商定的标记过桥，没有发生异常，在明新桥头的标线后停车清点人员并检查车辆，随后才进入城市。",
+      "en": "The first interval the team waited through that day was unsuitable because the conditions confirmed at both ends ended too soon. Farwalker remained parked. When an appropriate connecting route appeared, the crews confirmed the road, lamps, test object, and remaining time. Victor rechecked visibility, and Conrad gave the order. The vehicle crossed following the agreed markers without incident, stopped beyond the line at the Mingxin end to check the crew and truck, then entered the city."
+    },
+    {
+      "vi": "Viễn thấy An đang đứng cạnh một người lớn ở cổng trường nghề. Nó không bước vào đường xe mà vẫy tay từ sân. Đại Dũng bấm một tiếng còi ngắn khi được chỉ chỗ đỗ. Người phụ trách kho không cho đám trẻ tới gần lúc mở thùng hàng. An dẫn Viễn tới chỗ một chiếc ghế, bảo để đấy lát nữa ngồi kể chuyện đèn đường cho nó nghe.",
+      "zh-Hans": "陆远看到小安站在职业学校门口一名大人身旁。他没有踏入车道，而是从院里挥手。有人指出停车位后，大勇短促地按了一声喇叭。仓库负责人不准孩子们在开货箱时靠近。小安领陆远到一把椅子旁，说把它留在这儿，等会儿坐下给他讲路灯的事。",
+      "en": "Elias West saw Ben standing beside an adult at the vocational school gate. He did not step into the path of the truck but waved from the yard. Victor sounded the horn briefly when someone indicated where to park. The storehouse supervisor did not let the children come close while cargo crates were being opened. Ben led Elias West to a chair and told him to leave it there and sit down later to tell him about the streetlights."
+    },
+    {
+      "vi": "Viễn chưa ngồi được. Cậu phải theo người kho đọc lần lượt các phiếu. Một hộp linh kiện được để lại cho bác Hội kiểm tra chủng loại, ông tự kiềm chế không vội mang đi. Người của phòng y tế và Thanh Hà kiểm các hộp riêng. Tống Ninh ghi tình trạng những thứ hai bên giao nhận, kể cả các vật mẫu đã có biên bản. Chỗ muối được cân và kiểm bao, không phát xuống bếp lập tức. Bà Lý ký nhận sau khi đếm đủ cùng người phụ trách kho.",
+      "zh-Hans": "陆远还不能坐。他得跟着仓库人员逐张宣读单据。一盒零件留下来由黎文会检查型号，他强忍着没有急着拿走。医务室人员和清河检查各自的盒子。宋宁记录双方交接物品的状况，包括已做过记录的样品。盐被称重并检查袋子，没有马上发往厨房。邓秋丽和仓库负责人共同清点齐全后才签收。",
+      "en": "Elias West could not sit down yet. He had to follow the storehouse personnel and read out the sheets one by one. A box of parts was left for Walter to check the types, and he restrained himself from carrying it away immediately. Medical room staff and Clara inspected their separate boxes. Nora Vale recorded the condition of the items exchanged by the two sides, including samples for which there were reports. The salt was weighed and its bags checked rather than distributed to the kitchen straight away. Marta Lane signed for the goods after counting them with the storehouse supervisor."
+    },
+    {
+      "vi": "Đến cuối buổi, có một phiếu không khớp cách gọi tên của hai bên, vì một loại đầu nối ở Trạm Đông được gọi khác ở Minh Tân. Đại Dũng mang món đồ ra chỉ. Bác Hội nhìn rồi nói ông vẫn quen tên cũ. Họ sửa danh mục với xác nhận của cả hai, không tính thành thiếu hàng. Viễn lấy một bản sao cất vào túi, bàn giao bản còn lại cho thành phố.",
+      "zh-Hans": "接近结束时，有一张单据的两边名称对不上，因为东站对某种接头的叫法与明新不同。大勇拿出那件东西给他们看。黎文会看过后说自己还是习惯旧名字。他们在双方确认下改了目录，没有记为缺货。陆远收起一份副本放进袋子，把另一份交给城市。",
+      "en": "Near the end, one sheet did not match the terminology used by the two sides, since a type of connector was called something different in East Station than in Mingxin. Victor brought out the item and pointed it out. Walter looked and said he was still used to the old name. They corrected the inventory with confirmation from both sides rather than counting it as missing goods. Elias West put one copy in his bag and handed the other to the city."
+    },
+    {
+      "vi": "Một việc nữa khiến Viễn phải chạy đi chạy lại là chép danh mục những bao và hộp đã rỗng. Người giữ kho ở Minh Tân muốn giữ hai chiếc hộp có nắp tốt để đặt vật tư lọc nước. Đại Dũng nói hộp thuộc về trạm, nếu cần giữ thì cứ ghi chuyện đó vào sổ đổi, lần sau anh sẽ mang loại khác tới. Họ mất một lúc tìm người đã ký vào mục bao bì. Trước đó ai cũng chỉ quan tâm những thứ ở bên trong. Viễn gạch bỏ dòng ghi trả nguyên số hộp và thêm số được trao đổi theo đồng ý của người nhận. Cậu nhờ hai người ký bên cạnh.",
+      "zh-Hans": "另一件让陆远来回奔忙的事，是抄录已经空出的袋子和盒子的目录。明新仓库保管员想留下两个盖子完好的盒子，用来放净水物资。大勇说盒子归东站，如果需要留下，就把事情记入交换簿，下次他可以带别的来。两人找了一会儿在包装栏签过字的人。此前大家都只关心里面装的东西。陆远划掉原数退还盒子的那行，并补记根据接收方同意交换掉的数量。他请两人在旁边签字。",
+      "en": "Another task that kept Elias West running back and forth was copying the inventory of empty bags and boxes. The Mingxin storekeeper wanted to keep two boxes with good lids to hold water-filtration supplies. Victor said the boxes belonged to the station; if they needed to keep them, it should go into the exchange ledger, and he would bring other ones next time. They spent a while finding the person who had signed the packaging entry. Until then, everyone had been concerned only with the contents. Elias West crossed out the entry saying that all boxes would be returned and added the number exchanged as agreed by the recipient. He asked both people to sign alongside it."
+    },
+    {
+      "vi": "Trong nhà kính, Tống Ninh đã hẹn với người phụ trách rằng lần sau họ sẽ đưa kết quả gieo thử của Trạm Đông sang, cho dù cây không mọc. Người đàn bà nhìn cô, lấy một cuốn sổ có vỏ làm từ bao phân bón cũ, ghi lại ngày dự kiến có thể nhận tin. Cô nhắc bà đừng ghi đó là ngày xe chắc chắn quay lại. Bà viết thêm hai chữ dự kiến, nét bút nhỏ và chen sát mép trang. Viễn thấy bà lấy một cái thước đè lên sổ để gió khỏi lật.",
+      "zh-Hans": "在温室里，宋宁与负责人约好，下次会把东站的试种结果带来，即使植物根本没有发芽。那女人看着她，取出一本用旧化肥袋做封面的簿子，记下预计能收到消息的日期。宋宁提醒她不要把那一天写成车辆一定会回来的日期。她又补上“预计”两字，字迹很小，挤在了页边。陆远看见她拿尺子压住簿子，免得风吹翻纸页。",
+      "en": "In the greenhouse, Nora Vale agreed with the supervisor that next time they would bring East Station's trial planting results even if nothing sprouted. The woman looked at her and took a notebook whose cover was made from an old fertilizer sack, recording the projected date when news might arrive. Nora Vale reminded her not to record it as the day the truck would definitely return. The woman added the word “estimated” in small handwriting squeezed against the margin. Elias West saw her lay a ruler across the log to keep the wind from turning its pages."
+    },
+    {
+      "vi": "Bữa tối có thêm một ít rau từ nhà kính, không phải đem hàng vừa nhận ra liên hoan. Những người ở xưởng điện tới nói chuyện với bác Hội và Đại Dũng. Họ bàn về những thứ có thể làm được tại chỗ để đổi tiếp, những linh kiện không nên tháo lung tung. Bên bàn gần cửa, người phụ trách hồ sơ của thành phố nhận lại thông báo rằng Trạm Đông đã bắt đầu tra tìm tên người, chưa có kết quả chắc chắn cho tất cả. Viễn trao mẩu giấy mà người ở cổng trạm gửi. Bà Lý nói sẽ chuyển tới người ghi hộ tịch.",
+      "zh-Hans": "晚饭多了一些温室种的蔬菜，并不是把刚收到的物资拿出来庆祝。电工作坊的人过来与黎文会、大勇交谈。他们商量下次交换时有哪些东西可以在当地制作，哪些零件不该随便拆卸。门边桌旁，城市档案负责人收到了一份通知，说东站已经开始查找那些姓名，但还没有对所有人取得确切结果。陆远把东站门口那个人交来的纸条递给她。邓秋丽说会转交户籍登记员。",
+      "en": "For dinner there were a few additional vegetables from the greenhouse rather than a celebration using the goods that had just arrived. People from the electrical workshop came to talk to Walter and Victor. They discussed things they could make locally for the next exchange and components that should not be dismantled indiscriminately. At the table near the door, the city's records officer received notice that East Station had begun searching for the names but did not yet have definite results for everyone. Elias West passed on the note from the man at the station's gate. Marta Lane said she would send it to the civil registrar."
+    },
+    {
+      "vi": "An mang tới một chiếc ghế nhỏ. Lần này Viễn ngồi được. Cậu kể ở Trạm Đông có một cái đèn treo trên cổng, mỗi tối có người tới xem có sáng không. Thằng bé hỏi nếu đèn tắt thì ai sửa. Viễn chỉ về phía bác Hội đang cúi xem đồ trên bàn.",
+      "zh-Hans": "小安搬来一把小椅子。这回陆远能坐了。他告诉小男孩，东站大门上挂着一盏灯，每天晚上都会有人来看看它亮不亮。小男孩问灯熄了谁来修。陆远指着黎文会，他正低头看桌上的东西。",
+      "en": "Ben brought over a little chair. This time Elias West could sit down. He told the boy that a lamp hung on East Station's gate, and every night someone came to see whether it was shining. The boy asked who fixed it if it went out. Elias West pointed toward Walter, bent over the items on the table."
+    },
+    {
+      "vi": "— Có người làm công việc giống bác ấy.",
+      "zh-Hans": "——有些人的工作跟那位叔叔一样。",
+      "en": "“There are people who do the same work as him.”"
+    },
+    {
+      "vi": "An nghe xong, chạy ra nhà kính trước khi trời tối hẳn. Viễn đứng dậy tìm Tiểu Vũ để giúp ghi quãng thời gian dự kiến trở về. Chuyến hàng đầu tiên đã được nhận bằng sổ, có nơi lưu, có người chịu trách nhiệm. Họ còn phải đi về an toàn. Bắc Sơn nhắc mọi người kiểm tra xe từ đầu cho chuyến sau, rồi mới chốt sổ của lượt hiện tại.",
+      "zh-Hans": "小安听完，在天完全黑下来之前跑回了温室。陆远起身去找小雨，帮她记录预计返程时段。第一批物资已经按簿签收，有了保存地点，也有了负责人。他们还得安全返回。北山提醒所有人，从头开始检查下一趟用的车，然后才结清当前这次通行的记录。",
+      "en": "After listening, Ben ran out to the greenhouse before it grew completely dark. Elias West stood up to find Iris and help record the projected return interval. The first consignment had been accepted with a signed record, allocated storage, and people responsible for it. They still had to return safely. Conrad reminded everyone to inspect the vehicle from the beginning for the next trip, and only then closed the record of their current crossing."
+    }
+  ]
+}

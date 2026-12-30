@@ -1,0 +1,566 @@
+{
+  "story_id": "shi-gong-an",
+  "chapters": [
+    {
+      "volume": 1,
+      "chapter": 1,
+      "hui": 1,
+      "chapter_title": {
+        "zh-Hant": "第一回 胡秀才告狀鳴冤 施賢臣得夢訪案",
+        "en": "Chapter 1 — Scholar Hu Brings a Plea for Justice, and a Dream Sets the Worthy Magistrate Shi on the Trail",
+        "vi": "Hồi 1 – Hồ tú tài dâng đơn kêu oan, Thi hiền thần nằm mộng dò án"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/1.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 2,
+      "hui": 2,
+      "chapter_title": {
+        "zh-Hant": "第二回 探消息知縣看辦會 請僧尼公差下說辭",
+        "en": "Chapter 2 — The Magistrate Seeks News at a Festival, and the Runners Choose Their Words to Invite a Monk and a Nun",
+        "vi": "Hồi 2 – Dò tin tức, quan huyện đi xem hội. Mời tăng ni, sai nha khéo lựa lời"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/2.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 3,
+      "hui": 3,
+      "chapter_title": {
+        "zh-Hant": "第三回 公差請凶僧 守府助賢臣",
+        "en": "Chapter 3 — A Runner Invites the Murderous Monk, and the Garrison Commander Lends Lord Shi a Hand",
+        "vi": "Hồi 3 – Sai nha mời hung tăng, quan thủ bị giúp hiền thần"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/3.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 4,
+      "hui": 4,
+      "chapter_title": {
+        "zh-Hant": "第四回 水獺無知公堂告狀 商人大意錢鋪昧銀",
+        "en": "Chapter 4 — A Dumb Otter Brings a Suit to Court, and a Money Changer Pockets a Careless Trader’s Silver",
+        "vi": "Hồi 4 – Rái cá vô tri lên công đường kêu kiện, khách buôn sơ ý bị nhà đổi tiền nuốt bạc"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/4.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 5,
+      "hui": 5,
+      "chapter_title": {
+        "zh-Hant": "第五回 縣主判斷曲直 民婦言講道理",
+        "en": "Chapter 5 — The Magistrate Weighs Right and Wrong, and a Common Woman Argues Her Case",
+        "vi": "Hồi 5 – Quan huyện xét lẽ cong ngay, dân phụ giãi bày đạo lý"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/5.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 6,
+      "hui": 6,
+      "chapter_title": {
+        "zh-Hant": "第六回 施公審銀子 斷薑酒爛肺",
+        "en": "Chapter 6 — Lord Shi Questions the Silver and Judges the Case of the Lungs Rotted by Ginger Wine",
+        "vi": "Hồi 6 – Thi công xét án bạc, phân xử vụ rượu gừng làm nát phổi"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/6.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 7,
+      "hui": 7,
+      "chapter_title": {
+        "zh-Hant": "第七回 瞞銀倒罰銀 碰死真烈婦",
+        "en": "Chapter 7 — Concealing Silver Costs a Fine in Silver, and a Woman of True Constancy Dashes Herself to Death",
+        "vi": "Hồi 7 – Giấu bạc lại bị phạt bạc, liệt phụ đích thực đập đầu mà chết"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/7.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 8,
+      "hui": 8,
+      "chapter_title": {
+        "zh-Hant": "第八回 審決真情用刑具 替前夫申冤雪恨",
+        "en": "Chapter 8 — Instruments of Torture Are Called for to Elicit the Truth, and a Widow Seeks Justice for Her First Husband",
+        "vi": "Hồi 8 – Dùng hình cụ xét cho ra thực tình, kêu oan rửa hận cho chồng trước"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/8.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 9,
+      "hui": 9,
+      "chapter_title": {
+        "zh-Hant": "第九回 捉拿僧尼盜 土地祠判鬼",
+        "en": "Chapter 9 — The Monk and Nun Are Seized as Bandits, and a Ghost Is Judged at the Earth God’s Shrine",
+        "vi": "Hồi 9 – Bắt giặc tăng ni, xử ma ở miếu Thổ Địa"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/9.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 10,
+      "hui": 10,
+      "chapter_title": {
+        "zh-Hant": "第一○回 誘哄惡人的實言 吩咐重刑審凶徒",
+        "en": "Chapter 10 — The Villain Is Coaxed into Telling the Truth, and the Magistrate Orders a Severe Interrogation",
+        "vi": "Hồi 10 – Khéo dụ kẻ ác nói thật, truyền dùng trọng hình thẩm vấn hung đồ"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/10.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 11,
+      "hui": 11,
+      "chapter_title": {
+        "zh-Hant": "第一一回 拿王婆結案 僧尼等唸經",
+        "en": "Chapter 11 — Granny Wang’s Arrest Closes the Case, and Monks and Nuns Chant the Sutras",
+        "vi": "Hồi 11 – Bắt mụ Vương kết án, tăng ni cùng tụng kinh"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/11.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 12,
+      "hui": 12,
+      "chapter_title": {
+        "zh-Hant": "第一二回 縣衙唸經辦會 僧尼行香遊街",
+        "en": "Chapter 12 — A Festival of Sutra Chanting at the Yamen, and an Incense Procession Through the Streets",
+        "vi": "Hồi 12 – Huyện nha mở hội tụng kinh, tăng ni rước hương qua phố"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/12.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 13,
+      "hui": 13,
+      "chapter_title": {
+        "zh-Hant": "第一三回 施食台上開法 軍民進衙看會",
+        "en": "Chapter 13 — The Rites Begin on the Offering Platform, and Soldiers and Townsfolk Enter the Yamen to Watch",
+        "vi": "Hồi 13 – Trên đài thí thực mở pháp hội, quân dân vào nha xem lễ"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/13.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 14,
+      "hui": 14,
+      "chapter_title": {
+        "zh-Hant": "第一四回 二役復入蓮花院 兩官再三定寧計",
+        "en": "Chapter 14 — Two Runners Return to the Lotus Monastery, and Two Officials Go Over Their Plan to Restore Order",
+        "vi": "Hồi 14 – Hai sai dịch trở vào Liên Hoa viện, đôi quan bàn đi tính lại kế dẹp loạn"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/14.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 15,
+      "hui": 15,
+      "chapter_title": {
+        "zh-Hant": "第一五回 眾盜飲酒在高樓 二差定計倒扣門",
+        "en": "Chapter 15 — The Robbers Drink in a Lofty Hall, and Two Runners Plot to Bar the Door from Outside",
+        "vi": "Hồi 15 – Bọn cướp uống rượu trên lầu cao, hai sai dịch tính kế cài cửa bên ngoài"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/15.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 16,
+      "hui": 16,
+      "chapter_title": {
+        "zh-Hant": "第一六回 小和尚實訴 遭難婦有救",
+        "en": "Chapter 16 — A Novice Tells the Truth, and a Woman in Distress Is Rescued",
+        "vi": "Hồi 16 – Chú tiểu khai thật tình, người đàn bà mắc nạn được cứu"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/16.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 17,
+      "hui": 17,
+      "chapter_title": {
+        "zh-Hant": "第一七回 狀告泥土地 啞巴喊冤枉",
+        "en": "Chapter 17 — A Suit Against a Clay Earth God, and a Mute Man’s Cry for Justice",
+        "vi": "Hồi 17 – Đệ đơn kiện Thổ Địa bằng đất, người câm cất tiếng kêu oan"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/17.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 18,
+      "hui": 18,
+      "chapter_title": {
+        "zh-Hant": "第一八回 告土地人訴苦 啞巴著急難言",
+        "en": "Chapter 18 — The Earth God’s Accuser Tells His Troubles, and a Mute Man Struggles to Speak",
+        "vi": "Hồi 18 – Người kiện Thổ Địa bày nỗi khổ, anh câm nóng ruột chẳng nên lời"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/18.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 19,
+      "hui": 19,
+      "chapter_title": {
+        "zh-Hant": "第一九回 地藏庵出異事 尼姑隱匿人頭",
+        "en": "Chapter 19 — A Strange Affair at Ksitigarbha Nunnery, and a Nun Conceals Two Heads",
+        "vi": "Hồi 19 – Am Địa Tạng xảy chuyện lạ, ni cô giấu đầu người"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/19.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 20,
+      "hui": 20,
+      "chapter_title": {
+        "zh-Hant": "第二○回 審老道追逼首級 轉拿人究問真情",
+        "en": "Chapter 20 — The Old Taoist Is Pressed to Account for the Heads, and Another Man Is Brought In for Questioning",
+        "vi": "Hồi 20 – Tra lão đạo, gặng tìm thủ cấp. Bắt thêm người, gạn hỏi thực tình"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/20.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 21,
+      "hui": 21,
+      "chapter_title": {
+        "zh-Hant": "第二一回 判斷異事相連 人命又套命案",
+        "en": "Chapter 21 — Strange Events Fall into Place, and One Murder Reveals Another",
+        "vi": "Hồi 21 – Xét chuyện lạ, đầu mối liên hoàn. Trong án mạng lại lồng án mạng"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/21.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 22,
+      "hui": 22,
+      "chapter_title": {
+        "zh-Hant": "第二二回 賢臣判結案 行文斬眾凶",
+        "en": "Chapter 22 — The Worthy Magistrate Gives Judgment and Seeks Leave to Execute the Culprits",
+        "vi": "Hồi 22 – Hiền thần phán quyết kết án, làm tờ trình xin chém bọn hung đồ"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/22.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 23,
+      "hui": 23,
+      "chapter_title": {
+        "zh-Hant": "第二三回 判案已畢等回文 斷女子親父收領",
+        "en": "Chapter 23 — Judgment Given, the Court Awaits a Reply, and a Daughter Is Restored to Her Father",
+        "vi": "Hồi 23 – Xử án xong chờ phúc đáp, phán giao cô gái cho cha ruột đón về"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/23.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 24,
+      "hui": 24,
+      "chapter_title": {
+        "zh-Hant": "第二四回 螃蟹鳴冤枉 飛簽拿老龐",
+        "en": "Chapter 24 — A Crab Cries for Justice, and a Warrant Flies Out for Old Pang",
+        "vi": "Hồi 24 – Cua kêu oan, thẻ lệnh bay đi bắt lão Bàng"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/24.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 25,
+      "hui": 25,
+      "chapter_title": {
+        "zh-Hant": "第二五回 當堂申文詳報 判啞巴打手式",
+        "en": "Chapter 25 — A Full Report Is Ordered in Court, and a Mute Man Pleads His Case in Signs",
+        "vi": "Hồi 25 – Ngay công đường làm tờ trình bẩm rõ, xét án người câm qua từng dấu tay"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/25.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 26,
+      "hui": 26,
+      "chapter_title": {
+        "zh-Hant": "第二六回 清官參透手式 巧判啞巴奇冤",
+        "en": "Chapter 26 — An Upright Judge Reads the Signs and Unravels the Mute Man’s Strange Grievance",
+        "vi": "Hồi 26 – Thanh quan hiểu thấu từng dấu tay, khéo xử nỗi oan lạ của người câm"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/26.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 27,
+      "hui": 27,
+      "chapter_title": {
+        "zh-Hant": "第二七回 俟天明往審土地 問老者賴親結案",
+        "en": "Chapter 27 — Daybreak Brings an Inquiry for the Earth God, and an Old Man’s Evidence Settles a Disputed Marriage",
+        "vi": "Hồi 27 – Đợi sáng đi xét hỏi Thổ Địa, hỏi lão ông xử xong vụ chối duyên"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/27.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 28,
+      "hui": 28,
+      "chapter_title": {
+        "zh-Hant": "第二八回 解開螃蟹情弊 差人訪拿兇犯",
+        "en": "Chapter 28 — A Crab Yields a Clue, and a Runner Is Sent to Hunt Down a Suspect",
+        "vi": "Hồi 28 – Gỡ mối bí ẩn con cua, sai người dò bắt hung phạm"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/28.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 29,
+      "hui": 29,
+      "chapter_title": {
+        "zh-Hant": "第二九回 戚鬍子告妻 黑犬闖公堂",
+        "en": "Chapter 29 — Bearded Qi Sues His Wife, and a Black Dog Bursts into Court",
+        "vi": "Hồi 29 – Thích Râu kiện vợ, chó đen xông vào công đường"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/29.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 30,
+      "hui": 30,
+      "chapter_title": {
+        "zh-Hant": "第三○回 飛賊書房行刺 施公言明大義",
+        "en": "Chapter 30 — A Flying Thief Strikes in the Study, and Lord Shi Expounds the Claims of Honour",
+        "vi": "Hồi 30 – Phi tặc vào thư phòng hành thích, Thi công giảng rõ đại nghĩa"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/30.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 31,
+      "hui": 31,
+      "chapter_title": {
+        "zh-Hant": "第三一回 慶賀三官唱戲 棟樑巧遇拿「我」",
+        "en": "Chapter 31 — An Opera in Honour of the Three Officials, and Dong and Liang Chance Upon and Arrest “Me”",
+        "vi": "Hồi 31 – Hát tuồng mừng Tam Quan, Đống và Lương tình cờ bắt được “Ta”"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/31.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 32,
+      "hui": 32,
+      "chapter_title": {
+        "zh-Hant": "第三二回 王梁要伏舊路 王棟勸解粗心",
+        "en": "Chapter 32 — Wang Liang Would Return to His Old Ways, and Wang Dong Counsels His Rash Brother",
+        "vi": "Hồi 32 – Vương Lương muốn quay về đường cũ, Vương Đống lựa lời can em nông nổi"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/32.json"
+    },
+    {
+      "volume": 1,
+      "chapter": 33,
+      "hui": 33,
+      "chapter_title": {
+        "zh-Hant": "第三三回 義士保賢臣 私訪關家堡",
+        "en": "Chapter 33 — A Man of Honour Protects the Magistrate, and Inquiries Are Made in Secret at Guan Family Fort",
+        "vi": "Hồi 33 – Nghĩa sĩ bảo vệ hiền thần, ngầm dò xét Quan Gia Bảo"
+      },
+      "languages": [
+        "zh-Hant",
+        "en",
+        "vi"
+      ],
+      "updated_at": "2026-12-18T14:45:36Z",
+      "file": "chapters/33.json"
+    }
+  ]
+}

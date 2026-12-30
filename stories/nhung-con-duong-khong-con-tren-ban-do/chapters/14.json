@@ -1,0 +1,274 @@
+{
+  "story_title": "Những Con Đường Không Còn Trên Bản Đồ",
+  "volume": 1,
+  "volume_title": "Thành Phố Bên Kia Cây Cầu",
+  "chapter": 14,
+  "chapter_title": {
+    "zh-Hans": "第14章 — 移动的城市",
+    "en": "Chapter 14 — The Moving City",
+    "vi": "Chương 14 — Thành phố di chuyển"
+  },
+  "title_zh": "地图之外",
+  "title_en": "Beyond the Map",
+  "volume_title_zh": "桥那边的城市",
+  "volume_title_en": "The City Across the Bridge",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Hội tới sân trường trước giờ khởi hành với một chiếc túi đeo chéo, trong đó có hai tờ giấy cuộn lại và một cái bình cũ. Ông đặt chúng lên bàn của đoàn, bảo đường đi tới chỗ quan sát sẽ qua những đoạn người dân vẫn sử dụng, sau đó tới một khoảng rìa không được tự ý tiến xa. Có người đang chờ ở lối đầu phố để giúp họ nhận ra các mốc hiện nay.",
+      "zh-Hans": "黎文会在出发时间之前来到了学校院里，肩上背着一个包，里面装着两张卷好的纸和一只旧水壶。他把这些东西放到勘察队的桌上，说通往观测地点的路要经过居民仍在使用的若干路段，随后抵达一处不能擅自深入的外围区域。有人正在街口等候，以便帮助他们辨认目前的标志物。",
+      "en": "Walter Hill arrived in the schoolyard before departure time with a shoulder bag containing two rolled sheets of paper and an old flask. He set them on the team's table, saying that the route to the observation site would pass along sections still used by residents and then reach an area on the edge beyond which they must not venture without authorization. Someone was waiting at the street entrance to help them identify the current landmarks."
+    },
+    {
+      "vi": "Lục Viễn kiểm sổ, cho Hội xem sơ đồ dự kiến từ hôm trước. Ông chỉ vào một ngã rẽ.",
+      "zh-Hans": "陆远检查记录簿，把前一天拟定的示意图给黎文会看。黎文会指着一处岔路口。",
+      "en": "Elias West checked his log and showed Walter the proposed route from the previous day. Walter pointed to a junction."
+    },
+    {
+      "vi": "— Chỗ ấy không đi qua nữa. Tối qua có người báo bên gần nhà kho thay đổi. Mình theo đường vòng.",
+      "zh-Hans": "——那儿现在走不了了。昨晚有人报告仓库附近发生了变化。我们走绕行路线。",
+      "en": "“We can't go through there anymore. Someone reported a change near the warehouse last night. We'll go around.”"
+    },
+    {
+      "vi": "Lâm Tiểu Vũ lấy một tờ khác, ghi rõ thông tin này do người của thành phố báo, chưa quan sát trực tiếp. Cô hỏi chỗ đi đường vòng có nằm trong vùng vẫn được dùng thường ngày không. Hội xác nhận, đề nghị cả nhóm tới kiểm tra từ đó, nếu thấy khác thì dừng.",
+      "zh-Hans": "林小雨拿来另一张纸，注明这条信息来自城里的人，并未直接观测。她问绕行的路线是否位于每天仍在使用的区域内。黎文会确认后，建议大家从那里开始检查，要是发现有什么不同就停下。",
+      "en": "Iris Reed took another sheet of paper and specified that this information had been reported by people from the city and had not been observed directly. She asked whether the detour lay within an area still used every day. Walter confirmed that it did and suggested they begin checking from there, stopping if they found anything different."
+    },
+    {
+      "vi": "Viễn Hành giữ nguyên ở sân trường nghề. Hứa Đại Dũng vừa kiểm tra lại thân xe vừa hỗ trợ đội chuẩn bị, sau đó ở bãi để trông đồ và những bộ thiết bị dành cho lượt khảo sát tiếp theo. Trần Bắc Sơn không cho đem hết xuống đường, chỉ chọn các món đã có trong phân công. Tô Thanh Hà giữ phương tiện y tế; Chu Mặc rà thông tin liên lạc và điểm tập hợp; Phương Cảnh, Lâm Tiểu Vũ phụ trách các phép đo và đối chiếu; Tống Ninh xem xét những dấu hiệu về môi trường dọc đường. Lục Viễn mang sổ cùng vật đánh dấu.",
+      "zh-Hans": "远行号原样停在职业学校院内。许大勇一边重新检查车身，一边协助勘察队做准备，随后留在停车场照看物品及供下一轮勘察使用的设备。陈北山不允许把所有物品都搬出去，只选取分工中已经列明的器材。苏清河掌管医疗器具；周默核查联络信息与集合地点；方景、林小雨负责测量和比对；宋宁沿路观察环境迹象。陆远带上记录簿和标志物。",
+      "en": "Farwalker remained where it was in the vocational schoolyard. Victor Hale checked the vehicle's body again while helping the team prepare, then stayed in the yard to watch over their belongings and the equipment intended for the next survey. Conrad Ridge did not allow them to take everything into the streets, selecting only the items already specified in their assignments. Clara Brook was responsible for the medical equipment; Silas Gray reviewed communications and assembly points; Felix Ford and Iris Reed would conduct the measurements and comparisons; and Nora Vale would observe signs of environmental changes along the way. Elias West took the log and the markers."
+    },
+    {
+      "vi": "Đường từ sân trường đi qua một dãy nhà hai tầng. Người ở trong đã thay phần ngói thiếu bằng các mảnh vật liệu nhẹ khác nhau. Có căn dùng phòng dưới làm nơi thu quần áo đem sửa, trước cửa treo một tấm vải ghi giờ nhận. Một người kéo xe chở rau từ hướng nhà kính, nhìn thấy Hội thì dừng chào.",
+      "zh-Hans": "从学校院子出来的路经过一排两层小楼。里面的居民已经用各种不同的轻质材料填补屋顶缺失的瓦片。有户人家把楼下用作收取待修补衣物的地方，门前挂着一块布，写着收件时间。一人从温室方向拉来装菜的车，看见黎文会便停下打招呼。",
+      "en": "The road from the schoolyard passed a row of two-story buildings. The residents had replaced missing roof tiles with pieces of various lightweight materials. One household used its downstairs rooms to receive clothes for mending, hanging a cloth sign by the door indicating when items were accepted. Someone pulling a cart of vegetables from the direction of the greenhouse stopped to greet Walter."
+    },
+    {
+      "vi": "Lục Viễn đi bên cạnh ông, nhìn một cánh cửa sắt lắp bằng hai nửa không cùng màu. Chỗ ấy còn lưu vết của một đường ray nhỏ trên nền. Hội nói xưa là cửa hàng bán xe đạp. Nay không có xe mới để bán, người ở đây sửa lại những thứ còn dùng được, cả bánh xe đẩy và đồ dùng cho nhà kính.",
+      "zh-Hans": "陆远走在他身旁，看见一扇由颜色不同的两半拼成的铁门。那里的地面上还留着一道小轨道的痕迹。黎文会说那里从前是卖自行车的商店。现在没有新车可卖，里头的人就修理尚能使用的物品，包括手推车的轮子和温室里的器具。",
+      "en": "Elias West walked beside him, looking at an iron door assembled from two halves of different colors. Traces of a small track remained on the ground there. Walter said it used to be a bicycle shop. Now there were no new bicycles to sell, so the people there repaired anything that could still be used, including cartwheels and greenhouse equipment."
+    },
+    {
+      "vi": "Qua đoạn nhà này, họ nhìn thấy một khoảng sân có bể chứa và người đang lấy nước theo lịch. Các công việc diễn ra đều đặn. Lục Viễn nhìn các cạnh tường, thử so với hình trong bản đồ dẫn đường. Phía trường nghề và những công trình trong vùng lõi vẫn có quan hệ vị trí gần như lúc người của Minh Tân vẽ. Không có cảm giác cả mảng thành phố đang đi đâu.",
+      "zh-Hans": "走过这段建筑，他们看见一处院子，里面有蓄水池和按时来取水的人。各项工作有条不紊地进行着。陆远观察墙壁边缘，试着与引路图上的形状进行比较。职业学校及核心区内各建筑的相对位置，仍然与明新居民绘制地图时大致相同。没有整个城区正在移往别处的感觉。",
+      "en": "Past that row of buildings, they saw a courtyard with a storage tank and people collecting water according to a schedule. The work proceeded regularly. Elias West looked at the edges of the walls and tried comparing them with the shapes on the route map. The relative positions of the vocational school and structures in the central area remained much as they had been when the people of Mingxin drew them. There was no sense that the whole part of the city was going anywhere."
+    },
+    {
+      "vi": "Hội dừng trước một đường nứt cũ trên nền sân. Ông chỉ sang phía ngoài:",
+      "zh-Hans": "黎文会在院子地面一道旧裂缝前停下，指向外围。",
+      "en": "Walter stopped before an old crack in the courtyard pavement. He pointed toward the outskirts."
+    },
+    {
+      "vi": "— Từ đây tới nhà kho, trước kia đi thẳng. Bây giờ người ta không chọn đi thẳng nếu chưa xác nhận. Mấy ngày trước lối ấy còn gần hơn lối vòng mình đang đi.",
+      "zh-Hans": "——以前从这里去仓库，直接走就行。现在没确认过的话，大家不会选直路。几天前那条路还比我们眼下走的绕行路线近。",
+      "en": "“From here to the warehouse, we used to go straight ahead. Now people won't go straight if it hasn't been verified. A few days ago that route was still shorter than the one we're taking around.”"
+    },
+    {
+      "vi": "Tiểu Vũ hỏi ông biết điều đó qua dấu nào.",
+      "zh-Hans": "小雨问他是根据什么标志得知这件事的。",
+      "en": "Iris asked which landmark had told him that."
+    },
+    {
+      "vi": "Ông nhắc tới một cột góc hiên, trên thân có một vết sứt mà người dân đã dùng làm mốc từ lâu. Người ở nhà kho có thể nhìn thấy cột ấy qua khoảng trống, nhưng có những lúc phần bức tường che mất một đoạn. Cũng có lúc góc nhà ở vị trí khác so với nơi người ta nhớ.",
+      "zh-Hans": "黎文会提到一根门廊转角处的柱子，柱身上有个居民长期用于辨认的缺口。仓库的人可以透过一处空隙看到这根柱子，但有时会有一段被墙遮住。还有些时候，房子的一角会与人们记忆中的位置不同。",
+      "en": "He mentioned a post on the corner of a porch, with a chip in it that residents had long used as a landmark. People at the warehouse could see the post through a gap, but sometimes a wall hid part of it. There were also times when the corner of a house was in a different position from the one people remembered."
+    },
+    {
+      "vi": "— Nhà kho chuyển theo cả cái nền à?",
+      "zh-Hans": "——仓库连着整个地基一起移动吗？",
+      "en": "“Does the warehouse move with its entire foundation?”"
+    },
+    {
+      "vi": "Ông lắc đầu.",
+      "zh-Hans": "黎文会摇摇头。",
+      "en": "He shook his head."
+    },
+    {
+      "vi": "— Nhìn từ xa thì thấy nó ở chỗ khác. Còn cái nền ra sao lúc đổi, chúng tôi không được nhìn kỹ quá đâu. Mọi người biết chỗ nào đi vào dễ gặp việc thì tránh.",
+      "zh-Hans": "——从远处看来，它在另一个位置。至于发生变化时地基是什么样的，我们可没有机会细看。大家知道哪些地方进去容易出事，就避开。",
+      "en": "“Seen from far away, it's in another place. As for what its foundation does during the change, we don't get too close a look at that. People know where they're likely to run into trouble if they go in, so they stay away.”"
+    },
+    {
+      "vi": "Đường vòng dẫn tới một nơi từng là cửa hàng ở đầu dãy, vẫn thuộc vùng người giữ kho sử dụng. Cửa đã tháo phần trên để người đứng phía trong có thể nhìn ra đường. Người dẫn đường của Minh Tân đang chờ tại đó. Anh cho biết đêm qua đã có báo cáo phần rìa thay đổi, sáng nay đứng tại đây nhìn thấy cột ở vị trí giống như ghi nhận hôm qua. Anh chỉ các mốc đã được xác nhận và nhắc không tự bước sang phần đường ở ngoài.",
+      "zh-Hans": "绕行路线通向排屋尽头一处原先的商店，那里仍属于仓库看守人员使用的范围。门的上半部分已经拆掉，让站在里面的人可以看到街道。明新的向导正在那里等候。他表示，昨晚已有外围发生变化的报告；今天早晨站在这里看，柱子的位置与昨天记录的一样。他指出已确认的标志物，叮嘱大家不要擅自踏上外面的路段。",
+      "en": "The detour led to a former shop at the end of a row, still within the area used by the warehouse keepers. The upper part of the door had been removed so that someone standing inside could see the street. Mingxin's guide was waiting there. He said there had been a report of a change on the fringes the previous night, and when seen from here that morning, the post appeared in the same position as recorded yesterday. He pointed out the verified landmarks and reminded everyone not to step onto the road outside without authorization."
+    },
+    {
+      "vi": "Trần Bắc Sơn cùng Chu Mặc nghe, kiểm tra vị trí quan sát trước. Họ đặt chỗ tập hợp ở bên trong phần ổn định, còn Phương Cảnh và Tiểu Vũ thống nhất cách gọi tên các điểm để không nhầm nhau khi ghi dữ liệu. Mỗi dấu có mô tả hình dạng và vị trí liên quan, không chỉ đặt tùy ý một chữ cái trên bản đồ.",
+      "zh-Hans": "陈北山和周默听完，先检查了观测位置。两人将集合点设在稳定的区域内，而方景和小雨商定了各个地点的名称，以免在记录数据时混淆。每个标记都有形状和相对位置的描述，并不只是随意在地图上放一个字母。",
+      "en": "After listening, Conrad Ridge and Silas Gray checked the observation positions first. They established the assembly point within the stable part of the area, while Felix Ford and Iris agreed on the names of the points to avoid confusion when recording data. Each marker was described in terms of its shape and relative location, rather than having a random letter placed on the map."
+    },
+    {
+      "vi": "Lục Viễn mở cuốn sổ, lấy tờ giấy kẻ dành cho hình vẽ. Cậu đánh dấu góc cửa đang đứng, chân cột thuộc một căn phía trong và điểm nhìn thấy ở ngoài. Lúc nhìn về nhà kho, cậu chỉ thấy một phần cửa cuốn màu xám, hàng gạch phía dưới đã vỡ nhiều. Cột góc hiên hiện ra ở mé trái, chừa một lối trống khá rõ giữa nó và tường kho.",
+      "zh-Hans": "陆远打开记录簿，拿出一张专用于绘图的格线纸。他标出自己所在的门角、里面一户房屋的柱脚，以及在外面看到的地点。朝仓库望去，他只看得到一部分灰色卷帘门，下面的一排砖已经破损了不少。门廊转角的柱子出现在左侧，与仓库墙壁之间留着一条相当明显的空隙。",
+      "en": "Elias West opened the log and took out a sheet of ruled paper intended for drawings. He marked the corner of the door where he was standing, the base of a pillar belonging to a building farther inside, and the point visible outside. Looking toward the warehouse, he could see only part of its gray rolling shutter; many of the bricks beneath it were broken. The porch's corner post appeared at the left, with a rather obvious opening between it and the warehouse wall."
+    },
+    {
+      "vi": "Tống Ninh đứng nơi có thể nhìn một dải cỏ ở rìa. Cô chỉ cho Thanh Hà xem những lá mọc sát phần đường cũ, xanh đậm ở vài chỗ, vàng nhạt ở chỗ khác. Chưa thể biết sự khác nhau do đất, nước hay hiện tượng trong vùng, nên cô chỉ ghi nhận hình ảnh và vị trí, không lấy mẫu ở phần không bảo đảm tiếp cận.",
+      "zh-Hans": "宋宁站在可以看到外围一条草地的地方。她指给苏清河看，紧贴旧路长出的叶子，有些地方是深绿色，有些地方是浅黄色。尚不能确定差异是由土壤、水，还是区域内的现象引起的，所以她只记录图像和位置，不在无法保证能接近的区域取样。",
+      "en": "Nora Vale stood somewhere she could see a strip of grass along the fringes. She showed Clara the leaves growing close to the old road, which were dark green in some places and light yellow in others. They could not determine whether the difference stemmed from soil, water, or the phenomena in the area, so she recorded only the images and positions and took no samples in places without assured access."
+    },
+    {
+      "vi": "Phương Cảnh bảo trước hết cần ghi đặc điểm mốc ở phía trong. Nếu một góc phố biến đổi mà không có gì được xác nhận đứng nguyên ở phía quan sát, họ sẽ không biết phần nào thay đổi. Tiểu Vũ cùng Lục Viễn đối chiếu khoảng giữa hai mốc trong vùng ổn định, sử dụng dây đo đã được kiểm tra và các vị trí đứng cho phép. Một người đọc tên mốc, người kia xác nhận đúng rồi mới ghi. Họ đối chiếu lại và lưu giờ trên đồng hồ cơ.",
+      "zh-Hans": "方景说首先需要记录里面那些标志物的特征。如果一个街角发生变化，而观测者这一侧没有任何被确认保持不动的东西，他们就无法知道究竟是哪一部分在变。小雨和陆远用检查过的测量绳，在允许站立的位置比对稳定区内两个标志物之间的距离。一人念出标志物的名称，另一人确认无误后才记录。他们复核了一遍，并记录机械钟表上的时间。",
+      "en": "Felix Ford said the features of the landmarks on the inside had to be recorded first. If a street corner changed without anything on the observer's side having been confirmed stationary, they would not know which part had changed. Iris and Elias West compared the distance between two landmarks in the stable zone using their checked measuring cords and permitted standing positions. One person read out the landmark's name and the other confirmed it was correct before recording it. They checked again and logged the time on the mechanical timepiece."
+    },
+    {
+      "vi": "Đoạn ngoài chỉ được quan sát từ vị trí đã được xác nhận. Tiểu Vũ ghi hướng tương đối và khoảng nhìn qua khung cửa, so với những dấu còn lại trên bản đồ của Minh Tân. Cô không cho cậu ghi khoảng cách tuyệt đối nếu chỉ dựa vào mắt.",
+      "zh-Hans": "外部路段只能从已确认安全的位置观测。小雨记录透过门框看到的相对方向和视野范围，与明新地图上的其余标志作了比较。她不让陆远单凭目测记录绝对距离。",
+      "en": "The outer portion was observed only from verified positions. Iris recorded the relative directions and field of view through the doorway and compared them with the remaining markings on Mingxin's map. She would not let Elias West put down absolute distances based solely on eyesight."
+    },
+    {
+      "vi": "Lục Viễn ngồi xuống cạnh bàn cũ để xem lại hình. Theo sơ đồ tay của người dẫn đường, nhà kho nằm ngang phía sau cột góc phố. Bản vẽ đoàn có lúc sáng đưa nó về vị trí hơi khác. Cậu hỏi mình có nên chỉnh sơ đồ tay cho khớp với quan sát hiện tại không.",
+      "zh-Hans": "陆远坐到旧桌旁重新查看图形。根据向导的手绘图，仓库横在街角柱子的后方；但勘察队早晨绘下的图将它画在略有差别的位置上。陆远问自己是否应当把手绘图修改得符合当前观测结果。",
+      "en": "Elias West sat down beside an old table to review the drawing. According to the guide's hand-drawn diagram, the warehouse lay across the space beyond the street corner post. The team's sketch from that morning placed it in a slightly different position. He asked whether he should correct the guide's diagram so it matched the current observation."
+    },
+    {
+      "vi": "— Ghi thêm lớp quan sát này — Tiểu Vũ nói. — Đừng sửa lớp kia. Nếu đúng là họ nhìn thấy vào lúc khác, cứ giữ lại.",
+      "zh-Hans": "——增加当前的观测图层，——小雨说，——不要修改上一层。如果他们确实在另外一个时间看到了那种情况，就保留下来。",
+      "en": "“Add another observation layer,” Iris said. “Don't alter the other one. If they really saw that arrangement at another time, leave it as it is.”"
+    },
+    {
+      "vi": "Trong thời gian chờ, Hội cho họ xem một dấu trên thành vách. Người dân ở Minh Tân đã từng dùng nó để mô tả bức tường ngoài nằm tới đâu. Dấu ấy là một nét ngang khá mờ, bên cạnh còn có vết gạch mới hơn. Hai vết không kèm giờ. Hội nói không nhớ ai đánh dấu vết thứ nhất, chỉ biết từ nhiều năm trước người đi qua đã để ý tới hai vị trí ấy.",
+      "zh-Hans": "等待期间，黎文会给他们看隔墙上的一个标记。明新的居民曾用它来描述外面那堵墙延伸到了哪里。标记是一道相当模糊的横线，旁边还有一道较新的划痕。两个标记都没有记录时间。黎文会说，他不记得第一道痕迹是谁留下的，只知道多年前路过这里的人就已经注意到那两个位置。",
+      "en": "While they waited, Walter showed them a mark on the partition wall. The people of Mingxin had once used it to describe how far the outside wall extended. The mark was a rather faint horizontal line, with a newer scratch beside it. Neither had a time attached. Walter said he did not remember who had made the first mark, only that people passing by had noticed those two positions many years earlier."
+    },
+    {
+      "vi": "Phương Cảnh ghi dấu cũ như thông tin bổ trợ, không coi nó là phép đo cùng loại với thứ đoàn đang làm.",
+      "zh-Hans": "方景把旧标记作为辅助信息记录下来，没有把它当成与勘察队此刻进行的测量相同的结果。",
+      "en": "Felix Ford recorded the old marks as supporting information rather than treating them as measurements of the same kind the team was now taking."
+    },
+    {
+      "vi": "Họ thay người đứng quan sát theo lượt, không rời vùng đã xác định. Có lúc gió từ phía đường ngoài thổi vào, mang theo bụi. Tô Thanh Hà hỏi mọi người về tình trạng sức khỏe sau thời gian đứng ở đây; những ai cảm thấy chóng mặt hay khó chịu phải báo ngay, không tự cố tiếp tục cho xong lượt. Lục Viễn thấy hơi nặng ở tai trong một lát, báo lại cho cô. Cô xem thời điểm, hỏi cậu có thấy dấu hiệu nào khác không và để cậu nghỉ ở phía trong. Cậu không quả quyết cảm giác ấy liên quan tới sự dịch chuyển, bởi từ lúc tới Minh Tân cậu đã qua nhiều chỗ thay đổi, có lúc cũng vì mệt hoặc thiếu ngủ.",
+      "zh-Hans": "他们轮换观测人员，不离开已确定的区域。有时候外面街道吹来的风裹着尘土。苏清河询问大家待在这里一段时间后的健康状况；感到头晕或身体不适的人必须立即报告，不要硬撑着做完这一轮。陆远的耳朵一阵发闷，就向她报告。她查看时间，问陆远是否还有其他感觉，然后让他到里面休息。他并不肯定这种感觉与位置移动有关，因为自来到明新以来，他已经经过多处发生过变化的地方，有时身体不适也是由于疲劳或睡眠不足。",
+      "en": "They took turns observing without leaving the designated area. At times wind blew in from the outer street, carrying dust. Clara Brook asked everyone about their condition after standing there for some time; anyone feeling dizzy or uncomfortable had to report it immediately rather than forcing themselves to finish their shift. Elias West felt a heaviness in his ear for a little while and reported it. She checked the time, asked if he had noticed anything else, and let him rest farther inside. He did not assert that the sensation had anything to do with the displacement, since he had passed through many changing places since reaching Mingxin, and sometimes discomfort was also caused by fatigue or lack of sleep."
+    },
+    {
+      "vi": "Khi cậu đứng lên, Tiểu Vũ đang nhìn ra ngoài. Cô gọi Phương Cảnh tới đối chiếu, rồi chỉ cho Lục Viễn xem.",
+      "zh-Hans": "陆远站起来时，小雨正在望着外面。她叫方景过来核对，又指给陆远看。",
+      "en": "When he stood up, Iris was looking outside. She called Felix Ford over to make a comparison, then pointed it out to Elias West."
+    },
+    {
+      "vi": "Cột vẫn hiện ở mé trái. Nhưng khoảng trống lúc trước giữa nó và tường kho đã hẹp đi.",
+      "zh-Hans": "柱子仍然在左侧，但之前它与仓库墙壁之间的空隙已经变窄了。",
+      "en": "The post still appeared on the left, but the gap that had existed between it and the warehouse wall had narrowed."
+    },
+    {
+      "vi": "Lục Viễn nhớ rõ có thể nhìn thấy một vệt gạch vỡ nằm trên nền phía cửa cuốn. Giờ vệt ấy biến mất sau cạnh bức tường. Đường thẳng trên cửa cuốn không nghiêng, các viên gạch không rơi. Không có tiếng động như lúc một công trình bị kéo lê trên nền. Cậu chỉ thấy quan hệ giữa những gì đứng trước mặt mình đã khác.",
+      "zh-Hans": "陆远清楚地记得，原本能看到卷帘门前的地上有一片碎砖。现在那片碎砖不见了，被墙的边缘挡在后面。卷帘门上的直线没有倾斜，砖块也没有掉落。听不到大楼在地面上拖动时可能会发出的声音。他只是看到眼前这些事物之间的相对关系发生了变化。",
+      "en": "Elias West remembered clearly being able to see a patch of broken bricks on the ground by the shutter. Now it had disappeared behind the edge of the wall. The straight lines on the shutter had not tilted, and no bricks had fallen. There was no sound like that of a structure being dragged across the ground. He merely saw that the relationship among the things in front of him had changed."
+    },
+    {
+      "vi": "Tiểu Vũ yêu cầu giữ nguyên vị trí quan sát. Cô đánh dấu thời gian, ghi cố định các điểm phía trong. Sau một khoảng chờ, họ đối chiếu lại vị trí cửa cuốn và cột bằng hình ảnh, so với hình đã vẽ khi mới tới. Hai mốc phía trong mà họ kiểm tra vẫn giữ quan hệ như trước. Cái cửa kho bây giờ nằm ở một góc nhìn lệch hơn, bức tường bên cạnh che mất một phần lối.",
+      "zh-Hans": "小雨要求保持观测位置不变。她标记时间，确定里面各点的位置。等待一段时间后，他们再次根据图像核对卷帘门与柱子的位置，同刚到时画下的图形作比较。他们检查过的两个内部标志物仍保持原有的相对关系。现在仓库门出现在更偏斜的视角中，旁边的墙遮住了部分通路。",
+      "en": "Iris asked that the observation positions remain unchanged. She marked the time and fixed the inner points in the record. After another interval, they rechecked the positions of the shutter and post using images and compared them with the picture drawn on arrival. The two inner landmarks they had checked remained in the same relation as before. The warehouse door was now visible at a more oblique angle, with the adjacent wall obscuring part of the passage."
+    },
+    {
+      "vi": "Người địa phương nói:",
+      "zh-Hans": "当地人说：",
+      "en": "The local man said:"
+    },
+    {
+      "vi": "— Bây giờ mà đi đường tắt thì không được. Đường sát cái kho có lúc nối sang phía dãy bên kia, có lúc đầu lối không nhìn thấy chỗ tiếp nữa.",
+      "zh-Hans": "——现在走捷径就不行了。贴着仓库的那条路有时通到另一排房子那边，有时从路口连它接到哪儿都看不到。",
+      "en": "“You can't use the shortcut now. Sometimes the path beside the warehouse joins up over by the other row of buildings. Other times you can't even see where it connects from the entrance.”"
+    },
+    {
+      "vi": "Chu Mặc đứng ở phía cửa, nhắc không ai được thử tiến tới coi phần bị che khuất có gì. Cả đoàn không có mục đích kiểm tra đường ấy bằng việc đi người. Những vật đánh dấu mang theo sẽ chỉ sử dụng tại nơi đã đánh giá trước, không ném lung tung vào các khoảng không biết sẽ dẫn tới đâu.",
+      "zh-Hans": "周默站在门口一侧，提醒大家谁也不许试着往前走，去看看被挡住的地方有什么。勘察队的目的不是用人走过去来检验这条道路。他们带来的标志物只会用在事先评估过的地方，不会到处乱扔到那些不知道通往何处的空隙里。",
+      "en": "Silas Gray stood near the door and reminded everyone not to try advancing to see what was hidden. Their team's objective was not to test that path by sending a person down it. The markers they had brought would be used only at places assessed beforehand, not tossed indiscriminately into gaps whose destinations were unknown."
+    },
+    {
+      "vi": "Lục Viễn nhìn tờ bản đồ. Nếu là người chưa từng tới đây, cậu sẽ nghĩ người dân vẽ sai kích thước nhà kho. Nếu trở lại một hôm khác và thấy lối đi rộng hơn, cậu có thể nghĩ hôm trước mình đứng nhầm. Chính việc giữ vị trí quan sát và đối chiếu các mốc phía trong đã giúp chỉ rõ ít nhất có một thay đổi ở vùng ngoại vi.",
+      "zh-Hans": "陆远看着地图。如果他是个从没来过这里的人，可能会以为居民把仓库尺寸画错了。如果另一天再回来，看到通路变宽了，他可能又以为自己前一天站错了位置。正是由于观测位置保持不变，并对内部标志物进行了核对，他们才能明确指出外围区域至少发生了一项变化。",
+      "en": "Elias West looked at the map. Had he been someone who had never come here before, he would have assumed the locals had drawn the warehouse at the wrong scale. Had he returned on another day and found the passage wider, he might have thought he had stood in the wrong spot previously. Holding their observation positions fixed and checking the inner landmarks had enabled them to identify at least one change on the outskirts."
+    },
+    {
+      "vi": "Phương Cảnh không dùng từ cả thành phố dịch chuyển trong phần kết quả. Họ chưa có dữ liệu như vậy. Dữ liệu ở đây cho thấy một vài vị trí ngoài rìa đổi quan hệ tương đối với những điểm ổn định được dùng làm mốc, trong thời gian quan sát. Các nhà phía trong vùng lõi vẫn ở vị trí đã biết trong những phép đối chiếu của đoàn.",
+      "zh-Hans": "方景没有在结果中使用“整座城市移动”这一表述。他们尚无此类数据。这里的数据表明，在观测期间，外围地区的若干位置与用作标志的稳定点之间的相对关系发生了变化。根据勘察队所做的比对，核心区内部的房屋仍处于已知的位置。",
+      "en": "Felix Ford did not use the phrase “the whole city moved” in the results. They had no such data. The readings here showed that during the observation period several peripheral locations changed their relative relationship to stable points used as references. In the team's comparisons, the buildings in the central area remained at their known positions."
+    },
+    {
+      "vi": "Một đoạn thời gian sau, người dẫn đường nhắc đoàn đã đứng lâu hơn dự kiến. Bắc Sơn cho kết thúc lượt quan sát tại chỗ ấy sau khi lấy đủ ghi nhận. Nếu muốn chờ thay đổi tiếp, phải đối chiếu lịch, nguồn lực, điều kiện quay về. Hôm nay nhóm còn cần một điểm nữa nằm về hướng cầu. Tiểu Vũ bảo có thể chọn một vị trí chỉ nhìn từ phía trong; không cần đi sâu vào nhà kho.",
+      "zh-Hans": "一段时间后，向导提醒勘察队，他们已经停留得比预定的时间久了。北山在取得足够记录后结束了此处的观测。如果要等待下一次变化，就必须核对时间安排、资源以及返回的条件。今天小组还需要去桥的方向看另一个地点。小雨表示可以选择一处只需从内部观察的位置，不必深入仓库。",
+      "en": "A little while later, the guide reminded the team that they had stayed longer than planned. Conrad ended the observations there once enough records had been taken. If they wanted to wait for the next change, they had to check schedules, resources, and the conditions for getting back. Today the group still needed to visit another point in the direction of the bridge. Iris said they could choose a place observable from the inside alone; there was no need to go deep into the warehouse."
+    },
+    {
+      "vi": "Lúc thu dây đo ở vùng ổn định, Lục Viễn cúi nhặt cuốn sổ đặt trên bậc xi măng. Mép bậc có một viên gạch rời. Cậu thấy ở phần ngoài, một sợi dây cũ treo dưới mái kho có dáng nghiêng rất lạ. Gió lúc ấy thổi không mạnh, phần dây một lúc như bị giữ ngang về hướng tường rồi mới hạ xuống. Cậu báo cho Tống Ninh và Phương Cảnh. Hai người quan sát, không đưa ra kết luận vì chưa biết dây có mắc vào một vật nằm ngoài góc nhìn không. Tiểu Vũ chỉ bổ sung nhận xét kèm giới hạn quan sát.",
+      "zh-Hans": "收拾稳定区内的测量绳时，陆远俯身捡起放在水泥台阶上的记录簿。台阶边缘有块松动的砖。他发现外头仓库房檐下垂着的一根旧绳子，倾斜的形态十分奇怪。当时风并不强，那根绳子有一阵仿佛被横着拉向墙壁，之后才垂下去。他向宋宁和方景报告。两人观察，没有得出结论，因为还不知道绳子是否挂在视野之外的物体上。小雨只是补充了这条观察记录，同时注明了观测的局限。",
+      "en": "As they collected the measuring cords in the stable zone, Elias West bent down to pick up the log lying on a cement step. A brick at the edge of the step was loose. Outside, he noticed an old rope hanging under the warehouse eaves in a very peculiar slant. The wind was not strong at the time, yet the rope for a while appeared to be held sideways toward the wall before descending again. He reported it to Nora Vale and Felix Ford. The two observed it without drawing conclusions, since they did not know whether the rope had caught on something outside their field of view. Iris only added the observation, along with the limits of what they could see."
+    },
+    {
+      "vi": "Trên đường trở về, họ gặp một phụ nữ mang rổ rau tới. Chị hỏi lối tắt sau nhà kho có dùng được không, người dẫn đường trả lời hôm nay đã thấy vị trí thay đổi, cứ dùng đường vòng đã biết. Chị không phản đối, ôm lại cái rổ sắp tuột khỏi tay rồi đi theo phần đường họ vừa qua. Lục Viễn nhìn theo.",
+      "zh-Hans": "返回途中，他们遇见一名提着菜篮的妇女。她问仓库后面的捷径能不能用，向导回答说今天已经看到了位置变化，还是走熟悉的绕行道路吧。她没有异议，把快从手里滑落的篮子重新抱好，就沿着他们刚才经过的路走去。陆远目送她。",
+      "en": "On the way back they met a woman carrying a basket of vegetables. She asked whether the shortcut behind the warehouse was usable. The guide replied that a change in position had been observed that day and she should use the known detour. She did not object, readjusting the basket that was about to slip from her hands before taking the path they had just traveled. Elias West watched her go."
+    },
+    {
+      "vi": "Một con đường vòng dài hơn có thể khiến chuyện lấy nước hoặc chuyển rau mất thêm thời gian; ngày nào cũng như vậy thì không thể xem các thay đổi không gian đơn thuần là cảnh tượng lạ mắt. Đó là giờ làm của người dân, là những việc bị dời sang ngày khác, là một đứa trẻ cần người đón vì lối đi bình thường hôm nay không còn giống hôm qua.",
+      "zh-Hans": "更长的绕行路线可能意味着取水或运送蔬菜要花更多时间。每天都这样，就不能把空间变化仅仅当作异象来看。那涉及居民的工作时间、被推迟到另外一天的事务，也涉及一个需要有人接回的孩子，因为今天的常走路线已经和昨天不同。",
+      "en": "A longer detour could add time to collecting water or transporting vegetables. When that happened day after day, spatial changes could not be treated simply as curious sights. They meant working hours of the residents, jobs being postponed to another day, and a child needing someone to collect them because the usual route no longer looked as it had the day before."
+    },
+    {
+      "vi": "Điểm thứ hai là một khoảng sân nhỏ ở phía hướng tới đầu cầu, nhưng người dẫn đường dặn từ đó không còn lối nào được xác nhận đủ điều kiện để đoàn đi thẳng. Họ chỉ dùng sân làm nơi so sánh hình ảnh phía ngoài. Lục Viễn thấy trên một bờ gạch có một mảnh biển tháo từ chỗ khác, người địa phương nói đã dùng để nhận biết ranh phần đường họ đi tới. Mảnh biển được giữ nguyên từ lâu. Từ phía đó, hai người có thể chỉ một đoạn tường ngắn ở xa, cạnh nơi trước đây từng có một lối ra. Sau thay đổi ở vùng rìa, đôi khi điểm đó không còn thẳng hàng với phần đường nhìn được.",
+      "zh-Hans": "第二处地点是一座朝着桥头方向的小院子，不过向导叮嘱说，从那里开始已没有任何路线被确认为具备勘察队径直通过的条件。他们只将院子当作比对外围图像的地点。陆远看见一道砖墙上放着一片从其他地方拆下来的标牌，当地人说那是用来辨认他们所能到达的道路边界的。标牌已很久没有移动。从那个位置，两个人可以指出远处一段短墙，旁边从前有个出口。外围区域变化之后，那个地点有时不再与可见的那一段道路对齐。",
+      "en": "The second site was a small courtyard in the direction of the bridgehead, but the guide warned them that from there no route had been verified as meeting the conditions for the expedition to proceed directly. They would use the yard only as a place for comparing views of the outside. Elias West saw a fragment of a sign removed from somewhere else resting on a brick wall. The locals said they used it to identify the limit of the road they had traveled. The fragment had remained in the same position for a long time. From there, two people could indicate a short stretch of wall in the distance beside what had once been an exit. After changes on the fringes, that point sometimes no longer aligned with the visible stretch of road."
+    },
+    {
+      "vi": "Tiểu Vũ chọn các điểm để đối chiếu ở phía trong sân. Cô và Phương Cảnh thu thêm hình, ghi đồng hồ và đánh dấu giới hạn nơi đứng quan sát. Mỗi lần cậu chép tên một vị trí, người dẫn đường đều nhắc xem cậu đang nói đúng chỗ nào. Ở Minh Tân đã có một số mốc được nhiều người gọi cùng tên chỉ vì chúng từng là một ngã phố trước Giao Thoa; bây giờ dùng tên cũ không đủ để người khác tới đúng nơi.",
+      "zh-Hans": "小雨在院子内部选择了用于比对的地点。她和方景采集更多图像，记录钟表时间并标出站立观测的范围。每次陆远抄写某个地点的名称，向导都提醒他核实自己说的是哪里。明新有一些标志物仅仅因为交汇日之前曾属于同一个街口，就被许多人叫作同一个名称；如今只用旧名字不足以让其他人找到正确位置。",
+      "en": "Iris selected comparison points inside the yard. She and Felix Ford gathered further images, logged the time, and marked the limits of their observation positions. Each time Elias West copied the name of a location, the guide reminded him to make sure which one he was referring to. In Mingxin, several landmarks shared names among many people simply because they had once belonged to the same intersection before the Day of Convergence. Using the old names was no longer sufficient to bring someone to the right place."
+    },
+    {
+      "vi": "Chu Mặc hỏi liệu có cách từ phần sân ấy liên lạc với người quan sát ở đầu cầu hay không. Hội nói có thể bố trí người làm việc từ hai điểm khác nhau, nhưng đến giờ phải dùng đường đã kiểm tra và phương tiện liên lạc tại chỗ, không đi thẳng qua phần chưa rõ chỉ vì nhìn thấy nó ở gần. Phương Cảnh ghi điểm sân như một ứng viên cho kế hoạch quan sát đồng thời lần sau.",
+      "zh-Hans": "周默问能不能从院子那一带和桥头的观测人员联络。黎文会说可以安排人在两个不同地点工作，不过到时候必须通过已检查过的路前往各处，并利用当地的联络设备，不能因为看着很近，就直接跨越情况不明的区域。方景把这个院子记为下一轮同步观测计划的候选地点。",
+      "en": "Silas Gray asked whether there was a way to communicate from that yard with observers at the bridgehead. Walter said they could arrange for people to work at two different points, but when the time came they would need to follow inspected roads and use communications equipment on site, not cross directly through an unexamined area simply because the other spot looked close. Felix Ford recorded the courtyard as a possible location for their next plan of simultaneous observations."
+    },
+    {
+      "vi": "Lục Viễn đứng cạnh mảnh biển, nhìn về hướng cây cầu. Cậu không nhìn được đích bên kia từ chỗ này. Điều quan trọng là khoảng cách từ vị trí đang đứng tới một điểm trong không gian không còn là thông tin duy nhất để biết có con đường tới đó hay không.",
+      "zh-Hans": "陆远站在那片标牌旁边，望向桥的方向。从这里，他看不到桥的另一端所通往的地点。重要的是，从人站立的位置到空间中某个点的距离，已不再是判断有没有路可通往那里的唯一信息。",
+      "en": "Elias West stood beside the piece of sign and looked toward the bridge. He could not see the destination on the other side from here. What mattered was that the distance from where someone stood to a point in space was no longer the only piece of information needed to know whether a road led there."
+    },
+    {
+      "vi": "Đoàn trở lại qua những ngã đã được kiểm tra, không tìm đường tắt. Tới sân trường, Đại Dũng nghe báo đã có dữ liệu, đưa cho mọi người nước rồi hỏi có ai để quên đồ ở ngoài không. Chu Mặc kiểm đủ số người và vật dụng, sau đó mới kết thúc lượt trên sổ trực.",
+      "zh-Hans": "勘察队沿着已经检查过的岔路返回，没有找捷径。到了学校院里，大勇听说他们获得了数据，便递水给大家，然后询问有没有人把东西落在外面。周默核对人员和物品齐全，才在值班记录簿上结束这一轮工作。",
+      "en": "The team returned through the junctions already checked rather than looking for shortcuts. When they reached the schoolyard, Victor heard that they had collected data, handed everyone water, and asked whether anyone had left something outside. Silas Gray counted all the people and equipment before closing out the session in the duty log."
+    },
+    {
+      "vi": "Lục Viễn đặt bản vẽ lên bàn cho Tiểu Vũ. Cô dùng hai tờ giấy mỏng ghi vị trí cột và nhà kho ở hai lần quan sát khác nhau, giữ mốc trong lõi làm căn cứ. Đặt chồng hai tờ, vùng ngoài lệch nhau một đoạn. Những đường nhìn bị che cũng khác.",
+      "zh-Hans": "陆远把图纸放到桌上让小雨看。她用两张薄纸分别绘下两次不同观测中柱子和仓库的位置，以核心区的标志物为基准。将两张纸叠在一起时，外围区域错开了一段距离，被遮挡的视线也不相同。",
+      "en": "Elias West put the drawings on the table for Iris. On two sheets of thin paper she marked the positions of the post and the warehouse from the two separate observations, keeping the landmark in the central area as a reference. Layered one over the other, the two sheets showed the outer area offset by a small distance. The lines of sight blocked from view also differed."
+    },
+    {
+      "vi": "Hội xem xong nói đó chính là lý do nhiều người ở đây nhớ con đường một kiểu nhưng khi đi lại tới nơi khác. Ông từng nghĩ nếu chỉ cần một bản đồ thật chính xác thì sẽ đỡ hơn, nhưng một bản đồ của một thời điểm chưa nói được điểm nào dùng được trong thời điểm tiếp theo.",
+      "zh-Hans": "黎文会看完，说许多住在这里的人之所以记得道路原来是一种样子，真正走起来却到达了别的地方，正是因为这个原因。他以前曾以为只要有一份真正准确的地图就会好办些，可一张只反映某个时刻的地图，无法说明到了下一个时刻哪些地点仍然能用。",
+      "en": "Having looked at the sheets, Walter said that was why so many people here remembered a road one way but ended up somewhere else when they traveled it again. He used to think that a really accurate map would make things easier, but a map of one moment could not say which points would be usable at the next."
+    },
+    {
+      "vi": "Phương Cảnh đề nghị lượt tới sẽ bố trí dữ liệu cùng thời gian giữa trường nghề, rìa và đầu cầu. Những phép đo ở hôm nay mới cho họ biết sự thay đổi tồn tại tại vùng quan sát, còn việc nó có liên hệ với thời điểm đích của cây cầu đổi hay không cần bằng chứng khác. Tiểu Vũ mở một trang mới, vẽ ba cột cho các nơi theo dõi.",
+      "zh-Hans": "方景建议下一轮把职业学校、外围地区和桥头的观测数据安排到相同时间段。今天的测量只告诉他们，观测区域内确实存在变化；至于这是否与桥的目的地发生改变的时刻有关，还需要其他证据。小雨打开新的一页，给监测的三个地点画了三栏。",
+      "en": "Felix Ford proposed that next time they arrange for data to be collected at the vocational school, the edge, and the bridgehead at matching times. Today's measurements had only told them that change existed in the observation area. Whether it was related to the moment the bridge's destination changed would require other evidence. Iris opened a new page and drew three columns for the places they planned to monitor."
+    },
+    {
+      "vi": "Lục Viễn hỏi bao giờ họ có thể đi ra khỏi thành phố. Phương Cảnh trả lời rằng điều họ biết hôm nay chỉ giúp tránh được một số lối nguy hiểm. Để lựa chọn khi nào đưa Viễn Hành lên cầu, đoàn vẫn thiếu những dữ liệu quan trọng.",
+      "zh-Hans": "陆远问他们什么时候能离开城市。方景回答说，今天掌握的东西只能帮助他们避开一些危险路线。要选择何时让远行号驶上桥面，勘察队还缺少重要的数据。",
+      "en": "Elias West asked when they would be able to get out of the city. Felix Ford replied that what they had learned that day would only help them avoid some dangerous routes. The team still lacked important data with which to decide when to take Farwalker onto the bridge."
+    },
+    {
+      "vi": "Cậu cất cuốn sổ cũ vào túi. Ngoài sân, người của Minh Tân vừa dựng lại chiếc xe đẩy rau sát chỗ cũ. Những công trình trong vùng lõi vẫn nằm quanh trường nghề như khi đoàn tới. Trên hai tờ giấy trước mặt cậu, một góc phố khác đã đổi vị trí.",
+      "zh-Hans": "陆远把旧记录簿塞进口袋。院子外，明新的人刚把推菜的手推车重新立在原先的地方附近。核心区的建筑仍旧和勘察队初到时一样坐落在职业学校四周。而他眼前的两张纸上，另一处街角已改变了位置。",
+      "en": "He put the old log back into his bag. Outside the yard, the people of Mingxin had just stood the vegetable cart upright close to its former position. The structures in the central area remained around the vocational school as they had been when the team arrived. On the two sheets in front of him, a street corner somewhere else had moved."
+    },
+    {
+      "vi": "Cậu ghi số thứ tự cho hai lớp bản đồ và để trống khoảng chưa được đo tiếp.",
+      "zh-Hans": "他给两层地图编号，把尚未继续测量的区域留成空白。",
+      "en": "He numbered the two map layers and left blank the area that had not yet been measured further."
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "story_id": "nguoi-cu-chua-tung-roi-di",
+  "story_title": {
+    "zh-Hans": "故人未曾远去",
+    "en": "The One Who Never Left",
+    "vi": "Người Cũ Chưa Từng Rời Đi"
+  },
+  "story_status": "ongoing",
+  "volume": 1,
+  "volume_title": {
+    "zh-Hans": "已故之人",
+    "en": "The Dead Man",
+    "vi": "Người đã chết"
+  },
+  "chapter": 12,
+  "hui": 12,
+  "chapter_title": {
+    "zh-Hans": "第十二章　打一个试试",
+    "en": "Chapter 12 — Try It",
+    "vi": "Chương 12 – Gọi thử"
+  },
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_style": "Modern Literary English",
+  "translation_status": "completed",
+  "segments": [
+    {
+      "zh-Hans": "“给我留个电话号码。”",
+      "en": "“Give me your number.”",
+      "vi": "“Cho em số điện thoại.”"
+    },
+    {
+      "zh-Hans": "沉舟拿起手机，拇指连按几下，停了。怀安偏过头去看。十一位数已经输全了，他正从右往左挨个儿删。",
+      "en": "Julian picked up the phone, tapped rapidly with his thumb and stopped. Nathaniel leaned over for a look. All eleven digits were there. Now he was deleting them one by one from right to left.",
+      "vi": "Trầm Chu cầm máy lên, lấy ngón cái bấm liền mấy cái, dừng lại. Hoài An nghiêng đầu sang xem. Anh đã nhập đủ mười một số, bây giờ đang xóa từng số một từ phải sang trái."
+    },
+    {
+      "zh-Hans": "“我都背下来了。”",
+      "en": "“I’ve memorized it already.”",
+      "vi": "“Em thuộc rồi đấy.”"
+    },
+    {
+      "zh-Hans": "“背来听听。”",
+      "en": "“Let’s hear it.”",
+      "vi": "“Đọc anh nghe.”"
+    },
+    {
+      "zh-Hans": "怀安一口气往下念。念到第九位卡了一下，本想先把末两位念完再回头补空，谁知最后一位刚出口，前八位也忘光了。",
+      "en": "Nathaniel rattled it off. He faltered at the ninth digit and thought he’d get the last two out before going back to fill in the blank. By the time he got to the end he’d forgotten the first eight.",
+      "vi": "Hoài An đọc một hơi. Đến số thứ chín cậu hơi ngập ngừng, định đọc nốt hai số cuối trước rồi quay lại điền vào chỗ trống, ngờ đâu vừa đọc xong số cuối cùng thì quên luôn tám số đầu."
+    },
+    {
+      "zh-Hans": "“那是你背后招牌上的号码。”",
+      "en": "“That’s the number on the sign behind you.”",
+      "vi": "“Đấy là số trên cái biển sau lưng em.”"
+    },
+    {
+      "zh-Hans": "他回过头。疏通管道，抽化粪池，昼夜服务。底下果然有一串号码，第九位正中拧了颗螺丝，像三又像八。",
+      "en": "He turned. Drains cleared, septic tanks pumped, day and night. Sure enough, there was a phone number underneath. A screw through the ninth digit made it look as much like a three as an eight.",
+      "vi": "Cậu quay lại. Thông tắc đường ống, hút bể phốt, phục vụ suốt ngày đêm. Bên dưới hàng chữ ấy quả nhiên có một dãy số, số thứ chín bị một cái đinh vít bắt xuyên qua, trông vừa giống số ba lại vừa giống số tám."
+    },
+    {
+      "zh-Hans": "“这活儿你也接？”",
+      "en": "“You do that too?”",
+      "vi": "“Anh còn nhận cả việc này à?”"
+    },
+    {
+      "zh-Hans": "“我想看一眼，想想我那号头三位是什么。看着看着就照着按了。”",
+      "en": "“I was looking at it to remind me how mine starts. Got carried away and copied the whole thing.”",
+      "vi": "“Anh nhìn vào đấy để nhớ ba số đầu của anh. Nhìn một hồi bấm theo luôn.”"
+    },
+    {
+      "zh-Hans": "沉舟从裤兜里摸出个三折钱包，翻找装零钱的夹层。怀安看见几枚硬币，一颗纽扣，两把齿对着齿的小钥匙。他往手心里一倒，从最底下取出一片缺了个角的黄塑料片。",
+      "en": "Julian fished a trifold wallet from his trousers and dug through the coin pocket. Nathaniel saw a few coins, a button and two tiny keys with their teeth facing each other. Julian tipped everything into his palm and retrieved a yellow plastic card with one corner snapped off.",
+      "vi": "Trầm Chu rút từ trong túi quần ra một cái ví gập làm ba, lục ngăn đựng tiền lẻ. Hoài An trông thấy mấy đồng xu, một cái khuy áo, hai cái chìa khóa bé tí răng cưa quay vào nhau. Anh dốc hết ra lòng bàn tay, lấy được ở đáy ngăn một miếng nhựa màu vàng bẻ mất một góc."
+    },
+    {
+      "zh-Hans": "是张抠掉了手机卡的卡板，背面贴着号码。他把卡板放下，手指点着数字重新输了一遍。这回怀安跟着他念，念一个就拿笔往报纸上记一个。",
+      "en": "It was the card you punched a SIM out of, with a number stuck on the back. He set it down and entered the number again, following the digits with a fingertip. This time Nathaniel read along and wrote each digit on the newspaper as they went.",
+      "vi": "Là cái thẻ người ta bẻ sim ra lắp vào máy, mặt sau có dán số điện thoại. Anh đặt thẻ xuống, lấy ngón tay dò từng số, nhập lại một lần nữa. Lần này Hoài An đọc theo anh, đọc đến đâu lấy bút chép lên tờ báo đến đấy."
+    },
+    {
+      "zh-Hans": "“这么好记的号你都记不住？”",
+      "en": "“How can you forget a number as nice as that?”",
+      "vi": "“Số đẹp thế này mà anh không nhớ được à?”"
+    },
+    {
+      "zh-Hans": "“我又不常给自己打电话。”",
+      "en": "“I hardly ever call myself.”",
+      "vi": "“Có mấy khi anh gọi cho anh.”"
+    },
+    {
+      "zh-Hans": "“我试试。”",
+      "en": "“Let me try it.”",
+      "vi": "“Để em gọi thử.”"
+    },
+    {
+      "zh-Hans": "他当着沉舟的面拨了出去。",
+      "en": "He dialed right there in front of him.",
+      "vi": "Cậu bấm gọi ngay trước mặt anh."
+    },
+    {
+      "zh-Hans": "沉舟胸前的衣袋里响起了铃声。屏幕亮起来，隔着薄薄的衣料，清清楚楚两个字，怀安。",
+      "en": "A phone rang in Julian’s breast pocket. Lit up through the thin fabric, the two characters of his name were perfectly clear. Nathaniel.",
+      "vi": "Trong túi áo Trầm Chu vang lên tiếng chuông. Trên màn hình sáng qua lớp vải mỏng hiện rõ hai chữ Hoài An."
+    },
+    {
+      "zh-Hans": "字大得连衬衣上那个油点都落进了安字当中。怀安伸手去拨。拨了一下没拨掉，才想起来那是油。",
+      "en": "The lettering was so big the spot of oil on his shirt sat entirely inside the second character. Nathaniel brushed at it. Only when it wouldn’t budge did he remember what it was.",
+      "vi": "Chữ to đến nỗi cái chấm dầu trên ngực áo anh lọt thỏm vào giữa chữ An. Hoài An đưa tay gạt đi. Gạt một cái không được, cậu mới nhớ đấy là dầu."
+    },
+    {
+      "zh-Hans": "“这个号我从十六岁就开始用了。”",
+      "en": "“I’ve had this number since I was sixteen.”",
+      "vi": "“Em dùng số này từ năm mười sáu tuổi.”"
+    },
+    {
+      "zh-Hans": "“我知道。”沉舟按下接听键。他两只耳朵一齐听见沉舟说：“生日快乐。”",
+      "en": "“I know.” Julian took the call. In both ears at once Nathaniel heard him say, “Happy birthday.”",
+      "vi": "“Anh biết.” Trầm Chu bấm nghe. Qua cả hai tai, cậu nghe anh nói, “Mừng sinh nhật em.”"
+    },
+    {
+      "zh-Hans": "右耳听见的快一点。左耳这边，最后一个字刚落下，还听得见他吸了口气。怀安等着他往下说。等了半天，听筒里忽然拖出一声尖响，跟水壶烧开了似的。",
+      "en": "His right ear got there a little sooner. In his left, just as the last word ended, he could even hear Julian draw breath. He waited for more. After a long pause a high, sustained squeal came down the line like a kettle coming to the boil.",
+      "vi": "Bên tai phải nhanh hơn một chút. Bên trái, lúc tiếng em vừa dứt, còn nghe được cả tiếng anh hít vào lấy hơi. Cậu chờ anh nói tiếp. Đợi mãi, trong máy vang lên một tiếng rất dài, the thé như tiếng còi ấm nước đun sôi."
+    },
+    {
+      "zh-Hans": "两人同时一缩脖子。邻桌的锁匠吓得一激灵，膝头的报纸哗啦一声滑到了地上。",
+      "en": "Both ducked their heads. The locksmith at the next table jumped, his newspaper slithering to the ground.",
+      "vi": "Hai người cùng rụt cổ. Ông thợ khóa ở bàn bên giật bắn mình, tờ báo trên đùi rơi đánh xoẹt xuống đất."
+    },
+    {
+      "zh-Hans": "“谁又拿我家的钥匙烧水呢？”",
+      "en": "“Who’s boiling water with my keys this time?”",
+      "vi": "“Lại ai lấy chìa khóa nhà tôi đun nước đấy?”"
+    },
+    {
+      "zh-Hans": "说完眼睛还闭着。对面的老伙计弯腰捡起报纸，叠成四折，塞进他胳肢窝里，挥手示意他俩接着聊。",
+      "en": "His eyes stayed shut. His friend opposite bent to pick up the paper, folded it in quarters, tucked it under the sleeping man’s arm and waved for them to carry on.",
+      "vi": "Ông nói xong vẫn nhắm mắt. Ông bạn ngồi đối diện cúi xuống nhặt báo, gấp làm tư, nhét vào dưới nách ông rồi vẫy tay bảo hai người cứ nói chuyện tiếp đi."
+    },
+    {
+      "zh-Hans": "怀安站起来，一脚穿鞋一脚穿袜，单脚跳到电扇旁边。沉舟也要起身。他举手拦住，指指电话，拢起手掌挡在嘴前。",
+      "en": "Nathaniel got up, one shoe on and one foot in a sock, and hopped over to the fan. Julian started to get up too. Nathaniel held up a hand to stop him, pointed at the phone and cupped a palm around his mouth.",
+      "vi": "Hoài An đứng dậy, một chân xỏ giày một chân đi tất, nhảy lò cò ra chỗ cái quạt. Trầm Chu định đứng lên theo. Cậu giơ tay chặn lại, chỉ vào điện thoại, khép bàn tay thành cái loa che trước miệng."
+    },
+    {
+      "zh-Hans": "“再说一遍。”",
+      "en": "“Say it again.”",
+      "vi": "“Anh nói lại đi.”"
+    },
+    {
+      "zh-Hans": "“把鞋穿上。”",
+      "en": "“Put your shoe on.”",
+      "vi": "“Em đi giày vào.”"
+    },
+    {
+      "zh-Hans": "“前一句。”",
+      "en": "“The bit before that.”",
+      "vi": "“Câu trước cơ.”"
+    },
+    {
+      "zh-Hans": "“生日快乐。”",
+      "en": "“Happy birthday.”",
+      "vi": "“Mừng sinh nhật em.”"
+    },
+    {
+      "zh-Hans": "这回听清了。那声音后头有呼呼的风声，一阵大一阵小，一阵大一阵小。他看看面前的电扇。扇头刚转走，风声就轻了下去。",
+      "en": "He heard it clearly this time. Behind the voice the wind roared, swelling and fading, swelling and fading. He looked at the fan in front of him. As soon as it turned away the wind died down.",
+      "vi": "Lần này cậu nghe rõ rồi. Đằng sau giọng nói ấy có tiếng gió ù ù, cứ to dần lên rồi nhỏ đi, to dần lên rồi nhỏ đi. Cậu nhìn cái quạt trước mặt mình. Đầu quạt vừa quay đi, tiếng gió nhỏ hẳn."
+    },
+    {
+      "zh-Hans": "“你听得见风声吗？”",
+      "en": "“Can you hear the wind?”",
+      "vi": "“Anh có nghe thấy gió không?”"
+    },
+    {
+      "zh-Hans": "“听得见。你挪开点儿。听着像你坐拖拉机上。”",
+      "en": "“Yes. Move over a little. You sound like you’re on a tractor.”",
+      "vi": "“Có. Em đứng dịch ra một tí. Anh nghe như em đang ngồi trên máy kéo.”"
+    },
+    {
+      "zh-Hans": "怀安用鞋尖把另一只鞋挑正，穿上，走出面馆。经过隔壁店铺，再走几步，有个绿漆邮筒。他绕到背后，在水泥底座多出来的那一小截上坐下，刚好够一个人坐。",
+      "en": "Nathaniel nudged the other shoe upright with his toe, slipped it on and walked away from the shop. A few steps past the place next door stood a green mailbox. He went round behind it and sat on the projecting lip of its concrete base, just big enough for one.",
+      "vi": "Hoài An lấy mũi giày hất chiếc giày kia cho lật ngửa lên, xỏ chân vào, đi ra khỏi quán. Qua cửa hàng bên cạnh, đi thêm mấy bước đến chỗ có một cái hòm thư sơn xanh, cậu vòng ra sau hòm thư, ngồi xuống cái bệ xi măng chìa ra một đoạn vừa đủ ngồi."
+    },
+    {
+      "zh-Hans": "“现在呢？”",
+      "en": "“How about now?”",
+      "vi": "“Bây giờ thì sao?”"
+    },
+    {
+      "zh-Hans": "“现在我看不见你了。”",
+      "en": "“Now I can’t see you.”",
+      "vi": "“Bây giờ anh không thấy em đâu nữa.”"
+    },
+    {
+      "zh-Hans": "“你得听呀。打电话哪有用眼睛看的。”",
+      "en": "“You’re meant to listen. Who uses their eyes on a phone call?”",
+      "vi": "“Anh phải nghe chứ. Gọi điện thoại ai lại nhìn.”"
+    },
+    {
+      "zh-Hans": "那边传来塑料椅子拖过地面的声音。他探出头。沉舟把椅子一直拖到了路沿上，举着电话顺着一排店铺往他这边看。看见了他，才停下来坐好。",
+      "en": "A plastic chair scraped over the pavement at the other end. He peered out. Julian had dragged his chair right to the curb and was looking down the row of shops in his direction, phone to his ear. Once he spotted Nathaniel he stopped and sat down.",
+      "vi": "Bên kia có tiếng ghế nhựa kéo lê trên mặt đất. Cậu thò đầu ra. Trầm Chu đã kéo ghế ra sát mép vỉa hè, đang cầm điện thoại nhìn dọc theo dãy cửa hàng về phía cậu. Trông thấy cậu, anh dừng lại, ngồi xuống."
+    },
+    {
+      "zh-Hans": "“谢谢你。”",
+      "en": "“Thank you.”",
+      "vi": "“Cảm ơn anh.”"
+    },
+    {
+      "zh-Hans": "“不客气。”",
+      "en": "“You’re welcome.”",
+      "vi": "“Có gì đâu.”"
+    },
+    {
+      "zh-Hans": "“还有袜子。”",
+      "en": "“For the socks too.”",
+      "vi": "“Cả đôi tất nữa.”"
+    },
+    {
+      "zh-Hans": "“嗯。”",
+      "en": "“Mm.”",
+      "vi": "“Ừ.”"
+    },
+    {
+      "zh-Hans": "“还有那碗面。”",
+      "en": "“And the noodles.”",
+      "vi": "“Với bát mì.”"
+    },
+    {
+      "zh-Hans": "“都没吃完谢什么。叫他们给你打包？”",
+      "en": "“You didn’t even finish them. Want me to get them wrapped up?”",
+      "vi": "“Em ăn hết đâu mà cảm ơn. Để anh bảo người ta gói lại nhé?”"
+    },
+    {
+      "zh-Hans": "“算我求你了，坐着别动。”",
+      "en": "“Please, just stay where you are.”",
+      "vi": "“Anh cứ ngồi yên cho em nhờ.”"
+    },
+    {
+      "zh-Hans": "沉舟果真坐着没动。从怀安这边望过去，他侧着身子，胳膊肘撑在膝盖上，左边衣领被手机顶翘了。怀安叫他理一理。他摸了摸右边。",
+      "en": "Julian obligingly sat still. Nathaniel had a side view of him, elbow on knee, the left point of his collar pushed up by his phone. He told him to fix it. Julian felt on the right.",
+      "vi": "Trầm Chu ngồi yên thật. Từ chỗ Hoài An nhìn sang, anh ngồi nghiêng, khuỷu tay chống lên đầu gối, cái cổ áo bên trái bị điện thoại đẩy vểnh lên. Cậu bảo anh sửa lại. Anh sờ bên phải."
+    },
+    {
+      "zh-Hans": "“拿电话那边。”",
+      "en": "“The side you’re holding the phone on.”",
+      "vi": "“Bên tay cầm máy ấy.”"
+    },
+    {
+      "zh-Hans": "“你不也在看吗？”",
+      "en": "“See, you’re looking too.”",
+      "vi": "“Thì em cũng nhìn còn gì.”"
+    },
+    {
+      "zh-Hans": "怀安把头缩回邮筒后头。水泥台上有个踩扁的啤酒瓶盖，他捡起来，用边沿在地上划。划出三条平行的道道，他问：“你什么时候存的我名字？”",
+      "en": "Nathaniel ducked back behind the mailbox. He picked up a flattened beer cap from the concrete ledge and scored the ground with its edge. After three parallel strokes he asked, “When did you put my name in your phone?”",
+      "vi": "Hoài An rụt đầu vào sau hòm thư. Trên bệ xi măng có một cái nắp chai bia bị giẫm bẹp, cậu nhặt lên, lấy cạnh khía xuống đất. Khía được ba vạch song song, cậu hỏi, “Anh lưu tên em từ bao giờ thế?”"
+    },
+    {
+      "zh-Hans": "“买手机那天。”",
+      "en": "“The day I bought it.”",
+      "vi": "“Hôm mua máy.”"
+    },
+    {
+      "zh-Hans": "“那手机看着挺新的。”",
+      "en": "“It looks pretty new.”",
+      "vi": "“Cái máy ấy trông mới nhỉ.”"
+    },
+    {
+      "zh-Hans": "“买来就是旧的。人家给换了个壳。”",
+      "en": "“It was secondhand. They put a new case on it.”",
+      "vi": "“Lúc mua đã cũ rồi. Người ta thay cho cái vỏ.”"
+    },
+    {
+      "zh-Hans": "“哪儿买的？我也想买一个。”",
+      "en": "“Where did you get it? I’m thinking of getting one.”",
+      "vi": "“Ở đâu bán thế? Em cũng định mua một cái.”"
+    },
+    {
+      "zh-Hans": "“你想问我哪天买的就问哪天买的。再问两句我可真得带你去买了。”",
+      "en": "“If you want to know when I got it, ask me when. A couple more questions and I’ll have to take you shopping.”",
+      "vi": "“Em muốn biết anh mua hôm nào thì cứ hỏi anh mua hôm nào. Hỏi thêm hai câu nữa anh phải dẫn em đi mua thật đấy.”"
+    },
+    {
+      "zh-Hans": "“那你哪天买的？”",
+      "en": "“When did you get it, then?”",
+      "vi": "“Thế anh mua hôm nào?”"
+    },
+    {
+      "zh-Hans": "那头静了一会儿。“我找找发票。”",
+      "en": "A pause at the other end. “Let me look for the receipt.”",
+      "vi": "Đầu kia im một lúc. “Để anh tìm hóa đơn.”"
+    },
+    {
+      "zh-Hans": "怀安把瓶盖扔了。扔完又怕人踩着，只好起身去找。好在没滚远，正卡在下水道口两根铁条之间。他用鞋底来回蹭了蹭，让它彻底掉了下去。",
+      "en": "Nathaniel threw the cap away. Then, worried someone might step on it, he had to get up and find it. Luckily it hadn’t gone far. It was caught between two bars of a drain cover. He worked it back and forth with his sole until it dropped through.",
+      "vi": "Hoài An ném cái nắp chai đi. Ném xong sợ có người giẫm phải, cậu lại phải đứng dậy đi tìm. May mà nó lăn chưa xa, nằm lọt giữa hai thanh sắt trên miệng cống. Cậu dùng đế giày di đi di lại cho nó rơi hẳn xuống dưới."
+    },
+    {
+      "zh-Hans": "“这个月。”沉舟说，“发票没找着。记得店里挂着日历，最上头那张印着只老虎，趴在石头上。肚皮底下就是这个月。”",
+      "en": "“This month,” Julian said. “Can’t find the receipt. I remember the calendar in the shop. There was a tiger lying flat on a rock on the top page. Under its belly was this month.”",
+      "vi": "“Tháng này,” Trầm Chu nói. “Không tìm thấy hóa đơn. Anh nhớ trong cửa hàng có treo lịch, tờ trên cùng in hình một con hổ nằm úp bụng trên tảng đá. Dưới bụng nó là tháng này.”"
+    },
+    {
+      "zh-Hans": "“老虎怎么趴的你都记得，几号倒不记得？”",
+      "en": "“You remember how the tiger was lying but you can’t remember the date?”",
+      "vi": "“Anh nhớ cả con hổ nằm thế nào mà không nhớ hôm ấy ngày mấy?”"
+    },
+    {
+      "zh-Hans": "“我对着它坐了一个钟头。卖手机的大姐非让我凑齐五个常用号码，才肯教我怎么一键拨号。我就报出来三个。一个你家早不用了，一个是你的，还有一个打过去，人家说现在那儿卖窗帘。”",
+      "en": "“I sat looking at it for an hour. The woman selling the phone insisted I give her five numbers I called often before she’d show me how to speed-dial. I could only think of three. Your old home number, yours, and one where the person who answered said they sell curtains there now.”",
+      "vi": "“Anh ngồi nhìn nó mất một tiếng. Bà bán hàng cứ bảo phải nhập đủ năm số quen thì mới chịu dạy anh cách bấm một cái là gọi được. Anh đọc được có ba số. Một số nhà em bỏ rồi, một số của em, còn một số nữa gọi đến thì người ta bảo bây giờ ở đấy bán rèm.”"
+    },
+    {
+      "zh-Hans": "“第三个是多少？”",
+      "en": "“What was the third one?”",
+      "vi": "“Số thứ ba là số nào?”"
+    },
+    {
+      "zh-Hans": "他念了一遍。怀安默念着，总觉得耳熟。等他把八个数两个两个地分开，每两个之间拖长一点音，这才听出来。",
+      "en": "He recited it. Nathaniel went over it to himself. It sounded familiar. Only when he broke the eight digits into pairs, drawing out the sound a little between pairs, did he place it.",
+      "vi": "Anh đọc. Hoài An nhẩm lại, cứ thấy quen quen. Đến khi cậu chia tám con số thành từng đôi một, giữa hai đôi lấy hơi ngân dài một chút, cậu mới nhận ra."
+    },
+    {
+      "zh-Hans": "“荷叶烧鸡！”",
+      "en": "“Lotus Leaf Roast Chicken!”",
+      "vi": "“Gà quay lá sen!”"
+    },
+    {
+      "zh-Hans": "“对呀！”",
+      "en": "“That’s it!”",
+      "vi": "“Đúng rồi!”"
+    },
+    {
+      "zh-Hans": "两人一块儿把广告歌最后一句唱完。怀安唱到送到家，沉舟还唱着香又脆。那阵子一到饭点，电视上就有只拔光了毛的鸡抓着两片荷叶跳扇子舞。外婆最恨这只鸡，每回都说，毛都给人家拔光了，还要人家出来招揽生意。",
+      "en": "They sang the last line of the jingle together. Nathaniel was up to “right to your door” while Julian was still on “crisp and delicious.” Back then, at every mealtime a plucked chicken would come on television and do a fan dance with two lotus leaves. His grandmother couldn’t stand that chicken. They’d plucked it bare, she always said, and now they expected it to go out and drum up business.",
+      "vi": "Hai người cùng hát nốt câu cuối bài quảng cáo. Hoài An hát đến chữ giao tận nhà thì Trầm Chu vẫn còn ở chữ giòn tan. Hồi ấy cứ đến giờ ăn cơm là trên ti vi chiếu một con gà trụi lông cầm hai cái lá sen múa quạt. Bà ngoại cậu ghét cay ghét đắng con gà ấy, lần nào cũng bảo đã bắt người ta vặt lông rồi còn bắt người ta ra mời khách."
+    },
+    {
+      "zh-Hans": "“后来大姐把店里的号和她自己的手机号也给我添上了。说手机坏了只管打给她。”",
+      "en": "“In the end she put in the shop number and her own mobile. Said to give her a call if the phone ever broke down.”",
+      "vi": "“Sau bà ấy cho anh thêm số của cửa hàng, với số điện thoại di động của bà ấy. Bảo bao giờ hỏng máy cứ gọi.”"
+    },
+    {
+      "zh-Hans": "“手机坏了拿什么打？”",
+      "en": "“On what, if the phone’s broken?”",
+      "vi": "“Máy hỏng lấy gì gọi?”"
+    },
+    {
+      "zh-Hans": "“我也这么问。她说，所以我才说你起码得认识五个人啊。”",
+      "en": "“I asked her that. She said, ‘That’s why I keep telling you you need to know at least five people.’”",
+      "vi": "“Anh cũng hỏi thế. Bà ấy bảo cho nên tôi mới bảo cậu phải có lấy năm người quen.”"
+    },
+    {
+      "zh-Hans": "怀安回到台子上坐下，这次坐在看得见他的那一面。沉舟正单手收拾桌上的硬币，一枚一枚推到桌沿，底下几根手指弯起来接着。推到纽扣，纽扣跑了。他低头去找。",
+      "en": "Nathaniel sat back down on the ledge, this time on the side facing Julian. Julian was gathering up the coins one-handed, pushing each to the edge of the table to catch it in the fingers curled underneath. When he got to the button it escaped. He bent down to look.",
+      "vi": "Hoài An ngồi lại xuống bệ. Lần này cậu ngồi ở phía trông thấy anh. Trầm Chu đang dùng một tay thu dọn mấy đồng xu trên bàn, cứ đẩy từng đồng ra đến mép bàn, hứng bằng mấy ngón tay khum lại bên dưới. Đẩy đến cái khuy áo thì nó chạy mất. Anh cúi xuống tìm."
+    },
+    {
+      "zh-Hans": "“那三个号你试了几个？”",
+      "en": "“How many of those three did you try?”",
+      "vi": "“Ba số kia anh gọi thử mấy số?”"
+    },
+    {
+      "zh-Hans": "“两个。”",
+      "en": "“Two.”",
+      "vi": "“Hai.”"
+    },
+    {
+      "zh-Hans": "“我家那个号现在有人用了？”",
+      "en": "“Has somebody got our old number now?”",
+      "vi": "“Số nhà em bây giờ có người dùng rồi à?”"
+    },
+    {
+      "zh-Hans": "“没有。还是说空号。”",
+      "en": "“No. Still says it’s out of service.”",
+      "vi": "“Chưa. Vẫn bảo số máy không tồn tại.”"
+    },
+    {
+      "zh-Hans": "“那我的怎么没试？”",
+      "en": "“Why didn’t you try mine?”",
+      "vi": "“Thế còn số của em sao anh không thử?”"
+    },
+    {
+      "zh-Hans": "纽扣找着了。他把它搁在膝头，用食指按住。一辆卡车开过，满车的竹竿伸出车尾足有一米多，梢头系着块红布。红布从怀安眼前扫过，他听见沉舟说了句什么，只听清一个接字。",
+      "en": "He’d found the button. He set it on his knee, pinning it down with a forefinger. A truck went by laden with bamboo poles jutting a good yard out the back, a red rag tied to the tips. As the rag swept past Nathaniel’s eyes he heard Julian say something. All he caught was the word “answer.”",
+      "vi": "Cái khuy áo đã tìm thấy rồi. Anh đặt nó lên đầu gối, lấy ngón trỏ đè xuống. Một chiếc xe tải chạy qua, thùng xe chở đầy những cây tre dài quá đuôi xe đến cả thước, đầu ngọn buộc một mảnh vải đỏ. Mảnh vải quét qua trước mắt Hoài An, cậu nghe anh nói gì đấy, chỉ được mỗi chữ nghe."
+    },
+    {
+      "zh-Hans": "“你怕我不接？”",
+      "en": "“Afraid I wouldn’t answer?”",
+      "vi": "“Anh sợ em không nghe à?”"
+    },
+    {
+      "zh-Hans": "“怕你接。”",
+      "en": "“Afraid you would.”",
+      "vi": "“Anh sợ em nghe.”"
+    },
+    {
+      "zh-Hans": "这次每个字都听清了。跟在铁皮棚底下那回一样，他喊了沉舟的名字，沉舟回过头，开口说了句话，他忽然就不知道下一句自己想问什么了。",
+      "en": "Every word came through clearly this time. Just as under the tin awning, when he’d called Julian’s name and Julian had turned and spoken, he suddenly couldn’t think what he wanted to ask next.",
+      "vi": "Lần này nghe rõ từng tiếng. Cũng như cái lần ở dưới mái tôn, khi cậu gọi tên anh, anh quay lại, mở miệng ra nói một câu, tự nhiên cậu lại không biết câu tiếp theo mình muốn hỏi là gì."
+    },
+    {
+      "zh-Hans": "他把手机从耳边拿开，看屏幕角上跳动的数字。六分十七秒。刚用手机那阵子，他一分钟一分钟地掐着表，一到五十五秒就忙不迭说再见。有一回两人同时说，谁也没听清，又同时问了句什么，白白多花了一分钟的钱。",
+      "en": "He took the phone away from his ear to watch the numbers ticking over in the corner. Six minutes and seventeen seconds. When he first got a mobile he’d watched every minute, rushing to say goodbye at fifty-five seconds. Once they’d spoken at the same time, neither had heard, and both had said “What?” at once. It cost them another minute.",
+      "vi": "Cậu lấy điện thoại ra khỏi tai, xem dãy số đang nhảy ở góc màn hình. Sáu phút mười bảy giây. Hồi mới quen dùng di động, cậu canh từng phút một, hễ đến giây thứ năm mươi lăm là vội vội vàng vàng chào tạm biệt. Có lần hai đứa cùng nói, cùng không nghe rõ, cùng hỏi lại một tiếng gì cơ, thế là mất thêm một phút."
+    },
+    {
+      "zh-Hans": "那回沉舟非叫他把剩下的五十来秒说完。两个人刚写完作业，答案解法都对过了，哪还有话说。怀安只好捧起习题册念出版社的名字，地址，邮编，念到零售价，时间正好到了。",
+      "en": "Julian had insisted he use up the fifty-odd seconds they had left. They’d just finished their homework and compared both answers and working. What else was there to say? Nathaniel had picked up his workbook and read out the publisher’s name, address and postal code. Time ran out just as he got to the retail price.",
+      "vi": "Lần ấy Trầm Chu nhất định bắt cậu nói cho hết năm mươi mấy giây còn thừa. Hai người vừa mới làm bài tập xong, đối chiếu cả đáp số lẫn lời giải rồi, còn gì đâu mà nói. Hoài An đành cầm quyển bài tập đọc tên nhà xuất bản, địa chỉ, mã bưu chính, đọc đến giá bán lẻ thì hết giờ."
+    },
+    {
+      "zh-Hans": "第二天老师收作业，他打开书包才发现头天拿错了同桌的习题册。封底上，就在零售价底下，同桌用涂改液工工整整写了个借字，旁边记着日期和沈怀安三个字。",
+      "en": "Next day when the teacher came round for their work he opened his bag to discover he’d taken his deskmate’s workbook home by mistake. Just below the price on the back cover his deskmate had neatly printed the word LOAN in correction fluid, followed by the date and the name Nathaniel Hart.",
+      "vi": "Sang hôm sau cô giáo thu bài, cậu mở cặp ra mới phát hiện hôm qua cầm nhầm vở bài tập của bạn ngồi cùng bàn. Đằng sau bìa, ngay dưới giá bán lẻ, bạn cậu đã lấy bút xóa viết nắn nót một chữ cho vay, bên cạnh ghi rõ ngày tháng và tên Thẩm Hoài An."
+    },
+    {
+      "zh-Hans": "“还记得我给你念书吗？”",
+      "en": "“Remember when I used to read to you?”",
+      "vi": "“Anh nhớ hồi em đọc sách cho anh nghe không?”"
+    },
+    {
+      "zh-Hans": "“哪一本？”",
+      "en": "“Which book?”",
+      "vi": "“Quyển nào?”"
+    },
+    {
+      "zh-Hans": "“几何习题册。”",
+      "en": "“The geometry workbook.”",
+      "vi": "“Bài tập hình học.”"
+    },
+    {
+      "zh-Hans": "“十二块八。”",
+      "en": "“Twelve eighty.”",
+      "vi": "“Mười hai đồng tám.”"
+    },
+    {
+      "zh-Hans": "怀安扑哧笑了。“我还没念到价钱呢。”",
+      "en": "Nathaniel burst out laughing. “I never got as far as the price.”",
+      "vi": "Hoài An phì cười. “Em chưa kịp đọc đến giá mà.”"
+    },
+    {
+      "zh-Hans": "“你把人家的弄丢了，要我骑车带你去赔一本。到了才说忘了带钱。十二块八，你叫我记着，周末还我。”",
+      "en": "“You lost someone else’s and got me to bike you over to buy a replacement. When we got there you told me you’d forgotten your money. Twelve eighty. You told me to put it on your tab and you’d pay up at the weekend.”",
+      "vi": "“Em làm mất của bạn, đòi anh đèo đi mua đền. Đến nơi mới bảo quên mang tiền. Mười hai đồng tám, em bảo ghi vào, cuối tuần em trả.”"
+    },
+    {
+      "zh-Hans": "“我只是拿错了，哪儿弄丢了？”",
+      "en": "“I only took the wrong book. I didn’t lose it.”",
+      "vi": "“Em lấy nhầm thôi, có làm mất đâu.”"
+    },
+    {
+      "zh-Hans": "“那你还给人家那本，人家翻开一看，你拿了一整页练签我的名，人家肯要吗？”",
+      "en": "“And when you gave it back and he found a whole page where you’d practiced signing my name, did he take it?”",
+      "vi": "“Thế cái quyển em đem trả, người ta giở ra thấy cả một trang em ngồi tập ký tên anh, người ta có chịu lấy không?”"
+    },
+    {
+      "zh-Hans": "怀安低头看着膝盖。最后那一页还是他自己撕的。同桌非要再赔一瓶涂改液才肯让他撕，还跟他算账，说原来那瓶全拿来涂陆沉舟三个字了，还剩半页没涂完。",
+      "en": "Nathaniel looked down at his knees. He’d torn the page out himself in the end. His deskmate had demanded a fresh bottle of correction fluid before he’d let him, explaining that the old one had all gone on the three characters of Julian Blake’s name and there was still half a page to go.",
+      "vi": "Hoài An cúi đầu nhìn xuống đầu gối. Cuối cùng chính cậu đã xé trang ấy đi. Bạn ngồi cùng bàn đòi thêm một lọ bút xóa mới chịu cho xé, còn cắt nghĩa với cậu rằng lọ cũ dùng hết vào việc xóa mấy chữ Lục Trầm Chu mà vẫn còn thừa nửa trang chưa xóa được."
+    },
+    {
+      "zh-Hans": "“我还你了吗？”",
+      "en": "“Did I pay you back?”",
+      "vi": "“Em trả anh chưa?”"
+    },
+    {
+      "zh-Hans": "“还了。你给我二十，我找你十块。你说下回我路过书店进去拿余下的钱，你寄在那儿了。”",
+      "en": "“Yes. You gave me twenty and I gave you ten in change. You told me to call in at the bookshop next time I went by. You’d left the rest for me there.”",
+      "vi": "“Rồi. Em đưa anh hai mươi, anh thối lại em mười đồng. Em bảo lần sau đi qua hiệu sách cứ vào lấy chỗ tiền còn thiếu, em gửi ở đấy.”"
+    },
+    {
+      "zh-Hans": "“你去了没有？”",
+      "en": "“Did you go in?”",
+      "vi": "“Anh có vào không?”"
+    },
+    {
+      "zh-Hans": "“去了。人家给我两本草稿纸，一块橡皮。”",
+      "en": "“Yes. They gave me two scratch pads and an eraser.”",
+      "vi": "“Có. Người ta đưa anh hai quyển giấy nháp với một cục tẩy.”"
+    },
+    {
+      "zh-Hans": "“那就对了。下回你想练签我的名字，就有纸了。”",
+      "en": "“That’s right. So you’d have paper if you ever wanted to practice signing my name.”",
+      "vi": "“Thế là đúng rồi. Để lần sau anh có muốn tập ký tên em thì anh có giấy mà ký.”"
+    },
+    {
+      "zh-Hans": "说完他才发觉，这句话好像还是头一次从头到尾说给沉舟听。当初想出这句话，他骑车回家的路上自己笑了好几回。到家又怕沉舟问，那你练签我的名字干什么，就没敢说。",
+      "en": "It struck him that this might be the first time he’d ever got that whole sentence out. He’d made himself laugh several times on the ride home when he first thought of it. Once home he’d lost his nerve in case Julian asked what he’d wanted to practice signing his name for.",
+      "vi": "Nói xong cậu mới thấy hình như đây là lần đầu tiên cậu nói được trọn câu ấy với anh. Hồi đó nghĩ ra câu này, trên đường đạp xe về nhà cậu đã cười một mình mấy lượt. Về đến nhà lại sợ Trầm Chu hỏi thế em tập ký tên anh làm gì, đành thôi."
+    },
+    {
+      "zh-Hans": "“那你练签我的名字干什么？”",
+      "en": "“So what were you practicing my signature for?”",
+      "vi": "“Thế em tập ký tên anh làm gì?”"
+    },
+    {
+      "zh-Hans": "果然。",
+      "en": "There it was.",
+      "vi": "Quả nhiên."
+    },
+    {
+      "zh-Hans": "“学校发的游泳同意书你记得吗？得家里人签了字才能下水。我妈老说等我爸回来。等他回来，我们班都比完了。”",
+      "en": "“Remember the swimming permission slips? Someone in the family had to sign before they’d let you in the water. Mum kept saying wait till Dad gets home. By then our class would’ve finished the races.”",
+      "vi": "“Anh có nhớ tờ giấy xin phép đi bơi nhà trường phát không? Phải có người nhà ký mới được xuống nước. Mẹ em cứ bảo đợi bố em về. Bố em về thì lớp em thi xong rồi.”"
+    },
+    {
+      "zh-Hans": "“你签我的名谁信？”",
+      "en": "“Who’d believe my signature?”",
+      "vi": "“Em ký tên anh thì ai tin?”"
+    },
+    {
+      "zh-Hans": "“体育老师信。你来接我那天，他问你是不是我哥。你不是点头了吗？”",
+      "en": "“The PE teacher. When you picked me up he asked if you were my big brother. You nodded.”",
+      "vi": "“Thầy thể dục. Hôm anh đến đón em, thầy hỏi có phải anh trai em không. Anh gật đầu còn gì.”"
+    },
+    {
+      "zh-Hans": "“他问我是不是昨天潜下去把池底盖子全拧了的那小子的哥哥。我一点头，他就让我下去给他拧回去。”",
+      "en": "“He asked if I was the brother of the kid who’d gone underwater the day before and unscrewed all the caps on the bottom of the pool. The minute I nodded he made me get in and screw them back on.”",
+      "vi": "“Thầy hỏi anh có phải anh cái cậu hôm qua lặn xuống vặn hết mấy cái nắp dưới đáy bể ra không. Anh vừa gật đầu thầy đã bắt anh xuống vặn lại.”"
+    },
+    {
+      "zh-Hans": "“怪不得那天你穿我们学校的短裤回去的。”",
+      "en": "“So that’s why you went home in our school shorts.”",
+      "vi": "“Thảo nào hôm ấy anh mặc quần đùi của trường em về.”"
+    },
+    {
+      "zh-Hans": "“后来到底签了没有？”",
+      "en": "“Did you sign it in the end?”",
+      "vi": "“Thế cuối cùng em có ký không?”"
+    },
+    {
+      "zh-Hans": "“没。我怕老师见你字写得太漂亮，贴到墙报上给别的家长做榜样。”",
+      "en": "“No. I was afraid your handwriting was so lovely he’d put it on the noticeboard as an example to all the other parents.”",
+      "vi": "“Không. Em sợ thầy trông thấy chữ anh đẹp quá, lại đem đi dán lên bảng làm gương cho phụ huynh các bạn khác.”"
+    },
+    {
+      "zh-Hans": "听筒里漏进来轻轻一声笑。怀安抬眼望去。沉舟已经笑得弯下腰去，双肩直抖，握着手机的手离耳朵足有一拃远。",
+      "en": "A faint laugh escaped down the line. Nathaniel looked up. Julian was doubled over, shoulders shaking, the phone a good handspan from his ear.",
+      "vi": "Đầu bên kia bật ra một tiếng cười rất khẽ. Hoài An ngẩng lên nhìn. Trầm Chu đang cúi gập người xuống, hai vai rung bần bật, bàn tay cầm điện thoại để cách tai đến cả gang."
+    },
+    {
+      "zh-Hans": "他也跟着笑了。面馆老板娘不知什么时候醒了，已经出来了，一手端着摞碗，一手拿着抹布，见了他就举起抹布招手。怀安也朝她招手。她指指桌子。他这才明白，连忙起身朝面馆跑去。",
+      "en": "He laughed too. The noodle shop owner had woken at some point and come outside, a stack of bowls in one hand and a dishcloth in the other. She waved the cloth at him. Nathaniel waved back. She pointed at the table. He finally understood and ran toward the shop.",
+      "vi": "Cậu cũng cười theo. Bà chủ quán mì tỉnh ngủ từ bao giờ, đã đi ra ngoài, một tay bưng chồng bát, một tay cầm cái giẻ lau bàn, trông thấy cậu liền giơ cái giẻ lên vẫy. Hoài An vẫy lại. Bà chỉ cái bàn. Cậu mới hiểu, vội đứng dậy chạy về phía quán."
+    },
+    {
+      "zh-Hans": "桌上只剩一小张叠好的报纸，一支圆珠笔和那张黄卡板。他坐的那一头已经擦干净了，抹布绕来绕去，正好留了巴掌大一块干地方放这三样东西。",
+      "en": "All that was left on the table was a folded scrap of newspaper, a ballpoint and the yellow SIM card holder. She’d wiped his end of the table clean, steering the cloth round a dry island just big enough for the three things.",
+      "vi": "Trên bàn chỉ còn một tờ báo gấp nhỏ, một cây bút bi và cái thẻ sim màu vàng. Chỗ cậu vừa ngồi, bà đã lau sạch, vòng qua vòng lại chừa đúng một khoảnh khô ráo bằng bàn tay để ba thứ ấy."
+    },
+    {
+      "zh-Hans": "“笔还您。阿姨，我的面……”",
+      "en": "“Here’s your pen back. About my noodles…”",
+      "vi": "“Cháu trả bác bút. Bác ơi, mì của cháu…”"
+    },
+    {
+      "zh-Hans": "“装袋了。回去煎着吃。别再煮了，再煮筷子都能立住了。”",
+      "en": "“Bagged them up. Fry them when you get home. Don’t boil them again or you’ll be able to stand your chopsticks in them.”",
+      "vi": "“Cho vào túi rồi. Về rán lên mà ăn. Đừng đun lại, đun lên đến đũa cũng dựng được trong ấy đấy.”"
+    },
+    {
+      "zh-Hans": "手机里也有老板娘的声音，远远的，像从另一家面馆传来的。他看了眼时间。十一分五十二秒。",
+      "en": "He could hear her through the phone too, far away, as if from another noodle shop. He checked the time. Eleven minutes and fifty-two seconds.",
+      "vi": "Trong điện thoại cũng có tiếng bà chủ, nghe xa xôi như từ một quán mì khác vọng đến. Cậu nhìn thời gian. Mười một phút năm mươi hai giây."
+    },
+    {
+      "zh-Hans": "“哥，这分钟快完了。”",
+      "en": "“Quick, the minute’s nearly up.”",
+      "vi": "“Anh ơi, sắp hết một phút rồi.”"
+    },
+    {
+      "zh-Hans": "“嗯，再见。”",
+      "en": "“Right. Bye.”",
+      "vi": "“Ừ, chào em.”"
+    },
+    {
+      "zh-Hans": "“等一下。”",
+      "en": "“Wait.”",
+      "vi": "“Khoan đã.”"
+    },
+    {
+      "zh-Hans": "等沉舟重新把电话举到耳边，已经跳到第十三分钟了。怀安替老板娘把笔插进筷筒，卡板往报纸里一夹，跟了上去。走到树下，他放慢脚步，左脚踩在路灯投下的那条影子上。",
+      "en": "By the time Julian put the phone back to his ear they were into their thirteenth minute. Nathaniel slipped the pen into the chopstick holder for her, tucked the card inside the newspaper and followed him. Under the tree he slowed down, his left foot on Julian’s shadow under the streetlamp.",
+      "vi": "Đến lúc Trầm Chu đưa điện thoại lên tai lần nữa, đồng hồ đã nhảy sang phút thứ mười ba. Hoài An cất bút hộ bà vào ống đũa, nhét cái thẻ vào giữa tờ báo rồi đi theo anh. Đến dưới gốc cây, cậu đi chậm lại, chân trái giẫm lên cái bóng của anh dưới ngọn đèn đường."
+    },
+    {
+      "zh-Hans": "“我接了又会怎么样？”",
+      "en": "“What would’ve happened if I’d answered?”",
+      "vi": "“Em nghe máy thì làm sao?”"
+    },
+    {
+      "zh-Hans": "沉舟不笑了。他以为沉舟又要把手机放下，沉舟却只是换了只手，用肩膀夹住手机，低头去系老板娘刚递来的面袋子。",
+      "en": "Julian stopped smiling. Nathaniel thought he’d put the phone down again. Instead he changed hands, wedged it against his shoulder and bent to tie the bag of noodles the woman had handed him.",
+      "vi": "Trầm Chu thôi cười. Cậu cứ tưởng anh sẽ lại bỏ điện thoại xuống, nhưng anh chỉ đổi tay, lấy vai kẹp máy, cúi xuống buộc cái túi đựng mì bà chủ vừa đưa cho."
+    },
+    {
+      "zh-Hans": "“我试过。”",
+      "en": "“I did try.”",
+      "vi": "“Anh thử rồi.”"
+    },
+    {
+      "zh-Hans": "“你刚才说……”",
+      "en": "“You just said…”",
+      "vi": "“Anh vừa bảo…”"
+    },
+    {
+      "zh-Hans": "“在店里没打。回家试了。按了一下，看见你的名字出来，马上就挂了。后来翻出来看，上头写着未接通。”",
+      "en": "“Not at the shop. I tried when I got home. Pressed the key, saw your name come up and hung up straightaway. I checked afterwards. It said the call hadn’t gone through.”",
+      "vi": "“Ở cửa hàng anh không gọi. Về nhà anh thử rồi. Bấm một cái, thấy tên em hiện lên, anh cúp ngay. Sau mở ra xem, nó ghi chưa kết nối.”"
+    },
+    {
+      "zh-Hans": "“你想跟我说什么？”",
+      "en": "“What were you going to say?”",
+      "vi": "“Anh định nói gì với em?”"
+    },
+    {
+      "zh-Hans": "“想问你，我到校门口了，今天你从哪个门出来？”",
+      "en": "“I was going to say, I’m at the school. Which gate are you coming out of today?”",
+      "vi": "“Định hỏi em, anh ra đến cổng trường rồi, hôm nay em tan học cửa nào.”"
+    },
+    {
+      "zh-Hans": "他停住脚步。",
+      "en": "Nathaniel stopped.",
+      "vi": "Cậu dừng chân."
+    },
+    {
+      "zh-Hans": "“好笑吧。想了那么多话。一看见你的名字，张嘴就来了这么一句。说完了才发现电话早挂了。”",
+      "en": "“Funny, isn’t it? I’d thought of so many things to say. Then I saw your name and that’s what came out. I got through the whole sentence before I realized I’d hung up.”",
+      "vi": "“Buồn cười nhỉ. Anh nghĩ sẵn bao nhiêu chuyện. Đến lúc trông thấy tên em, mở miệng ra lại là câu ấy. Anh còn nói hết cả câu mới biết mình cúp máy rồi.”"
+    },
+    {
+      "zh-Hans": "树冠遮去半盏路灯。怀安脚下的人影混进了斑驳的叶影里，只有那个白塑料袋来回晃着，蹭过沉舟的裤腿，在他耳边沙沙地响。",
+      "en": "Half the streetlamp was hidden by the tree. The shadow at Nathaniel’s feet dissolved into the dappled shadows of leaves. Only the white plastic bag kept swinging back and forth against Julian’s trouser leg, rustling in his ear.",
+      "vi": "Đèn đường bị tán cây che mất một nửa. Cái bóng dưới chân Hoài An lẫn vào những đốm lá, chỉ có cái túi nylon trắng cứ lắc qua lắc lại, quệt vào ống quần anh, phát ra tiếng sàn sạt trong tai cậu."
+    },
+    {
+      "zh-Hans": "“西门。”他说，“今天正门有人来接我了。你别站那儿。”",
+      "en": "“West gate,” he said. “Someone’s picking me up at the main gate today. Don’t wait there.”",
+      "vi": "“Cửa phía tây,” cậu nói. “Cửa chính hôm nay có người đến đón em rồi. Anh đừng đứng đấy.”"
+    },
+    {
+      "zh-Hans": "“那我上哪儿等你？”",
+      "en": "“Where should I wait for you, then?”",
+      "vi": "“Thế anh đợi em ở đâu?”"
+    },
+    {
+      "zh-Hans": "“你回头吧。”",
+      "en": "“Just turn round.”",
+      "vi": "“Anh cứ quay lại đi.”"
+    },
+    {
+      "zh-Hans": "沉舟回过头。怀安走完最后两步，接过那袋面。屏幕角上的秒数刚跳过五十五。这回轮到沉舟说等一下。",
+      "en": "Julian turned. Nathaniel took the last two steps and relieved him of the noodles. The seconds in the corner of the screen had just passed fifty-five. This time it was Julian who said wait.",
+      "vi": "Trầm Chu quay lại. Hoài An bước nốt hai bước, cầm lấy túi mì. Số giây ở góc màn hình vừa nhảy qua năm mươi lăm. Lần này đến lượt anh nói khoan đã."
+    },
+    {
+      "zh-Hans": "“你这电话真按分钟收费？”",
+      "en": "“Do they really charge you by the minute?”",
+      "vi": "“Máy em tính tiền từng phút thật à?”"
+    },
+    {
+      "zh-Hans": "“不。一个月送六百分钟。”",
+      "en": "“No. I get six hundred free minutes a month.”",
+      "vi": "“Không. Mỗi tháng em có sáu trăm phút gọi miễn phí.”"
+    },
+    {
+      "zh-Hans": "“这月还剩多少？”",
+      "en": "“How many have you got left this month?”",
+      "vi": "“Tháng này còn bao nhiêu?”"
+    },
+    {
+      "zh-Hans": "“明天查了告诉你。”",
+      "en": "“I’ll check tomorrow and let you know.”",
+      "vi": "“Mai em tra rồi báo anh.”"
+    },
+    {
+      "zh-Hans": "他说好。怀安先挂了电话，存好号码，把手机揣进兜。走了几步又拿出来，点开陆沉舟的名字。名字底下三个小格子，一个打电话，一个发短信，还有一个空着，等他添照片。",
+      "en": "Julian said all right. Nathaniel hung up first, saved the number and pocketed his phone. A few steps on he took it out and tapped Julian Blake’s name. Beneath it were three little boxes. One to call, one to send a text and an empty one for a photograph.",
+      "vi": "Anh bảo được. Cậu cúp máy trước, lưu số, cho điện thoại vào túi. Đi được mấy bước lại lấy ra, mở tên Lục Trầm Chu lên xem. Dưới cái tên có ba ô nhỏ, một ô gọi điện, một ô nhắn tin, một ô để trống cho cậu thêm ảnh."
+    },
+    {
+      "zh-Hans": "“我先空着啊。”他说。",
+      "en": "“I’ll leave it blank for now,” he said.",
+      "vi": "“Em để trống đấy nhé,” cậu nói."
+    },
+    {
+      "zh-Hans": "“什么空着？”",
+      "en": "“Leave what blank?”",
+      "vi": "“Để trống cái gì?”"
+    },
+    {
+      "zh-Hans": "“贴你照片的地方。哪天你穿上喝喜酒那件衬衣，我给你拍一张。”",
+      "en": "“The space for your picture. I’ll take one when you wear your good wedding shirt.”",
+      "vi": "“Chỗ dán ảnh anh. Hôm nào anh mặc cái áo đi ăn cưới, em chụp cho anh một tấm.”"
+    },
+    {
+      "zh-Hans": "“那有得等了。上回请我喝喜酒那家，孩子都会走了。”",
+      "en": "“That’ll be a while. The last couple who invited me to a wedding have a kid walking already.”",
+      "vi": "“Thế thì còn lâu. Đám gần nhất anh được mời, con nhà người ta đã biết đi rồi.”"
+    },
+    {
+      "zh-Hans": "到了楼梯口，趁沉舟低头找钥匙，他点了第二格。",
+      "en": "At the foot of the stairs, while Julian bent to look for his keys, he tapped the second box.",
+      "vi": "Đến chân cầu thang, trong lúc Trầm Chu cúi xuống tìm chìa khóa, cậu bấm vào ô thứ hai."
+    },
+    {
+      "zh-Hans": "“你什么时候有空？”",
+      "en": "“When are you free?”",
+      "vi": "“Bao giờ anh rảnh?”"
+    },
+    {
+      "zh-Hans": "旁边随即显出发送时间。零点整。",
+      "en": "The time of sending appeared beside it. Midnight exactly.",
+      "vi": "Giờ gửi hiện ngay bên cạnh. Không giờ đúng."
+    }
+  ]
+}

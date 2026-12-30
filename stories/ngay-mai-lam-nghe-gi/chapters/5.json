@@ -1,0 +1,309 @@
+{
+  "story_title": "Ngày Mai Làm Nghề Gì?",
+  "story_title_zh-Hans": "明天做什么工作？",
+  "story_title_en": "What Will We Do for Work Tomorrow?",
+  "volume": 1,
+  "volume_title": "Ngày bảng tên biến mất",
+  "volume_title_zh-Hans": "工牌消失的那一天",
+  "volume_title_en": "The Day the Name Badges Disappeared",
+  "chapter": 5,
+  "chapter_title": {
+    "vi": "Danh sách không ai muốn mở",
+    "zh-Hans": "谁也不愿打开的名单",
+    "en": "The List No One Wants to Open"
+  },
+  "translation_status": "completed",
+  "hui": null,
+  "segments": [
+    {
+      "vi": "Uyên nhận được thư mời họp trong lúc đang đọc một tin nhắn của chồng. Bên chỗ anh nhận làm theo hợp đồng vừa báo lùi thời gian thanh toán. Anh hỏi chiều cô có tiện chuyển trước tiền cho con đóng một khoản ở trường không. Uyên trả lời được, rồi nhìn lại thư mời. Cuộc họp ghi tên cô và hai người khác trong bộ phận nhân sự, không có mô tả ngoài mấy chữ \"rà soát tổ chức khối sản phẩm\".",
+      "zh-Hans": "静姝收到会议邀请的时候，正在读丈夫发来的一条消息。他做合同工的那个地方刚通知他推迟付款。他问下午她方不方便先转一笔钱，好给孩子交学校的一项费用。静姝回复说可以，然后又看了一眼会议邀请。会上除了她，还有人力资源部门的另外两个人，没有任何说明，只有“产品板块组织架构审查”几个字。",
+      "en": "Olivia received a meeting invitation while reading a message from her husband. The place where he was doing contract work had just announced a payment delay. He asked whether she could transfer money in advance that afternoon for one of their child's school expenses. Olivia said she could, then looked at the invitation again. It listed her name and those of two others from human resources, without any description beyond the words “product division organisational review”."
+    },
+    {
+      "vi": "Cô đã thấy những lời mời giống như thế. Vào đầu quý có khi người ta rà soát để bổ sung nhân viên, có khi để chuyển một nhóm sang đơn vị khác. Tập đoàn Lam Trục Systems có nhiều văn phòng ở các quốc gia. Tổ chức không phải lúc nào cũng giữ nguyên, thỉnh thoảng một chức năng được gom về một nơi để khỏi trùng lặp. Lần trước, cô đã phải giúp một người tìm lại bảng lương vì hệ thống hồ sơ thay đổi sau khi bộ phận của anh được chuyển sang tên mới.",
+      "zh-Hans": "她见过类似的邀请。季度初，有时审查是为了增加人员，有时是为了把团队转移到另一个业务单位。蓝轴系统公司是一家在多个国家设有办公室的集团。组织架构并非总是固定不变，有时一种职能被集中到同一个地方，以避免重复。上一次，因为一名员工所在的部门改了名字之后档案系统也变了，她还不得不帮他找回工资单。",
+      "en": "She had seen invitations like this before. At the start of a quarter, sometimes they reviewed the organisation to add employees, sometimes to move a team to another unit. The Lam Trục Systems group had offices in multiple countries. The organisational structure did not always remain unchanged; occasionally a function was consolidated in one location to avoid duplication. The last time, she had had to help someone retrieve a pay statement because the personnel records system had changed after his department shifted to a new name."
+    },
+    {
+      "vi": "Từ mấy tuần trước, kế hoạch tuyển dụng của một số vị trí ở Vọng Thành đã bị tạm dừng. Uyên nhận được nhiều câu hỏi nhưng chưa hỏi được ai ngày mở lại. Cô từng chờ kết thúc đợt rà soát để giải quyết cùng một lần. Giờ cuộc họp ấy đã được đặt, sát ngay sau bữa trưa.",
+      "zh-Hans": "从几周前起，望城一些岗位的招聘计划就被冻结了。静姝收到许多询问，却还没能问出哪天可以恢复招聘。她原本想着等这一轮审查结束后一起解决。现在那个会议已经安排好了，就在午饭后不久。",
+      "en": "The recruitment plan for several positions in Vọng Thành had been paused a few weeks earlier. Olivia had received numerous questions but hadn't found anyone who could tell her when recruitment would reopen. She had been waiting for the review to finish so she could address everything at once. Now that meeting had been scheduled, straight after lunch."
+    },
+    {
+      "vi": "— Chị đi họp à? — người ngồi cạnh hỏi.",
+      "zh-Hans": "“您要去开会吗？”旁边坐着的人问。",
+      "en": "“Are you going to a meeting?” the person sitting beside her asked."
+    },
+    {
+      "vi": "— Ừ. Em nhắn giúp chị với bạn hẹn một giờ, bảo chị ra muộn chút.",
+      "zh-Hans": "“嗯。你帮我给约在一点钟见面的人发条消息，说我会晚一点过去。”",
+      "en": "“Yes. Could you message the person I was meant to see at one and say I'll be a little late?”"
+    },
+    {
+      "vi": "Cô mang máy, cuốn sổ và một chai nước nhỏ vào phòng. Ở đó có đại diện nhân sự của khối, trưởng bộ phận nhân sự địa phương và một người phụ trách kế hoạch chuyển đổi đang tham dự qua màn hình. Những người trong phòng trao đổi về các đơn vị sẽ được hợp nhất, điều chỉnh phạm vi nhiệm vụ và việc triển khai các quy trình tự động mới. Uyên lắng nghe, nhận ra tên nhóm của anh Khải khi màn hình chuyển tới một trang sơ đồ.",
+      "zh-Hans": "她带着电脑、笔记本和一小瓶水进了会议室。里面有人力资源板块的代表、当地人力资源部门负责人，还有一名负责转型计划的人通过屏幕参会。会议中的人讨论即将合并的单位、职责范围调整以及新的自动化流程的部署。静姝认真听着，屏幕翻到一页组织架构图时，她认出了明凯所在团队的名字。",
+      "en": "She took her computer, notebook and a small bottle of water into the room. There was a representative of the division's HR function, the local head of HR, and a person responsible for transformation planning attending on screen. The people at the meeting discussed the units that would be merged, adjustments to the scope of duties and the rollout of new automated processes. Olivia listened, recognising Alex's team name as the display moved on to a page with an organisational chart."
+    },
+    {
+      "vi": "Người phụ trách giải thích rằng bộ sản phẩm doanh nghiệp mà nhóm ấy đang làm sẽ được duy trì dưới đơn vị mới. Một số chức năng được chuyển sang đội nền tảng, phần hỗ trợ được tổ chức lại và phạm vi cung cấp dịch vụ cho khách thay đổi. Công ty vẫn hoạt động bình thường, vẫn đầu tư phát triển. Tuy nhiên mô hình mới không giữ nhiều vị trí thuộc tổ chức cũ.",
+      "zh-Hans": "负责人解释，那个团队正在开发的企业产品套件，将由一个新单位继续维护。一些职能会转给平台团队，支持服务会重新组织，客户的服务范围也会改变。公司仍然正常经营，仍会投资研发。不过新模式不会保留原来组织中的许多岗位。",
+      "en": "The person responsible explained that the enterprise product suite the team was working on would be maintained under a new unit. Some functions would be transferred to the platform team, support would be reorganised and the scope of services offered to customers would change. The company would continue operating normally and investing in development. The new model, however, would not retain many positions from the old organisation."
+    },
+    {
+      "vi": "Uyên nhìn danh sách các vai trò bị ảnh hưởng, sau đó nhìn xuống hàng ghi chú. Tài liệu được đánh dấu hạn chế truy cập. Cô được yêu cầu chuẩn bị các cuộc gặp riêng, thông tin bàn giao, các đầu mối giải đáp và hướng dẫn về khoản hỗ trợ theo hồ sơ từng người. Những trường hợp có thể đăng ký vào một số vai trò mới sẽ được thông báo cách nộp. Không ai trong nhóm dự họp được tự hứa rằng một người chắc chắn được giữ việc.",
+      "zh-Hans": "静姝看了看受影响的岗位清单，又往下看备注一栏。文件被标记为限制访问。她需要准备一对一会面、交接信息、答疑联系人，以及根据每个人的档案作出的补助说明。可以申请一部分新岗位的人员将得到有关提交申请的方法的通知。与会的人谁也不能擅自承诺某人一定会保住工作。",
+      "en": "Olivia looked at the list of affected roles and then at the line of notes beneath it. The document was marked as having restricted access. She was asked to prepare individual meetings, handover information, contacts for enquiries and guidance on assistance based on each person's records. Those eligible to apply for certain new roles would be told how to submit an application. Nobody attending the meeting was authorised to promise that anyone was guaranteed to keep their job."
+    },
+    {
+      "vi": "Khi người phụ trách dừng lại, Uyên hỏi.",
+      "zh-Hans": "负责人停下来时，静姝问道：",
+      "en": "When the person leading the discussion paused, Olivia asked,"
+    },
+    {
+      "vi": "— Các vị trí này đã được quyết định hay vẫn còn xin ý kiến?",
+      "zh-Hans": "“这些岗位已经决定了，还是仍在征求意见？”",
+      "en": "“Have these positions been decided, or is feedback still being sought?”"
+    },
+    {
+      "vi": "— Phương án tổ chức đã được phê duyệt. Những trường hợp cụ thể đang được hoàn tất hồ sơ để thông báo chính thức.",
+      "zh-Hans": "“组织架构方案已经获批。具体个人的情况正在完善档案，以便正式通知。”",
+      "en": "“The organisational plan has been approved. Individual cases are being finalised for formal notification.”"
+    },
+    {
+      "vi": "— Thế mình có được biết ngày nào là ngày cuối cùng không? Tôi cần sắp xếp việc bàn giao.",
+      "zh-Hans": "“那我们能知道最后工作日是哪一天吗？我需要安排交接。”",
+      "en": "“Do we know what the last working day will be, then? I need to arrange the handover.”"
+    },
+    {
+      "vi": "Người bên kia nói mốc chung sẽ được xác nhận trong thông báo và cần chừa đủ thời gian để đơn vị tiếp nhận những chức năng còn dang dở. Bộ phận nhân sự tại địa phương có trách nhiệm kiểm tra danh sách công việc với các quản lý đã được thông báo. Họ chưa có quyền trao đổi rộng trước khi hồ sơ cá nhân được hoàn tất.",
+      "zh-Hans": "对方说共同的时间节点将在通知中确认，还需要留出充足时间，让接手单位接收那些尚未完成的职能。当地人力资源部门有责任与已经接到通知的管理人员核对工作清单。在个人档案完善之前，他们还没有权力进行更广泛的沟通。",
+      "en": "The person at the other end said the overall date would be confirmed in the notice, and that enough time would need to be allowed for the receiving unit to take on the outstanding functions. The local HR department was responsible for checking the task lists with managers who had been informed. They were not authorised to discuss the matter more widely before the individual files had been finalised."
+    },
+    {
+      "vi": "Uyên ghi lại. Vài giây sau, cô mở thêm trang danh sách nhân sự được cấp cho công việc của mình. Tên Sơn nằm trong phần kỹ thuật, Trúc trong kiểm thử, Việt ở nhóm thiết kế. Cô đọc tới những người đã gặp nhiều lần, nhớ ngày một số người đầu tiên bước vào văn phòng. Thịnh từng tới muộn vì đi nhầm tòa nhà khi làm thủ tục nhận việc. Nhi đã phải đổi lịch một buổi hướng dẫn vì con có việc ở trường. Khải thường đem tới những yêu cầu tuyển đã xem kỹ, hiếm khi quên viết kỹ năng cần thiết cho từng vị trí.",
+      "zh-Hans": "静姝记了下来。过了几秒钟，她另外打开一页分配给自己处理的人员名单。远山的名字在工程技术部分，青竹在测试部分，卓越在设计团队里。她读到那些曾经见过许多次的人，想起其中一些人头一次踏进办公室的日子。昌盛当初办理入职手续的那天走错了楼，因此迟到了。可儿曾因为孩子学校有事而改过一次入职指导的时间。明凯经常提交自己认真查看过的招聘需求，很少忘记写清各岗位需要的技能。",
+      "en": "Olivia made a note. A few seconds later, she opened another page with the list of personnel assigned to her work. Adam's name was under engineering, Chloe's under testing and Evan's in the design team. She came to the names of people she had met many times and recalled some of their first days in the office. Marcus had been late for his onboarding paperwork because he'd gone to the wrong building. Mia had had to reschedule an induction session because of something at her child's school. Alex often brought in carefully reviewed requests for recruitment, rarely forgetting to specify the necessary skills for each role."
+    },
+    {
+      "vi": "Cô kéo xuống thêm một đoạn, thấy chức danh của chính mình. Uyên tưởng mình đọc nhầm. Những việc đang được giao cho cô không phải trách nhiệm của một vị trí sẽ tồn tại lâu dài sao? Cô nhìn sang trưởng bộ phận nhân sự. Người ấy biết cô đang nhìn, nói rằng phần việc nhân sự cho đơn vị cũ cũng sẽ được tổ chức lại. Uyên sẽ tiếp tục hỗ trợ các trường hợp trong thời gian cần thiết, sau đó vị trí hiện tại kết thúc theo phương án chung. Hồ sơ và cuộc trao đổi về cô sẽ do một người khác phụ trách.",
+      "zh-Hans": "她又往下滑了一段，看到了自己的职位名称。静姝以为自己看错了。如今分派给她做的那些事，难道不是一个会长期存在的岗位的职责吗？她转头望向人力资源部门负责人。对方知道她在看自己，便解释说，原业务单位的人力资源工作也会进行重组。静姝会在必要的时间内继续协助这些员工个案，随后现有岗位将按照共同方案结束。她自己的档案和与她的沟通会由另一人负责。",
+      "en": "She scrolled further and saw her own job title. Olivia thought she had misread it. Weren't the things being assigned to her the responsibilities of a role that would continue to exist in the long term? She looked over at the head of HR, who noticed her looking and said that the human resources work for the old unit would be reorganised too. Olivia would continue supporting the cases during the period required, after which her current position would end under the overall plan. Her own file and meeting would be handled by somebody else."
+    },
+    {
+      "vi": "— Hóa ra có cả em? — cô hỏi.",
+      "zh-Hans": "“原来也有我？”她问。",
+      "en": "“I'm on it too?” she asked."
+    },
+    {
+      "vi": "— Ừ. Chị định nói riêng với em ngay sau cuộc họp. Phần việc của em vẫn có người hỗ trợ, mình không để một mình em hoàn thành hồ sơ của tất cả mọi người đâu.",
+      "zh-Hans": "“是啊。我本来打算会议一结束就跟你单独谈。你负责的事仍然会有人帮忙，我们不会让你一个人把所有人的档案都做完。”",
+      "en": "“Yes. I was planning to tell you in private right after the meeting. You'll have help with your own tasks. We won't leave you to finish everybody's files on your own.”"
+    },
+    {
+      "vi": "Cô gật đầu. Trong đầu cô có một câu rất muốn hỏi nhưng không nghĩ ra phải bắt đầu bằng chữ gì. Cô nhìn ngày trên thư mời, nhớ lại tin nhắn của chồng. Khoản tiền cho con vẫn chưa chuyển. Điện thoại để úp cạnh cuốn sổ, không phát ra tiếng nào.",
+      "zh-Hans": "她点点头。脑海里有一句话很想问，却想不出该用哪个字开头。她看着邀请上写的日期，想起丈夫的消息。给孩子的那笔钱还没转出去。手机屏幕朝下扣在笔记本旁边，没发出一点声音。",
+      "en": "She nodded. There was a question in her head that she badly wanted to ask, but she could not think what word to start with. She looked at the date on the invitation and remembered her husband's message. She had not transferred the money for their child yet. Her phone was lying face down by the notebook, silent."
+    },
+    {
+      "vi": "Cuộc họp tiếp tục. Uyên ghi nốt những mục cần thống nhất, sau đó xin ở lại để làm rõ quy trình tiếp nhận câu hỏi của nhân viên. Cô hỏi khi người lao động đã rời công ty, họ còn truy cập được phần hồ sơ nào. Hệ thống nội bộ thông thường sẽ khóa tài khoản cùng quyền truy cập khác sau ngày cuối. Nếu gửi hướng dẫn vào hộp thư Lam Trục mà không cung cấp thêm cách liên hệ nào, có người sẽ không thể mở lại khi cần.",
+      "zh-Hans": "会议继续进行。静姝把需要达成一致的其他事项记完，随后请求留下来弄清楚接收员工问题的流程。她询问员工离开公司之后，还能查看自己档案的哪些部分。内部系统通常在最后工作日过后，就会连同其他访问权限一起关闭账户。如果把所有指南都发到蓝轴的邮箱，又不提供别的联系方式，就会有人在需要时无法再打开这些内容。",
+      "en": "The meeting went on. Olivia finished noting the items requiring agreement, then asked to stay behind to clarify the process for receiving employee enquiries. She asked which parts of their records employees could still access after leaving the company. The internal system would ordinarily disable accounts along with other access rights following the last day of work. If instructions went to Lam Trục email addresses without another way to get in touch, some people would not be able to open them again when needed."
+    },
+    {
+      "vi": "— Mình phải có một đầu mối dùng được cả từ ngoài công ty — Uyên nói. — Và trước khi đóng tài khoản, cho mọi người nhận bản sao những giấy tờ được phép giữ. Không phải ai cũng biết phải tải cái gì.",
+      "zh-Hans": "“我们必须有一个从公司外部也能联系的对接渠道，”静姝说，“还要在账户关闭前，让大家收到获准保留的文件副本。不是人人都知道应该下载什么。”",
+      "en": "“We need a contact that works from outside the company too,” Olivia said. “And before closing the accounts, let everyone receive copies of the documents they're permitted to keep. Not everyone knows what they should download.”"
+    },
+    {
+      "vi": "Trưởng bộ phận đồng ý với nguyên tắc ấy. Họ sẽ dùng một kênh riêng được xác nhận, phân người tiếp nhận sau khi nhóm nhân sự cũ kết thúc. Tuy nhiên cần xác định rõ cái gì là giấy tờ của cá nhân, cái gì là tài liệu làm việc của công ty, không để lẫn.",
+      "zh-Hans": "部门负责人同意这一原则。他们将使用经过确认的独立渠道，并安排人员在原人力资源团队结束工作后继续受理问题。但必须明确哪些是个人文件，哪些是公司的工作材料，不能混在一起。",
+      "en": "The department head agreed in principle. They would use a separate confirmed channel and assign somebody to handle enquiries when the old human resources team finished. But they would need to identify clearly which documents were personal and which were company working materials, so that the two were not mixed."
+    },
+    {
+      "vi": "Uyên đề nghị mọi người được gặp riêng, nhận thông báo và có thời gian hỏi lại thay vì chỉ tham dự một buổi thông báo chung rồi tự tìm trong hệ thống. Cô từng hỗ trợ trường hợp một nhân viên nghe về việc thay đổi đơn vị trong cuộc họp có rất nhiều người. Anh ấy sau đó hỏi đi hỏi lại mình làm việc tại địa chỉ nào, vì phần giới thiệu không nói tới vị trí của anh.",
+      "zh-Hans": "静姝建议让大家单独会面、收到通知并有时间继续提问，而不是参加完一场集体说明会后，再自己到系统里寻找信息。她曾经协助过一名员工，他是在一场人数众多的会议上听说业务单位变更的消息的。后来他一遍遍问自己该去哪一个地址工作，因为会议的介绍里根本没说到他的岗位。",
+      "en": "Olivia suggested giving everyone individual meetings, providing them with notices and allowing time for further questions, rather than expecting them to attend a single general announcement and then search the system themselves. She had previously supported an employee who heard about a change of unit at a meeting attended by a great many people. Afterwards he'd repeatedly asked which address he was supposed to report to, because his position had not been mentioned in the presentation."
+    },
+    {
+      "vi": "— Thông báo về mô hình thì có thể họp chung — cô nói. — Còn việc của mỗi người phải được nói rõ trong cuộc gặp riêng. Người ta nghe một tin như vậy chưa chắc nhớ hết câu sau đâu.",
+      "zh-Hans": "“组织模式可以通过集体会议来说明，”她说，“但每个人自身的事项必须在单独会面时讲清楚。人家听到这样的消息，未必还记得后面所有的话。”",
+      "en": "“We can have a general meeting to announce the model,” she said. “But each person's own affairs must be explained clearly in an individual meeting. After hearing news like this, people may well not remember everything that comes afterwards.”"
+    },
+    {
+      "vi": "Họ thống nhất lập các khung hẹn, gửi văn bản xác nhận kèm phương thức giải đáp. Uyên nhận phần chuẩn bị, còn hồ sơ cá nhân của mình được chuyển cho người phụ trách khác.",
+      "zh-Hans": "大家同意设立预约时段，发送书面确认以及答疑方式。静姝接受了准备工作，自己的个人档案则转给了另一位负责人。",
+      "en": "They agreed to set up appointment slots and send written confirmation and a way of asking questions. Olivia took on the preparations, while her personal file was transferred to another person."
+    },
+    {
+      "vi": "Đến lúc rời phòng, cô mới uống nước. Cổ họng khô, cái chai mát lạnh trong tay. Cô đi hết hành lang dài, ghé vào một góc ít người để mở ứng dụng chuyển tiền cho chồng. Anh nhắn đã nhận rồi, cảm ơn. Cô nhìn số dư, rồi khóa màn hình.",
+      "zh-Hans": "走出会议室时，她才喝了一口水。嗓子干涩，手里的瓶子凉冰冰的。她走过长长的走廊，拐到人少的角落，打开应用给丈夫转钱。他回复说已经收到，谢谢。她看了一眼余额，锁上屏幕。",
+      "en": "Only when she left the room did she have a drink. Her throat was dry and the bottle cold in her hand. She walked the length of the corridor and stopped in a quiet corner to open the app and transfer her husband the money. He messaged that he had received it and thanked her. She looked at the balance, then locked the screen."
+    },
+    {
+      "vi": "Khi cô về bàn, một người đang đợi.",
+      "zh-Hans": "回到办公桌时，已经有人在那里等她。",
+      "en": "When she got back to her desk, someone was waiting."
+    },
+    {
+      "vi": "— Chị ơi, em muốn hỏi công ty còn mở nhóm tuyển người mới không. Em có đứa bạn cũng làm tài liệu.",
+      "zh-Hans": "“姐，我想问问公司还会不会开放招新人的团队。我有个朋友也是做文档的。”",
+      "en": "“Olivia, I wanted to ask whether the company still has a team open to new hires. I've got a friend who works in documentation too.”"
+    },
+    {
+      "vi": "Uyên ngẩng đầu. Mấy phút trước cô đang nhìn tên của một người làm tài liệu trong danh sách bị ảnh hưởng. Cô đáp rằng kế hoạch tuyển đang được rà soát và không có lịch mở lại được xác nhận. Cô không được phép cho người hỏi biết những thông tin cá nhân của người khác.",
+      "zh-Hans": "静姝抬起头。几分钟前，她正在受影响的人员名单上看见一名文档人员的名字。她回答说招聘计划正在审查，尚未确认恢复招聘的时间。她没有权力把他人的个人信息告诉提问者。",
+      "en": "Olivia looked up. Minutes earlier she'd been looking at the name of someone who worked in documentation on the list of affected employees. She replied that the recruitment plan was under review and that there was no confirmed date for reopening. She was not authorised to give the person asking her somebody else's personal information."
+    },
+    {
+      "vi": "Người ấy hỏi thêm.",
+      "zh-Hans": "对方接着问：",
+      "en": "The person asked a further question."
+    },
+    {
+      "vi": "— Vậy có phải sắp chuyển phòng không chị?",
+      "zh-Hans": "“这么说我们是不是快要调部门了？”",
+      "en": "“Does that mean we're about to change departments?”"
+    },
+    {
+      "vi": "— Nếu có thông tin chính thức liên quan vị trí của em thì bên phụ trách sẽ thông báo trực tiếp.",
+      "zh-Hans": "“如果有涉及你岗位的正式消息，负责人会直接通知你。”",
+      "en": "“If there's official information affecting your role, the responsible people will tell you directly.”"
+    },
+    {
+      "vi": "Câu trả lời nghe khô khan ngay cả với chính Uyên. Người kia nhìn cô, hình như muốn hỏi tiếp nhưng cuối cùng chỉ nói vâng rồi đi. Uyên đóng cửa tệp công việc mới mở, kéo tờ lịch lại gần. Cô sắp các khung hẹn sao cho người tham gia không phải chờ lâu và tránh đụng những việc đã được xác nhận từ trước.",
+      "zh-Hans": "连静姝自己听来，这个回答都显得生硬。对方看着她，似乎还想问，最后只说了一声好的，便走了。静姝关掉刚打开的工作文件，把日历拉过来。她开始安排预约时段，让参加会面的人不必等待太久，也避免与此前已经确定的工作发生冲突。",
+      "en": "The reply sounded dry even to Olivia herself. The person looked at her and seemed about to ask something else, but eventually just said okay and left. Olivia closed the working file she'd just opened and pulled her calendar closer. She scheduled the appointment slots so the participants would not have to wait too long and so that they avoided previously confirmed commitments."
+    },
+    {
+      "vi": "Gần cuối buổi, Khải đến gặp cô. Anh đã tham dự một cuộc trao đổi riêng dành cho người quản lý. Phương án tổ chức mới được trình bày nhưng anh không có quyền tự quyết các trường hợp giữ lại, cũng không được phép hứa với nhân viên thuộc nhóm. Anh hỏi Uyên thời gian bàn giao đã được xác định đến đâu.",
+      "zh-Hans": "快到下午结束时，明凯来找她。他已经参加过一场专门面向管理人员的沟通，会上介绍了新的组织架构方案，但他没有权力自行决定保留哪些人员，也不得向团队里的员工作出承诺。他问静姝交接时间确定到什么程度了。",
+      "en": "Late in the day, Alex came to see her. He had attended a separate discussion for managers, where the proposed new organisational structure had been presented. But he lacked the authority to decide retention cases himself and was not allowed to make promises to employees on his team. He asked how far the handover schedule had been determined."
+    },
+    {
+      "vi": "Cô nói họ đang hoàn tất thông báo và các khung gặp. Anh gật đầu, rồi ngồi xuống.",
+      "zh-Hans": "她说通知和会面时段都还在最后确认中。他点点头，随后坐下来。",
+      "en": "She said they were finalising the notices and the meeting slots. He nodded and then sat down."
+    },
+    {
+      "vi": "— Họ bảo anh phải nghĩ xem ai sẽ bàn giao phần nào. Anh chỉ được đưa thông tin công việc đang dở. Anh hỏi nếu có người muốn giữ lại để tiếp tục thì tôi đề nghị được không, họ bảo phải xem các vị trí mới được phê duyệt.",
+      "zh-Hans": "“他们让我想想由谁交接哪一部分，我只能提供尚未完成的工作信息。我问，要是有我想留着继续做事的人，能不能提出建议，人家告诉我得看获批的新岗位。”",
+      "en": "“They told me to work out who will hand over which parts. I can only provide information on work that is unfinished. I asked if I could recommend keeping people I wanted to carry on with, and they said it depended on the new positions that have been approved.”"
+    },
+    {
+      "vi": "— Vâng.",
+      "zh-Hans": "“是的。”",
+      "en": "“Right.”"
+    },
+    {
+      "vi": "— Nhóm anh có những người hiểu hệ thống rất rõ. Chuyển hết đi rồi nếu có lỗi thì thế nào?",
+      "zh-Hans": "“我团队里有人对系统了解得非常清楚。把他们全调走了，要是出了问题怎么办？”",
+      "en": "“There are people on my team who know the system extremely well. If they're all moved away and something goes wrong, what happens?”"
+    },
+    {
+      "vi": "— Anh ghi phần cần bàn giao, chỗ nào rủi ro cũng phải ghi. Đừng cứ nói miệng với người khác.",
+      "zh-Hans": "“你把需要交接的内容写下来，有风险的地方也要写清楚。不要只停留在口头告诉别人。”",
+      "en": "“Record the things that need handing over, and make sure you record the risks. Don't just tell people verbally.”"
+    },
+    {
+      "vi": "Khải nhấc chai nước của mình lên, mở nắp nhưng chưa uống.",
+      "zh-Hans": "明凯拿起自己的水瓶，拧开盖子，却没喝。",
+      "en": "Alex picked up his own water bottle and opened the cap without drinking."
+    },
+    {
+      "vi": "— Thế người ta hỏi anh còn vị trí nào không, anh nói thế nào?",
+      "zh-Hans": "“那要是有人问我还有没有什么岗位可以申请，我怎么说？”",
+      "en": "“What do I say if they ask me what positions are still available?”"
+    },
+    {
+      "vi": "— Nói đúng phần anh biết và phần chưa được xác nhận. Đừng báo ai bị ảnh hưởng trước khi có lịch thông báo riêng.",
+      "zh-Hans": "“就说你知道的部分，以及哪些尚未确认。安排好单独通知时间之前，不要先告诉人家谁受到了影响。”",
+      "en": "“Tell them what you do know and what hasn't been confirmed. Don't tell anyone who's affected before the individual notification has been scheduled.”"
+    },
+    {
+      "vi": "— Anh biết. Nhưng họ là người làm với anh mỗi ngày. Vừa nãy có người còn hỏi anh sang tháng được đổi nhiệm vụ không.",
+      "zh-Hans": "“我知道。不过他们是每天跟我一起干活的人。刚才还有人问我下个月能不能调整工作任务呢。”",
+      "en": "“I know. But they're the people I work with every day. Just now one of them asked whether they could change duties next month.”"
+    },
+    {
+      "vi": "Uyên nhìn anh. Cả hai đều đã biết công việc cũ của mình không được giữ nguyên, nhưng chỉ có người phụ trách đầy đủ hồ sơ mới được xem những thông tin của người khác. Cô nói nếu anh có đề nghị về cách tổ chức bàn giao để không làm hỏng việc khách, hãy gửi qua kênh đã được chỉ định. Còn câu hỏi cá nhân thì sẽ có buổi gặp. Không ai nên tự giải thích tiêu chí lựa chọn nhân viên nếu chưa được cung cấp.",
+      "zh-Hans": "静姝看着他。两人都已经知道各自的现有工作不会被原样保留，但只有全面负责档案的人才有权查看其他人的信息。她说，如果他对交接工作的组织方式有建议，能避免影响客户，就通过指定渠道提交。个人问题则会有单独会面。在没有得到选择员工的标准以前，谁都不应该擅自解读那些标准。",
+      "en": "Olivia looked at him. Both of them already knew their old jobs would not be retained in the same form, but only the person with responsibility for the full files was permitted to see information about other people. She said if he had suggestions for organising the handover so that customer work would not be disrupted, he should send them through the designated channel. Individual questions would be addressed at the meetings. Nobody should attempt to explain employee selection criteria that they had not been given."
+    },
+    {
+      "vi": "Khải ở lại thêm một lát, hỏi cô về cách soạn danh sách bàn giao. Cuối cùng anh đứng lên, nói hôm nay còn phải xem tiến độ phát hành. Uyên nhắc anh đừng nhận thêm việc dài hạn chỉ vì chưa biết đặt vào đâu. Anh gật đầu rồi trở về dãy bàn của mình.",
+      "zh-Hans": "明凯又留了一会儿，问她怎么编写交接清单。最后他站起来，说今天还得检查版本发布的进度。静姝提醒他不要因为不知道往哪里安排，就接受新的长期任务。他点点头，回到他那一排办公桌。",
+      "en": "Alex stayed a little longer to ask her how to prepare the handover list. In the end he stood and said he still had to review the release progress that day. Olivia reminded him not to take on extra long-term work merely because he didn't know where to put it. He nodded and returned to his row of desks."
+    },
+    {
+      "vi": "Suốt chiều hôm ấy, Uyên thấy khó trả lời ngay cả những câu hỏi đơn giản. Có người tới xin nghỉ một hôm vào tuần tới, cô kiểm tra lịch hẹn và hỏi lại thời gian. Có người báo thiết bị của công ty bị hỏng, cô hướng dẫn liên hệ bộ phận kỹ thuật như bình thường. Khi một nhân viên hỏi mẫu phân quyền cho thực tập sinh mới ở đâu, cô kiểm tra trạng thái trên hệ thống và dặn người ấy xác nhận lại vị trí còn được mở hay không trước khi làm hồ sơ.",
+      "zh-Hans": "整个下午，静姝发现即使面对简单的问题，也难以立刻回答。有人过来申请下周休息一天，她核对预约时间后，再确认具体日期。有人报修公司的设备，她照常让对方联系技术部门。一名员工问新的实习生权限分配模板在哪里，她在系统里查看状态，提醒对方在制作档案之前先确认相关岗位是否仍然开放。",
+      "en": "Throughout the afternoon, Olivia found it difficult to give immediate answers even to simple questions. When someone asked for a day off the following week, she checked the scheduled meetings and asked them to confirm the timing. When someone reported that a company device was broken, she directed them to the technical department as usual. When an employee asked where the access permissions template for new interns was, she checked the system status and told them to confirm the position was still open before preparing the paperwork."
+    },
+    {
+      "vi": "Cô không muốn nói dối họ, nhưng cũng không muốn lấy thông tin mình có được từ công việc biến thành những lời truyền miệng. Cô biết nếu nói riêng cho một người hôm nay, người ấy có thể phải làm việc cạnh những đồng nghiệp chưa được thông báo, hoặc hoảng hốt vì chưa nhận đầy đủ giải thích. Trong các tài liệu cô được xem có những thông tin mà không một nhân viên nào muốn người khác đọc thay mình. Cô giữ nguyên phần câu trả lời về phương án tổ chức: chưa có thông báo cá nhân chính thức.",
+      "zh-Hans": "她不愿对他们撒谎，也不想把自己因为工作而获知的信息变成传言。她明白，如果今天单独告诉其中某个人，那人可能得在一众尚未收到通知的同事身边继续工作，或者因为还没有得到完整解释而感到恐慌。在她可以查阅的资料中，有些信息任谁都不希望由其他员工代替自己先读到。她保留了关于组织方案的原有回答：尚未发出正式的个人通知。",
+      "en": "She did not want to lie to them, but she did not want the information available to her through her job to become a matter of rumour either. She knew that if she took someone aside and told them today, that person might have to keep working alongside colleagues who had not been notified, or become distressed because they had not received the full explanation. The documents she was allowed to see contained information that no employee would want another person reading on their behalf. She stuck to her answer about the organisational plan: there were no formal individual notices yet."
+    },
+    {
+      "vi": "Trước giờ về, Uyên soạn bản hướng dẫn cho các cuộc gặp. Cô bỏ đi mấy câu dài lấy từ mẫu chung vì chúng không nói rõ một người sẽ phải liên hệ với ai. Thay vào đó là một mục về thời điểm bàn giao, một mục về việc nhận giấy tờ được phép lưu giữ và một mục riêng cho câu hỏi sau khi tài khoản đã đóng. Phần quyền lợi cá nhân sẽ được đính kèm vào từng thông báo đúng hồ sơ, không đưa một mẫu chung làm người đọc tưởng ai cũng có cùng điều kiện.",
+      "zh-Hans": "快下班时，静姝为一对一会面起草了一份指南。她删去了通用模板里几条冗长的句子，因为它们没有明确告诉读者应该联系谁。她改成一个有关交接时间的栏目，一个有关领取获准保留的文件的栏目，还有一个专门针对账户关闭后可能出现的问题的栏目。个人权益部分会根据确切档案附在各自的通知上，不能采用通用模板导致读者以为每个人都享有完全一样的条件。",
+      "en": "Before the end of the day, Olivia drafted a guide for the individual meetings. She removed several long sentences taken from the general template because they failed to explain whom a person would have to contact. In their place she put a section on the timing of the handover, a section on receiving documents that people were permitted to retain, and a separate one for questions after accounts had been closed. Individual entitlements would be attached to each notice according to the person's actual file rather than giving readers a general template that might suggest everyone had identical conditions."
+    },
+    {
+      "vi": "Cô gửi đề nghị giữ một quãng bàn giao được xác nhận, vì trong danh sách còn những yêu cầu khách chưa xử lý xong. Cô cũng thêm lời nhắc rằng thời gian trao đổi riêng cần được bố trí trong giờ làm việc. Sau một hồi, trưởng bộ phận nhắn đã đồng ý giữ các mục ấy và sẽ xác nhận lịch với các đơn vị liên quan.",
+      "zh-Hans": "她提交了保留一段经确认的交接期的建议，因为清单中还有未处理完的客户需求。她还补了一句提醒，要把一对一沟通安排在工作时间内。过了一会儿，部门负责人回复说同意保留这几项，并会与相关单位确认日程。",
+      "en": "She sent a request to preserve a confirmed handover period, because the list still included customer requests that had not been dealt with. She also added a reminder that the individual meetings should take place during working hours. A little later the department head messaged that the items had been accepted and that the schedule would be confirmed with the relevant units."
+    },
+    {
+      "vi": "Uyên in thử một tờ hướng dẫn không chứa thông tin cá nhân. Cô đọc như thể lần đầu tiên mình nhận được nó. Có một dòng ghi \"đầu mối phụ trách sẽ được chỉ định sau\". Cô gạch dưới, trả lại bản nháp và đề nghị điền thông tin cụ thể trước khi phát đi. Đến lúc thông báo chính thức, không thể bảo người đọc cứ bình tĩnh mà vẫn buộc họ tự tìm một cái tên.",
+      "zh-Hans": "静姝试打印了一份不含个人信息的指南。她像一个第一次收到这份文件的人那样阅读。其中有一行写着“负责人将另行指定”。她在下面画了一条线，退回草稿，要求在发送前填入具体信息。到了正式通知的时候，不能一边叫读者保持冷静，一边又让他们自己去查找一个人的名字。",
+      "en": "Olivia printed a test copy of the guide with no personal information. She read it as if she were receiving it for the first time. One line said “designated contact to be assigned later”. She underlined it, returned the draft and requested the specific information be filled in before it went out. When the formal notices were issued, they couldn't tell readers to remain calm and at the same time force them to find a name on their own."
+    },
+    {
+      "vi": "Hôm ấy, cô về nhà muộn hơn thường lệ. Con đang làm bài ở bàn ăn, chồng cô mang mấy túi thực phẩm từ ngoài hành lang vào. Anh hỏi tại sao cô không gọi từ văn phòng để hai người chờ ăn cùng.",
+      "zh-Hans": "那天，她比平时晚些回到家。孩子在餐桌上做作业，丈夫从外面走廊里提了几袋食品进来。他问她为什么不从办公室打电话回来，好让他们两个等她一起吃饭。",
+      "en": "That day she arrived home later than usual. Their child was doing homework at the dining table, and her husband was carrying several bags of food in from the corridor. He asked why she hadn't called from the office so the two of them could wait and eat with her."
+    },
+    {
+      "vi": "— Em vừa có cuộc họp — Uyên nói. — Công ty sắp đổi tổ chức.",
+      "zh-Hans": "“我刚开过会，”静姝说，“公司准备调整组织架构。”",
+      "en": "“I just had a meeting,” Olivia said. “The company is about to reorganise.”"
+    },
+    {
+      "vi": "Chồng hỏi đổi chỗ làm hay đổi bộ phận. Cô cởi áo khoác, gấp lại trên ghế.",
+      "zh-Hans": "丈夫问是工作地点要换，还是部门要换。她脱掉外套，叠好放在椅子上。",
+      "en": "Her husband asked whether it meant a change of workplace or department. She took off her jacket, folded it and laid it on the chair."
+    },
+    {
+      "vi": "— Vị trí của em sẽ không còn như cũ nữa. Họ chưa đưa hết giấy tờ cho em.",
+      "zh-Hans": "“我的岗位将不会再是原来的样子。他们还没把全部文件给我。”",
+      "en": "“My position isn't going to be what it was. They haven't given me all the paperwork yet.”"
+    },
+    {
+      "vi": "Anh đứng yên, tay cầm hai quả cà chua. Sau một lúc anh hỏi vậy có phải nghỉ không. Uyên đáp có khả năng ấy, thực ra cô đã được báo rằng vị trí hiện tại sẽ kết thúc. Các thông tin chính thức còn phải chờ cuộc gặp riêng. Anh định hỏi tiền hỗ trợ thế nào, lại nhìn về phía bàn con đang ngồi. Hai người hẹn sau bữa cơm sẽ nói tiếp.",
+      "zh-Hans": "他站在原地，手里拿着两个西红柿。过了片刻，问她是不是意味着要离职。静姝回答说有这个可能，其实她已经得到通知，现有岗位将终止。正式的信息还需要等待单独会面。他本想问补助怎么样，又望向孩子坐的那张桌子。两人约好吃完饭再继续说。",
+      "en": "He stood still, two tomatoes in his hands. After a moment he asked whether that meant she had to leave. Olivia replied that it was a possibility, and that she had actually been informed her current position would end. The formal information still had to wait for the individual meeting. He was about to ask what assistance would be available, then looked towards the table where their child sat. They agreed to talk again after dinner."
+    },
+    {
+      "vi": "Uyên lấy thêm bát đũa. Con hỏi mẹ hôm nay có bạn mới nào tới làm việc không. Cô bé từng tới văn phòng mẹ trong một buổi sinh hoạt cho gia đình, thích những chiếc thẻ đeo cổ có hình và tên. Uyên nói hôm nay mẹ không đón người mới, chỉ làm lịch họp.",
+      "zh-Hans": "静姝又拿了碗筷。孩子问妈妈今天有没有迎接新的员工。女孩曾在一次家庭活动里去过妈妈的办公室，喜欢那些挂在脖子上的有照片和名字的工牌。静姝说妈妈今天没有迎接新人，只是在安排会面的时间。",
+      "en": "Olivia fetched more bowls and chopsticks. Her daughter asked whether any new people had come to work with her today. The girl had been to her mother's office during an event for families and liked the name badges with photos that hung around people's necks. Olivia said her mum hadn't greeted any newcomers that day and had only been scheduling meetings."
+    },
+    {
+      "vi": "Sau bữa cơm, hai vợ chồng lấy một số giấy tờ chi tiêu ra xem. Chồng bảo tháng này khoản tiền của anh có thể về muộn nữa. Uyên nói cứ đợi xác nhận rồi tính, trước mắt không sử dụng khoản chưa chắc nhận được. Cô nhớ mình thường khuyên người khác giữ bản sao giấy tờ thu nhập cá nhân, nhưng tháng trước chính cô còn chưa kiểm tra xem bản mới đã có chưa.",
+      "zh-Hans": "吃完饭后，夫妻俩拿出一些日常支出的单据查看。丈夫说这个月自己的款项可能又要迟些到账。静姝说先等确认再计算，眼下不要动用尚不能确定收得到的钱。她想起自己经常提醒别人保留个人收入凭证的副本，但上个月她连自己的新凭证是否已经生成都还没查过。",
+      "en": "After dinner the couple took out some paperwork on household expenses and went through it. Her husband said his payment might be delayed again this month. Olivia said they should wait for confirmation and calculate things then, and for the time being not use any money that they weren't sure would come in. She remembered how she regularly advised others to retain copies of their personal income documents, yet last month she had not even checked whether her own latest statement was available."
+    },
+    {
+      "vi": "Đêm đó, trước khi đi ngủ, Uyên mở lịch của ngày hôm sau trên điện thoại. Có một loạt ô hẹn mới được đặt theo những khung mà cô đã chuẩn bị, chờ gửi đi khi thông báo được xác nhận. Cô nhìn các ô màu giống nhau, rất ngay ngắn. Rồi cô thấy một cuộc hẹn mang tên mình do người khác đặt.",
+      "zh-Hans": "那天夜里，睡觉前，静姝在手机上打开第二天的日历。日历上有一连串按她准备的时段新建的预约，等待通知确认后发出。她看着那些颜色一致、整齐排列的方框。接着，她看见另一个人给她安排的、写着她自己名字的预约。",
+      "en": "That night, before going to sleep, Olivia opened the next day's calendar on her phone. A series of new appointments had been set for the slots she'd prepared, waiting to be sent when the notices were confirmed. She looked at the matching coloured blocks, so neatly arranged. Then she saw an appointment in her own name that someone else had scheduled."
+    },
+    {
+      "vi": "Uyên tắt màn hình, đặt điện thoại xuống bên chiếc đèn. Con ở phòng bên vừa ho một tiếng, cô đứng lên sang xem. Nó vẫn ngủ, chăn bị kéo lệch khỏi vai. Cô kéo chăn lại, nhặt chiếc thẻ học sinh rơi bên cạnh giường và đưa nó vào cặp.",
+      "zh-Hans": "静姝关掉屏幕，把手机放到灯旁。隔壁房间的孩子忽然咳了一声，她起身过去看。孩子还睡着，被子已经从肩上滑开了。她把被子拉回来，捡起掉在床边的学生证，放进孩子的书包。",
+      "en": "Olivia turned the screen off and put her phone beside the lamp. Her child coughed once in the next room, and she got up to check. The girl was still asleep, with the blanket pulled away from her shoulder. She drew it back over her, picked up the student ID that had fallen beside the bed and put it in her schoolbag."
+    }
+  ]
+}

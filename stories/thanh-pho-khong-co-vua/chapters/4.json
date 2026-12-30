@@ -1,0 +1,380 @@
+{
+  "story_id": "thanh-pho-khong-co-vua",
+  "story_title": {
+    "vi": "Thành Phố Không Có Vua",
+    "en": "The City Without a King",
+    "zh-Hans": "无王之城"
+  },
+  "story_status": "ongoing",
+  "languages": [
+    "zh-Hans",
+    "en",
+    "vi"
+  ],
+  "translation_status": "completed",
+  "volume": 1,
+  "chapter": 4,
+  "hui": 4,
+  "chapter_title": {
+    "zh-Hans": "第4章　别人的米",
+    "en": "Chapter 4 — Someone Else's Rice",
+    "vi": "Chương 4 – Gạo của người khác"
+  },
+  "segments": [
+    {
+      "vi": "Ninh gặp người đòi nợ ngay trước cổng nha vào sáng ngày mười lăm. Vũ Dư ngồi trên ghế đẩu do hàng trà cho mượn, giữa hai chân là một cái tráp da đã bạc. Ông không uống trà, bởi đã mua hai lượt nước trước đó, chưa muốn tiêu thêm. Trông thấy Ninh, ông đứng lên.",
+      "en": "Edmund met the creditor right in front of the archives on the morning of the fifteenth. Oswin Marsh sat on a stool lent by the tea seller, an old, faded leather case between his feet. He was not drinking tea, having already bought two rounds of water and being unwilling to spend more. Seeing Edmund, he stood up.",
+      "zh-Hans": "十五日清晨，李宁就在署门前遇见了讨债的人。武余坐在茶摊借给他的小凳上，两腿之间放着一只褪色的皮匣。他没喝茶，先前已经买了两次水，不愿再花钱。看见李宁，他站了起来。"
+    },
+    {
+      "vi": "— Hôm qua các anh kiểm được bao nhiêu?",
+      "en": "“How much did you count yesterday?”",
+      "zh-Hans": "“昨天你们查出多少来？”"
+    },
+    {
+      "vi": "Ninh đọc số đã công bố, phân biệt số nhập sổ, số xuất và số chưa đủ điều kiện dùng. Vũ Dư nghe một hồi, vỗ vào nắp tráp.",
+      "en": "Edmund read out the published figures, distinguishing the quantity entered on the register, the amount issued, and the stock that had not yet been cleared for use. Oswin Marsh listened for a while, then patted the lid of his case.",
+      "zh-Hans": "李宁说了已经公布的数字，分清账面入库数、已出库数和还达不到使用条件的数。武余听了一阵，拍了拍匣盖。"
+    },
+    {
+      "vi": "— Tôi có tất cả tờ giấy ở đây. Hôm nay cho tôi một chỗ bày ra.",
+      "en": "“I have all my papers in here. Give me somewhere to lay them out today.”",
+      "zh-Hans": "“我的文书全在这里。今天给我个地方摊开吧。”"
+    },
+    {
+      "vi": "Họ vào gian kê sổ bên hiên. Ninh nhờ người gác pha ấm nước mới rồi cùng Vũ Dư mở tráp. Có giấy giao hàng hồi cuối mùa hạ, giấy người quản kho cũ nhận hàng, bản khế hẹn ưu tiên hoàn trả sau khi có vụ gạo mới và một tờ ghi hành trình từ huyện Mễ. Mỗi tờ được gói trong một lớp vải, ở góc có vết dầu do đã từng để trong khoang thuyền.",
+      "en": "They entered the register room beside the veranda. Edmund asked the guard to brew a fresh pot of water and opened the case with Oswin Marsh. There was a delivery record from the end of summer, a receipt issued by the previous superintendent, a written agreement for priority repayment after the new rice crop, and a record of the trip from Me County. Each document was wrapped in cloth, with oil stains at the corners from having been kept in the boat's hold.",
+      "zh-Hans": "他们走进廊旁的登记房。李宁请守门人烧壶新水，然后同武余打开皮匣。里面有夏末交粮的凭据、前任监仓官接收货物的收据、一份约定新米上市后优先归还的契书，还有一张米县来程的记载。每份文书都裹了一层布，纸角因曾放在船舱里而留有油污。"
+    },
+    {
+      "vi": "Một con số xuất hiện ba lần: một trăm tám mươi thạch.",
+      "en": "One figure appeared three times: one hundred and eighty shi.",
+      "zh-Hans": "一个数字出现了三次：一百八十石。"
+    },
+    {
+      "vi": "Ninh ghi số hiệu trên giấy. Vũ Dư nói ông vốn có thể đem gạo đi bán ở hai huyện phía bắc, nhưng năm đó khúc sông qua Vân Khê dâng cao, người ở thành cần gạo gấp để khỏi thiếu. Nha trấn thủ nhờ ông đổi hướng. Họ lấy gạo làm hàng ứng, hứa không lấy phí bến cho ông chuyến ấy và trả gạo mới. Ông đã không phải nộp phí bến, điều đó có ghi.",
+      "en": "Edmund wrote down the document reference numbers. Oswin Marsh said that originally he could have taken the rice to sell in two northern counties, but that year the water in the stretch of river passing Van Khe rose, and the city urgently needed rice to prevent a shortage. The garrison office had asked him to change course. They took the rice as an advance, promising to waive his landing fee on that voyage and repay him with new rice. He had indeed not been charged the landing fee; that was recorded.",
+      "zh-Hans": "李宁记下文书编号。武余说那批米原本可以送到北面两个县售卖，但那一年经过云溪的河段水位上涨，城里急着要米以免断粮，镇署请他改道。他们把米当成预支粮收下，答应免他那趟船的埠头费，并用新米归还。他确实没交埠费，此事有记载。"
+    },
+    {
+      "vi": "— Trả được một phần rồi không? — Ninh hỏi.",
+      "en": "“Has any part been repaid?” Edmund asked.",
+      "zh-Hans": "“还过一部分没有？”李宁问。"
+    },
+    {
+      "vi": "— Chưa hạt nào. Tôi không tính cái miễn phí bến thành gạo.",
+      "en": "“Not one grain. I don't reckon the landing fee waiver as rice.”",
+      "zh-Hans": "“一粒也没还。我可没把免埠费算成米。”"
+    },
+    {
+      "vi": "Hắn chép nguyên câu trả lời. Nơi xác nhận một phần của giao dịch có dấu nha trấn thủ; phần thực nhận hàng mang dấu kho. Hắn phải xin mỗi nơi đối chiếu một bản.",
+      "en": "He transcribed the answer verbatim. One part of the transaction had been authenticated with the garrison office's seal; the actual acceptance of the grain bore the granary seal. He would have to obtain a copy from each office for comparison.",
+      "zh-Hans": "他把原话抄下。交易一部分的核验处有镇署的印；实际收货的一部分则盖着仓印。他得向两处各请一份进行核对。"
+    },
+    {
+      "vi": "— Hôm nay lấy được không?",
+      "en": "“Can it be done today?”",
+      "zh-Hans": "“今天查得出来吗？”"
+    },
+    {
+      "vi": "— Tôi không quyết được phần trả. Nhưng phần đã nhận có thể kiểm ngay.",
+      "en": "“I can't decide on repayment. But we can check the goods that were received immediately.”",
+      "zh-Hans": "“还粮的事我作不了主。不过收过多少，可以马上核查。”"
+    },
+    {
+      "vi": "Vũ Dư lắc đầu khó chịu. Ông bảo có một người chờ ngoài bến đang phải mua gạo đắt hơn để nuôi đội chèo. Hai thuyền của ông đỗ từ chiều hôm qua, ông đã thuê chỗ đậu, trả tiền cơm. Có hợp đồng mới ở huyện Mễ, phải có thuyền rỗng để đi chở thóc đến thành. Chậm nữa người khác nhận việc, hoặc lúa mới không xuống được.",
+      "en": "Oswin Marsh shook his head in frustration. He said somebody waiting outside at the landing was having to buy rice at a higher price to feed the rowing crew. Two of his boats had been moored since the previous afternoon; he had paid for the berth and the meals. There was a new contract in Me County, and he needed empty boats to go and carry paddy back to the city. Any more delay, and someone else would get the job, or the new crop would not make it downriver.",
+      "zh-Hans": "武余烦躁地摇头。他说埠上有个人正等着，不得不买更贵的米来养划船的人。他的两只船自昨天下午就停着，他已交泊船的钱，付了饭钱。米县有新契约，得用空船去运谷回城。再迟，别人就接了活，要么新谷就送不下来。"
+    },
+    {
+      "vi": "Ninh nói ông sẽ xin người tới kho đọc sổ cùng Bùi Nghi. Vũ Dư hỏi theo làm gì vì ông còn ở bến. Ninh đề nghị công sai đi mời người ghi sổ ngày đó, còn hắn sang bến hỏi về hợp đồng mới. Cái tráp vẫn để chủ giữ.",
+      "en": "Edmund told him he would ask someone to go to the granary and check the registers with Gilbert Stone. Oswin Marsh asked why he needed to accompany him, since he had business at the landing. Edmund proposed that the official messenger go summon the clerk who had entered the records that day, while he accompanied Oswin Marsh to the landing to ask about the new contract. The case would stay with its owner.",
+      "zh-Hans": "李宁说会请人去粮仓同裴仪查账。武余问他何必跟去，因为自己还得在埠头办事。李宁建议公差去请当时记账的人，自己则随武余到埠头询问新契约。皮匣仍由主人保管。"
+    },
+    {
+      "vi": "Vũ Dư chịu, với điều kiện nếu phát hiện dấu tờ nào không đúng thì báo ngay, không cho người giữ giấy đem đi mà không trả. Ông khóa tráp, chào người hàng trà một tiếng. Hai người đi về phía bến Tây.",
+      "en": "Oswin Marsh agreed, on the condition that he should be notified immediately if any seal were found incorrect, and that no keeper should take the papers off without returning them. He locked the case, said goodbye to the tea seller, and the two walked toward the West Landing.",
+      "zh-Hans": "武余同意，但有个条件，若发现哪份文书的印不对，得立刻告诉他，不能叫保管文书的人拿走不还。他锁好匣子，向茶摊的人道了声别。两人往西埠走去。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Nước ở bến còn đục sau mưa. Dọc bờ, những cây cọc buộc thuyền đen sẫm tận đầu. Một chiếc thuyền vận tải có hai người đang tát nước bằng gáo, một người lấy sợi dây thừng bị xơ quấn thêm vào bích neo. Vũ Dư đứng trên ván cầu gọi quản thuyền.",
+      "en": "The water at the landing remained cloudy after the rain. The mooring stakes along the bank were dark right up to the tips. Two men on a cargo boat were bailing water with scoops; another took a frayed rope and wound an extra turn around a mooring cleat. Standing on the gangplank, Oswin Marsh called for the boat manager.",
+      "zh-Hans": "雨后埠边的水仍然浑浊。岸上一根根系船桩黑到顶端。一只货船上有两个人用瓢舀水，一个人拿了一根起毛的绳子往系缆桩上又缠了一圈。武余站在跳板上叫管船的人。"
+    },
+    {
+      "vi": "Người quản thuyền tên Lương, bước xuống bằng đôi chân trần. Anh mang ra quyển sổ xem chuyến, bảo chiều qua người phụ trách bến từ chối cho đưa thuyền qua chỗ đậu ban đêm vốn dành cho hàng vào sớm, sợ trong những ngày tang quy định cũ không còn dùng. Hai chiếc thuyền đang nằm ở vị trí chật, muốn tháo neo phải đợi ghe cá ra trước.",
+      "en": "The boat manager, Pike, came down barefoot. He brought out a voyage ledger and said the landing official the previous afternoon had refused to let them move their boats to the berths ordinarily reserved overnight for early-arriving cargo, fearing that the old rules no longer held during the mourning period. The two boats were lying in a tight spot. If they wanted to cast off, they would have to wait for the fishing boats to leave first.",
+      "zh-Hans": "管船的人叫梁舟，光着脚走下来。他拿出航程簿，说昨日下午埠头管事不准他们把船移到历来专留给清早进货船只过夜的泊位，怕丧期旧规不再适用。两只船现在挤在一个狭窄的地方，要解缆就得等渔船先出去。"
+    },
+    {
+      "vi": "Vũ Dư nổi nóng. Ông hỏi đã trả tiền đỗ rồi mà sao lại có chuyến khác chen vào. Lương mất một lúc giải thích người đàn ông coi bến không xin thêm tiền, chỉ sợ để thuyền vào chỗ cũ thì bị nói đã tự tiện cho hàng qua khi chưa có lệnh.",
+      "en": "Oswin Marsh lost his temper. He asked why other boats had been allowed to crowd in when he had already paid the mooring fee. It took Pike some time to explain that the landing keeper had not demanded extra money, but merely feared being accused of arbitrarily letting cargo pass without an order if he allowed the boats to berth where they used to.",
+      "zh-Hans": "武余发火了。他问泊船的钱都已经付了，怎么还有别的船挤进来。梁舟解释了半天，说管埠头的男人并未多要钱，只是怕让船驶进原来的位置，会被人说没接到命令便擅自放行货物。"
+    },
+    {
+      "vi": "Ninh hỏi có tờ lệnh nào yêu cầu dừng việc cập bến không. Lương nói không có, nhưng cũng chẳng có tờ nào ghi được phép tiếp tục. Ninh nhớ bản giải thích về sửa cầu hôm trước.",
+      "en": "Edmund asked if there was any written order suspending berthing operations. Pike said there was not, but neither was there any document stating that they could continue. Edmund remembered the clarification about bridge repairs from the day before.",
+      "zh-Hans": "李宁问，有没有哪道文书命令停靠船只的事务中止。梁舟说没有，可也没有文书写着准许继续。李宁想起前一天有关修桥的解释文书。"
+    },
+    {
+      "vi": "Một người đàn bà dưới chân cầu gọi Vũ Dư. Chị bán cơm cho thuyền, đeo trên hông túi tiền nhỏ, tay cầm một mảnh bảng có ghi mười sáu vạch. Chị hỏi hôm nay còn nấu mười sáu suất không. Vũ Dư nói chỉ mười hai bởi bốn người phu sẽ sang việc khác.",
+      "en": "A woman at the foot of the gangplank called to Oswin Marsh. She sold meals to the boats, wearing a small money pouch at her hip, with a little board marked with sixteen strokes in her hand. She asked whether she was still to prepare sixteen servings today. Oswin Marsh said only twelve, because four of the porters were going to another job.",
+      "zh-Hans": "跳板下面一个女人喊武余。她是给船上卖饭的，腰间系着小钱袋，手里拿一块划了十六道杠的小板子。她问今天是不是还做十六份。武余说只要十二份，因为四个搬工要去做别的活。"
+    },
+    {
+      "vi": "Lương quay lại.",
+      "en": "Pike turned back.",
+      "zh-Hans": "梁舟回过头来。"
+    },
+    {
+      "vi": "— Bốn người nào, ông? Chúng tôi chưa gọi ai về.",
+      "en": "“Which four, sir? We haven't sent anybody home yet.”",
+      "zh-Hans": "“哪四个，东家？我们还没叫谁回去呢。”"
+    },
+    {
+      "vi": "Vũ Dư chỉ về đống kiện hàng trên bến. Tối qua ông bảo nếu hôm nay chưa biết đi đâu thì bốn người kéo hàng nghỉ. Lương đáp họ đã tới từ sớm, mang theo cả đòn gánh và dây. Ông Vũ bảo để họ về, mai cần thì gọi.",
+      "en": "Oswin Marsh pointed to the pile of cargo on the landing. Last night he had told the four haulers to rest if nobody knew where they were bound today. Pike replied that the men had arrived early, bringing along their carrying poles and ropes. Marsh told him to send them home and call them back tomorrow if needed.",
+      "zh-Hans": "武余指着埠上的货包堆。昨夜他已经说过，若今天还不知道要去哪儿，四个搬货的人就歇工。梁舟答他们一早就到了，还带着扁担和绳索。武余叫他让人回去，明天用得上再叫。"
+    },
+    {
+      "vi": "Một người phu đứng gần đó nghe thấy, không nói gì. Anh tháo từng vòng dây trên tay, bỏ xuống sàn. Chị bán cơm nhìn anh rồi nhìn cái bảng vạch.",
+      "en": "A porter standing nearby heard the exchange but said nothing. He unwound the loops of rope from his hands one by one and laid them on the deck. The meal seller looked at him, then back at her tally board.",
+      "zh-Hans": "一个站在边上的搬工听见了，一声不吭。他把手上的绳圈一圈一圈解下来，放在船板上。卖饭的女人看看他，又看看记数的小板。"
+    },
+    {
+      "vi": "— Các ông nói nhanh cho tôi. Gạo đã vo rồi.",
+      "en": "“Please decide quickly, gentlemen. I've washed the rice already.”",
+      "zh-Hans": "“几位快些说定吧。米已经淘好了。”"
+    },
+    {
+      "vi": "Vũ Dư ngập ngừng, đưa tiền mười sáu suất, bảo hôm nay cứ nấu như cũ. Nhưng tiền công của bốn người kia chỉ tính hôm đã làm, ngày hôm nay ông chưa có việc giao.",
+      "en": "Oswin Marsh hesitated, handed over the money for sixteen servings, and told her to cook the same amount as before today. But as for the wages of those four men, he would count only the days they had worked; he had no work to give them today.",
+      "zh-Hans": "武余犹豫了一下，掏了十六份的钱，叫今天还照旧煮饭。不过那四人的工钱只算干过的日子，今天他没有活可交代。"
+    },
+    {
+      "vi": "Người phu quay đi. Lương bảo họ đứng lại ăn rồi về. Ninh nhận ra cái vòng luẩn quẩn trên bàn nghị đường không chỉ có ở đó. Vũ Dư chờ gạo của kho để duy trì thuyền; thuyền chờ chuyến để trả người làm; người bán cơm đã vo gạo mất rồi; còn người phu mất ngày làm thì quay về phố, hỏi tại sao kho có gạo nhưng người như mình không được nhận.",
+      "en": "The porter turned to go. Pike told them to stay and eat before leaving. Edmund saw that the vicious circle on the council table did not exist only there. Oswin Marsh waited for the granary's rice to maintain his boats; his boats waited for a voyage to pay the workers; the meal seller had already washed the rice; and the porters who had lost a day's work returned to the streets to ask why the granary had rice, but people like them could not receive it.",
+      "zh-Hans": "搬工转身要走。梁舟叫他们留下吃完再回去。李宁发现城议堂桌上的死循环并不只存在于那里。武余等仓里的米来维持船队；船队等航次来付工人的钱；卖饭的女人早已淘了米；失去一日工的人回到街上去，问为何粮仓有米，却轮不到自己这样的人领取。"
+    },
+    {
+      "vi": "Ninh hỏi ông chủ thuyền hôm nay có thể đi nghị đường lúc nào. Vũ Dư bảo cứ gọi, cả buổi ông ở bến. Ông đưa hắn nhìn bản hẹn chuyến Mễ, không phải hợp đồng có chữ ký cuối cùng, nhưng có ghi ngày đến lấy hàng. Bên kia cần lương chèo và tiền mua dầu thắp, những thứ ông phải ứng trước khi có tiền bán cước.",
+      "en": "Edmund asked what time the boat owner could attend the city council today. Oswin Marsh said to send for him whenever they wanted, since he would be at the landing the entire morning. He showed Edmund the booking for the Me County journey, not a contract with final signatures, but one stating the date of delivery of the cargo for collection. Over there he would need to pay for the rowing crew's food and lamp oil, things he would have to advance before collecting any freight charges.",
+      "zh-Hans": "李宁问船主今天什么时候能到城议堂。武余说尽管叫，整个上午他都在埠头。他拿出米县航程的预约单给李宁看，并不是盖最终签名的契约，却写着提货的日期。那边需要划船人的口粮和买灯油的钱，这些都得在拿到运费之前先垫付。"
+    },
+    {
+      "vi": "— Nếu không đi, tôi đỡ được tiền hôm nay. Nhưng tuần sau tiền đâu trả họ?",
+      "en": "“If I don't go, I save money today. But where will I get the money to pay them next week?”",
+      "zh-Hans": "“要是不去，今天是省了钱。可下个星期拿什么钱给他们？”"
+    },
+    {
+      "vi": "Ông vuốt góc tờ giấy cho phẳng, cất vào tráp. Ninh trở lại nha. Ngoài bến, chị bán cơm đã đặt thêm bốn cái bát lên tấm phản đặt dưới hiên.",
+      "en": "He smoothed the corners of the document and put it back in the case. Edmund returned to the archives. At the landing, the meal seller had set out four more bowls on the platform beneath the veranda.",
+      "zh-Hans": "他抚平纸角，收回匣中。李宁回到留诏署。埠头那边，卖饭的女人已经在廊下的木榻上多摆了四个碗。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Buổi nghị hôm ấy dùng một phòng nhỏ hơn, vì phòng lớn được mượn để xếp đồ lễ. Ninh nhận được kết quả đối chiếu trước giờ họp. Người ghi sổ năm trước còn nhớ chuyến Vũ Dư, nhận ra nét chữ của mình ở mục xuất phiếu. Sổ kho và trấn nha khớp số, việc miễn phí bến đã thực hiện. Không có bản hoàn trả.",
+      "en": "The council meeting that day was held in a smaller chamber, because the large room had been borrowed to lay out articles for the rites. Edmund received the results of the verification before the meeting. The clerk who had recorded the transaction the previous year still remembered Oswin Marsh's voyage, recognizing his own handwriting in the entry for the issuance of the receipt. The granary and garrison office registers agreed on the quantities, and the landing fee had already been waived. No repayment record existed.",
+      "zh-Hans": "那天的议事换到一间小屋，因为大屋被借去摆仪礼用品。开会之前，李宁收到了核查结果。去年记账的人还记得武余的那趟船，在出票栏认出了自己的字迹。仓簿与镇署账册数字相合，免埠费也已经执行。没有归还凭证。"
+    },
+    {
+      "vi": "Quách Dần xem lại bản ghi của nha mình, xác nhận khi ông cho chuyển hướng thuyền, mục đích là giữ đủ dự trữ cho thành. Đường Sách đề nghị ghi khoản nghĩa vụ này vào bảng nợ hiện hữu, không gọi là hợp đồng mới.",
+      "en": "Roderick Kent checked his office's register and confirmed that when he had ordered the boat to change route, his purpose had been to keep sufficient reserves for the city. Alaric Voss proposed recording this obligation in the table of existing debts rather than treating it as a new contract.",
+      "zh-Hans": "郭寅复看本署的记录，确认他下令改船道时，目的是保证城里有足够储粮。唐策建议把这一义务记进现存债项清单，不称作新契约。"
+    },
+    {
+      "vi": "Phan Nghị hỏi nếu trả phần nợ ấy, có phải phải trả luôn những khoản nợ khác đã đến hạn không. Ninh đưa bản kê đang làm dở. Có chủ xe giao củi, có hiệu giấy giao giấy, có công thợ xây cổng. Phần lớn nợ bằng tiền và chưa có xác định đầy đủ kỳ hạn. Ninh không ghép những khoản ấy vào số thạch gạo.",
+      "en": "Baldwin Cross asked whether repaying that debt meant they would also have to pay every other overdue debt at once. Edmund produced the still-unfinished schedule. There were cart owners who had delivered firewood, paper suppliers who had provided paper to the office, and workers who had built the gates. Most of the debts were in cash, and their due dates had not yet been fully determined. Edmund had not combined them with the shi of rice.",
+      "zh-Hans": "潘毅问若偿还此债，是不是也得一并偿还别的到期债。李宁拿出还没做完的清单，里面有送柴火的车主、交纸的纸铺、修城门的工人。多数欠款以现钱计，期限也还没完全确认。李宁没有将它们加到米粮的石数里。"
+    },
+    {
+      "vi": "— Còn một trăm tám mươi ấy, về lý có phải ở ngoài phần kho công không? — Mận hỏi.",
+      "en": "“As for those one hundred and eighty shi, by rights shouldn't they stand outside the public granary's own share?” Maud asked.",
+      "zh-Hans": "“那一百八十石，照理是不是应在公仓自有的那份之外？”谢梅问。"
+    },
+    {
+      "vi": "Đường Sách đáp quyền sử dụng số gạo trước mắt thuộc kho, vì thành đã nhận hàng theo khế ứng, nhưng thành phải giao trả theo khế. Vũ Dư không được tự chọn bao mình đem vào mà lấy lại, thành cũng không được nói hàng đã thuộc kho thì hết nợ. Việc này khác với một kho chỉ cất hộ hàng có chủ riêng.",
+      "en": "Alaric Voss replied that for the time being the right to use the rice belonged to the granary, since the city had received it under an advance supply contract, but the city must return it in accordance with that contract. Oswin Marsh could not simply select the exact sacks he had brought and take them back; nor could the city argue that because the stock now belonged to the granary, the debt was extinguished. This was different from a warehouse that merely stored goods with individual owners.",
+      "zh-Hans": "唐策答，目前那批米的使用权归粮仓，因为城里是依预支供粮契约收货的，可城里也必须依约归还。武余不能自选原先送来的袋子取走，城里也不能说货既已属仓便不欠债了。这和单纯替私人货主保管货物的仓库不同。"
+    },
+    {
+      "vi": "Vũ Dư nghe xong, gõ tay lên tráp.",
+      "en": "Oswin Marsh listened, then tapped the case.",
+      "zh-Hans": "武余听完，敲了敲皮匣。"
+    },
+    {
+      "vi": "— Những câu ấy xin chép đủ.",
+      "en": "“Please put all of that in writing.”",
+      "zh-Hans": "“这些话请一字不漏地记下来。”"
+    },
+    {
+      "vi": "Ninh chép. Quách Dần nói ông sẵn sàng cho một chuyến nhỏ lấy gạo trước bởi cần thuyền làm ăn trở lại. Bùi Nghi đưa bản kiểm, nhắc số kê chưa hoàn thành cân toàn bộ. Hơn một nghìn thạch nghe nhiều, nhưng nếu trả một trăm tám mươi ngay tức là mất gần một phần sáu phần có thể phát; kho còn phải cấp theo lệ trong tháng và bảo đảm đường vận tải chưa thông đều.",
+      "en": "Edmund transcribed it. Roderick Kent said he was prepared to authorize a small release of rice first, because they needed the boats operating again. Gilbert Stone presented the inventory and reminded them that the full weighing was not complete. More than a thousand shi sounded like a great deal, but to repay all one hundred and eighty now would mean losing nearly one-sixth of the stock available for issue. The granary still had to make the month's releases under the rules, and provide for irregular transport routes.",
+      "zh-Hans": "李宁依言记下。郭寅说自己愿先准许支取一小趟米，因为船运得恢复运作。裴仪拿出盘查表，提醒他们表上的存粮还没有全部过秤。一千多石听着很多，可现在就还一百八十石，等于失去近六分之一的可发存粮；仓里还须照例支应月内发放，也得保证运输道路尚未全线通畅时的供给。"
+    },
+    {
+      "vi": "Vũ Dư phản đối cách dùng chữ mất.",
+      "en": "Oswin Marsh objected to the word “losing.”",
+      "zh-Hans": "武余对“失去”二字提出异议。"
+    },
+    {
+      "vi": "— Kho trả nợ thì chẳng phải mất. Khi tôi giao thì các ông đâu bảo kho từ trên trời được gạo.",
+      "en": "“When the granary repays a debt, it hasn't lost anything. When I delivered the rice, none of you said it had fallen from heaven into your granary.”",
+      "zh-Hans": "“粮仓还债不叫失去。当初我交米时，你们又没说仓里的米是从天上掉下来的。”"
+    },
+    {
+      "vi": "Không ai lập tức đáp. Bà Cúc đưa cái bút từ chỗ Ninh sang mình, xin tờ nháp. Bà ghi số tiền Vũ Dư phải mua gạo nếu không được trả hàng, ước theo giá năm xu một đấu. Hôm qua ở một quầy đã lên sáu xu. Ông Độ nhân thử, ngẩng lên hỏi Vũ Dư có đủ tiền mặt không. Ông lắc đầu.",
+      "en": "Nobody replied immediately. Madam Margery moved the brush from Edmund's place over to her own and asked for some scrap paper. She wrote down what Oswin Marsh would have to pay to buy rice if he were not repaid in grain, estimating five cash per dou. At one stall yesterday, the price had already reached six cash. Master Cooper worked out the multiplication and raised his head to ask if Oswin Marsh had enough cash on hand. He shook his head.",
+      "zh-Hans": "没有人马上作答。菊娘把李宁那边的笔移到自己跟前，要了张草稿纸。她按每斗五文估算，写下武余若不能领回原粮便要花多少钱买米。昨天有个摊子已经涨到了六文。杜老试着算了算，抬头问武余可有足够现钱。武余摇头。"
+    },
+    {
+      "vi": "Đường Sách đề nghị một giấy xác nhận đầy đủ khoản nợ, để Vũ Dư nếu cần có thể đưa người có tiền xem khi vay. Ông chủ thuyền đáp rằng ở bến Tây trong lúc này không ai cho vay theo đủ giá trị một tờ giấy. Người ta sẽ trừ rất mạnh nếu không biết vua mới bao giờ tới.",
+      "en": "Alaric Voss proposed a full written acknowledgement of the debt, so Oswin Marsh could show it to a lender if necessary. The boat owner replied that at the West Landing at a time like this nobody would lend money against a document at its full face value. They would reduce the sum sharply while nobody knew when the new king would arrive.",
+      "zh-Hans": "唐策提议写一份完整的债项确认文书，叫武余必要时能给出借人看。船主答，这个时候在西埠，没人会凭一张纸足额借钱。不知道新王哪天来，人家就会大打折扣。"
+    },
+    {
+      "vi": "Mận hỏi khoản nào bắt buộc phải có ngay để đưa thuyền đi.",
+      "en": "Maud asked what absolutely had to be supplied now for the boats to set out.",
+      "zh-Hans": "谢梅问为了开船，究竟哪些东西是眼下非得有的。"
+    },
+    {
+      "vi": "Vũ Dư nói muốn nhận ít nhất hai chục thạch. Bùi Nghi không đồng ý. Quách Dần hỏi nếu chỉ nhận số đủ cho lương chuyến trước, người chèo đi và thuyền tới Mễ rồi thì sao. Ông Vũ nhẩm tính cơm và cháo cho đội chèo, hàng đổi để mua đồ ăn dọc đường; sau cuộc mặc cả, ông thừa nhận có thể thu xếp nếu kho trả sáu thạch.",
+      "en": "Oswin Marsh said he wished to receive at least twenty shi. Gilbert Stone would not agree. Roderick Kent asked what would happen if they supplied only enough for the outward voyage, so his crew could travel and the boats could reach Me County. Marsh mentally calculated the rice and porridge needed for the crew, as well as the supplies to trade for food en route. After some bargaining he admitted that he could manage if the granary paid back six shi.",
+      "zh-Hans": "武余说至少想领二十石。裴仪不同意。郭寅问，如果只领足先一程所需的口粮，划船的人能上路，船能到米县，又如何。武余心算船工吃饭煮粥的量、路上换食物的货；经过一番讨价还价，他承认仓里若还六石，自己便可设法张罗。"
+    },
+    {
+      "vi": "— Phần kia vẫn còn nợ chứ?",
+      "en": "“But the rest is still owed, isn't it?”",
+      "zh-Hans": "“其余那些还是欠着的吧？”"
+    },
+    {
+      "vi": "— Tất nhiên. — Ninh nói, rồi lập tức nhìn Lý Hoành.",
+      "en": "“Of course,” Edmund said, before immediately looking at Walter Hale.",
+      "zh-Hans": "“当然。”李宁说完，立刻望向李衡。"
+    },
+    {
+      "vi": "Ông Hoành gật đầu, bảo ghi số nợ ban đầu, phần trả đợt này, số còn lại sau khi cân nhận; chữ ký trên giấy xác nhận không tự làm phát sinh việc xuất kho. Đường Sách hỏi cần lấy khoản nào làm căn cứ xuất. Lý Hoành nhắc họ bản lệ chỉ cho xuất có giới hạn để duy trì công việc cần thiết của thành, không cho thực hiện mọi nghĩa vụ trả nợ cùng lúc. Việc trả đợt này phải gắn với chuyến vận tải lương sắp tới, được nghị đường thông qua riêng, không coi đây là tiền lệ trả tùy ý.",
+      "en": "Walter nodded, telling him to record the original debt, the amount paid on this occasion, and the outstanding sum after weighing and receipt; the signatures acknowledging the debt did not automatically authorize a release of grain. Alaric Voss asked which provision should form the legal basis for the withdrawal. Walter Hale reminded them that the regulations permitted only limited releases to maintain essential services in the city, not the fulfillment of all debt obligations at once. This repayment had to be tied to the coming grain transport voyage, separately approved by the council, and not regarded as a precedent for discretionary repayment.",
+      "zh-Hans": "李衡点头，叫他写明原欠数量、本次偿付数量、称量签收后的余额；确认文书上的字并不会自动产生出库的授权。唐策问该拿哪一条作为出库依据。李衡提醒大家，储粮规例只准在限额内拨发，用来维持城里必要的事务，不能一下子履行所有偿债义务。此番偿付必须与将来的运粮航程相连，由城议堂另行通过，不视作随意还债的先例。"
+    },
+    {
+      "vi": "Phan Nghị nhắc nếu lấy lý do có ích cho thành, hiệu củi của anh mình cũng có thể xin trả trước. Ông yêu cầu ghi rõ tiêu chí: phải có nghĩa vụ được kiểm tra, công việc sắp làm cần trực tiếp cho vận chuyển lương, số xuất chỉ vừa cho chuyến gần nhất.",
+      "en": "Baldwin Cross noted that if usefulness to the city were the justification, his brother's firewood business could also request advance repayment. He demanded that the criteria be clearly recorded: the obligation must be verified, the coming work directly necessary to transporting grain, and the quantity released just sufficient for the nearest upcoming trip.",
+      "zh-Hans": "潘毅提醒说，倘若以有益于城里为理由，他兄长的柴铺也可以请求先偿还。他要求明确条件：必须有经过核查的债项，将要做的事务须直接为运粮所必需，拨出数量仅够最邻近的一趟。"
+    },
+    {
+      "vi": "Mận đồng ý phần cuối, hỏi người không có thuyền lớn thì sao. Ông Độ nói những người chèo thuê ở bến có nhiều người nhận chuyến nhỏ; cần công bố điều kiện không bắt buộc họ phải có cả hai thuyền mới được trình. Đường Sách bảo ai có việc thực và giấy giao nhận thực thì áp cùng cách đối chiếu.",
+      "en": "Maud agreed to the final part and asked what about people without large boats. Master Cooper said that many hired boatmen at the landings accepted small voyages; they needed to publicize eligibility requirements that did not demand that people possess two boats before their requests could be submitted. Alaric Voss said anyone with actual work and authentic delivery and receipt documents would be subject to the same method of verification.",
+      "zh-Hans": "谢梅赞同最后那部分，问没有大船的人又怎么办。杜老说埠上租雇的船工中，接小航次的人不少，公布的条件不该非得有两条船才准呈请。唐策说，谁有真实的事务和真实交接凭证，就按同样办法核查。"
+    },
+    {
+      "vi": "Ninh sửa tờ trình. Bước đầu sẽ xác nhận toàn bộ khoản nợ Vũ Dư; nếu ông xuất trình đủ bản xác nhận chuyến đi huyện Mễ và chỗ nhận hàng thì phát sáu thạch trong hạn ngày. Kho cân đúng số thực nhận, số còn nợ xác nhận sau khi giao. Ngày mai trình lại việc xuất khác, căn cứ kết quả kiểm. Năm người ký. Phan Nghị ghi thêm ý kiến giám sát, không giành chỗ ký của bất cứ người nào.",
+      "en": "Edmund amended the petition. The first step would be confirmation of Oswin Marsh's entire debt. If he produced the necessary confirmation of the voyage to Me County and of the receiving site, six shi would be released during the day. The granary would weigh the quantity actually delivered; the outstanding debt would be verified after delivery. Any further releases would be presented again tomorrow on the basis of the inventory results. Five people signed. Baldwin Cross added his supervisory opinion without claiming anyone else's place among the signatures.",
+      "zh-Hans": "李宁修改呈文。先行确认武余的全部债项；若他出示足够的赴米县航次和收货地点确认文书，就在当日时限内拨发六石。粮仓准确称出实收数量，交付后确认余债。明日依盘查结果再呈报其他出粮事宜。五人签字。潘毅加写监督意见，没有争夺任何人的签名位置。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Khi Vũ Dư mang bản xác nhận chuyến tới, giờ đã sang chiều. Ninh cùng công sai ra kho. Trần Bậc mang sáu bao từ ngăn hàng khô, kiểm từng miệng, cân và ghi số vào thẻ. Vũ Dư cho Lương cầm một cái cân nhỏ đo thử quả cân của kho. Bùi Nghi không cản, chỉ yêu cầu thử xong trả vị trí cũ để khỏi ảnh hưởng cân tiếp.",
+      "en": "By the time Oswin Marsh brought the confirmation of the voyage, it was afternoon. Edmund and the official messenger went to the granary. Thomas Reed brought six sacks from the dry stock compartment, checked each sack's opening, weighed it, and entered the figure on the tag. Oswin Marsh had Pike use a small scale to test the granary's weights. Gilbert Stone did not stop him, merely requesting that he return them to their original places after testing so as not to affect further weighing.",
+      "zh-Hans": "武余拿来航程确认书时，已经是下午了。李宁同公差到粮仓去。陈阶从干粮仓格搬出六袋，逐个检查袋口，过秤后把数字写到牌上。武余让梁舟拿一把小秤试称仓里的秤砣。裴仪没有阻止，只要求试完放回原位，免得影响继续称量。"
+    },
+    {
+      "vi": "Sáu thạch đủ. Vũ Dư đứng cạnh bàn, ký nhận. Bùi Nghi đọc số tồn nghĩa vụ làm một trăm bảy mươi bốn thạch. Ông chủ thuyền giữ tay trên giấy lâu hơn cần thiết, quạt cho mực khô.",
+      "en": "There were six shi, exactly. Oswin Marsh stood at the table and signed the receipt. Gilbert Stone read out the outstanding obligation: one hundred and seventy-four shi. The boat owner held his hand over the document longer than necessary, fanning the ink until it dried.",
+      "zh-Hans": "六石足数。武余站在桌边签收。裴仪念出剩余的偿债数目：一百七十四石。船主把手放在文书上方，比必要的时间多停留了一阵，扇着墨迹等它干。"
+    },
+    {
+      "vi": "— Lần này tôi có thể về nói với người nhà rằng hôm nay lấy được một phần.",
+      "en": "“This time I can go home and tell everyone I've actually gotten something today.”",
+      "zh-Hans": "“这回我能回去告诉家里，今天总算领到一部分了。”"
+    },
+    {
+      "vi": "Ninh hỏi bốn người phu sáng nay liệu còn việc không. Vũ Dư nói trong chỗ cần bốc, hai người có thể gọi lại, hai người còn lại không phải lên thuyền. Ông đi tìm Lương, để anh tự gọi họ theo lượt. Ninh không kịp thấy ai nhận, chỉ thấy hai bao gạo cuối được đẩy xuống xe rồi đi khuất ở chân kho.",
+      "en": "Edmund asked whether the four porters from that morning would have work now. Oswin Marsh said that of those needed for loading, two could be called back, but the remaining two were not required on the boats. He went to find Pike and left it for him to call them according to their rotation. Edmund did not have time to see who received the work; he only saw the last two sacks of rice being pushed down onto a cart and disappearing around the foot of the granary.",
+      "zh-Hans": "李宁问上午那四个搬工是否还有活。武余说需要装货的人里，可以再叫回两个，另两个不必上船。他去找梁舟，让梁舟按轮次自己叫人。李宁没来得及看谁接到了活，只见最后两袋米被推上车，绕过粮仓底下便不见了。"
+    },
+    {
+      "vi": "Buổi chiều, bên bến Tây có thêm một bản thông báo. Việc đậu và chuyển hàng theo quy định cũ được tiếp tục nếu có vé bến, riêng khu áp sát kho công phải dành cho việc kiểm và xuất của kho. Không tăng phí mới. Bến ghi chỗ đậu và giờ chuyển, người quản thuyền có thể đối chiếu.",
+      "en": "That afternoon a new notice appeared at the West Landing. Berthing and moving freight under the old rules might continue as long as there was a landing ticket; the area immediately adjacent to the public granary was to be reserved for its inventory and releases. No new fees were to be imposed. The landing would record berths and transfer times for boat managers to verify.",
+      "zh-Hans": "下午，西埠又多了一份告示。持有埠票，按旧规停船和移货均可继续，唯紧邻公仓的区域须留给粮仓盘点和出库。不增收新费。埠头记录泊位和移船时刻，管船者可以核对。"
+    },
+    {
+      "vi": "Lúc đi dán bản ấy, Ninh gặp chị bán cơm buổi sáng. Chị đã bán hết mười sáu suất, đang ngồi rửa bát. Chị hỏi tấm giấy trên tay hắn có nói bao giờ thuyền đi không.",
+      "en": "When he went to post the notice, Edmund met the woman who had sold meals in the morning. She had sold all sixteen portions and was sitting washing bowls. She asked whether the paper in his hand said when the boats would leave.",
+      "zh-Hans": "去贴告示时，李宁遇见上午卖饭的女人。她已经卖完十六份饭，正坐着洗碗。她问他手上的纸有没有写船什么时候走。"
+    },
+    {
+      "vi": "— Có giấy nhận phần gạo rồi. Còn giờ đi phải chờ nước.",
+      "en": "“They've got a receipt for part of the rice now. As for the departure, they'll have to wait for the water.”",
+      "zh-Hans": "“领那部分米的凭证已经有了。至于出发的时候，还得等水情。”"
+    },
+    {
+      "vi": "— Vậy mai tôi đừng vo sớm.",
+      "en": "“Then I'd better not wash rice too early tomorrow.”",
+      "zh-Hans": "“那我明早还是别太早淘米了。”"
+    },
+    {
+      "vi": "Lương ở dưới thuyền bảo cứ nấu cho đội chèo ăn sáng, sau đó mới đi. Chị bán cơm nhìn anh, hỏi bao nhiêu suất. Anh nói phải đếm lại người. Chị cầm cái bảng, xóa mười sáu vạch cũ bằng miếng giẻ ướt.",
+      "en": "Pike called from below on the boat to prepare breakfast for the rowing crew as usual; they would depart afterward. The meal seller looked at him and asked how many servings. He said he had to count the men again. She took the board and rubbed off the old sixteen strokes with a damp cloth.",
+      "zh-Hans": "梁舟在船上下面喊道，照常煮早饭给划船的人，吃过才走。卖饭女人看着他，问几份。他说得重新数人。她拿起小板，用湿布擦掉原先的十六道杠。"
+    },
+    {
+      "vi": "Ở phía đối diện cầu, người thu tiền đỗ đang đứng cùng một chủ chiếc ghe nhỏ. Người chủ đem theo cái vé đã quăn mép, nói lúc trước ông bị xếp vào chỗ ở ngoài cùng, gió tạt suốt đêm, giờ đã có thông báo mới thì có phải mua vé lần nữa để chuyển hay không. Người thu tiền gọi Ninh tới hỏi. Ninh bảo anh đọc kỹ đoạn không tăng phí, xem vé ghi chỗ đỗ hay lượt chuyển. Họ tìm được dòng ghi tiền đỗ theo ngày, người chủ ghe được đổi chỗ trong khu quy định còn trống, không mua vé thứ hai.",
+      "en": "On the opposite side of the gangplank, the mooring fee collector was standing with the owner of a small boat. The owner had brought a curling-edged ticket and said that earlier he had been assigned a berth on the very outside and exposed to the wind all night. Now that a new notice had been issued, would he have to buy another ticket to move his boat? The collector called Edmund over to ask. Edmund told him to read carefully the passage prohibiting additional fees and check whether the ticket was for a berth or a transfer. They found an entry stating that it was a daily mooring fee, and the boat owner was permitted to change to a vacant place in the designated area without buying a second ticket.",
+      "zh-Hans": "跳板对面，收泊船钱的人与一个小船主人站在一起。船主拿着边角卷曲的埠票，说他先前被排到最外侧，整夜吹风，现在有了新告示，换个位置是不是还得买票。收费人喊李宁来问。李宁叫他仔细看不得多收费的一段，看看票上写的是泊位还是移船。两人查到按日收泊费的那一行，船主可以换到指定区域内的空处，不用买第二张票。"
+    },
+    {
+      "vi": "— Ghi cho tôi một chữ vào đây. — Ông chủ ghe nói.",
+      "en": "“Write me something on here, please,” said the boat owner.",
+      "zh-Hans": "“请给我在这里写几个字。”船主说。"
+    },
+    {
+      "vi": "Người thu bến lấy bút chì đá ghi tên chỗ mới. Ông già gấp vé bỏ trong túi, đem tay chỉ cho con trai nơi sắp chèo tới. Ninh nhớ nhà còn mấy cái bánh mẹ hấp từ sáng. Hắn hỏi mua của chị một bát nước, chị múc, không lấy tiền vì hôm nay hết trà. Hắn uống xong, trở về nha với giấy cân và giấy nhận.",
+      "en": "The landing collector took a slate pencil and wrote down the name of the new berth. The old man folded the ticket into his pocket and pointed out to his son where they would soon row. Edmund remembered the few cakes his mother had steamed that morning that were still at home. He asked to buy a bowl of water from the meal seller. She ladled it out and charged nothing, saying she had run out of tea that day. After drinking, he returned to the archives with the weighing certificate and the receipt.",
+      "zh-Hans": "收费人拿石笔写下新泊位的名称。老人折好票放进口袋，伸手指给儿子看一会儿要划去哪里。李宁想起家里还有几块母亲一早蒸的糕。他向卖饭女人买碗水，她舀给他，没收钱，因为今天茶已卖完。他喝过水，带着秤量凭证和收执回到留诏署。"
+    },
+    {
+      "vi": "*",
+      "en": "*",
+      "zh-Hans": "*"
+    },
+    {
+      "vi": "Trên bàn, Lý Hoành để sẵn một tờ ghi chú về nghĩa vụ nộp thuế bến tháng tới. Ninh nhìn số phí ghi cạnh từng thuyền. Hắn hỏi nếu người ta không đi được chuyến vì chờ thành mở bến thì vẫn thu như cũ hay không. Chú bảo phải đọc điều lệ theo loại phí: có loại tính theo lượt, có loại tính theo chỗ đỗ; chưa dùng thì không được ghi bừa đã dùng. Việc miễn giảm những phí đã phát sinh lại là chuyện khác, không thuộc quyền của nghị đường theo lệ lưu lương.",
+      "en": "On the desk, Walter Hale had left a note concerning next month's landing tax obligations. Edmund looked at the fees written beside each boat. He asked whether those unable to make a voyage because they were waiting for the city to reopen the landing would still be charged as usual. His uncle said they must read the regulations for each category of fee: some were calculated per journey, others per berth. What had not been used could not arbitrarily be entered as used. Exempting or reducing charges already incurred was another matter, outside the authority of the city council under the grain reserve regulations.",
+      "zh-Hans": "案上，李衡放好一张有关下月埠税义务的附注。李宁看着每艘船旁记的费用，问若有人因为等城里开放埠头而不能出航，是否仍照旧收钱。叔叔说须按费用类别读规例：有按航次的，有按泊位的；没用过就不能乱记成用过。减免已经发生的费用则是另一回事，不属于储粮规例下城议堂的职权。"
+    },
+    {
+      "vi": "Ninh đưa bản xác nhận trả sáu thạch. Chú Hoành đọc, hỏi hắn lần này đã phân biệt được số gạo trong kho với số gạo có thể mang ra rồi chứ.",
+      "en": "Edmund produced the receipt for the six shi repaid. Uncle Walter read it and asked whether he had now learned to distinguish the rice in the granary from the rice that could be taken out.",
+      "zh-Hans": "李宁拿出偿付六石的收执。李衡叔读完，问他这回是不是能分清仓里的米与能拿出来的米了。"
+    },
+    {
+      "vi": "Hắn gật đầu, mở sổ, kẻ thêm một dòng cho những nghĩa vụ chưa đến lượt xem xét. Ngoài sân một người công sai mang thư từ trạm phía bắc vào. Anh đặt chiếc túi công văn xuống ghế, nói có người của phái bộ quay về, đang trình giấy để qua cửa Bắc.",
+      "en": "He nodded, opened the register, and drew another line for obligations not yet reached for review. Outside in the courtyard an official messenger brought a letter in from the northern station. He placed his dispatch bag on a chair and said that a man from the diplomatic mission had returned and was presenting papers at the North Gate for admission.",
+      "zh-Hans": "他点头，打开册子，在还未轮到审查的债项下另划一行。院里，一个公差从北方驿站带来书信。他把公文袋放到椅子上，说使团有个人回来了，正在北门呈交文书以求入城。"
+    },
+    {
+      "vi": "Lý Hoành không hỏi người ấy mang tin gì. Ông hỏi có tên trong sổ trạm không. Công sai nói có; đến khi người đó tới nha ông mới biết nội dung.",
+      "en": "Walter Hale did not ask what news the man carried. He asked whether the man's name was on the station register. The messenger said it was; only when the man arrived at the archives would he know what the message was.",
+      "zh-Hans": "李衡没问那人带来什么消息，只问驿册上有没有他的姓名。公差说有；那人到留诏署时，才会知道来信的内容。"
+    },
+    {
+      "vi": "Ninh treo tờ kê ngày hôm nay lên giá chờ mực. Hắn lấy một tờ mới để cạnh nó, chưa viết tiêu đề.",
+      "en": "Edmund hung up the day's inventory on the rack for the ink to dry. He took a new sheet and placed it next to the old one, without writing a heading yet.",
+      "zh-Hans": "李宁把今日清单挂到架上等墨干，又取来一张新纸，放在旁边，尚未写下标题。"
+    }
+  ]
+}
